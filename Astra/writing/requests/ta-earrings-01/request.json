@@ -1,0 +1,10 @@
+{
+  "name": "ta-earrings-01",
+  "app": "Haima",
+  "audience": "Tamil-speaking adults who enjoy playful one-to-one conversation",
+  "objective": "One Haima video call invitation, first syllable on frame one, no waiting.",
+  "limit": 10,
+  "split": {
+    "ta": 1
+  }
+}

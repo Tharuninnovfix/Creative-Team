@@ -1,0 +1,18 @@
+{
+  "action": "Keep the three completed videos only",
+  "requested_duration": 8,
+  "quoted": 140,
+  "net_charge_confirmed": false,
+  "retries": 0,
+  "completed": [
+    "TA01",
+    "TE01",
+    "KN01"
+  ],
+  "blocked": [
+    "ML01",
+    "HI01"
+  ],
+  "production_approval": false,
+  "correction": "Direct speech without props. Cool natural light. Use only the owner-approved Telugu tone. See source/owner-visual-direction.json."
+}

@@ -1,0 +1,58 @@
+{
+  "original": {
+    "id": "KN01",
+    "language": "Kannada",
+    "file": "runs/eight-five-01/preview/KN01/Kannada.mp4",
+    "sha256": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+    "run": "eight-five-01",
+    "seconds": 6.25,
+    "owner_decision": "approved",
+    "qc": "pass",
+    "note": "Transcribed with conventional spelling. 0–1.7s ನನ್, ನಾನ್ and ಮಾತಾಡಕ್ and 3.8–4.2s ಇವತ್ are familiar spoken reductions. Meaning and words remain clear. Haima and complete closing invitation audible at 4.56–6.1s.",
+    "caption_style": "original yellow highlights",
+    "serial": 3
+  },
+  "mix": {
+    "source": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+    "track": {
+      "title": "Manase Maya (Karaoke)",
+      "artist": "Masala Coffee",
+      "album": "Mundina Nildana (Original Motion Picture Soundtrack)",
+      "source": "https://music.apple.com/in/album/manase-maya-karaoke/1705193287?i=1705193589&uo=4",
+      "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn2-sample.m4a",
+      "sha256": "c7439a5592ada0d5c304caef0a9ee90bdbffd5f57bf9563cf66ee5d6eaa1c926",
+      "offset": 1,
+      "rights": "Uncleared. Private audition only.",
+      "language": "kn"
+    },
+    "level_adjust_db": -21.63,
+    "peak_db": -7.12,
+    "mix_hash": "6808d0d18c2ae21340839d4e5ac531d50455bf0af8996e972c509fd1900d1ce2",
+    "audio": "SHA256=bf635bf3118c07fdf8f3088addba8cc18210ab045de481889d54e5517a95c866",
+    "publication": false
+  },
+  "music_key": "kn2",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_003_WEEK_50_V.mp4",
+      "sha256": "6808d0d18c2ae21340839d4e5ac531d50455bf0af8996e972c509fd1900d1ce2",
+      "frames": 150,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_003_WEEK_50_S.mp4",
+      "sha256": "5e9f10c289940d5e414fe4d363659d902a7b50d2217f529bd54d3a8d6e908df2",
+      "frames": 150,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_003_WEEK_50_H.mp4",
+      "sha256": "52953f5b1a2939eaa875c4d34d2fdb96f8e1fa8b75d8f6cbec98aa5668627aea",
+      "frames": 150,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

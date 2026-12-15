@@ -1,0 +1,72 @@
+[
+  {
+    "job": "09697b1e-abb8-4498-9c6f-37c57c6d264b",
+    "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+    "still_digest": "1a0c059432d2ba2bbff3f73e5b0a4f11cccf708e6b6c9fa154b373537b751f6f",
+    "comparison": "Long oval face with high cheek lines and gathered curls by the table lamp. Sapphire lace trim. Raise gaze before speech.",
+    "review": "AI visual inspection, private draft",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "sha256": "5950f268c1ad20d0ef6a00ee7f3d6c27fe209ada1713a5f911f66d7523cadf0e"
+  },
+  {
+    "job": "363da5aa-82c1-4308-a0e8-548b816e249a",
+    "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+    "still_digest": "d6b73f7cef4d587d31adf5a7c2170c596b5a5beb078ea7dcdba566a0fec5350b",
+    "comparison": "Left cheek dimple and short side-parted hair in daylight. Ivory high halter and narrow watch.",
+    "review": "AI visual inspection, private draft",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "sha256": "1efd90293227ce6f25b2e4c76b27ab743155b6d8176fbc1e4d5a4066da8432f7"
+  },
+  {
+    "job": "7ec64304-8ceb-4a1f-a94c-7c22e7d5d0b6",
+    "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+    "still_digest": "ecc8e8119506ad8e504512c072ec7f3d827bfd2c355fecc41a8972f1a81c57a6",
+    "comparison": "Heart-shaped outline, curl at brow and front knot against the warm bookshelf. Keep the hand below the chin.",
+    "review": "AI visual inspection, private draft",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "sha256": "c93e89db685408f1d0b5248d5d67f36fee27a5ee57302fdc1a12f74d5f0fa156"
+  },
+  {
+    "job": "14122c8a-648f-4bba-8dc2-f7672f4e7241",
+    "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+    "still_digest": "4cfdc8dfbcd223150d1076498e7f185f747afc8c25c0139deeced7575e9982e6",
+    "comparison": "Square jaw, high tied curls, wide folded navy neckline and garden backdrop. Turn from the side before speaking.",
+    "review": "AI visual inspection, private draft",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "sha256": "d2a3a23682eeaf69b7454225f7f2b928f9b847c45b3e1925d080f6fa4f58e3aa"
+  },
+  {
+    "job": "6a88b7dc-dcf3-4c0f-9a58-faf0eb00151a",
+    "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+    "still_digest": "adb0f877a4d2d84f3a555ac4665046485cb52fb38690a30b718100d4b291fb2b",
+    "comparison": "Auburn half-up hair, small dimple, green athletic scoop and bright entrance. Distinct selfie posture.",
+    "review": "AI visual inspection, private draft",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "sha256": "3d329cc9048ea33f16c03479d9cdf9d67126f7198cda98e6e53f8edee75bd1c5"
+  }
+]

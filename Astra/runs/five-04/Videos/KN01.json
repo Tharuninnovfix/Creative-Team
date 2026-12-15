@@ -1,0 +1,19 @@
+{
+  "source": "599013920738b82db3b1a7093e5f6aeac9ad5c8a06f58251578e78b4eea09699",
+  "track": {
+    "title": "Manase Maya (Karaoke)",
+    "artist": "Masala Coffee",
+    "album": "Mundina Nildana (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/manase-maya-karaoke/1705193287?i=1705193589&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn2-sample.m4a",
+    "sha256": "c7439a5592ada0d5c304caef0a9ee90bdbffd5f57bf9563cf66ee5d6eaa1c926",
+    "offset": 1,
+    "rights": "Uncleared. Private audition only.",
+    "language": "kn"
+  },
+  "level_adjust_db": -27.58,
+  "peak_db": -10.33,
+  "mix_hash": "ea04d4b14d02c2339ae6eb20194b2212f3a053eaa442219064a4854efe9c2e8d",
+  "audio": "SHA256=959d2506710d47d1324649b70adb930b6d77b8ddb164b11a913ca4027dc2dfa4",
+  "publication": false
+}

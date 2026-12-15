@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "scope": "Owner-approved list of exact cuts. Separate from technical checks and publication.",
+  "instruction": "Keep the three generated now as an approved list.",
+  "drive": "Wait for owner approval of full set. No upload yet.",
+  "items": [
+    {
+      "id": "TA01",
+      "language": "Tamil",
+      "file": "runs/eight-five-01/preview/TA01/Tamil.mp4",
+      "sha256": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+      "run": "eight-five-01",
+      "seconds": 6.45833,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Transcribed with conventional spelling. At 0.04–1.16s தினமும் சாப்பிட்டியான்னு sounds like தெனமும் சாப்டியான்னு, a familiar conversational reduction. All words intelligible. Haima and the invitation are clear at 4.76–6.32s.",
+      "caption_style": "original yellow highlights"
+    },
+    {
+      "id": "TE01",
+      "language": "Telugu",
+      "file": "runs/eight-five-01/preview/TE01/Telugu.mp4",
+      "sha256": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+      "run": "eight-five-01",
+      "seconds": 5.66667,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "0.63–1.26s చెరిపేశావ్ sounds like చెరిపేసావ్. The consonant sounds closer to స than శ on slowed replay. Brand and invitation clear at 4.14–5.53s.",
+      "caption_style": "original yellow highlights"
+    },
+    {
+      "id": "KN01",
+      "language": "Kannada",
+      "file": "runs/eight-five-01/preview/KN01/Kannada.mp4",
+      "sha256": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+      "run": "eight-five-01",
+      "seconds": 6.25,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Transcribed with conventional spelling. 0–1.7s ನನ್, ನಾನ್ and ಮಾತಾಡಕ್ and 3.8–4.2s ಇವತ್ are familiar spoken reductions. Meaning and words remain clear. Haima and complete closing invitation audible at 4.56–6.1s.",
+      "caption_style": "original yellow highlights"
+    }
+  ]
+}

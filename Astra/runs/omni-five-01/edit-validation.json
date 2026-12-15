@@ -1,0 +1,47 @@
+[
+  {
+    "id": "TA01",
+    "frames": 240,
+    "seconds": 10.0,
+    "source_audio_preserved": true,
+    "cut": 4.03,
+    "captions": 5,
+    "sha256": "16caf59ded6a540ac6406b1dd483fca2d5ae0114d0dd089b506751b42885ebe7"
+  },
+  {
+    "id": "TE01",
+    "frames": 240,
+    "seconds": 10.0,
+    "source_audio_preserved": true,
+    "cut": 3.2,
+    "captions": 4,
+    "sha256": "1e41afa8260e683244c999ddda2b5fab6bdb7319aeca0131dc34402e48255931"
+  },
+  {
+    "id": "KN01",
+    "frames": 240,
+    "seconds": 10.0,
+    "source_audio_preserved": true,
+    "cut": 2.42,
+    "captions": 3,
+    "sha256": "73177a7d86a026419dcdb29d9ab6f97c8afc77fd85957a29e10813c1cfa7b80b"
+  },
+  {
+    "id": "ML01",
+    "frames": 240,
+    "seconds": 10.0,
+    "source_audio_preserved": true,
+    "cut": 5.12,
+    "captions": 4,
+    "sha256": "618d3b24274926798fd7322fd008b0dfc04f1ad3c6c541ca7b03b75ce35582ec"
+  },
+  {
+    "id": "HI01",
+    "frames": 240,
+    "seconds": 10.0,
+    "source_audio_preserved": true,
+    "cut": 3.16,
+    "captions": 4,
+    "sha256": "59128c7cddd7b23ebdba2760cbd4d66212547926b55a8206bb3ca4165a48f269"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "purpose": "preview",
+  "human_approval": false,
+  "name": "five-04",
+  "ids": [
+    "TA01",
+    "TE01",
+    "KN01",
+    "ML01",
+    "HI01"
+  ],
+  "permission": "Up to 150 credits, including up to five extra 2-credit portraits if a still fails review, no video retries",
+  "cap": 140,
+  "per_item": 26,
+  "video_resolution": "1080p",
+  "no_retries": true,
+  "extra_stills_only": 10,
+  "total_cap": 150
+}

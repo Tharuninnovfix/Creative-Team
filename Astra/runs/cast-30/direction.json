@@ -1,0 +1,1382 @@
+[
+  {
+    "study": {
+      "id": "TAM-09",
+      "locale": "ta",
+      "family": "permission",
+      "move": "Test the listener’s willingness with a small conversational lead-in.",
+      "warning": "Avoid stacking questions.",
+      "format": "UGC",
+      "rowno": 12
+    },
+    "clip": {
+      "id": "34",
+      "locale": "ta",
+      "family": "hesitation",
+      "move": "Let the sentence hang for a moment while the speaker decides what to say.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_.mp4",
+      "checksum": "bc707931ff5875c3e86c616009a5dca5cf5213d6ba30f12a91d05c04762512ce",
+      "url": "https://drive.google.com/file/d/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_/view?usp=drivesdk",
+      "seconds": 23.88
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA01",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R160",
+      "garment": "Butter yellow gathered sundress with a patterned waist panel",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R160.webp",
+      "source_id": "573a976d-f018-44a9-a5d7-1949caf50ee9",
+      "checksum": "06f275c0d5126e054bccfda50161b6c2a26b2fe59c7520b5f65a3a7a9a19ffab",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. Slightly narrower shoulders, natural waist and a fuller line through the hip. Butter yellow gathered sundress with a patterned waist panel. Adapt the garment with a stitched tuck near the side seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0054",
+      "study": "Gaze",
+      "note": "A downward glance toward a real task can begin the shot. Return to the lens for the invitation.",
+      "design": "P1364"
+    },
+    "tailoring": "Adapt the garment with a stitched tuck near the side seam.",
+    "casting_prompt": "Portrait 9:16. At a shaded Mylapore terrace table, a half-strung length of jasmine lies across a steel plate. A phone rests against a stack of books. She looks down at the one gap in the flowers, then up with an embarrassed half-smile. Leave the unfinished end in sight. Fictional adult Tamil speaker. Face: gently triangular face, rounded cheeks that rise when she smiles, almond eyes with strong low brows, a short nose with a broad base, a small mouth with a fuller lower lip, a rounded chin with a fine crease above it. Hair and styling: half-up twist secured with a small barrette, a fresh bare-face look with a narrow watch. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. Slightly narrower shoulders, natural waist and a fuller line through the hip. Butter yellow gathered sundress with a patterned waist panel. Adapt the garment with a stitched tuck near the side seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-15",
+      "locale": "ta",
+      "family": "late",
+      "move": "Offer company at a plausible hour.",
+      "warning": "Keep a consistent form of address. Avoid live status.",
+      "format": "UGC",
+      "rowno": 18
+    },
+    "clip": {
+      "id": "40",
+      "locale": "ta",
+      "family": "physical",
+      "move": "A hand arriving at the lens creates its own stop. Let the next line justify it.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD.mp4",
+      "checksum": "9ffcbcc3756007a4a0baf55b0b18a526810d869f05910898339406dc505f705c",
+      "url": "https://drive.google.com/file/d/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD/view?usp=drivesdk",
+      "seconds": 19.39
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA02",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R005",
+      "garment": "Rose gold embellished drape over a matching sleeveless blouse",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R005.webp",
+      "source_id": "020a3dc5-5d5f-4355-9171-ac6f358f84f9",
+      "checksum": "96a558a57182dae0b3a3b71d682f316eb6aec495e15647dd6837989092e0b093",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Rose gold embellished drape over a matching sleeveless blouse. Adapt the garment with a narrow leaf motif at the border. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0009",
+      "study": "Glamour",
+      "note": "A clean halter line and swept-back hair leave the shoulder and jaw contours clear.",
+      "design": "P2124"
+    },
+    "tailoring": "Adapt the garment with a narrow leaf motif at the border.",
+    "casting_prompt": "Portrait 9:16. In the quiet corridor outside a wedding hall, soft light spills through a carved timber door. Frame from the hip with one shoulder nearer the lens. A distant laugh catches her just as she tries to hold a formal pose. Let the amusement reach the near eye first. Fictional adult Tamil speaker. Face: long rectangular face, short, softly rounded cheek planes, wide-set eyes under soft arches, a prominent straight profile, a distinct central dip in the upper lip, a soft point to the chin. Hair and styling: shoulder-length natural curls pinned on one side, a short flick of liner and a fine pendant. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Rose gold embellished drape over a matching sleeveless blouse. Adapt the garment with a narrow leaf motif at the border. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-03",
+      "locale": "ta",
+      "family": "reframe",
+      "move": "Replace pressure to perform with permission to relax.",
+      "warning": "Drop exclusivity.",
+      "format": "Voiceover",
+      "rowno": 6
+    },
+    "clip": {
+      "id": "68",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the viewer see the consequence first. The speaker catches a breath before explaining.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo.mp4",
+      "checksum": "b1b157e745e5445bbc1bd022e49855552a6bf9d67e1bd03798a457ad23c2bef1",
+      "url": "https://drive.google.com/file/d/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo/view?usp=drivesdk",
+      "seconds": 21.8
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA03",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R018",
+      "garment": "Claret tank and a cream striped rib knit skirt",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R018.webp",
+      "source_id": "d0142806-a5c1-40cb-b1e1-f30f19a206e6",
+      "checksum": "7b8f07e12e8b8969df9fd446379f98a4f005205b586e46371a4e27e0a898aff9",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 35. Rounded silhouette with a subtle waist transition and relaxed posture. Claret tank and a cream striped rib knit skirt. Adapt the garment with a subtle diagonal panel at the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0219",
+      "study": "Grooming",
+      "note": "Loose strands near the ears make a simple tied-back style feel less formal.",
+      "design": "P1820"
+    },
+    "tailoring": "Adapt the garment with a subtle diagonal panel at the waist.",
+    "casting_prompt": "Portrait 9:16. In the kitchen after dinner, two steel lids of almost identical size lean against a tiled wall. Set the phone at the end of the counter. She tests the wrong lid and gives the listener a deadpan look. Keep the sound and the little pause before she admits it. Fictional adult Tamil speaker. Face: narrow oval face, a gentle ridge below the eyes, large dark eyes and a slight lift in the left brow, a softly curved profile, a narrow upper lip and a long smile line, a tapered chin. Hair and styling: jaw-length layered waves, warm neutral lips and small brass jhumkas. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 35. Rounded silhouette with a subtle waist transition and relaxed posture. Claret tank and a cream striped rib knit skirt. Adapt the garment with a subtle diagonal panel at the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-08",
+      "locale": "ta",
+      "family": "choice",
+      "move": "Ask which kind of interaction fits the listener.",
+      "warning": "Opening wording needs verification.",
+      "format": "Voiceover",
+      "rowno": 11
+    },
+    "clip": {
+      "id": "102",
+      "locale": "ta",
+      "family": "listen",
+      "move": "Hold an ordinary seated angle and let the slight breath after the question do the work.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK.mp4",
+      "checksum": "095e4fff645948568a7b738651174bb3cf2ce7c454fa9449450b403682d541ba",
+      "url": "https://drive.google.com/file/d/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK/view?usp=drivesdk",
+      "seconds": 8.48
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA04",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R179",
+      "garment": "Caramel satin cami with scallop-trimmed matching shorts",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R179.webp",
+      "source_id": "70871548-b1bc-4e00-a988-1d241d4a283b",
+      "checksum": "7fc53bb22dd3d24711f59556f2b2a7f1fea455f4f922e672a491bbf6cd446eb2",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 30. Tall frame with a longer torso and a gentle curve into the hips. Caramel satin cami with scallop-trimmed matching shorts. Adapt the garment with a narrow curved waistband detail. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0033",
+      "study": "Pose",
+      "note": "A forearm anchors the speaker at the table. Leave the other hand available for the action.",
+      "design": "P0760"
+    },
+    "tailoring": "Adapt the garment with a narrow curved waistband detail.",
+    "casting_prompt": "Portrait 9:16. In a softly lit bedroom, an open cotton pillowcase and a folded quilt sit beside her. Film from the level of the bedside shelf. She rests one elbow on the quilt and offers a corner of the inside-out pillowcase as evidence. Her mouth is already fighting a laugh. Fictional adult Tamil speaker. Face: wide heart-shaped face, a pair of small dimples that appear in motion, long eyes with softly lifted outer corners, a high bridge with a soft tip, a straight mouth that widens into a grin, a small cleft in the chin. Hair and styling: soft curls pushed back by a thin headband, highlight at the inner eye and a small ear cuff. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 30. Tall frame with a longer torso and a gentle curve into the hips. Caramel satin cami with scallop-trimmed matching shorts. Adapt the garment with a narrow curved waistband detail. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-16",
+      "locale": "ta",
+      "family": "small-step",
+      "move": "A short action can lower the barrier to starting.",
+      "warning": "No false intimacy. Confirm the actual action.",
+      "format": "UGC",
+      "rowno": 19
+    },
+    "clip": {
+      "id": "101",
+      "locale": "ta",
+      "family": "one-way",
+      "move": "The invitation brings the camera closer. Preserve the energy of one connected thought.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT.mp4",
+      "checksum": "077ac066c0935ca2e6411d42e44811d77eb86f9026cecece79c5a62cf2ee446a",
+      "url": "https://drive.google.com/file/d/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT/view?usp=drivesdk",
+      "seconds": 7.18
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA05",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R083",
+      "garment": "Lilac textured plunge crop and tailored sand shorts",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R083.webp",
+      "source_id": "fe23c65a-8197-4a0e-960b-c2de6d67c71b",
+      "checksum": "bd2e8e3cff2e77f078b01d902ad664f84177e3a1f5a33d7de6f5b32c6de4610a",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Lilac textured plunge crop and tailored sand shorts. Adapt the garment with a tonal satin edge at the hem. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0301",
+      "study": "Grooming",
+      "note": "An imperfect top knot and one loose curl work for a scene after exercise.",
+      "design": "P0405"
+    },
+    "tailoring": "Adapt the garment with a tonal satin edge at the hem.",
+    "casting_prompt": "Portrait 9:16. At home after dance practice, a floor fan turns at the edge of a dark window. Use a waist-up view with space above her head. She catches her breath after one missed count. One loose strand moves in the fan air while she silently counts herself back in. Fictional adult Tamil speaker. Face: oblong face, broad, softly defined cheekbones, gently downturned eyes and fine curved brows, a low straight bridge and narrow tip, a short upper lip and rounded lower lip, a flat chin with curved corners. Hair and styling: side-parted waves falling just below the jaw, soft pink lips and a single black thread bracelet. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Lilac textured plunge crop and tailored sand shorts. Adapt the garment with a tonal satin edge at the hem. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-14",
+      "locale": "ta",
+      "family": "tease",
+      "move": "A hint of impatience implies a shared moment.",
+      "warning": "No waiting or online-status assertion.",
+      "format": "UGC",
+      "rowno": 17
+    },
+    "clip": {
+      "id": "34",
+      "locale": "ta",
+      "family": "hesitation",
+      "move": "Let the sentence hang for a moment while the speaker decides what to say.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_.mp4",
+      "checksum": "bc707931ff5875c3e86c616009a5dca5cf5213d6ba30f12a91d05c04762512ce",
+      "url": "https://drive.google.com/file/d/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_/view?usp=drivesdk",
+      "seconds": 23.88
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA06",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R014",
+      "garment": "Black square cami, loose tartan shirt and cuffed denim shorts",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R014.webp",
+      "source_id": "fa11f539-420b-46dc-9cc4-d7210425e4ee",
+      "checksum": "109897aa9d9b280fca3b4ff576e2cdaa2e654c9734ae89e85f2b1f8ea361ee7c",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 31. A little width through the shoulders, with a shaped waist and balanced lower half. Black square cami, loose tartan shirt and cuffed denim shorts. Adapt the garment with fine pintucks leading into the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0006",
+      "study": "Gaze",
+      "note": "A glance through the bus window gives the return to camera a reason.",
+      "design": "P1050"
+    },
+    "tailoring": "Adapt the garment with fine pintucks leading into the waist.",
+    "casting_prompt": "Portrait 9:16. On a daylight suburban train, a soft reflection crosses the glass beside her seat. Hold a steady phone angle from the aisle side. She follows a familiar building out of view and turns back as if she has just remembered its old name. Fictional adult Tamil speaker. Face: broad oval face, full lower cheeks, dark expressive eyes set close together, a delicate bridge with a fuller nose tip, a small mouth with a fuller lower lip, a full chin with a soft lower edge. Hair and styling: mid-length hair with a deep side part, brushed brows, rose lip tint and tiny gold hoops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 31. A little width through the shoulders, with a shaped waist and balanced lower half. Black square cami, loose tartan shirt and cuffed denim shorts. Adapt the garment with fine pintucks leading into the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-12",
+      "locale": "ta",
+      "family": "reverse",
+      "move": "The speaker volunteers for the challenge she raised.",
+      "warning": "Keep the offer playful and voluntary.",
+      "format": "Split-Screen",
+      "rowno": 15
+    },
+    "clip": {
+      "id": "40",
+      "locale": "ta",
+      "family": "physical",
+      "move": "A hand arriving at the lens creates its own stop. Let the next line justify it.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD.mp4",
+      "checksum": "9ffcbcc3756007a4a0baf55b0b18a526810d869f05910898339406dc505f705c",
+      "url": "https://drive.google.com/file/d/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD/view?usp=drivesdk",
+      "seconds": 19.39
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA07",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R204",
+      "garment": "Marigold embellished lehenga with a split-front blouse and edged dupatta",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R204.webp",
+      "source_id": "8ee5bfb5-d1c5-4430-b962-9f413898c2a9",
+      "checksum": "be306972bf6096832d5329df168eef085f151cfa899701edad8fcd495bd36a6e",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 32. A little width through the shoulders, with a shaped waist and balanced lower half. Marigold embellished lehenga with a split-front blouse and edged dupatta. Adapt the garment with small tonal pleats at the fall. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C1105",
+      "study": "Grooming",
+      "note": "A low plait with a small floral accent leaves the face clear and adds a local occasion detail.",
+      "design": "P0343"
+    },
+    "tailoring": "Adapt the garment with small tonal pleats at the fall.",
+    "casting_prompt": "Portrait 9:16. On a family veranda after a celebration, the last string of flowers hangs over a doorway. Keep her shoulders and one open palm in the frame. She holds one fallen flower on her palm. Her attention moves from the doorway to the viewer as if choosing someone to tell. Fictional adult Tamil speaker. Face: long rectangular face, rounded cheeks that rise when she smiles, deep brown eyes and a long flat brow arch, a softly sloping profile, a broad smile with a subtle gap between the front teeth, a chin that curves back slightly in profile. Hair and styling: short side-swept fringe and a low braid, a cinnamon tint and no visible jewellery. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 32. A little width through the shoulders, with a shaped waist and balanced lower half. Marigold embellished lehenga with a split-front blouse and edged dupatta. Adapt the garment with small tonal pleats at the fall. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-11",
+      "locale": "ta",
+      "family": "time",
+      "move": "Offer a tiny change to a familiar routine.",
+      "warning": "Avoid treating people as items to try.",
+      "format": "UGC",
+      "rowno": 14
+    },
+    "clip": {
+      "id": "101",
+      "locale": "ta",
+      "family": "one-way",
+      "move": "The invitation brings the camera closer. Preserve the energy of one connected thought.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT.mp4",
+      "checksum": "077ac066c0935ca2e6411d42e44811d77eb86f9026cecece79c5a62cf2ee446a",
+      "url": "https://drive.google.com/file/d/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT/view?usp=drivesdk",
+      "seconds": 7.18
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA08",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R169",
+      "garment": "Raspberry tiered sundress with a gathered V neckline",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R169.webp",
+      "source_id": "dbeface2-c935-4da8-86f9-722bcba50056",
+      "checksum": "d645b5bd8ae559ada15d29eb543b9491712d0206ffcb975554bb0d90209bc2e6",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 22. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Raspberry tiered sundress with a gathered V neckline. Adapt the garment with a short run of side gathers. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0018",
+      "study": "Light",
+      "note": "Keep a narrow rim of sunset on the hair and enough fill to read the moving mouth.",
+      "design": "P2081"
+    },
+    "tailoring": "Adapt the garment with a short run of side gathers.",
+    "casting_prompt": "Portrait 9:16. On a Besant Nagar promenade after sunset, a nearby kiosk lights her face and a strip of sea stays dark behind her. A gust interrupts the start of her sentence. She waits for it to pass and resumes with a small knowing smile. Fictional adult Tamil speaker. Face: diamond-shaped face, high cheekbones with a soft hollow beneath, almond eyes with strong low brows, a prominent straight profile, a narrow upper lip and a long smile line, a tapered chin. Hair and styling: chin-length bob tucked behind one ear, light mascara and a pair of tiny huggie hoops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 22. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Raspberry tiered sundress with a gathered V neckline. Adapt the garment with a short run of side gathers. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-02",
+      "locale": "ta",
+      "family": "withhold",
+      "move": "Give the viewer an unresolved question they want to answer.",
+      "warning": "Pay off curiosity before selling.",
+      "format": "UGC",
+      "rowno": 5
+    },
+    "clip": {
+      "id": "102",
+      "locale": "ta",
+      "family": "listen",
+      "move": "Hold an ordinary seated angle and let the slight breath after the question do the work.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK.mp4",
+      "checksum": "095e4fff645948568a7b738651174bb3cf2ce7c454fa9449450b403682d541ba",
+      "url": "https://drive.google.com/file/d/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK/view?usp=drivesdk",
+      "seconds": 8.48
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA09",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R196",
+      "garment": "Ruby embroidered flared dress with scalloped neckline and mirrorwork waist",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R196.webp",
+      "source_id": "c1531739-ea8c-43c9-a214-7880efb8c767",
+      "checksum": "c3f3c875a2333a7cb7b7e4d05cec988e84f1d20c0cef5280adfa26f6d6c1fe6d",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 33. Slightly narrower shoulders, natural waist and a fuller line through the hip. Ruby embroidered flared dress with scalloped neckline and mirrorwork waist. Adapt the garment with a small asymmetric pleat away from the neckline. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0247",
+      "study": "Grooming",
+      "note": "Short curls and one fine strap can both read when the hair ends above the shoulder.",
+      "design": "P2128"
+    },
+    "tailoring": "Adapt the garment with a small asymmetric pleat away from the neckline.",
+    "casting_prompt": "Portrait 9:16. In a tailor’s sunlit fitting room, short lengths of thread lie on a wooden counter. Frame her from the opposite side of the counter. She holds two almost identical tassels at the same height, then lifts the one she secretly prefers. Fictional adult Tamil speaker. Face: short heart-shaped face, a gentle curve at the temples and full mid-cheeks, large dark eyes and a slight lift in the left brow, a high bridge with a soft tip, a wide mouth with a softly curved upper lip, a small cleft in the chin. Hair and styling: short textured crop with soft edges, a satin-finish lip and a narrow gold cuff. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 33. Slightly narrower shoulders, natural waist and a fuller line through the hip. Ruby embroidered flared dress with scalloped neckline and mirrorwork waist. Adapt the garment with a small asymmetric pleat away from the neckline. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-05",
+      "locale": "ta",
+      "family": "reciprocal",
+      "move": "The second person reveals the same private thought.",
+      "warning": "A dialogue cannot be read as a single-person pitch.",
+      "format": "Split-Screen",
+      "rowno": 8
+    },
+    "clip": {
+      "id": "68",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the viewer see the consequence first. The speaker catches a breath before explaining.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo.mp4",
+      "checksum": "b1b157e745e5445bbc1bd022e49855552a6bf9d67e1bd03798a457ad23c2bef1",
+      "url": "https://drive.google.com/file/d/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo/view?usp=drivesdk",
+      "seconds": 21.8
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA10",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R292",
+      "garment": "Ivory panelled corset top with a fitted black mini skirt",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R292.webp",
+      "source_id": "2933b005-51c4-411f-8947-fbec3efdb65c",
+      "checksum": "8dd556482946b43b9d9a3a4d26fe831cd5f6027711d209a8dd3c2a0786105b1d",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 34. Tall frame with a longer torso and a gentle curve into the hips. Ivory panelled corset top with a fitted black mini skirt. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0119",
+      "study": "Light",
+      "note": "Pool lights behind the shoulders separate a dark outfit from the night background.",
+      "design": "P0484"
+    },
+    "tailoring": "Adapt the garment with a narrow double seam defining the waist.",
+    "casting_prompt": "Portrait 9:16. At a rooftop dinner, a line of soft reflections runs along a dark glass railing. The phone stays level with her eyes. She drops the picture-perfect dinner pose when she realizes the camera is already recording. Keep the moment of recognition. Fictional adult Tamil speaker. Face: full round face, a pair of small dimples that appear in motion, gently downturned eyes and fine curved brows, a small nose with a gentle upturn, a narrow upper lip and a long smile line, a rounded chin with a fine crease above it. Hair and styling: loose side braid with a small flyaway at the temple, clean lids, a coral tint and a small nose stud. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 34. Tall frame with a longer torso and a gentle curve into the hips. Ivory panelled corset top with a fitted black mini skirt. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-04",
+      "locale": "ta",
+      "family": "tease",
+      "move": "Answer a compliment with an unexpectedly specific preference.",
+      "warning": "Existing call with two people. Keep their turns distinct.",
+      "format": "Split-Screen",
+      "rowno": 7
+    },
+    "clip": {
+      "id": "40",
+      "locale": "ta",
+      "family": "physical",
+      "move": "A hand arriving at the lens creates its own stop. Let the next line justify it.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD.mp4",
+      "checksum": "9ffcbcc3756007a4a0baf55b0b18a526810d869f05910898339406dc505f705c",
+      "url": "https://drive.google.com/file/d/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD/view?usp=drivesdk",
+      "seconds": 19.39
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA11",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R360",
+      "garment": "Cream lounge cami with tiny red hearts and matching fitted shorts",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R360.webp",
+      "source_id": "3e6fa2f7-bf2c-4065-a7d1-c03adfa2c1ad",
+      "checksum": "4adbae2799f9aee18c027729ca70e2c939f9169eceed569e0ca422d10f6aa1e2",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 35. Rounded silhouette with a subtle waist transition and relaxed posture. Cream lounge cami with tiny red hearts and matching fitted shorts. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0591",
+      "study": "Grooming",
+      "note": "Natural curls with glasses create layered contours. Keep reflections away from the pupils.",
+      "design": "P2086"
+    },
+    "tailoring": "Adapt the garment with a narrow double seam defining the waist.",
+    "casting_prompt": "Portrait 9:16. At a home desk beside a single shaded reading light, a paperback lies open upside down. The phone is propped against the bookend. She catches herself pretending to read and quietly rotates the book. Give her a second to see whether the viewer noticed. Fictional adult Tamil speaker. Face: wide heart-shaped face, broad, softly defined cheekbones, narrow almond eyes and high arched brows, a low straight bridge and narrow tip, a broad lower lip with a fine upper edge, a full chin with a soft lower edge. Hair and styling: thick plait gathered at the nape, minimal makeup and tiny flower-shaped earrings. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 35. Rounded silhouette with a subtle waist transition and relaxed posture. Cream lounge cami with tiny red hearts and matching fitted shorts. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-10",
+      "locale": "ta",
+      "family": "late",
+      "move": "A quiet hour establishes intimacy without a long introduction.",
+      "warning": "No claims about who is online.",
+      "format": "UGC",
+      "rowno": 13
+    },
+    "clip": {
+      "id": "34",
+      "locale": "ta",
+      "family": "hesitation",
+      "move": "Let the sentence hang for a moment while the speaker decides what to say.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_.mp4",
+      "checksum": "bc707931ff5875c3e86c616009a5dca5cf5213d6ba30f12a91d05c04762512ce",
+      "url": "https://drive.google.com/file/d/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_/view?usp=drivesdk",
+      "seconds": 23.88
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA12",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R316",
+      "garment": "Black lined lace mini with narrow straps and a scalloped hem",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R316.webp",
+      "source_id": "001b6324-6927-42ad-bcce-6564d5f1205c",
+      "checksum": "9a053f6aec3442d552facd7e4eb2798ee868eb9cb9319945c226441531b14ea7",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Black lined lace mini with narrow straps and a scalloped hem. Adapt the garment with a folded band at the hem. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0211",
+      "study": "Gaze",
+      "note": "Looking past the camera first suggests she has been watching something. Reserve the turn for the reaction.",
+      "design": "P0728"
+    },
+    "tailoring": "Adapt the garment with a folded band at the hem.",
+    "casting_prompt": "Portrait 9:16. Outside a small preview theatre, a strip of light falls across an otherwise empty velvet bench. Keep the exit behind her out of focus. She listens for someone leaving the screening, then turns to share a reaction without giving away the ending. Fictional adult Tamil speaker. Face: narrow oval face, rounded cheeks that rise when she smiles, open eyes with a visible upper lid crease, a short nose with a broad base, a broad smile with a subtle gap between the front teeth, a short rounded chin. Hair and styling: high looped bun with natural wisps, natural lips, a small bindi and brushed silver studs. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Black lined lace mini with narrow straps and a scalloped hem. Adapt the garment with a folded band at the hem. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-06",
+      "locale": "ta",
+      "family": "reframe",
+      "move": "Change the emotional meaning of an inconvenient schedule.",
+      "warning": "Do not assume anyone is on call.",
+      "format": "UGC",
+      "rowno": 9
+    },
+    "clip": {
+      "id": "68",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the viewer see the consequence first. The speaker catches a breath before explaining.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo.mp4",
+      "checksum": "b1b157e745e5445bbc1bd022e49855552a6bf9d67e1bd03798a457ad23c2bef1",
+      "url": "https://drive.google.com/file/d/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo/view?usp=drivesdk",
+      "seconds": 21.8
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA13",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R337",
+      "garment": "Shell pink satin dress with a slanted shoulder fold and side ruching",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R337.webp",
+      "source_id": "231f0687-4e49-433c-a787-6dc115c5dd99",
+      "checksum": "87cac008928ba512178882a1e7f9eb37b8d4b40fe6d6bb3c59520dc8216d19f4",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Tall frame with a longer torso and a gentle curve into the hips. Shell pink satin dress with a slanted shoulder fold and side ruching. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0358",
+      "study": "Pose",
+      "note": "Hair following a head turn should settle a fraction later. Avoid a stiff, simultaneous stop.",
+      "design": "P0876"
+    },
+    "tailoring": "Adapt the garment with a narrow double seam defining the waist.",
+    "casting_prompt": "Portrait 9:16. By a lift lobby mirror after a birthday dinner, a single strand of ribbon sticks to her sleeve. Keep the reflection outside the shot. She turns when the lift chimes, notices the ribbon and pinches it free. Hair settles a beat after her shoulders stop. Fictional adult Tamil speaker. Face: long rectangular face, lightly defined upper cheeks, round eyes with short tapered brows, a prominent straight profile, a short upper lip and rounded lower lip, a gently projecting chin. Hair and styling: loose top knot and soft face-framing layers, soft plum liner and hammered silver hoops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Tall frame with a longer torso and a gentle curve into the hips. Shell pink satin dress with a slanted shoulder fold and side ruching. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-13",
+      "locale": "ta",
+      "family": "late",
+      "move": "A quieter world makes the sound of a voice matter.",
+      "warning": "No personal availability claim.",
+      "format": "Voiceover",
+      "rowno": 16
+    },
+    "clip": {
+      "id": "102",
+      "locale": "ta",
+      "family": "listen",
+      "move": "Hold an ordinary seated angle and let the slight breath after the question do the work.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK.mp4",
+      "checksum": "095e4fff645948568a7b738651174bb3cf2ce7c454fa9449450b403682d541ba",
+      "url": "https://drive.google.com/file/d/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK/view?usp=drivesdk",
+      "seconds": 8.48
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA14",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R253",
+      "garment": "Ballet pink fit-and-flare dress with a drawstring neckline and lace sleeves",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R253.webp",
+      "source_id": "b678b531-c064-4272-816f-3a7bdc1e2a1b",
+      "checksum": "5da314b56d307d01f547c5542f719d94a1f3523c05a95db39ccba6255eac3cea",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Ballet pink fit-and-flare dress with a drawstring neckline and lace sleeves. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0102",
+      "study": "Grooming",
+      "note": "Short natural curls frame a wide smile. Leave space around the hair in the vertical frame.",
+      "design": "P0879"
+    },
+    "tailoring": "Adapt the garment with a small stitched pleat at one hip.",
+    "casting_prompt": "Portrait 9:16. In a Chennai bakery courtyard, a tiny pastry box tied with string sits unopened. Use the soft shade of an awning. A broad smile vanishes into mock suspicion when she hears the contents slide to one side. Keep both eyebrows visible. Fictional adult Tamil speaker. Face: long oval face, a gentle curve at the temples and full mid-cheeks, large dark eyes and a slight lift in the left brow, a slight convex bend at the bridge, a gentle asymmetry at the left lip corner, a slim chin with a small central dimple. Hair and styling: collarbone-length straight hair with a soft fringe, softly smudged liner and glass bead drops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Ballet pink fit-and-flare dress with a drawstring neckline and lace sleeves. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-01",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Recognize a fleeting impulse before it disappears.",
+      "warning": "No assurance of contact with a specific person.",
+      "format": "UGC",
+      "rowno": 4
+    },
+    "clip": {
+      "id": "101",
+      "locale": "ta",
+      "family": "one-way",
+      "move": "The invitation brings the camera closer. Preserve the energy of one connected thought.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT.mp4",
+      "checksum": "077ac066c0935ca2e6411d42e44811d77eb86f9026cecece79c5a62cf2ee446a",
+      "url": "https://drive.google.com/file/d/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT/view?usp=drivesdk",
+      "seconds": 7.18
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA15",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R082",
+      "garment": "Ivory curved bandeau and gathered botanical-print palazzos",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R082.webp",
+      "source_id": "ffe099b9-8220-408d-8a4b-fa81828f4916",
+      "checksum": "1af6f222602b0fc1b5f6216357292bff6f727864ea259c50122239c3ae34c57a",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Ivory curved bandeau and gathered botanical-print palazzos. Adapt the garment with a narrow curved waistband detail. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0149",
+      "study": "Pose",
+      "note": "A three-quarter turn creates movement before the eyes return. Keep the chin clear of the near shoulder.",
+      "design": "P2121"
+    },
+    "tailoring": "Adapt the garment with a narrow curved waistband detail.",
+    "casting_prompt": "Portrait 9:16. Beside a sunlit beach café counter, two coconut shells sit near a simple woven bag. Keep bright sand away from the face exposure. She turns back from the counter with a question already forming, then looks down to check which shell was hers. Fictional adult Tamil speaker. Face: oblong face, a smooth transition from cheek to jaw, dark expressive eyes set close together, a broad bridge with a defined tip, a narrow upper lip and a long smile line, a flat chin with curved corners. Hair and styling: short curls with an open forehead, soft lashes, a natural lip and pale stone studs. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Ivory curved bandeau and gathered botanical-print palazzos. Adapt the garment with a narrow curved waistband detail. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-07",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the listener imagine their own criteria.",
+      "warning": "Remove any deadline or certainty of success.",
+      "format": "UGC",
+      "rowno": 10
+    },
+    "clip": {
+      "id": "102",
+      "locale": "ta",
+      "family": "listen",
+      "move": "Hold an ordinary seated angle and let the slight breath after the question do the work.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK.mp4",
+      "checksum": "095e4fff645948568a7b738651174bb3cf2ce7c454fa9449450b403682d541ba",
+      "url": "https://drive.google.com/file/d/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK/view?usp=drivesdk",
+      "seconds": 8.48
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA16",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R033",
+      "garment": "Champagne satin nightdress with a scalloped lace insert over opaque lining",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R033.webp",
+      "source_id": "db82306c-60b4-4c83-b3f8-3354be071ae4",
+      "checksum": "27d4c3865106fcb3c535b573bc79970d54769c298a53dbfadf2245f4dc9b4c32",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 30. Rounded silhouette with a subtle waist transition and relaxed posture. Champagne satin nightdress with a scalloped lace insert over opaque lining. Adapt the garment with a narrow inset in a contrasting texture. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0136",
+      "study": "Light",
+      "note": "A lamp behind one shoulder adds depth. Use gentle independent light on the near cheek.",
+      "design": "P0062"
+    },
+    "tailoring": "Adapt the garment with a narrow inset in a contrasting texture.",
+    "casting_prompt": "Portrait 9:16. At a quiet dressing table, a small wooden jewellery box sits open on a cotton runner. Let a shaded lamp pick out one cheek. She spots the missing earring in the lining and stops searching mid-reach. Hold the relief for a breath. Fictional adult Tamil speaker. Face: broad oval face, softly sculpted cheeks with a subtle hollow, almond eyes with strong low brows, a low straight bridge and narrow tip, full lips with a shallow bow, a rounded chin with a fine crease above it. Hair and styling: two small front twists meeting at the back, a fine kohl line and a small oxidised silver pendant. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 30. Rounded silhouette with a subtle waist transition and relaxed posture. Champagne satin nightdress with a scalloped lace insert over opaque lining. Adapt the garment with a narrow inset in a contrasting texture. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-09",
+      "locale": "ta",
+      "family": "permission",
+      "move": "Test the listener’s willingness with a small conversational lead-in.",
+      "warning": "Avoid stacking questions.",
+      "format": "UGC",
+      "rowno": 12
+    },
+    "clip": {
+      "id": "40",
+      "locale": "ta",
+      "family": "physical",
+      "move": "A hand arriving at the lens creates its own stop. Let the next line justify it.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD.mp4",
+      "checksum": "9ffcbcc3756007a4a0baf55b0b18a526810d869f05910898339406dc505f705c",
+      "url": "https://drive.google.com/file/d/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD/view?usp=drivesdk",
+      "seconds": 19.39
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA17",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R002",
+      "garment": "Ivory scoop crop with contrast piping and fitted rib skirt",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R002.webp",
+      "source_id": "327001e5-6ed5-4d4e-8c01-bf92aba60263",
+      "checksum": "3f13e4708260b7ec6f0d69e3a1b1885e6722884062ebc4e112fae56935a964e9",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 31. A little width through the shoulders, with a shaped waist and balanced lower half. Ivory scoop crop with contrast piping and fitted rib skirt. Adapt the garment with a subtle diagonal panel at the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0365",
+      "study": "Expression",
+      "note": "A raised brow and a parted mouth convey surprise. Let the expression resolve into words.",
+      "design": "P0149"
+    },
+    "tailoring": "Adapt the garment with a subtle diagonal panel at the waist.",
+    "casting_prompt": "Portrait 9:16. Inside a covered sports court after a morning game, the net crosses the frame well below eye level. Keep a shuttle in her hand. Her eyebrows lift at a disputed point. She shows the bent feather and waits for an impartial verdict. Fictional adult Tamil speaker. Face: wide heart-shaped face, high cheekbones with a soft hollow beneath, wide-set eyes under soft arches, a softly curved profile, a broad smile with a subtle gap between the front teeth, a tapered chin. Hair and styling: high curly ponytail with loose edges, soft brown liner and miniature pearl drops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 31. A little width through the shoulders, with a shaped waist and balanced lower half. Ivory scoop crop with contrast piping and fitted rib skirt. Adapt the garment with a subtle diagonal panel at the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-08",
+      "locale": "ta",
+      "family": "choice",
+      "move": "Ask which kind of interaction fits the listener.",
+      "warning": "Opening wording needs verification.",
+      "format": "Voiceover",
+      "rowno": 11
+    },
+    "clip": {
+      "id": "101",
+      "locale": "ta",
+      "family": "one-way",
+      "move": "The invitation brings the camera closer. Preserve the energy of one connected thought.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT.mp4",
+      "checksum": "077ac066c0935ca2e6411d42e44811d77eb86f9026cecece79c5a62cf2ee446a",
+      "url": "https://drive.google.com/file/d/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT/view?usp=drivesdk",
+      "seconds": 7.18
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA18",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R339",
+      "garment": "Olive metallic bandeau and matching high-waist draped skirt",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R339.webp",
+      "source_id": "03bf7749-b890-4490-9463-f99eb6129236",
+      "checksum": "0b98f988eb769d8e86ae35b520f88c948410b2e38f99112a0c096624e667e001",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. Slightly narrower shoulders, natural waist and a fuller line through the hip. Olive metallic bandeau and matching high-waist draped skirt. Adapt the garment with a subtle tonal embroidered border. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0335",
+      "study": "Light",
+      "note": "Separate individual points of light from the presenter. Avoid bright spots touching the eyes.",
+      "design": "P1478"
+    },
+    "tailoring": "Adapt the garment with a subtle tonal embroidered border.",
+    "casting_prompt": "Portrait 9:16. Outside a music venue, warm points of light recede along a side passage. A friend-height phone stays still as she enters the light. She marks a tiny rhythm against her wrist, loses it halfway and looks up as if asking the listener to finish it. Fictional adult Tamil speaker. Face: short heart-shaped face, a natural crease high on the right cheek, gently downturned eyes and fine curved brows, a prominent straight profile, a distinct central dip in the upper lip, a short squared chin. Hair and styling: natural curls in a loose high bun, a muted red tint and a neat black bindi. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. Slightly narrower shoulders, natural waist and a fuller line through the hip. Olive metallic bandeau and matching high-waist draped skirt. Adapt the garment with a subtle tonal embroidered border. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-16",
+      "locale": "ta",
+      "family": "small-step",
+      "move": "A short action can lower the barrier to starting.",
+      "warning": "No false intimacy. Confirm the actual action.",
+      "format": "UGC",
+      "rowno": 19
+    },
+    "clip": {
+      "id": "34",
+      "locale": "ta",
+      "family": "hesitation",
+      "move": "Let the sentence hang for a moment while the speaker decides what to say.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_.mp4",
+      "checksum": "bc707931ff5875c3e86c616009a5dca5cf5213d6ba30f12a91d05c04762512ce",
+      "url": "https://drive.google.com/file/d/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_/view?usp=drivesdk",
+      "seconds": 23.88
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA19",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R004",
+      "garment": "Peacock blue fitted dress with a notched sweetheart and shoulder bands",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R004.webp",
+      "source_id": "7c653b0e-df98-4d2f-a99c-690d48f1d0a7",
+      "checksum": "2232713d8c5c5dcb53d63bc66783aa42c0e72e68c01cfad5602063eaf07910ee",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 32. Tall frame with a longer torso and a gentle curve into the hips. Peacock blue fitted dress with a notched sweetheart and shoulder bands. Adapt the garment with a clean contoured seam along the side. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C1136",
+      "study": "Pose",
+      "note": "A hand beneath the jaw gives a quiet listening pose. Release it before the line.",
+      "design": "P1987"
+    },
+    "tailoring": "Adapt the garment with a clean contoured seam along the side.",
+    "casting_prompt": "Portrait 9:16. In the apartment reading nook, a half-finished chess game sits between her and the camera. Light the board and her face from the same side. Her fingers support her chin while she studies the board. She lowers them just before explaining the move she is tempted to make. Fictional adult Tamil speaker. Face: compact round face, full lower cheeks, long eyes with softly lifted outer corners, a slight convex bend at the bridge, a short upper lip and rounded lower lip, a small cleft in the chin. Hair and styling: low bun with a smooth side sweep, soft kohl, a muted berry lip and one fine chain. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 32. Tall frame with a longer torso and a gentle curve into the hips. Peacock blue fitted dress with a notched sweetheart and shoulder bands. Adapt the garment with a clean contoured seam along the side. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-02",
+      "locale": "ta",
+      "family": "withhold",
+      "move": "Give the viewer an unresolved question they want to answer.",
+      "warning": "Pay off curiosity before selling.",
+      "format": "UGC",
+      "rowno": 5
+    },
+    "clip": {
+      "id": "68",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the viewer see the consequence first. The speaker catches a breath before explaining.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo.mp4",
+      "checksum": "b1b157e745e5445bbc1bd022e49855552a6bf9d67e1bd03798a457ad23c2bef1",
+      "url": "https://drive.google.com/file/d/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo/view?usp=drivesdk",
+      "seconds": 21.8
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA20",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R023",
+      "garment": "Ivory rib scoop tank with high-rise dark denim shorts",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R023.webp",
+      "source_id": "1119f773-19b8-4d3c-b9e7-739a93576dbc",
+      "checksum": "5fed1f7c9b718956fde3ace3fc81dd9c584476f99e3979121d984321b792e803",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 22. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Ivory rib scoop tank with high-rise dark denim shorts. Adapt the garment with a tonal satin edge at the hem. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0148",
+      "study": "Pose",
+      "note": "Moving hair behind one ear can punctuate the moment a thought changes.",
+      "design": "P0536"
+    },
+    "tailoring": "Adapt the garment with a tonal satin edge at the hem.",
+    "casting_prompt": "Portrait 9:16. On a sunny service balcony, one mismatched sock hangs from a short line. Shoot from inside the doorway with open shade on the eyes. She moves a strand behind her ear to inspect the colour, then glances back in genuine disbelief. Fictional adult Tamil speaker. Face: full round face, a smooth transition from cheek to jaw, large dark eyes and a slight lift in the left brow, a softly sloping profile, a relaxed mouth with naturally upturned corners, a gently projecting chin. Hair and styling: side ponytail with a narrow fabric tie, a terracotta tint and slim geometric studs. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 22. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Ivory rib scoop tank with high-rise dark denim shorts. Adapt the garment with a tonal satin edge at the hem. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-11",
+      "locale": "ta",
+      "family": "time",
+      "move": "Offer a tiny change to a familiar routine.",
+      "warning": "Avoid treating people as items to try.",
+      "format": "UGC",
+      "rowno": 14
+    },
+    "clip": {
+      "id": "102",
+      "locale": "ta",
+      "family": "listen",
+      "move": "Hold an ordinary seated angle and let the slight breath after the question do the work.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK.mp4",
+      "checksum": "095e4fff645948568a7b738651174bb3cf2ce7c454fa9449450b403682d541ba",
+      "url": "https://drive.google.com/file/d/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK/view?usp=drivesdk",
+      "seconds": 8.48
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA21",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R280",
+      "garment": "Graphite evening slip with a deep V front and narrow neck tie",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R280.webp",
+      "source_id": "d001045b-fb86-4226-900c-c190ef4ec394",
+      "checksum": "b84136b14b9dbed1d63130d4cfe41745749cc31744a7985374c90d91598b2164",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Graphite evening slip with a deep V front and narrow neck tie. Adapt the garment with a narrow inset in a contrasting texture. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0356",
+      "study": "Gaze",
+      "note": "A clear side profile is useful for a beat of thought before speech. Return to a readable mouth angle.",
+      "design": "P0348"
+    },
+    "tailoring": "Adapt the garment with a narrow inset in a contrasting texture.",
+    "casting_prompt": "Portrait 9:16. Under the covered entrance of a gallery after an opening, light from the lobby falls across her profile. Leave a narrow strip of empty wall. She studies an unseen painting and turns slowly, trying to settle on the word she wants. Hold the pause without a posed smile. Fictional adult Tamil speaker. Face: broad oval face, lightly defined upper cheeks, almond eyes with strong low brows, a small nose with a gentle upturn, a straight mouth that widens into a grin, a long curved chin. Hair and styling: long straight hair pinned away from the eyes, a short flick of liner and a fine pendant. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Graphite evening slip with a deep V front and narrow neck tie. Adapt the garment with a narrow inset in a contrasting texture. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-05",
+      "locale": "ta",
+      "family": "reciprocal",
+      "move": "The second person reveals the same private thought.",
+      "warning": "A dialogue cannot be read as a single-person pitch.",
+      "format": "Split-Screen",
+      "rowno": 8
+    },
+    "clip": {
+      "id": "34",
+      "locale": "ta",
+      "family": "hesitation",
+      "move": "Let the sentence hang for a moment while the speaker decides what to say.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_.mp4",
+      "checksum": "bc707931ff5875c3e86c616009a5dca5cf5213d6ba30f12a91d05c04762512ce",
+      "url": "https://drive.google.com/file/d/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_/view?usp=drivesdk",
+      "seconds": 23.88
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA22",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R434",
+      "garment": "Merlot plain satin nightdress with a soft V and bias skirt",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R434.webp",
+      "source_id": "72d2e9dc-8f19-4394-b9f9-544b2b8d4a26",
+      "checksum": "b69a085eb8ef4d3a104ef23f3d91508c206198b16cbf51da05351dfcf5f42bad",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Slightly narrower shoulders, natural waist and a fuller line through the hip. Merlot plain satin nightdress with a soft V and bias skirt. Adapt the garment with a tonal piped edge and shaped side seams. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0050",
+      "study": "Light",
+      "note": "Side light on a turned face needs a small catchlight in the far eye.",
+      "design": "P0785"
+    },
+    "tailoring": "Adapt the garment with a tonal piped edge and shaped side seams.",
+    "casting_prompt": "Portrait 9:16. At a bedside shelf, a small analogue clock faces away from the viewer. Keep the room dim with a little reflected light in both eyes. She turns her head to check the time, catches the listener looking and abandons the excuse she was about to make. Fictional adult Tamil speaker. Face: long rectangular face, high cheekbones with a soft hollow beneath, softly rounded lids and naturally uneven brows, a softly curved profile, a small mouth with a fuller lower lip, a soft point to the chin. Hair and styling: wavy lob with a single loose curl at the brow, softly smudged liner and glass bead drops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Slightly narrower shoulders, natural waist and a fuller line through the hip. Merlot plain satin nightdress with a soft V and bias skirt. Adapt the garment with a tonal piped edge and shaped side seams. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-12",
+      "locale": "ta",
+      "family": "reverse",
+      "move": "The speaker volunteers for the challenge she raised.",
+      "warning": "Keep the offer playful and voluntary.",
+      "format": "Split-Screen",
+      "rowno": 15
+    },
+    "clip": {
+      "id": "101",
+      "locale": "ta",
+      "family": "one-way",
+      "move": "The invitation brings the camera closer. Preserve the energy of one connected thought.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT.mp4",
+      "checksum": "077ac066c0935ca2e6411d42e44811d77eb86f9026cecece79c5a62cf2ee446a",
+      "url": "https://drive.google.com/file/d/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT/view?usp=drivesdk",
+      "seconds": 7.18
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA23",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R195",
+      "garment": "Turquoise beaded keyhole halter over opaque lining with black trousers",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R195.webp",
+      "source_id": "06f01c73-be43-4661-ae4a-68ce02c3b9e4",
+      "checksum": "d3b7dd043f22f44b4395b32a302a1d1133c4849eefdb79e0351d556670815656",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 33. Rounded silhouette with a subtle waist transition and relaxed posture. Turquoise beaded keyhole halter over opaque lining with black trousers. Adapt the garment with a stitched tuck near the side seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0414",
+      "study": "Glamour",
+      "note": "An updo and small hoops keep a narrow strap and simple neckline clean.",
+      "design": "P1031"
+    },
+    "tailoring": "Adapt the garment with a stitched tuck near the side seam.",
+    "casting_prompt": "Portrait 9:16. At the back of a rehearsal room, a row of empty chairs sits against a dark curtain. Leave space around her shoulders and hands. She tries a formal introduction, stops after the first breath and lets her shoulders drop into her everyday posture. Fictional adult Tamil speaker. Face: tapered heart-shaped face, short, softly rounded cheek planes, softly hooded lids and a long brow line, a low straight bridge and narrow tip, full lips with a shallow bow, a chin that curves back slightly in profile. Hair and styling: low loose ponytail parted off-centre, warm neutral lips and small brass jhumkas. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 33. Rounded silhouette with a subtle waist transition and relaxed posture. Turquoise beaded keyhole halter over opaque lining with black trousers. Adapt the garment with a stitched tuck near the side seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-03",
+      "locale": "ta",
+      "family": "reframe",
+      "move": "Replace pressure to perform with permission to relax.",
+      "warning": "Drop exclusivity.",
+      "format": "Voiceover",
+      "rowno": 6
+    },
+    "clip": {
+      "id": "40",
+      "locale": "ta",
+      "family": "physical",
+      "move": "A hand arriving at the lens creates its own stop. Let the next line justify it.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD.mp4",
+      "checksum": "9ffcbcc3756007a4a0baf55b0b18a526810d869f05910898339406dc505f705c",
+      "url": "https://drive.google.com/file/d/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD/view?usp=drivesdk",
+      "seconds": 19.39
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA24",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R026",
+      "garment": "Berry square-neck sheath with short sleeves and a tailored waist",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R026.webp",
+      "source_id": "e79027d4-aa7d-490d-bad2-1150538f4346",
+      "checksum": "3bcd81a6dc95046b65eae86a6a482e6e995c21e0bcadd41bc8d01541a891743c",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. A little width through the shoulders, with a shaped waist and balanced lower half. Berry square-neck sheath with short sleeves and a tailored waist. Adapt the garment with soft gathers at the back of the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0224",
+      "study": "Expression",
+      "note": "A smile held mostly on one side reads as a private joke. Let the eyes join it on the next beat.",
+      "design": "P0726"
+    },
+    "tailoring": "Adapt the garment with soft gathers at the back of the waist.",
+    "casting_prompt": "Portrait 9:16. In the corridor outside a friend’s apartment, a tiny gift bag has been folded much too neatly. Hold the lens at her eye level. She starts to say she did not peek. One side of her mouth gives her away before the rest of the smile arrives. Fictional adult Tamil speaker. Face: compact round face, full lower cheeks, gently downturned eyes and fine curved brows, a prominent straight profile, a pronounced cupid’s bow, a tapered chin. Hair and styling: cropped curls with a side part, soft lashes, a natural lip and pale stone studs. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. A little width through the shoulders, with a shaped waist and balanced lower half. Berry square-neck sheath with short sleeves and a tailored waist. Adapt the garment with soft gathers at the back of the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-04",
+      "locale": "ta",
+      "family": "tease",
+      "move": "Answer a compliment with an unexpectedly specific preference.",
+      "warning": "Existing call with two people. Keep their turns distinct.",
+      "format": "Split-Screen",
+      "rowno": 7
+    },
+    "clip": {
+      "id": "68",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the viewer see the consequence first. The speaker catches a breath before explaining.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo.mp4",
+      "checksum": "b1b157e745e5445bbc1bd022e49855552a6bf9d67e1bd03798a457ad23c2bef1",
+      "url": "https://drive.google.com/file/d/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo/view?usp=drivesdk",
+      "seconds": 21.8
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA25",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R216",
+      "garment": "Cerise fine-strap dress with diagonal draping through the bodice",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R216.webp",
+      "source_id": "0b957d77-6346-4bce-ae8e-314e0e238496",
+      "checksum": "87ed4b027971b9cbf7ba33e9e1b1164a3b6ad4f89121e46b2a4c48606ac51107",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Cerise fine-strap dress with diagonal draping through the bodice. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0101",
+      "study": "Expression",
+      "note": "Catch the end of a laugh before the first line. Give the jaw time to settle.",
+      "design": "P0971"
+    },
+    "tailoring": "Adapt the garment with a narrow double seam defining the waist.",
+    "casting_prompt": "Portrait 9:16. At a brightly shaded flower stall, a single loose petal has landed on her forearm. Keep moving shoppers out of the immediate frame. The last beat of a laugh escapes before she gently blows the petal away. Let her jaw settle before the invitation. Fictional adult Tamil speaker. Face: short heart-shaped face, a shallow left dimple when amused, long eyes with softly lifted outer corners, a long, softly rounded nose, a wide mouth with a softly curved upper lip, a gently projecting chin. Hair and styling: centre-parted low knot with a few loose strands, soft plum liner and hammered silver hoops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Cerise fine-strap dress with diagonal draping through the bodice. Adapt the garment with a narrow double seam defining the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-06",
+      "locale": "ta",
+      "family": "reframe",
+      "move": "Change the emotional meaning of an inconvenient schedule.",
+      "warning": "Do not assume anyone is on call.",
+      "format": "UGC",
+      "rowno": 9
+    },
+    "clip": {
+      "id": "101",
+      "locale": "ta",
+      "family": "one-way",
+      "move": "The invitation brings the camera closer. Preserve the energy of one connected thought.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT.mp4",
+      "checksum": "077ac066c0935ca2e6411d42e44811d77eb86f9026cecece79c5a62cf2ee446a",
+      "url": "https://drive.google.com/file/d/1q18LtmP11ERTb0eURYJ6KBx8LY_yDVwT/view?usp=drivesdk",
+      "seconds": 7.18
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA26",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R067",
+      "garment": "Powder blue off-shoulder mini with puff sleeves and a pleated wrap skirt",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R067.webp",
+      "source_id": "b7f23e01-ba6b-4377-b77f-954bc65286dc",
+      "checksum": "88475007146550e5d0beabeb4b0b9cf7393d414ec1d29e1b787b520a80d03129",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. A little width through the shoulders, with a shaped waist and balanced lower half. Powder blue off-shoulder mini with puff sleeves and a pleated wrap skirt. Adapt the garment with a small angled panel in the same fabric. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0057",
+      "study": "Glamour",
+      "note": "Crossed straps create a strong diagonal. Keep curls behind one shoulder to preserve that detail.",
+      "design": "P1852"
+    },
+    "tailoring": "Adapt the garment with a small angled panel in the same fabric.",
+    "casting_prompt": "Portrait 9:16. In a small party room as the guests leave, a paper crown lies bent on a side table. Keep the ceiling decorations above her hair. She lifts the bent crown into view and considers putting it back on. Her eyes ask first, then her hands stop. Fictional adult Tamil speaker. Face: wide heart-shaped face, a gentle curve at the temples and full mid-cheeks, almond eyes with strong low brows, a small nose with a gentle upturn, a broad lower lip with a fine upper edge, a rounded chin with a fine crease above it. Hair and styling: long low braid with a loose crown, minimal makeup and tiny flower-shaped earrings. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. A little width through the shoulders, with a shaped waist and balanced lower half. Powder blue off-shoulder mini with puff sleeves and a pleated wrap skirt. Adapt the garment with a small angled panel in the same fabric. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-10",
+      "locale": "ta",
+      "family": "late",
+      "move": "A quiet hour establishes intimacy without a long introduction.",
+      "warning": "No claims about who is online.",
+      "format": "UGC",
+      "rowno": 13
+    },
+    "clip": {
+      "id": "40",
+      "locale": "ta",
+      "family": "physical",
+      "move": "A hand arriving at the lens creates its own stop. Let the next line justify it.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD.mp4",
+      "checksum": "9ffcbcc3756007a4a0baf55b0b18a526810d869f05910898339406dc505f705c",
+      "url": "https://drive.google.com/file/d/1ivjylR3uXDIXAB_EQqkVM5AYQGIRvtaD/view?usp=drivesdk",
+      "seconds": 19.39
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA27",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R295",
+      "garment": "Berry satin slip and open black robe with soft lapels",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R295.webp",
+      "source_id": "32967099-8889-4f74-8e67-f7d66ecfd205",
+      "checksum": "1ffe1f1be98ec193b1d177426598f145eca5daf447f67934deda581b3937eda2",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 22. Slightly narrower shoulders, natural waist and a fuller line through the hip. Berry satin slip and open black robe with soft lapels. Adapt the garment with a subtle matching fabric tab at the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0806",
+      "study": "Light",
+      "note": "A low cool source suggests phone use. Add enough room light for a believable nose shadow.",
+      "design": "P0554"
+    },
+    "tailoring": "Adapt the garment with a subtle matching fabric tab at the waist.",
+    "casting_prompt": "Portrait 9:16. At the bedroom window, a dark pane catches a faint blue reflection. A warm wall bounce keeps the far side of her face readable. She starts to close the curtain, notices a light across the street and turns back with a thought she nearly forgot. Fictional adult Tamil speaker. Face: long oval face, softly sculpted cheeks with a subtle hollow, deep brown eyes and a long flat brow arch, a delicate bridge with a fuller nose tip, a straight mouth that widens into a grin, a short squared chin. Hair and styling: long layered hair held back by a narrow clip, natural lips, a small bindi and brushed silver studs. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 22. Slightly narrower shoulders, natural waist and a fuller line through the hip. Berry satin slip and open black robe with soft lapels. Adapt the garment with a subtle matching fabric tab at the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-14",
+      "locale": "ta",
+      "family": "tease",
+      "move": "A hint of impatience implies a shared moment.",
+      "warning": "No waiting or online-status assertion.",
+      "format": "UGC",
+      "rowno": 17
+    },
+    "clip": {
+      "id": "102",
+      "locale": "ta",
+      "family": "listen",
+      "move": "Hold an ordinary seated angle and let the slight breath after the question do the work.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/hima-vertical-history/originals/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK.mp4",
+      "checksum": "095e4fff645948568a7b738651174bb3cf2ce7c454fa9449450b403682d541ba",
+      "url": "https://drive.google.com/file/d/1BbJbwlbJC3JWhupzM3s9IhCszzpt7DvK/view?usp=drivesdk",
+      "seconds": 8.48
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA28",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R459",
+      "garment": "Ochre fitted camisole with narrow straps and softly gathered neck",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R459.webp",
+      "source_id": "fb4a9dc9-066c-43a6-a939-6f13f1e32378",
+      "checksum": "8c89157bd272c294f4dcdbfdb2f01900d1b102e8d7a685d5dc136a108c9c8672",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Rounded silhouette with a subtle waist transition and relaxed posture. Ochre fitted camisole with narrow straps and softly gathered neck. Adapt the garment with a clean contoured seam along the side. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0422",
+      "study": "Pose",
+      "note": "Rest the cheek lightly on fingers without compressing the mouth during a listening beat.",
+      "design": "P0740"
+    },
+    "tailoring": "Adapt the garment with a clean contoured seam along the side.",
+    "casting_prompt": "Portrait 9:16. On a shaded Coimbatore porch, a folded newspaper sits beside a tiny unfinished pencil sketch. Keep one elbow on the low table. Her cheek rests lightly against her knuckles until she turns the sketch toward the viewer for a guess. Fictional adult Tamil speaker. Face: gently triangular face, rounded cheeks that rise when she smiles, narrow almond eyes and high arched brows, a high bridge with a soft tip, a narrow upper lip and a long smile line, a soft point to the chin. Hair and styling: straight shoulder-length hair worn behind both ears, a satin-finish lip and a narrow gold cuff. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Rounded silhouette with a subtle waist transition and relaxed posture. Ochre fitted camisole with narrow straps and softly gathered neck. Adapt the garment with a clean contoured seam along the side. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-15",
+      "locale": "ta",
+      "family": "late",
+      "move": "Offer company at a plausible hour.",
+      "warning": "Keep a consistent form of address. Avoid live status.",
+      "format": "UGC",
+      "rowno": 18
+    },
+    "clip": {
+      "id": "34",
+      "locale": "ta",
+      "family": "hesitation",
+      "move": "Let the sentence hang for a moment while the speaker decides what to say.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_.mp4",
+      "checksum": "bc707931ff5875c3e86c616009a5dca5cf5213d6ba30f12a91d05c04762512ce",
+      "url": "https://drive.google.com/file/d/1I6EF81ybfjRftkPfpPLVtGm5q3iWCtj_/view?usp=drivesdk",
+      "seconds": 23.88
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA29",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R327",
+      "garment": "Stone scoop vest and high-rise washed jeans",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R327.webp",
+      "source_id": "1d237ad5-e6f6-49b5-8288-01eece2f12e0",
+      "checksum": "68cd52b11bc895620bd486f903af6d0323aadc9d63b23db20ae881e8428b7903",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 34. Tall frame with a longer torso and a gentle curve into the hips. Stone scoop vest and high-rise washed jeans. Adapt the garment with a narrow curved waistband detail. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter.",
+    "observation": {
+      "id": "C0129",
+      "study": "Grooming",
+      "note": "A middle part and low knot make a few short temple hairs visible in window light.",
+      "design": "P1974"
+    },
+    "tailoring": "Adapt the garment with a narrow curved waistband detail.",
+    "casting_prompt": "Portrait 9:16. In a sunlit pottery workspace, the rim of a small clay cup is visibly uneven. Use a fixed phone on a dry shelf at table height. She rotates the cup until the uneven side faces the lens. Her concentrated look turns into a grin at the wobble. Fictional adult Tamil speaker. Face: compact round face, high cheekbones with a soft hollow beneath, large dark eyes and a slight lift in the left brow, a prominent straight profile, a broad smile with a subtle gap between the front teeth, a full chin with a soft lower edge. Hair and styling: long curls with a loose centre part, a cinnamon tint and no visible jewellery. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 34. Tall frame with a longer torso and a gentle curve into the hips. Stone scoop vest and high-rise washed jeans. Adapt the garment with a narrow curved waistband detail. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  },
+  {
+    "study": {
+      "id": "TAM-13",
+      "locale": "ta",
+      "family": "late",
+      "move": "A quieter world makes the sound of a voice matter.",
+      "warning": "No personal availability claim.",
+      "format": "Voiceover",
+      "rowno": 16
+    },
+    "clip": {
+      "id": "68",
+      "locale": "ta",
+      "family": "curiosity",
+      "move": "Let the viewer see the consequence first. The speaker catches a breath before explaining.",
+      "path": "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/originals/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo.mp4",
+      "checksum": "b1b157e745e5445bbc1bd022e49855552a6bf9d67e1bd03798a457ad23c2bef1",
+      "url": "https://drive.google.com/file/d/1AvnhrdT8H_6Tn5W8ES8sv9ouGysbRBCo/view?usp=drivesdk",
+      "seconds": 21.8
+    },
+    "voice_check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+    "id": "TA30",
+    "lang": "ta",
+    "issues": [
+      "Needs writing"
+    ],
+    "prior_notes": [],
+    "look": {
+      "id": "R270",
+      "garment": "Sand fitted knit dress with asymmetric crossover neck straps",
+      "path": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/looks/R270.webp",
+      "source_id": "5f164e5d-82c5-47f0-9663-a8aa99c61766",
+      "checksum": "920e968cb32866101d5a1d62283edc44c00230d36fdb137d99d1531a1b31e71a",
+      "state": "selected"
+    },
+    "style": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Sand fitted knit dress with asymmetric crossover neck straps. Adapt the garment with a clean self-fabric waist seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges.",
+    "observation": {
+      "id": "C0680",
+      "study": "Gaze",
+      "note": "A still gaze past the lens with slightly parted lips reads as thinking before answering.",
+      "design": "P2119"
+    },
+    "tailoring": "Adapt the garment with a clean self-fabric waist seam.",
+    "casting_prompt": "Portrait 9:16. By a late-evening café window, a folded napkin boat rests at the edge of a dark tabletop. Leave its reflection faintly visible. She looks past the lens as she rehearses a question, then nudges the boat into frame instead of starting with a greeting. Fictional adult Tamil speaker. Face: narrow oval face, full lower cheeks, long eyes with softly lifted outer corners, a low straight bridge and narrow tip, a wide mouth with a softly curved upper lip, a softly rounded chin. Hair and styling: soft waves swept over one shoulder, light mascara and a pair of tiny huggie hoops. Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Sand fitted knit dress with asymmetric crossover neck straps. Adapt the garment with a clean self-fabric waist seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges. Use natural skin texture and ordinary phone exposure. Keep the mouth free and the gaze directed by the action. No logos, rendered text or face matching.",
+    "state": "WRITE"
+  }
+]

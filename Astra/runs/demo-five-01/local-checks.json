@@ -1,0 +1,52 @@
+[
+  {
+    "id": "TA01",
+    "file": "hf_20261213_132733_eac9ad34-fb01-4ff3-ad47-6aab37620400.mp4",
+    "sha256": "1a1b7dc1685cf660dc45b950a35b8223f05c92d2dceddeec928066099a9c7c8d",
+    "decoded_frames": 241,
+    "duration_us": 10041667,
+    "width": 480,
+    "height": 854,
+    "audio": true
+  },
+  {
+    "id": "TE01",
+    "file": "hf_20261213_132733_23c0e726-e3b5-4e4d-9fd1-ca8463fa24bc.mp4",
+    "sha256": "93e13ea23c74ef74a5990f2c229154c232e76849c1538215867ae45d0180d1c0",
+    "decoded_frames": 241,
+    "duration_us": 10041667,
+    "width": 480,
+    "height": 854,
+    "audio": true
+  },
+  {
+    "id": "KN01",
+    "file": "hf_20261213_132734_c04fba26-a638-45f1-a4b5-e430e64b5b5c.mp4",
+    "sha256": "27428b98d76dea00d25d9a6528a51edeaaa47c90ffc65d5646dcd1761953aa1a",
+    "decoded_frames": 241,
+    "duration_us": 10041667,
+    "width": 480,
+    "height": 854,
+    "audio": true
+  },
+  {
+    "id": "ML01",
+    "file": "hf_20261213_132732_d85db289-74c6-402b-8046-5b5d254faaf5.mp4",
+    "sha256": "e250873efc295843ece789ee8f02abb19fb62d64522cd243e3a6b1fada13e2d8",
+    "decoded_frames": 241,
+    "duration_us": 10041667,
+    "width": 480,
+    "height": 854,
+    "audio": true
+  },
+  {
+    "id": "HI01",
+    "file": "hf_20261213_132733_1810dd7e-95ac-4dbb-be0b-0918247ce985.mp4",
+    "sha256": "e40579f43af06d51fab20af166378351ba06b2debf305a0b51f5e5b04431017c",
+    "decoded_frames": 241,
+    "duration_us": 10041667,
+    "width": 480,
+    "height": 854,
+    "audio": true
+  }
+]

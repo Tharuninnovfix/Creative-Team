@@ -1,0 +1,126 @@
+{
+  "id": "invitation-five-01",
+  "app": "Haima",
+  "stage": "preview-only",
+  "limit": 8,
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "39d78c3bf55d831a89fe026d3b7ac0aae8f131c46234a97e37b5c4b8a673ce6f",
+      "words": "தூங்கப் போறப்பதான் உங்களுக்கும் பேசத் தோணுமா? எனக்கு அந்த நேரத்துலதான் ஊர்க்கதையெல்லாம் ஞாபகம் வரும். ஹைமால என்கிட்ட பேசலாமா?",
+      "casting": {
+        "origin": "invitation-five-01",
+        "code": 1830,
+        "hair": 29,
+        "finish": 11,
+        "tailoring": 8,
+        "guide": "C0247"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: compact round face, full lower cheeks, large dark eyes and a slight lift in the left brow, a broad bridge with a defined tip, a straight mouth that widens into a grin, a flat chin with curved corners. Hair and styling: side ponytail with a narrow fabric tie, warm neutral lips and small brass jhumkas. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+      "outfit": "R085",
+      "age": 23,
+      "shape": "Long line",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 23. Tall frame with a longer torso and a gentle curve into the hips. Lilac blouse and ivory drape with a violet border. Adapt the garment with a single hand-finished edge. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "TE01",
+      "lang": "te",
+      "version": "6fb50b494e2ed201dc0f0ae42f85c2feb6ff5547498d4f95d29abf372f896134",
+      "words": "సరే అని మెసేజ్ పెడితే కోపమో కాదో ఎలా తెలుస్తుంది? నేను సరే అన్నప్పుడు నా గొంతులో నవ్వు వినిపిస్తుంది. హైమాలో నాతో మాట్లాడతావా?",
+      "casting": {
+        "origin": "invitation-five-01",
+        "code": 312,
+        "hair": 9,
+        "finish": 7,
+        "tailoring": 19,
+        "guide": "C0480"
+      },
+      "cast": "Fictional adult Telugu speaker. Face: diamond-shaped face, a natural crease high on the right cheek, deep-set eyes and straight full brows, a prominent straight profile, a pronounced cupid’s bow, a chin that curves back slightly in profile. Hair and styling: low loose ponytail parted off-centre, minimal makeup and tiny flower-shaped earrings. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+      "outfit": "R195",
+      "age": 24,
+      "shape": "Petite",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 24. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Turquoise beaded keyhole halter over opaque lining with black trousers. Adapt the garment with soft gathers at the back of the waist. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "KN01",
+      "lang": "kn",
+      "version": "80058bcad8466a39d49d1e4fc2a563c977249b6f0b3e52b609d961a090002ebd",
+      "words": "ಹುಡುಗಿ ಇಷ್ಟ ಆದ್ರೆ ಮಾತೇ ಬರಲ್ವಾ? ನನಗೂ ಅಷ್ಟೇ ಕಣ್ರೀ. ಈಗ ನೋಡಿ, ನಿಮ್ಮ ಹೆಸ್ರು ಕೇಳೋಕೂ ನಾಚಿಕೆ ಆಗ್ತಿದೆ. ಹೈಮಾದಲ್ಲಿ ನನ್ನ ಜೊತೆ ಮಾತಾಡ್ತೀರಾ?",
+      "casting": {
+        "origin": "invitation-five-01",
+        "code": 2172,
+        "hair": 0,
+        "finish": 12,
+        "tailoring": 9,
+        "guide": "C0358"
+      },
+      "cast": "Fictional adult Kannada speaker. Face: oblong face, lightly defined upper cheeks, gently downturned eyes and fine curved brows, a softly curved profile, a distinct central dip in the upper lip, a small cleft in the chin. Hair and styling: loose side braid with a small flyaway at the temple, softly smudged liner and glass bead drops. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+      "outfit": "R169",
+      "age": 33,
+      "shape": "Hip led",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 33. Slightly narrower shoulders, natural waist and a fuller line through the hip. Raspberry tiered sundress with a gathered V neckline. Adapt the garment with a fine contrast topstitch along the waist. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "ML01",
+      "lang": "ml",
+      "version": "5b96ce8f9824a64972885d5a0733f317d86b2e9d59ce50835eaaf639c81ac1d3",
+      "words": "അഞ്ച് മിനിറ്റ് സമയം ഉണ്ടോ? എന്റെ ഒരു കുഴപ്പം എന്താന്നറിയോ? സംസാരിച്ചു രസം പിടിച്ചാൽ പിന്നെ സമയം പോണതേ അറിയില്ല. ഹൈമയിൽ ഒന്ന് സംസാരിച്ചാലോ?",
+      "casting": {
+        "origin": "invitation-five-01",
+        "code": 2030,
+        "hair": 5,
+        "finish": 1,
+        "tailoring": 0,
+        "guide": "C0458"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: full round face, a gentle curve at the temples and full mid-cheeks, dark expressive eyes set close together, a slight convex bend at the bridge, full lips with a shallow bow, a rounded chin with a fine crease above it. Hair and styling: high curly ponytail with loose edges, soft kohl, a muted berry lip and one fine chain. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+      "outfit": "R033",
+      "age": 34,
+      "shape": "Balanced",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 34. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Champagne satin nightdress with a scalloped lace insert over opaque lining. Adapt the garment with a clean self-fabric waist seam. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "HI01",
+      "lang": "hi",
+      "version": "1ef12fa432dbe3703b4c44fd4559bd13767cabb18fa22dd02a4e0c78058de4f1",
+      "words": "ऑफिस की बातें तो मैं बिल्कुल नहीं सुनूँगी। हाँ, अगर तुम्हें अपने बॉस की नकल उतारनी आती है, तो मैं सुन रही हूँ। हायमा पे मुझसे बात करोगे?",
+      "casting": {
+        "origin": "invitation-five-01",
+        "code": 188,
+        "hair": 13,
+        "finish": 9,
+        "tailoring": 18,
+        "guide": "C0504"
+      },
+      "cast": "Fictional adult Hindi speaker. Face: soft square face, broad, softly defined cheekbones, deep brown eyes and a long flat brow arch, a short nose with a broad base, a narrow upper lip and a long smile line, a short rounded chin. Hair and styling: half-up twist secured with a small barrette, a short flick of liner and a fine pendant. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+      "outfit": "R084",
+      "age": 25,
+      "shape": "Strong shoulder",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 25. A little width through the shoulders, with a shaped waist and balanced lower half. Scarlet sleeveless long kurti with side vents over indigo jeans. Adapt the garment with a small angled panel in the same fabric. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    }
+  ],
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "invitation-five-01",
+    "ids": [
+      "TA01",
+      "TE01",
+      "KN01",
+      "ML01",
+      "HI01"
+    ],
+    "permission": "Five total, one per language, up to 140 credits",
+    "cap": 140,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true
+  },
+  "rule_version": "d6b69d9eb80a4b337fbb6f7ef0d31f6df429c11f69f269cea6bd5b4cca065033"
+}

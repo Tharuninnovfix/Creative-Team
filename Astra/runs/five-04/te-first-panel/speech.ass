@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Kohinoor Telugu,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:00.76,Spoken,,0,0,0,,{\fs94}నువ్వు {\1c&HAD66FF&}అలిగితే{\1c&HFFFFFF&}
+Dialogue: 2,0:00:00.76,0:00:02.02,Spoken,,0,0,0,,{\fs94}ముందు నేనే {\1c&HAD66FF&}పలకరించాలా?{\1c&HFFFFFF&}
+Dialogue: 2,0:00:02.02,0:00:03.45,Spoken,,0,0,0,,{\fs83}అందరూ సారీ {\1c&HAD66FF&}చెప్తారు{\1c&HFFFFFF&} కదా,
+Dialogue: 2,0:00:03.45,0:00:04.27,Spoken,,0,0,0,,{\fs94}నేను {\1c&HAD66FF&}మాత్రం{\1c&HFFFFFF&} నీకు
+Dialogue: 2,0:00:04.27,0:00:05.24,Spoken,,0,0,0,,{\fs94}కోపం {\1c&HAD66FF&}పోయేదాకా{\1c&HFFFFFF&}
+Dialogue: 2,0:00:05.24,0:00:06.54,Spoken,,0,0,0,,{\fs92}సరదాగా ఆట {\1c&HAD66FF&}పట్టిస్తా.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.76,0:00:06.54,Spoken,,0,0,0,,{\an7\pos(53,1260)\bord0\shad0\1c&H21131D&\p1}m 0 0 l 974 0 974 300 0 300{\p0}
+Dialogue: 1,0:00:01.76,0:00:06.54,Spoken,,0,0,0,,{\an7\pos(490,1272)\bord0\shad0\1c&HAD66FF&\p1}m 0 0 l 100 0 100 6 0 6{\p0}
+Dialogue: 3,0:00:04.94,0:00:06.54,Spoken,,0,0,0,,{\an7\pos(213,1590)\bord0\shad0\1c&HAD66FF&\p1}m 0 0 l 654 0 654 110 0 110{\p0}
+Dialogue: 4,0:00:04.94,0:00:06.54,Spoken,,0,0,0,,{\an5\pos(540,1647)\fs57\bord0\shad0\1c&H21131D&}హైమాలో మాట్లాడదామా?

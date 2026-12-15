@@ -1,0 +1,19 @@
+{
+  "source": "2b3c0049554e5deed180899f3e658e4589716ae6b51e5367c119439613ae41f4",
+  "track": {
+    "title": "Saaluthillave Karaoke",
+    "artist": "D. Imaan & V.Nagendra Prasad",
+    "album": "Kotigobba 2 (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/saaluthillave-karaoke/1811998892?i=1811999251&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn-sample.m4a",
+    "sha256": "f3d00c663284c44605595824d414362eaa177a6d9db9089f86e0d9fa31166412",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "kn"
+  },
+  "level_adjust_db": -24.15,
+  "peak_db": -11.66,
+  "mix_hash": "8585124b1dceaf53ebe13a6bc966e8f75d14202b8eb5ecacf27588ab585b5a21",
+  "audio": "SHA256=e0587efa71c6bdae590c8af89d0a7434f031800ff69ad187c028333e01895f49",
+  "publication": false
+}

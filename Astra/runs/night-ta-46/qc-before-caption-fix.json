@@ -1,0 +1,28 @@
+{
+  "id": "TA01",
+  "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+  "job_id": "1e45984b-bd8e-4470-9480-ee111210b0a6",
+  "hash_prefix": "cea7a3b0d506",
+  "decision": "hold",
+  "note": "Independent AI review only. Verified the mix and voice master have identical video streams. Speech begins at 98ms and flows through 7.29s. The instrumental stays beneath the voice. All eight Tamil captions are legible with pink highlights from frame zero. Long braid and centered face remain consistent through the four-frame zoom starting at frame 82. Music rights uncleared, private audition only.",
+  "heard_cues": [
+    "ஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா?",
+    "சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா?",
+    "ஹைமாக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு."
+  ],
+  "pronunciation_note": "At 5.5–6.2s the voice says ஹைமாக்கு வா. The script and caption say ஹைமாவுக்கு வா. The வு syllable is absent on repeated slowed playback. The brand itself and closing invitation are clear. Native review required for the shortened suffix.",
+  "pronunciation_ok": false,
+  "brand_ok": true,
+  "clean_ending": true,
+  "no_extra_speech": true,
+  "immediate_hook": true,
+  "continuous_voice": true,
+  "no_accidental_repeats": true,
+  "natural_skin_and_motion": true,
+  "all_captions_visible": true,
+  "seen": true,
+  "heard": true,
+  "two_framings": true,
+  "caption_match": false,
+  "lip_sync": true
+}

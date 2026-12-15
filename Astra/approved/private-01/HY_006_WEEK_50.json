@@ -1,0 +1,57 @@
+{
+  "original": {
+    "id": "ML01",
+    "language": "Malayalam",
+    "file": "runs/pink-five-01/preview/ML01/Malayalam.mp4",
+    "sha256": "15d7da14851934fab906afcef1ba73afc42178c9e1c79b58b5d48839f9b31fa1",
+    "run": "pink-five-01",
+    "seconds": 5.83333,
+    "owner_decision": "approved",
+    "qc": "hold",
+    "note": "2.48–3.25s നാണിക്കുമോ sounds closer to നാണിക്കുവോ. 3.92–4.35s ഹൈമയിൽ sounds like ഹൈമേയിൽ. 4.82–5.18s ചെയ്ത് sounds like ഇതു without a clear initial ച. Native review required.",
+    "caption_style": "pink",
+    "serial": 6
+  },
+  "mix": {
+    "source": "15d7da14851934fab906afcef1ba73afc42178c9e1c79b58b5d48839f9b31fa1",
+    "track": {
+      "title": "Pavizha Mazha  Karaoke (from \"Evergreen Malayalam Movie Songs Karaoke\")",
+      "source": "https://music.apple.com/in/album/pavizha-mazha-karaoke-from-evergreen-malayalam-movie/1846126251?i=1846126550&uo=4",
+      "artist": "P. S. Jayhari",
+      "file": "/Users/apple/Documents/CREATIVE AUTOMATION/work/hridhayam-smooth-music-v4-20261209/instrumentals/music-3.m4a",
+      "sha256": "9899e9d187395dd5ae63530b2d5135af33f0033d52a185e49232f7bbd5e7e3ba",
+      "offset": 4,
+      "rights": "Uncleared. Private audition only.",
+      "language": "ml"
+    },
+    "level_adjust_db": -11.54,
+    "peak_db": -8.96,
+    "mix_hash": "4924d8c99de602593286e842fe473ea9458239d45e4245ba76ac92f3db2d84f2",
+    "audio": "SHA256=4f45c9ceb6cf9c1b5a1ea9cc7a28d96c0997c9da3c40e2c53d8e0aef43ceb60f",
+    "publication": false
+  },
+  "music_key": "ml",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_006_WEEK_50_V.mp4",
+      "sha256": "4924d8c99de602593286e842fe473ea9458239d45e4245ba76ac92f3db2d84f2",
+      "frames": 140,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_006_WEEK_50_S.mp4",
+      "sha256": "f5509d1c626d2199018d0cbbae0504444f741af70cded5ace92a03682de54c00",
+      "frames": 140,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_006_WEEK_50_H.mp4",
+      "sha256": "6e3ad2303b1f4c42c3e4498b1a314c7b97df40fbff8c564d6457fbaaab4c7354",
+      "frames": 140,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

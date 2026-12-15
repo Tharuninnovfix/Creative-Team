@@ -1,0 +1,122 @@
+{
+  "id": "demo-five-01",
+  "app": "Haima",
+  "stage": "preview-only",
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+      "words": "ஒரே ஒரு தடவை “கோவமே இல்ல”ன்னு சிரிக்காம சொல்லேன். ஐயோ, எனக்கே சிரிப்பு வருது! ஹைமால வீடியோ கால் பண்ணலாமா?",
+      "casting": {
+        "origin": "demo-five-01",
+        "code": 1606,
+        "hair": 11,
+        "finish": 17,
+        "tailoring": 12,
+        "guide": "C0023"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: long oval face, a shallow left dimple when amused, softly hooded lids and a long brow line, a long, softly rounded nose, a relaxed mouth with naturally upturned corners, a chin that curves back slightly in profile. Hair and styling: collarbone-length straight hair with a soft fringe, a fine kohl line and a small oxidised silver pendant.",
+      "outfit": "R003",
+      "age": 25,
+      "shape": "Long line",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. Tall frame with a longer torso and a gentle curve into the hips. Ice-blue tie-front jersey dress with long sleeves and a curved keyhole. Adapt the garment with fine pintucks leading into the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter."
+    },
+    {
+      "id": "TE01",
+      "lang": "te",
+      "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+      "words": "ఒక్కసారి మేడమ్ అనకుండా పిలవవా? “ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి! హైమాలో వీడియో కాల్ చేద్దామా?",
+      "casting": {
+        "origin": "demo-five-01",
+        "code": 1985,
+        "hair": 27,
+        "finish": 2,
+        "tailoring": 4,
+        "guide": "C0436"
+      },
+      "cast": "Fictional adult Telugu speaker. Face: broad oval face, high cheekbones with a soft hollow beneath, gently downturned eyes and fine curved brows, a short nose with a broad base, a narrow upper lip and a long smile line, a softly rounded chin. Hair and styling: cropped curls with a side part, natural lips, a small bindi and brushed silver studs.",
+      "outfit": "R148",
+      "age": 20,
+      "shape": "Hip led",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Slightly narrower shoulders, natural waist and a fuller line through the hip. Cream scoop cami tucked into a small floral A-line skirt. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter."
+    },
+    {
+      "id": "KN01",
+      "lang": "kn",
+      "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+      "words": "ಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ! ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ! ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+      "casting": {
+        "origin": "demo-five-01",
+        "code": 1269,
+        "hair": 22,
+        "finish": 13,
+        "tailoring": 11,
+        "guide": "C0591"
+      },
+      "cast": "Fictional adult Kannada speaker. Face: short heart-shaped face, broad, softly defined cheekbones, narrow almond eyes and high arched brows, a straight, fine bridge, a short upper lip and rounded lower lip, a small cleft in the chin. Hair and styling: short side-swept fringe and a low braid, a muted red tint and a neat black bindi.",
+      "outfit": "R293",
+      "age": 35,
+      "shape": "Soft waist",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 35. Rounded silhouette with a subtle waist transition and relaxed posture. Black draped satin nightdress with a long straight skirt. Adapt the garment with a clean contoured seam along the side. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    },
+    {
+      "id": "ML01",
+      "lang": "ml",
+      "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+      "words": "എന്നെ നോക്കി പാടാൻ നാണമാണോ? ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ? ഞാൻ കണ്ണടച്ചോളാം… ഒരെണ്ണം!",
+      "casting": {
+        "origin": "demo-five-01",
+        "code": 36,
+        "hair": 10,
+        "finish": 9,
+        "tailoring": 4,
+        "guide": "C0504"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: compact round face, a natural crease high on the right cheek, wide-set eyes under soft arches, a prominent straight profile, a broad lower lip with a fine upper edge, a long curved chin. Hair and styling: thick plait gathered at the nape, a short flick of liner and a fine pendant.",
+      "outfit": "R283",
+      "age": 21,
+      "shape": "Strong shoulder",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 21. A little width through the shoulders, with a shaped waist and balanced lower half. Pearl pink folded Bardot dress with a fitted ruched waist. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    },
+    {
+      "id": "HI01",
+      "lang": "hi",
+      "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+      "words": "उफ़, फिर से सेल्फ़ी? हायमा पे वीडियो कॉल करें? मुझे पोज़ से पहले वाली मुस्कान देखनी है।",
+      "casting": {
+        "origin": "demo-five-01",
+        "code": 227,
+        "hair": 21,
+        "finish": 7,
+        "tailoring": 4,
+        "guide": "C0911"
+      },
+      "cast": "Fictional adult Hindi speaker. Face: soft square face, lightly defined upper cheeks, large dark eyes and a slight lift in the left brow, a small nose with a gentle upturn, full lips with a shallow bow, a slim chin with a small central dimple. Hair and styling: jaw-length layered waves, minimal makeup and tiny flower-shaped earrings.",
+      "outfit": "R036",
+      "age": 30,
+      "shape": "Petite",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 30. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Vermilion patterned dress with a structured seamed bodice. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    }
+  ],
+  "scope": {
+    "name": "demo-five-01",
+    "purpose": "preview",
+    "ids": [
+      "TA01",
+      "TE01",
+      "KN01",
+      "ML01",
+      "HI01"
+    ],
+    "human_approval": false,
+    "permission": "User chose five AI-reviewed 480p drafts, up to 150 credits total",
+    "cap": 150,
+    "per_item": 30
+  }
+}

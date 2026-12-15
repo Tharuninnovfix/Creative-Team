@@ -1,0 +1,48 @@
+[
+  {
+    "index": 0,
+    "job_id": "eac9ad34-fb01-4ff3-ad47-6aab37620400",
+    "status": "completed",
+    "type": "video",
+    "model": "seedance_2_5",
+    "short_id": "eac9ad34fb01",
+    "file_name": "hf_20261213_132733_eac9ad34-fb01-4ff3-ad47-6aab37620400.mp4"
+  },
+  {
+    "index": 1,
+    "job_id": "23c0e726-e3b5-4e4d-9fd1-ca8463fa24bc",
+    "status": "completed",
+    "type": "video",
+    "model": "seedance_2_5",
+    "short_id": "23c0e726e3b5",
+    "file_name": "hf_20261213_132733_23c0e726-e3b5-4e4d-9fd1-ca8463fa24bc.mp4"
+  },
+  {
+    "index": 2,
+    "job_id": "c04fba26-a638-45f1-a4b5-e430e64b5b5c",
+    "status": "completed",
+    "type": "video",
+    "model": "seedance_2_5",
+    "short_id": "c04fba26a638",
+    "file_name": "hf_20261213_132734_c04fba26-a638-45f1-a4b5-e430e64b5b5c.mp4"
+  },
+  {
+    "index": 3,
+    "job_id": "d85db289-74c6-402b-8046-5b5d254faaf5",
+    "status": "completed",
+    "type": "video",
+    "model": "seedance_2_5",
+    "short_id": "d85db28974c6",
+    "file_name": "hf_20261213_132732_d85db289-74c6-402b-8046-5b5d254faaf5.mp4",
+    "cashback": "Cashback: paid with 30 Seedance cashback credits, no credits spent. Cashback balance: 24."
+  },
+  {
+    "index": 4,
+    "job_id": "1810dd7e-95ac-4dbb-be0b-0918247ce985",
+    "status": "completed",
+    "type": "video",
+    "model": "seedance_2_5",
+    "short_id": "1810dd7e95ac",
+    "file_name": "hf_20261213_132733_1810dd7e-95ac-4dbb-be0b-0918247ce985.mp4"
+  }
+]

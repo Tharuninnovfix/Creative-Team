@@ -1,0 +1,57 @@
+[
+  {
+    "job_id": "7a0dfcab-70aa-4529-8bd4-f970d0dce1a8",
+    "lookup_job_id": "7a0dfcab-70aa-4529-8bd4-f970d0dce1a8",
+    "model_id": "nano_banana_pro",
+    "model": "nano_banana_pro",
+    "raw_status_label": "nano_banana_2",
+    "file_name": "hf_20261214_160023_7a0dfcab-70aa-4529-8bd4-f970d0dce1a8.png",
+    "status": "completed",
+    "type": "image",
+    "index": 0
+  },
+  {
+    "index": 1,
+    "job_id": "21b454ee-3927-4074-b9dd-d27a8c061787",
+    "model": "nano_banana_pro",
+    "model_id": "nano_banana_pro",
+    "status": "completed",
+    "lookup_job_id": "21b454ee-3927-4074-b9dd-d27a8c061787",
+    "raw_status_label": "nano_banana_2",
+    "file_name": "hf_20261214_134828_21b454ee-3927-4074-b9dd-d27a8c061787.png",
+    "type": "image"
+  },
+  {
+    "index": 2,
+    "job_id": "bdab8661-b24d-4a69-9097-1634efcca067",
+    "model": "nano_banana_pro",
+    "model_id": "nano_banana_pro",
+    "status": "completed",
+    "lookup_job_id": "bdab8661-b24d-4a69-9097-1634efcca067",
+    "raw_status_label": "nano_banana_2",
+    "file_name": "hf_20261214_134833_bdab8661-b24d-4a69-9097-1634efcca067.png",
+    "type": "image"
+  },
+  {
+    "index": 3,
+    "job_id": "4b726398-2fdc-4b20-8dd4-4b60db69e597",
+    "model": "nano_banana_pro",
+    "model_id": "nano_banana_pro",
+    "status": "completed",
+    "lookup_job_id": "4b726398-2fdc-4b20-8dd4-4b60db69e597",
+    "raw_status_label": "nano_banana_2",
+    "file_name": "hf_20261214_134840_4b726398-2fdc-4b20-8dd4-4b60db69e597.png",
+    "type": "image"
+  },
+  {
+    "index": 4,
+    "job_id": "41d3b547-053d-4e13-91a4-876188168ca2",
+    "model": "nano_banana_pro",
+    "model_id": "nano_banana_pro",
+    "status": "completed",
+    "lookup_job_id": "41d3b547-053d-4e13-91a4-876188168ca2",
+    "raw_status_label": "nano_banana_2",
+    "file_name": "hf_20261214_134824_41d3b547-053d-4e13-91a4-876188168ca2.png",
+    "type": "image"
+  }
+]

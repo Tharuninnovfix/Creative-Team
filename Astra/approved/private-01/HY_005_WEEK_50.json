@@ -1,0 +1,58 @@
+{
+  "original": {
+    "id": "KN01",
+    "language": "Kannada",
+    "file": "runs/pink-five-01/preview/KN01/Kannada.mp4",
+    "sha256": "fcea1a0fbba0cbe9d9e3cfa5ba791fc70424550dd604d17b8043ed94accbe932",
+    "run": "pink-five-01",
+    "seconds": 5.41667,
+    "owner_decision": "approved",
+    "qc": "pass",
+    "note": "Conversational reductions ನಂಗೊಂದ್ and ನಕ್ಬಿಡ್ತೀನಿ are intelligible. Haima and invitation clear at 3.70–5.29s.",
+    "caption_style": "pink",
+    "serial": 5
+  },
+  "mix": {
+    "source": "fcea1a0fbba0cbe9d9e3cfa5ba791fc70424550dd604d17b8043ed94accbe932",
+    "track": {
+      "title": "Saaluthillave Karaoke",
+      "artist": "D. Imaan & V.Nagendra Prasad",
+      "album": "Kotigobba 2 (Original Motion Picture Soundtrack)",
+      "source": "https://music.apple.com/in/album/saaluthillave-karaoke/1811998892?i=1811999251&uo=4",
+      "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn-sample.m4a",
+      "sha256": "f3d00c663284c44605595824d414362eaa177a6d9db9089f86e0d9fa31166412",
+      "offset": 2,
+      "rights": "Uncleared. Private audition only.",
+      "language": "kn"
+    },
+    "level_adjust_db": -20.34,
+    "peak_db": -8.56,
+    "mix_hash": "aec25bd06ae9d5b4f2a578b09698cc9f6a528cabb07246326470d2c314673463",
+    "audio": "SHA256=346c6bc8ea2b91aade9493e84866438a1eaea34fd6a381452d4c6f9bbb98373e",
+    "publication": false
+  },
+  "music_key": "kn",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_005_WEEK_50_V.mp4",
+      "sha256": "aec25bd06ae9d5b4f2a578b09698cc9f6a528cabb07246326470d2c314673463",
+      "frames": 130,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_005_WEEK_50_S.mp4",
+      "sha256": "8b61ebd16fcabe0a8e654321e56f23c29a67f998302e6f587153d411aa5e4baf",
+      "frames": 130,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_005_WEEK_50_H.mp4",
+      "sha256": "005c9d7a2ee6cfcee87991dc745b072da3b9bb5f2712cfa679a8c210b9fc69d8",
+      "frames": 130,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "purpose": "preview",
+  "human_approval": false,
+  "name": "conversation-te-02b",
+  "ids": [
+    "TE01"
+  ],
+  "permission": "Up to 168 credits, including one replacement if blocked",
+  "cap": 28,
+  "per_item": 26,
+  "video_resolution": "1080p",
+  "no_retries": true,
+  "blocked_replacement_only": 0,
+  "replaces": "conversation-five-02/TE01",
+  "total_cap": 168
+}

@@ -1,7 +1,8 @@
 """Three local canvases from a locked master. No generation, no audio remix."""
 import os, pathlib, shutil, subprocess, hashlib, json, re, tempfile
 from pathlib import Path
-FF=os.getenv('ASTRA_FFMPEG') or shutil.which('ffmpeg') or str(Path.home()/'Documents/Codex/2026-11-30/hey/work/video-deps/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v9.0')
+LOCAL_FF=Path(__file__).resolve().parents[2]/'.astra-local'/('ffmpeg.exe' if os.name=='nt' else 'ffmpeg')
+FF=os.getenv('ASTRA_FFMPEG') or shutil.which('ffmpeg') or (str(LOCAL_FF) if LOCAL_FF.is_file() else None) or str(Path.home()/'Documents/Codex/2026-11-30/hey/work/video-deps/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v9.0')
 SIZES={'V':('9x16',1080,1920),'S':('1x1',1080,1080),'H':('16x9',1920,1080)}
 def digest(p):
     h=hashlib.sha256()

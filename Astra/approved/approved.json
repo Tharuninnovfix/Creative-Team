@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "scope": "Owner-approved list of exact cuts. Separate from technical checks and publication.",
+  "instruction": "Keep first three and approve all of pink-five-01 except Telugu. Older Tamil writing is not a reference.",
+  "drive": "Local private review only. Await confirmation of the final set and music.",
+  "items": [
+    {
+      "id": "TA01",
+      "language": "Tamil",
+      "file": "runs/eight-five-01/preview/TA01/Tamil.mp4",
+      "sha256": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+      "run": "eight-five-01",
+      "seconds": 6.45833,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Transcribed with conventional spelling. At 0.04–1.16s தினமும் சாப்பிட்டியான்னு sounds like தெனமும் சாப்டியான்னு, a familiar conversational reduction. All words intelligible. Haima and the invitation are clear at 4.76–6.32s.",
+      "caption_style": "original yellow highlights",
+      "serial": 1
+    },
+    {
+      "id": "TE01",
+      "language": "Telugu",
+      "file": "runs/eight-five-01/preview/TE01/Telugu.mp4",
+      "sha256": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+      "run": "eight-five-01",
+      "seconds": 5.66667,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "0.63–1.26s చెరిపేశావ్ sounds like చెరిపేసావ్. The consonant sounds closer to స than శ on slowed replay. Brand and invitation clear at 4.14–5.53s.",
+      "caption_style": "original yellow highlights",
+      "serial": 2
+    },
+    {
+      "id": "KN01",
+      "language": "Kannada",
+      "file": "runs/eight-five-01/preview/KN01/Kannada.mp4",
+      "sha256": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+      "run": "eight-five-01",
+      "seconds": 6.25,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Transcribed with conventional spelling. 0–1.7s ನನ್, ನಾನ್ and ಮಾತಾಡಕ್ and 3.8–4.2s ಇವತ್ are familiar spoken reductions. Meaning and words remain clear. Haima and complete closing invitation audible at 4.56–6.1s.",
+      "caption_style": "original yellow highlights",
+      "serial": 3
+    },
+    {
+      "id": "TA01",
+      "language": "Tamil",
+      "file": "runs/pink-five-01/preview/TA01/Tamil.mp4",
+      "sha256": "54961486e932c78c740df35069897a4abd98456c982d6f643b94cd9c389a3274",
+      "run": "pink-five-01",
+      "seconds": 5.70833,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Conversational Tamil throughout. The invitation is clear at 4.14–5.58s.",
+      "caption_style": "pink",
+      "serial": 4
+    },
+    {
+      "id": "KN01",
+      "language": "Kannada",
+      "file": "runs/pink-five-01/preview/KN01/Kannada.mp4",
+      "sha256": "fcea1a0fbba0cbe9d9e3cfa5ba791fc70424550dd604d17b8043ed94accbe932",
+      "run": "pink-five-01",
+      "seconds": 5.41667,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Conversational reductions ನಂಗೊಂದ್ and ನಕ್ಬಿಡ್ತೀನಿ are intelligible. Haima and invitation clear at 3.70–5.29s.",
+      "caption_style": "pink",
+      "serial": 5
+    },
+    {
+      "id": "ML01",
+      "language": "Malayalam",
+      "file": "runs/pink-five-01/preview/ML01/Malayalam.mp4",
+      "sha256": "15d7da14851934fab906afcef1ba73afc42178c9e1c79b58b5d48839f9b31fa1",
+      "run": "pink-five-01",
+      "seconds": 5.83333,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "2.48–3.25s നാണിക്കുമോ sounds closer to നാണിക്കുവോ. 3.92–4.35s ഹൈമയിൽ sounds like ഹൈമേയിൽ. 4.82–5.18s ചെയ്ത് sounds like ഇതു without a clear initial ച. Native review required.",
+      "caption_style": "pink",
+      "serial": 6
+    },
+    {
+      "id": "HI01",
+      "language": "Hindi",
+      "file": "runs/pink-five-01/transcribed/HI01/Hindi.mp4",
+      "sha256": "87ced322def4bb96b835bef6d86e82da8d46db15d26efd957d6d26d195d90732",
+      "run": "pink-five-01",
+      "seconds": 5.58333,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "Blind transcription and slowed replay confirm plural एक्सप्रेशन्स at approximately 3.0–3.6s. The script says एक्सप्रेशन. Pronunciation is otherwise clear, including the brand and closing question.",
+      "caption_style": "pink",
+      "serial": 7
+    }
+  ],
+  "rejected": [
+    {
+      "id": "TE01",
+      "language": "Telugu",
+      "file": "runs/pink-five-01/preview/TE01/Telugu.mp4",
+      "sha256": "4d0b2924b97a1c04c125b31919ee72fd16702814aa87f83cc39c9b396fa7df36",
+      "run": "pink-five-01",
+      "seconds": 6.25,
+      "owner_decision": "rejected",
+      "qc": "pass",
+      "note": "At 3.8–4.6s తెలుసుకోవాలి has the natural spoken reduction తెల్సుకోవాలి. Brand and invitation clear at 4.72–6.12s.",
+      "caption_style": "pink"
+    }
+  ]
+}

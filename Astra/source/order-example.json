@@ -1,0 +1,30 @@
+{
+  "run": "evening-v2",
+  "owner_receipt": "",
+  "product_evidence": "",
+  "versions": {
+    "TA01": ""
+  },
+  "stills": {
+    "TA01": {
+      "version": "",
+      "file": "",
+      "sha256": "",
+      "reviewer": "",
+      "visible_detail": "",
+      "adult": false,
+      "distinct": false,
+      "fit": false,
+      "light": false,
+      "face_readable": false,
+      "scene": false,
+      "continuity": false,
+      "rights": false,
+      "compared_to_roster": false,
+      "comparison": ""
+    }
+  },
+  "campaign_spelling": "Haima",
+  "store_display": "Hima",
+  "brand_confirmation": ""
+}

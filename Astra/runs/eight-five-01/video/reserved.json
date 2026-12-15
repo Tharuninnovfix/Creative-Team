@@ -1,0 +1,184 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "eight-five-01",
+    "ids": [
+      "TA01",
+      "TE01",
+      "KN01",
+      "ML01",
+      "HI01"
+    ],
+    "permission": "Five total, one per language, up to 140 credits",
+    "cap": 140,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "407783c29d4e6555e4720a96fed38c585a1dcb0efbf1ad72547c969d4e9a4fa1",
+      "kind": "video",
+      "cues": [
+        "தினமும் சாப்பிட்டியான்னு கேக்குறியே!",
+        "இன்னிக்கு என் தோசை எந்த ஊர் மேப் மாதிரி இருக்குன்னு சொல்லு.",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "One familiar Chennai Tamil voice. Lift the chin slightly on the opening syllable, teasing him about his daily question. Let her eyes trace the crooked edge as she mentions the dosa. Catch a smile mid-word on the map joke and go straight into the invitation. Keep the dish resting in place, face and mouth clear, no eating or lifting. Let a small action overlap the first syllable. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Aim for seven to seven and a half seconds of clear dialogue, completing the last sound by 7.8 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. Only spoken dialogue in Tamil:\nதினமும் சாப்பிட்டியான்னு கேக்குறியே! இன்னிக்கு என் தோசை எந்த ஊர் மேப் மாதிரி இருக்குன்னு சொல்லு. ஹைமால வீடியோ கால் பண்ணலாமா?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "f782f281-75de-41fa-8827-4392dc185893"
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "id": "TE01",
+      "version": "d97c7d5eb029c67347a7af4dfc2b190b71aa7f9a0eb04aabcb22b5df8e679913",
+      "kind": "video",
+      "cues": [
+        "మెసేజ్ ఎందుకు చెరిపేశావ్?",
+        "నాకూ సిగ్గే, అందుకే ఈసారి నేనే అడిగేస్తున్నా.",
+        "హైమాలో వీడియో కాల్ చేద్దామా?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "One conversational Telugu voice with easy Hyderabad warmth. Begin a slight lean on the first word, genuinely curious about the deleted message. Let her eyes dip for an instant as she admits the same shyness. Her mouth lifts on one side as she takes the initiative. Return to direct eye contact without a pause and finish the full questioning vowel. Let a small action overlap the first syllable. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Aim for seven to seven and a half seconds of clear dialogue, completing the last sound by 7.8 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. Only spoken dialogue in Telugu:\nమెసేజ్ ఎందుకు చెరిపేశావ్? నాకూ సిగ్గే, అందుకే ఈసారి నేనే అడిగేస్తున్నా. హైమాలో వీడియో కాల్ చేద్దామా?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "9a0a28d3-a675-4877-b765-32fcee203ed1"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "id": "KN01",
+      "version": "dd9dd94b4f2e17bd7f1a1e5e27ed384b8c5239c942b3ee52c0461d277ba2b011",
+      "kind": "video",
+      "cues": [
+        "ನನ್ನ ಹೆಸ್ರು ಮೌನ.",
+        "ನಾನು ಮಾತಾಡೋಕೆ ಶುರು ಮಾಡಿದ್ರೆ ಹೆಸ್ರು ತಪ್ಪಿಟ್ಟಿದ್ದಾರೆ ಅಂತೀರಾ!",
+        "ಇವತ್ತು ಸಂಜೆ ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "One lively urban Kannada voice. The small turn toward the phone overlaps the first syllable. Give her name a matter-of-fact delivery, flow into a lightly amused tumble of words and let her eyes brighten as the irony lands. Keep both mentions of her name’s meaning intact. A small chin dip carries the joke directly into the evening invitation. Let a small action overlap the first syllable. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Aim for seven to seven and a half seconds of clear dialogue, completing the last sound by 7.8 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. Only spoken dialogue in Kannada:\nನನ್ನ ಹೆಸ್ರು ಮೌನ. ನಾನು ಮಾತಾಡೋಕೆ ಶುರು ಮಾಡಿದ್ರೆ ಹೆಸ್ರು ತಪ್ಪಿಟ್ಟಿದ್ದಾರೆ ಅಂತೀರಾ! ಇವತ್ತು ಸಂಜೆ ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "22ee7294-62bd-4f54-b9ae-187631d5f093"
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "id": "ML01",
+      "version": "77fcda525e2c8277d9a1fb06030ca0ec23df789b77a338f2d6c48ac0d7b5e33d",
+      "kind": "video",
+      "cues": [
+        "ചായ തണുക്കാൻ നേരമുണ്ട്.",
+        "ഇവിടെ മഴ തുടങ്ങി, നിനക്കീ മഴയൊന്ന് കാണിച്ചു തരാൻ തോന്നി.",
+        "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "One gentle conversational Malayalam voice. Speak from frame one while smoothly turning her eyes from the rain to the lens. At the mention of rain, a brief sideways glance follows one drop down the pane while her face remains nearly frontal. Return to the lens with a small forward lean, as though sharing the view with one person. Keep the tea stationary. Preserve the brand suffix and finish the invitation clearly. Let a small action overlap the first syllable. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Aim for seven to seven and a half seconds of clear dialogue, completing the last sound by 7.8 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. Only spoken dialogue in Malayalam:\nചായ തണുക്കാൻ നേരമുണ്ട്. ഇവിടെ മഴ തുടങ്ങി, നിനക്കീ മഴയൊന്ന് കാണിച്ചു തരാൻ തോന്നി. ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "8bd0f2f8-bc6d-4b56-a088-2b76abced20f"
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "id": "HI01",
+      "version": "6ea9810c9656a5cc0119e020cd7553f4d71aed8a8093e1e94f5b1608c68c28ac",
+      "kind": "video",
+      "cues": [
+        "दो बज गए, तीन बार तकिया पलट चुकी हूँ!",
+        "हायमा पे वीडियो कॉल करें?",
+        "जिसने पहले जम्हाई ली, वो हारा!"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "One close, low-volume everyday Hindi voice, clear rather than whispered. Break the opening smile immediately into speech and settle the shoulder lightly back toward the pillow. Give the pillow complaint a wry look. Carry straight into the call suggestion as her eyes brighten, then let a competitive grin grow through the final challenge. Keep speaking through the smile. No acted yawn, pillow flip or finger counting. Let a small action overlap the first syllable. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Aim for seven to seven and a half seconds of clear dialogue, completing the last sound by 7.8 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. Only spoken dialogue in Hindi:\nदो बज गए, तीन बार तकिया पलट चुकी हूँ! हायमा पे वीडियो कॉल करें? जिसने पहले जम्हाई ली, वो हारा!",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "fff4d5f1-4cea-45b2-a8da-d8dcd8b6339e"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:U44XqNHHYKmewvP-M52hlQ",
+      "credits_exact": 26,
+      "digest": "465be00f8454bb58cf639a4557487cd2544f2358d056b73ad5bdf53cbea1c77c"
+    },
+    {
+      "index": 1,
+      "quote_ref": "quote:3Dmv_HF5ei5zD6I-LyS9DA",
+      "credits_exact": 26,
+      "digest": "4492d652cc3f3ea43cead25486b4b1a60a1bd6789c81f1b535c48ad939907296"
+    },
+    {
+      "index": 2,
+      "quote_ref": "quote:yEtIGo52ITIbv5nxf_rSQg",
+      "credits_exact": 26,
+      "digest": "069e2d1fb1ebe99a2711123ca44b8752edacfeb6edd69283ddf4041374a5a97a"
+    },
+    {
+      "index": 3,
+      "quote_ref": "quote:kQB-fz5PCs3H6YfxGhh8-A",
+      "credits_exact": 26,
+      "digest": "04285d72308aa68794cd6d4671941e5b6ffab48308655266035656657c4875c7"
+    },
+    {
+      "index": 4,
+      "quote_ref": "quote:2OQq3HXUS_IjSVDV9RvMAg",
+      "credits_exact": 26,
+      "digest": "5d7af569f24d87033f6a6c035d9c48bbff24a949f2d0221c9f0115263d2fdd35"
+    }
+  ],
+  "total": "130"
+}

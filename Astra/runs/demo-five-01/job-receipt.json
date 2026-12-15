@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "job_id": "eac9ad34-fb01-4ff3-ad47-6aab37620400",
+    "status": "pending",
+    "adjustments": {
+      "params.model": {
+        "requested": "auto",
+        "used": "seedance_2_5",
+        "reason": "the default model for this request"
+      }
+    }
+  },
+  {
+    "index": 1,
+    "job_id": "23c0e726-e3b5-4e4d-9fd1-ca8463fa24bc",
+    "status": "pending",
+    "adjustments": {
+      "params.model": {
+        "requested": "auto",
+        "used": "seedance_2_5",
+        "reason": "the default model for this request"
+      }
+    }
+  },
+  {
+    "index": 2,
+    "job_id": "c04fba26-a638-45f1-a4b5-e430e64b5b5c",
+    "status": "pending",
+    "adjustments": {
+      "params.model": {
+        "requested": "auto",
+        "used": "seedance_2_5",
+        "reason": "the default model for this request"
+      }
+    }
+  },
+  {
+    "index": 3,
+    "job_id": "d85db289-74c6-402b-8046-5b5d254faaf5",
+    "status": "pending",
+    "adjustments": {
+      "params.model": {
+        "requested": "auto",
+        "used": "seedance_2_5",
+        "reason": "the default model for this request"
+      }
+    }
+  },
+  {
+    "index": 4,
+    "job_id": "1810dd7e-95ac-4dbb-be0b-0918247ce985",
+    "status": "pending",
+    "adjustments": {
+      "params.model": {
+        "requested": "auto",
+        "used": "seedance_2_5",
+        "reason": "the default model for this request"
+      }
+    }
+  }
+]

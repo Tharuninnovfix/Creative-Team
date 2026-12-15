@@ -23,7 +23,11 @@ def run():
   assert sum(x['age']<=25 for x in ix)==18 and sum(x['light']=='night' for x in ix)==20
   assert all(refs[x['outfit']]['when'] in ['any',x['light']] and refs[x['outfit']]['state']=='selected' for x in ix)
   assert all(z['state']=='WRITE' for z in d.make(a))
-  b=read(HERE/'runs/first-reads/brief.json');base=d.make(b);assert all(p['state']=='READ ALOUD' for p in base)
+  b=read(HERE/'runs/first-reads/brief.json')
+  # Adapt only the in-memory pre-profile test fixture to the current casting gate.
+  fails(lambda:d.make(b))
+  for i,item in enumerate(b['items']):item['casting']['profile']=casting.STYLE['rotation'][i%10]
+  base=d.make(b);assert all(p['state']=='READ ALOUD' for p in base)
   z=deepcopy(b);z['items'][0].update(outfit='R035',light='day');assert d.make(z)[0]['state']=='HOLD'
   z['items'][0].update(outfit='S031');assert d.make(z)[0]['state']=='HOLD'
   pref=Path(temp)/'p.json';emit(pref,dict(scope='Haima wardrobe only',reviewer='test',choices=[dict(id='S031',decision='include',checksum=refs['S031']['checksum'])]))
@@ -55,7 +59,7 @@ def run():
   fails(lambda:continuity.verify_files(Path(temp),dict(copy,run='new')))
   copy['stills']['TA01']=still(HERE/'references/C0001.webp')
   fails(lambda:continuity.verify_files(Path(temp),copy))
-  src=Path.home()/'Documents/CREATIVE AUTOMATION/work/weekly-winners-20261207/source-snapshot.json'
+  src=PORTABLE/'CREATIVE AUTOMATION/work/weekly-winners-20261207/source-snapshot.json'
   line=read(src)['tabs'][1]['head']['values'][3][2]
   assert compare(connect(),line)[0]['exact'] and compare(connect(),line+'! extra')[0]['coverage']>.65
   fails(lambda:finish.subtitles(b['items'][0],[[0,1]]*5,10))

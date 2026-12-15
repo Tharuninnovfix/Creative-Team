@@ -1,0 +1,58 @@
+{
+  "original": {
+    "id": "TA01",
+    "language": "Tamil",
+    "file": "runs/pink-five-01/preview/TA01/Tamil.mp4",
+    "sha256": "54961486e932c78c740df35069897a4abd98456c982d6f643b94cd9c389a3274",
+    "run": "pink-five-01",
+    "seconds": 5.70833,
+    "owner_decision": "approved",
+    "qc": "pass",
+    "note": "Conversational Tamil throughout. The invitation is clear at 4.14–5.58s.",
+    "caption_style": "pink",
+    "serial": 4
+  },
+  "mix": {
+    "source": "54961486e932c78c740df35069897a4abd98456c982d6f643b94cd9c389a3274",
+    "track": {
+      "title": "Mohini (Karaoke Version)",
+      "artist": "G.V. Prakash Kumar",
+      "album": "Meendum Oru Kadhal Kadhai (Original Motion Picture Soundtrack)",
+      "source": "https://music.apple.com/in/album/mohini-karaoke-version/1072680430?i=1072680566&uo=4",
+      "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-night-sample.m4a",
+      "sha256": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+      "offset": 2,
+      "rights": "Uncleared. Private audition only.",
+      "language": "ta"
+    },
+    "level_adjust_db": -4.71,
+    "peak_db": -5.65,
+    "mix_hash": "3ab14a65bf34e00e8c172a5296a1621ec4e7f7ae77e6fd351e408dda5d6e124d",
+    "audio": "SHA256=fbffa97e410fdd323bd6ecabc8270601792a22813c3e687edb67817196d7be22",
+    "publication": false
+  },
+  "music_key": "ta-night",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_004_WEEK_50_V.mp4",
+      "sha256": "3ab14a65bf34e00e8c172a5296a1621ec4e7f7ae77e6fd351e408dda5d6e124d",
+      "frames": 137,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_004_WEEK_50_S.mp4",
+      "sha256": "7b916738e31ccbb8b4e30651d079bcfb2a761b133ca4ad3690d520a637985e02",
+      "frames": 137,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_004_WEEK_50_H.mp4",
+      "sha256": "0aee7a6ef849e982026e7f557607acbad87bf169b0bd2d40472676a0e90e694f",
+      "frames": 137,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

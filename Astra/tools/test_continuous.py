@@ -22,7 +22,7 @@ for lang in LANG:
  assert all('No food' in r['owner_direction'] for r in plan['scripts'])
  assert all('cool-neutral' in s.lower() for s in plan['production_controls']['lighting'].values())
  assert plan['production_controls']['night_share']==.65
- assert 'centerline' in plan['production_controls']['still']
+ assert 'center her eyes' in plan['production_controls']['still'] and 'shoulders balanced' in plan['production_controls']['still']
  assert all(r['flow']['source_id'] for r in plan['scripts']) and 'first frame' in plan['production_controls']['voice']
 with tempfile.TemporaryDirectory() as td:
  root=Path(td);f=root/'test.mp4'

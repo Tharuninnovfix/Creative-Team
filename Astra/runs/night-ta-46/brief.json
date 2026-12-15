@@ -1,0 +1,43 @@
+{
+  "id": "night-ta-46",
+  "app": "Haima",
+  "stage": "preview-only",
+  "limit": 8,
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+      "words": "ஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா? சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா? ஹைமாவுக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு.",
+      "casting": {
+        "origin": "night-ta-46",
+        "code": 152,
+        "hair": 25,
+        "finish": 2,
+        "tailoring": 3,
+        "guide": "C0149"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: broad oval face, a smooth transition from cheek to jaw, large dark eyes and a slight lift in the left brow, a prominent straight profile, a short upper lip and rounded lower lip, a slim chin with a small central dimple. Hair and styling: long low braid with a loose crown, natural lips, a small bindi and brushed silver studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+      "outfit": "R010",
+      "age": 22,
+      "shape": "Strong shoulder",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 22. A little width through the shoulders, with a shaped waist and balanced lower half. Lime drape paired with a contrasting leaf-green V blouse. Adapt the garment with a fine scallop at the edge. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    }
+  ],
+  "scope": {
+    "light": "night",
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "night-ta-46",
+    "ids": [
+      "TA01"
+    ],
+    "permission": "Approve up to 28 credits for one Tamil video",
+    "cap": 28,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true
+  },
+  "rule_version": "3481de859e1889e8fd0502585df6e1a6708fb7b9899e811bfa618ddc0feba006"
+}

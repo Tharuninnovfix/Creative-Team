@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+<title>Astra • Wardrobe review</title>
+<style>
+*{box-sizing:border-box}body{--bg:#f7f6f3;--ink:#242422;--line:#dfdeda;--green:#14624d;--pink:#e35278;margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main,header>div{margin:auto;max-width:1560px;padding:0 3.5vw}
+header{position:sticky;top:0;background:var(--bg);z-index:4;border-bottom:1px solid var(--line)}
+.row,nav,.actions,.tabs,.tags{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header .row{justify-content:space-between;padding:14px 0}
+.logo{font-size:16px;letter-spacing:.18em;font-weight:850}.logo i{font-style:normal;color:var(--pink);font-size:22px}.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:650;color:#696762}
+button,select,input,textarea{font:inherit;color:inherit}button,select,.btn{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 14px;font-weight:550;font-size:14px;white-space:nowrap}
+button:hover,.btn:hover{border-color:#84837d}button:disabled{opacity:.4;cursor:default}.primary{background:var(--ink);color:white;border:1px solid var(--ink)}.primary:hover{background:#454340}
+h1{font-size:clamp(30px,3.1vw,50px);line-height:1.1;letter-spacing:-.045em;margin:14px 0 12px}p{margin:0 0 10px;color:#5e5e58}
+.intro{display:flex;gap:30px;justify-content:space-between;align-items:end;padding:28px 0 24px}.stats{min-width:230px;padding:14px 0}.stats strong{color:var(--green)}
+.meter{background:#dfded9;height:6px;border-radius:7px;margin:10px 0;overflow:hidden}.meter div{height:100%;background:var(--green)}
+nav{justify-content:space-between;padding-bottom:14px}.tabs{gap:3px}.tabs button{background:transparent;border-color:transparent;color:#65635c}.tabs .on{background:#e8e7e3;color:var(--ink)}
+#grid{display:grid;gap:22px 16px;grid-template-columns:repeat(5,minmax(0,1fr))}article{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden;position:relative}
+article.approve{outline:3px solid var(--green);outline-offset:-2px}article.skip img{opacity:.46}
+.shot{width:100%;aspect-ratio:9/16;border:0;background:#e8e7e3;display:block;padding:0;position:relative;border-radius:0;cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:contain;display:block}.id,.marker{position:absolute;top:10px;left:10px;background:#151513c7;color:white;font-size:12px;font-weight:600;border-radius:6px;letter-spacing:.05em;padding:5px 8px}.marker{right:10px;left:auto;background:var(--green)}.skip .marker{background:#565551}
+.actions{padding:9px;gap:6px;flex-wrap:nowrap}.actions button{flex:1;padding:10px 3px;min-width:0}.actions .approve{background:#e7f3ed;border-color:transparent;color:#155b46;flex:1.3}.actions .approve.on{background:var(--green);color:#fff}.actions .skip.on{background:#625e59;color:white}
+#bottom{display:flex;justify-content:center;margin:32px 0;gap:20px;align-items:center}#notice{font-size:13px;color:var(--green)}footer{padding:24px 0 42px;border-top:1px solid var(--line);font-size:14px;color:#696762}
+dialog{border:0;padding:0;border-radius:18px;max-width:96vw;width:910px;max-height:96dvh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#151514cf}
+.detail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(310px,1fr)}.photo{background:#1e1c1a;text-align:center;display:block}.photo img{width:100%;height:90dvh;object-fit:contain;display:block}.side{padding:24px;align-self:center;max-height:90dvh;overflow:auto}
+.side .row{justify-content:space-between}.side h2{font-size:27px;margin:0;letter-spacing:-.04em}.side .actions{padding:18px 0}
+.tags{gap:6px;margin:14px 0}.tags button{font-size:13px;border-radius:50px;padding:7px 10px}.tags .on{background:#fce4ec;border-color:#e49aaf;color:#8b2d49}
+textarea{border:1px solid var(--line);border-radius:10px;padding:11px;width:100%;resize:vertical;min-height:75px;margin:7px 0 15px}
+small{color:#65635c}.side small{display:block;margin-top:12px}
+@media(min-width:1600px){#grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:1130px){#grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.intro{display:block;padding:18px 0}.stats{padding:5px 0}#notice{display:none}}
+@media(max-width:690px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}.detail{display:block}.photo img{height:49dvh}.side{padding:15px;max-height:none}header{position:static}button,.btn,select{font-size:12px;padding:9px 7px}.label{font-size:10px}.actions{padding:6px;gap:3px}.actions button{font-size:12px}.tabs{gap:0}.logo{font-size:13px}.marker,.id{font-size:10px;top:6px;padding:4px}.side .actions{padding:9px 0}.side h2{font-size:22px}}
+
+.shot{aspect-ratio:3/4;background:#eeeae4;overflow:hidden}.shot img{object-fit:contain}.shot:after{content:'↗';position:absolute;right:9px;bottom:9px;background:#222a;color:white;border-radius:7px;padding:4px 8px}.name{padding:10px 10px 0;min-height:76px;font-size:14px;line-height:1.28}.name small{display:block;color:#14624d;margin-bottom:6px;font-size:12px}.actions{padding:9px}.actions button{width:100%}.status{font-size:12px;padding:12px 7px;color:#68645d;text-align:center;background:#f3f2ef;border-radius:7px;flex:1}
+.tabs a,.intro a,footer a{color:var(--green);font-weight:550;text-decoration:underline;text-underline-offset:4px}.tabs a{margin-right:12px}.shot .id{top:initial;bottom:9px}
+#search{max-width:160px;border:1px solid var(--line);border-radius:8px;padding:9px;font-size:14px}nav .row{padding:0;justify-content:flex-start}
+#count{font-weight:650;font-size:14px}.intro{align-items:center}.intro p{max-width:870px}.stats{min-width:200px}#decision:empty{display:none}.big{font-size:29px;font-weight:700;letter-spacing:-.03em;color:var(--green)}#state{font-size:14px;margin:14px 0}.photo img{max-height:810px}
+#alt{margin-bottom:12px}#grid{align-items:start}article{display:flex;flex-direction:column;height:100%}.actions{margin-top:auto}#bar{transition:width .3s}
+@media(max-width:750px){.name{font-size:13px;min-height:64px}.stats{display:none}select{max-width:92vw}.tabs a{font-size:12px}nav{gap:5px}nav .row{gap:5px}#search{max-width:110px}.actions button{font-size:12px}}
+</style></head><body><header><div><div class="row"><div class="logo"><i>✳</i> ASTRA</div><span id="notice" role="status"></span>
+<div class="tabs"><a href="Library.html">Reference report</a><button id="load">Import</button><input hidden type="file" id="file" accept=".json"><button class="primary" id="save">Export picks ↓</button></div></div>
+<nav><div class="row"><select id="scope" aria-label="Collection"></select><select id="family" aria-label="Clothing category"></select><input id="search" aria-label="Search wardrobe" placeholder="ID or keyword"><button id="clear">Reset filters</button></div>
+<div class="row"><button id="undo" disabled>Undo</button><button id="prev" aria-label="Previous page">←</button><select id="pages" aria-label="Page"></select><button id="next" aria-label="Next page">→</button></div></nav></div></header>
+<main><div class="intro"><div><div class="label">Haima &nbsp; / &nbsp; 14 December 2026</div>
+<h1 id="heading">Choose your wardrobe</h1><p id="hint"></p><p>Click <b>Keep outfit</b> on styles you like. Open an image to choose specific details or see a second view. Leave the rest unmarked. <a id="showall" href="#pending">Browse all 587 candidates</a></p><div id="count"></div></div>
+<div class="stats"><div id="totals"></div><div class="meter"><div id="bar"></div></div><a href="#picks" style="color:#14624d">Review your picks →</a></div></div>
+<noscript>Open this file in Chrome with JavaScript enabled.</noscript>
+<div id="grid"></div><div id="bottom"></div>
+<footer>Saved in this browser only. Export your choices before changing browsers. A wardrobe pick applies to clothing details only. The existing selection record stays unchanged until your export is checked. Styles remain subject to garment, coverage, lighting and setting checks. Category labels are visual estimates. Some views show only the upper garment.</footer></main>
+<dialog id="viewer"><div class="detail"><a class="photo" target="_blank" rel="noopener" title="Open larger preview"><img id="full" alt=""></a>
+<div class="side"><div class="row"><h2 id="title"></h2><button id="close">Done ×</button></div><small id="meta"></small>
+<p id="state"></p><button id="alt">See video frame</button><div id="decision" class="actions"></div>
+<div id="options"><b>What should we keep?</b><small>Optional. Choose only the details you want. Leave blank for the whole visible outfit.</small><div id="tags" class="tags"></div>
+<label for="notes">Notes</label><textarea id="notes" maxlength="1000" placeholder="e.g. Keep the cut, use a plain fabric"></textarea></div>
+<div class="row"><button id="back">← Previous</button><button id="forward">Next →</button></div>
+<small>Press A to toggle a pick. Use ← → to browse. Click the photo for full size.</small></div></div></dialog>
+<script>const data=__CATALOG__;
+const $=k=>document.getElementById(k),key='astra-wardrobe-14-'+data[0].sha.slice(0,12),dlg=$('viewer'),by=Object.fromEntries(data.map(x=>[x.key,x]));
+const starter='W075 W064 W094 W086 S050 W037 W077 W055 W079 W093 W040 W080 S128 W095 W029 W061 W056 W035 R118 R230 H158 H167 H099 H160 F009 H218 H041 H215 H034 F003'.split(' ').map(k=>by[k])
+const sources={archive:'Earlier collection',proposal:'Astra suggestion',wardrobe:'Earlier selection',look:'Overall look',face:'Facial reference',drive:'Hima video'};
+const types=['Neckline','Sleeves','Waist & fit','Fabric','Colour','Print','Drape','Full silhouette']
+const status={selected:'In rotation',blocked:'Excluded by owner',held:'On hold',pending:'Awaiting wardrobe decision'};
+let marks={},hist=[],scope='start',family='',p=0,n=25,results=[],order=[],active,other=false;
+const kept=x=>marks[x.key]?.keep===true,eligible=x=>x.status==='pending';
+const scopes={
+ start:['Start with 30',()=>starter,'A mix of dresses, saris, kurtas, casual sets, evening looks and nightwear. These are suggestions for your review.'],
+ pending:['All candidates',()=>data.filter(eligible),'Every wardrobe candidate in one place. Filter by category or search by reference ID.'],
+ recent:['From your recent picks',()=>data.filter(x=>eligible(x)&&x.roles.length),'These images have an overall or facial approval. Select an outfit here only if you also like the clothing.'],
+ drive:['Hima video outfits',()=>data.filter(x=>x.kind==='drive'),'Open a crop and select “See video frame” to compare it with the original scene.'],
+ proposal:['Astra suggestions',()=>data.filter(x=>x.kind==='proposal'),'Twenty additional looks awaiting your wardrobe decision.'],
+ archive:['Earlier collection',()=>data.filter(x=>x.kind==='archive'),'Additional wardrobe options from the December 8 collection.'],
+ rotation:['In rotation',()=>data.filter(x=>x.status==='selected'),'Already eligible for automatic wardrobe selection. No action needed.'],
+ held:['Held or excluded',()=>data.filter(x=>['held','blocked'].includes(x.status)),'These six earlier picks remain outside automatic rotation. Open each image to see why.'],
+ history:['All earlier selections',()=>data.filter(x=>x.roles.length),'137 distinct sources with earlier decisions. Each card shows what you chose. Only wardrobe decisions control clothing.'],
+ picks:['Your new picks',()=>data.filter(kept),'Export these selections to apply them after review. Click again to undo a pick.'],
+ all:['Entire wardrobe',()=>data,'All 652 references including previous picks and holds.']
+};
+const valid=(k,m)=>by[k]&&eligible(by[k])&&typeof m.keep==='boolean'&&Array.isArray(m.tags)&&m.tags.every(t=>types.includes(t))&&typeof m.note==='string'&&m.note.length<=1000
+try{let saved=JSON.parse(localStorage.getItem(key)||'{}');for(let [k,m] of Object.entries(saved.marks||{}))if(valid(k,m))marks[k]=m;if(saved.scope in scopes){scope=saved.scope;p=saved.p||0;family=saved.family||''}}catch{}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify({marks,p,scope,family}));$('notice').textContent='Saved here · '+data.filter(kept).length+' new picks'}
+ catch{$('notice').textContent='Export to keep your picks'}
+ $('undo').disabled=!hist.length
+}
+function get(x){return marks[x.key]||{keep:false,tags:[],note:''}}
+function update(x,value,remember=true){if(!eligible(x))return;if(remember)hist.push([x,get(x)]);marks[x.key]={...get(x),...value};save()}
+function toggle(x){if(!eligible(x))return;update(x,{keep:!kept(x)});render();if(dlg.open)detail()}
+function button(x){return eligible(x)?'<button class="approve '+(kept(x)?'on':'')+'" aria-label="Keep outfit '+x.key+'" aria-pressed="'+kept(x)+'">'+(kept(x)?'✓ Kept · undo':'Keep outfit')+'</button>':'<div class="status">'+status[x.status]+'</div>'}
+function card(x){let sub=x.roles.length?x.roles.join(' + '):sources[x.kind];return '<article class="'+(kept(x)?'approve':'')+'" id="'+x.key+'"><button class="shot" aria-label="View '+x.key+'"><img decoding="async" src="thumb/'+x.key+'.jpg" alt="'+x.key+'"><span class="id">'+x.key+'</span></button><div class="name"><small>'+sub+'</small>'+x.label+'</div><div class="actions">'+button(x)+'</div></article>'}
+function render(){
+ const base=scopes[scope][1](),cats=[...new Set(base.map(x=>x.group))].sort()
+ $('scope').innerHTML=Object.entries(scopes).map(([k,[name,fn]])=>'<option value="'+k+'">'+name+' ('+fn().length+')</option>').join('');$('scope').value=scope;
+ $('family').innerHTML='<option value="">All categories</option>'+cats.map(c=>'<option value="'+c+'">'+c+' ('+base.filter(x=>x.group===c).length+')</option>').join('')
+ if(!cats.includes(family))family='';$('family').value=family;
+ const q=$('search').value.trim().toLowerCase();results=base.filter(x=>(!family||x.group===family)&&[x.key,x.label,x.group,x.detail,...x.roles].join(' ').toLowerCase().includes(q))
+ const pages=Math.max(1,Math.ceil(results.length/n));p=Math.min(pages-1,Math.max(p,0));
+ $('pages').innerHTML=Array.from({length:pages},(_,i)=>'<option value="'+i+'">Page '+(i+1)+' / '+pages+'</option>').join('');$('pages').value=p;
+ $('prev').disabled=p===0;$('next').disabled=p===pages-1;
+ $('heading').textContent=scope==='start'?'Choose your wardrobe':scopes[scope][0];$('hint').textContent=scopes[scope][2];
+ $('count').textContent=results.length+' shown in this collection';let how=data.filter(kept).length;$('totals').innerHTML='<span class="big">'+how+'</span> new picks';$('bar').style.width=(100*how/587)+'%'
+ $('grid').innerHTML=results.slice(p*n,p*n+n).map(card).join('')||'<p>No matching outfits yet.</p>'
+ $('bottom').innerHTML='<button id="bp" '+(p?'':'disabled')+'>← Previous</button><span>'+(p+1)+' / '+pages+'</span><button id="bn" '+(p+1===pages?'disabled':'')+'>Next →</button>'
+ $('bp').onclick=()=>go(p-1);$('bn').onclick=()=>go(p+1);save()
+}
+function go(i){p=i;render();window.scrollTo(0,0)}
+function change(k){if(!Object.hasOwn(scopes,k))return;scope=k;family='';$('search').value='';go(0)}
+function route(){const k=location.hash.slice(1);if(Object.hasOwn(scopes,k)){change(k);try{history.replaceState(null,'',location.href.split('#')[0])}catch{}}else render()}
+window.onhashchange=route;
+$('scope').onchange=e=>change(e.target.value);$('family').onchange=e=>{family=e.target.value;go(0)};$('search').oninput=()=>go(0);$('clear').onclick=()=>change('pending')
+$('pages').onchange=e=>go(+e.target.value);$('prev').onclick=()=>go(p-1);$('next').onclick=()=>go(p+1)
+$('undo').onclick=()=>{if(hist.length){let [x,m]=hist.pop();update(x,m,false);render()}}
+$('grid').onclick=e=>{let b=e.target.closest('button');if(!b)return;let x=by[b.closest('article').id];if(b.classList.contains('shot')){order=results;active=x;other=false;detail();dlg.showModal()}else toggle(x)}
+function detail(){
+ let x=active,ix=order.indexOf(x),m=get(x)
+ $('title').textContent=x.key+' · '+x.group;$('meta').textContent=x.roles.join(' + ')||sources[x.kind]
+ $('state').textContent=[x.title,x.detail,x.week,x.reason,eligible(x)?(kept(x)?'Kept for wardrobe review.':'Keep this outfit to include it in the export.'):status[x.status]].filter(Boolean).join(' · ')
+ $('alt').hidden=x.kind!=='drive';$('alt').textContent=other?'See outfit crop':'See video frame'
+ let src=other?'angles/'+x.key+'.jpg':x.uri;$('full').src=src;$('full').parentElement.href=src;$('full').alt=x.key;
+ $('decision').innerHTML=button(x);$('options').hidden=!eligible(x);
+ $('tags').innerHTML=types.map(t=>'<button aria-pressed="'+m.tags.includes(t)+'" class="'+(m.tags.includes(t)?'on':'')+'">'+t+'</button>').join('');$('notes').value=m.note
+ $('back').disabled=ix===0;$('forward').disabled=ix===order.length-1
+}
+$('alt').onclick=()=>{other=!other;detail()}
+$('decision').onclick=e=>{if(e.target.tagName==='BUTTON')toggle(active)}
+$('tags').onclick=e=>{if(e.target.tagName!=='BUTTON')return;let t=e.target.textContent,prev=get(active).tags;update(active,{tags:prev.includes(t)?prev.filter(z=>z!==t):prev.concat(t)});detail()}
+$('notes').oninput=e=>update(active,{note:e.target.value},false)
+function step(i){let x=order[order.indexOf(active)+i];if(x){active=x;other=false;detail()}}
+$('back').onclick=()=>step(-1);$('forward').onclick=()=>step(1);$('close').onclick=()=>dlg.close()
+dlg.onclose=()=>{let ix=results.indexOf(active);if(ix!==-1){p=Math.floor(ix/n);render();$(active.key)?.scrollIntoView({block:'nearest'})}}
+document.onkeydown=e=>{if(!dlg.open||e.target===$('notes')||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(k==='arrowright'||k==='arrowleft'){step(k==='arrowright'?1:-1);e.preventDefault()}if(!e.repeat&&k==='a')toggle(active)}
+$('save').onclick=()=>{
+ let items=data.filter(kept).map(x=>({key:x.key,source:x.source,sha:x.sha,...get(x)}))
+ if(!items.length){alert('Select at least one outfit first.');return}
+ let a=document.createElement('a');a.download='Astra-wardrobe-14.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({batch:key,scope:'Wardrobe references only',exported:new Date().toISOString(),items},null,2)],{type:'application/json'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);$('notice').textContent='Export requested · '+items.length+' outfits'
+}
+$('load').onclick=()=>$('file').click()
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let doc=JSON.parse(await f.text());if(doc.batch!==key||doc.scope!=='Wardrobe references only'||!doc.items?.length)throw Error();let incoming={};for(let m of doc.items){let x=by[m.key];if(!x||x.source!==m.source||x.sha!==m.sha||!valid(m.key,m)||!m.keep||incoming[m.key])throw Error();incoming[m.key]={keep:true,tags:m.tags,note:m.note}}
+if(Object.keys(marks).length&&!confirm('Replace new wardrobe picks with this backup? Prior selections stay unchanged.'))return;marks=incoming;hist=[];change('picks')
+}catch{alert('Use the wardrobe JSON exported from this page.')}finally{e.target.value=''}}
+route()
+</script></body></html>

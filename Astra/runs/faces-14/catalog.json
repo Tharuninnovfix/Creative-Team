@@ -1,0 +1,2779 @@
+[
+  {
+    "n": 1,
+    "id": "7a0dfcab-70aa-4529-8bd4-f970d0dce1a8",
+    "sha256": "973e6a781d4d19c88b52128c19f6b298c377551d756f57773dfa020a62329d42",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "a202745e-9724-4ba9-9748-7df53f08e540"
+    ],
+    "box": [
+      5,
+      98,
+      733,
+      826
+    ],
+    "grouped": [],
+    "code": "F001"
+  },
+  {
+    "n": 4,
+    "id": "1b9f5090-0b52-4c8e-bc1d-51e74e9687d7",
+    "sha256": "776e26116860ee27300acbdcb9c5bc32802963c4dbd718f96d4a7c2c75d0b433",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "5ae68c26-f83b-4e30-a6d2-f79b003c08ff",
+      "a7830a6c-9b57-4ad4-af76-19ef3cdc6dd3",
+      "c7d748e7-2c99-4817-828d-54bca9184ebc"
+    ],
+    "box": [
+      0,
+      200,
+      626,
+      826
+    ],
+    "grouped": [
+      "1e8c6747-30a8-49d1-860c-240193223812",
+      "36beaac4-c169-4f10-9a54-1b2188d031ef",
+      "513f6c0e-490d-4ecc-98a5-91c913283249",
+      "cb65c896-8da9-4228-9d8a-5fddf55a6c00",
+      "8c78f2e2-cea7-47c0-9ee2-2310b4a4bac0"
+    ],
+    "code": "F002"
+  },
+  {
+    "n": 6,
+    "id": "4b726398-2fdc-4b20-8dd4-4b60db69e597",
+    "sha256": "e3641a907c3b995e759acced7bcd21c44b46608c0a1c9b884c31d56f7948c1c2",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "f5bcdd9a-8ce9-48fd-bacd-6ecbcada6b54"
+    ],
+    "box": [
+      16,
+      26,
+      744,
+      754
+    ],
+    "grouped": [],
+    "code": "F003"
+  },
+  {
+    "n": 7,
+    "id": "bdab8661-b24d-4a69-9097-1634efcca067",
+    "sha256": "7b81a558b2aaa2bcaa0881cc3f2728224316c9d0ec207e430f30985752c5a6cf",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "e9327969-c736-4c72-b04d-9cc4d46fe581"
+    ],
+    "box": [
+      26,
+      0,
+      754,
+      728
+    ],
+    "grouped": [],
+    "code": "F004"
+  },
+  {
+    "n": 8,
+    "id": "21b454ee-3927-4074-b9dd-d27a8c061787",
+    "sha256": "6f220ceeccb6603511bff9d8e90bca4453ac7b575099b5684626d8af8a44b5bf",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "6306ea03-a5c7-401c-be70-4c7d9cec3f34"
+    ],
+    "box": [
+      56,
+      149,
+      682,
+      775
+    ],
+    "grouped": [],
+    "code": "F005"
+  },
+  {
+    "n": 9,
+    "id": "41d3b547-053d-4e13-91a4-876188168ca2",
+    "sha256": "cb7cc0c5feecd82694ad269cc1baf58d875caeff4b0e8282a85c01049f3ba1bf",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "40344947-7311-4b0f-b0d4-79c8308f9b1d"
+    ],
+    "box": [
+      16,
+      26,
+      744,
+      754
+    ],
+    "grouped": [],
+    "code": "F006"
+  },
+  {
+    "n": 12,
+    "id": "3783d6d6-cb6a-4355-8bae-adf985cb9f50",
+    "sha256": "8f2fdaf6422961555517a23b4062b2d69de53986e036488e0ce0c92e85ff68b0",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "30ffeaf9-4be0-457e-a9c9-5d4ed2607408",
+      "d8055f6c-9ced-4210-92c8-7e5bda87df56"
+    ],
+    "box": [
+      128,
+      374,
+      590,
+      836
+    ],
+    "grouped": [
+      "8a3dbb13-9949-4cbe-a3cf-64871dc611e4",
+      "8e162498-83db-43c4-bc71-80a3766c4985",
+      "a7030a4a-6d8f-478c-9a65-9ed605b93f99"
+    ],
+    "code": "F007"
+  },
+  {
+    "n": 19,
+    "id": "b0d6e1d1-fd17-4b85-bdad-fc99f3debea3",
+    "sha256": "d14794f43d77b95327b45cd94312fd6b90df57673420b1e59ae2b211ae7cfbf2",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "ad44c1e4-f94d-41d1-820e-2c9a8d08d50d"
+    ],
+    "box": [
+      52,
+      0,
+      330,
+      278
+    ],
+    "grouped": [],
+    "code": "F008"
+  },
+  {
+    "n": 20,
+    "id": "43097727-d033-410d-ba48-38f502cec0f5",
+    "sha256": "244dbbe0326eda3db85aad606eb122f2d1a4531c47db5b80f4f3f57db2777bf4",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "7f84b722-8f5b-4126-ba4d-3c140aaf8116"
+    ],
+    "box": [
+      52,
+      11,
+      330,
+      289
+    ],
+    "grouped": [],
+    "code": "F009"
+  },
+  {
+    "n": 21,
+    "id": "8fe04806-a623-4397-81fb-c2b4736c8518",
+    "sha256": "4bc7d595529a21041f978f58af7ce767c66231aef8101d0f1c3125150510b805",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "43c22ff2-9bf4-4988-9b39-cdb30fe35b60",
+      "5addd036-ca0b-4d4f-86d6-c3980ba0ca5e"
+    ],
+    "box": [
+      128,
+      323,
+      590,
+      785
+    ],
+    "grouped": [
+      "5c85829b-1ab4-4cba-bbf6-a17184bea18b",
+      "fafef17a-8d98-4885-ab8b-ca5de319490a",
+      "b394f356-f797-4267-b4e9-a385ea051023"
+    ],
+    "code": "F010"
+  },
+  {
+    "n": 23,
+    "id": "89d5f4b9-854f-499f-b29c-23f3fbba6b41",
+    "sha256": "e09e17b4b66213c100e7c975b2cf751f0f1d8ab080f12d08dac7fbcd70927592",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "0bf5f916-4bb5-433a-bb1f-836d1d6ebf84"
+    ],
+    "box": [
+      30,
+      30,
+      308,
+      308
+    ],
+    "grouped": [],
+    "code": "F011"
+  },
+  {
+    "n": 29,
+    "id": "549f57a5-4170-4c35-b4d4-92186566b65a",
+    "sha256": "8d77eec563ea8940057ff840f0f64332ee6533831ef3d2795d2a7a4901cb5e72",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "40f76af9-9936-42de-a241-f85e36f66ff9"
+    ],
+    "box": [
+      14,
+      0,
+      337,
+      323
+    ],
+    "grouped": [],
+    "code": "F012"
+  },
+  {
+    "n": 30,
+    "id": "0a88a055-0019-4136-8454-9790e2ae634f",
+    "sha256": "741e8e86754b2f013e226400126add8c3dd52ab116e1d36b6acf427517f1da20",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "11a8f18d-3797-46f1-b41c-b83f16a9e436"
+    ],
+    "box": [
+      43,
+      34,
+      321,
+      312
+    ],
+    "grouped": [],
+    "code": "F013"
+  },
+  {
+    "n": 32,
+    "id": "17355f1e-3b78-4958-95b2-e6174f070967",
+    "sha256": "ffa4498036a98e4cfb880e6fc1c4afffa16a5651a20b0edd7159d96199201f6a",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "bf05413e-141c-4859-bca3-a24888c86e3f"
+    ],
+    "box": [
+      46,
+      179,
+      672,
+      805
+    ],
+    "grouped": [],
+    "code": "F014"
+  },
+  {
+    "n": 33,
+    "id": "b4ff8009-9adc-4387-a051-d28b59a42fa4",
+    "sha256": "bcbf5eb05968b68c3d33df97af477648e296493992058550e8a34c6b829755ab",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "d7c209dc-3034-4350-bcc7-059f7f472156"
+    ],
+    "box": [
+      87,
+      97,
+      713,
+      723
+    ],
+    "grouped": [],
+    "code": "F015"
+  },
+  {
+    "n": 34,
+    "id": "ed97ae8f-3214-418c-80e4-d26ee2d27316",
+    "sha256": "c583a0e204bf7e88361c3157218deb66fabcbfea4aa447e203d66d8f00145d21",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "05153a64-d8fb-4845-a70d-96841ad4d01e"
+    ],
+    "box": [
+      77,
+      138,
+      703,
+      764
+    ],
+    "grouped": [],
+    "code": "F016"
+  },
+  {
+    "n": 35,
+    "id": "d9474ddd-5acd-4e54-a33c-6ebfaeaae47a",
+    "sha256": "6ecce957f687ec335dcd2aeae5b8c96852c5a8efbe3cf3dca05ad66186a6e095",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "9a6d8717-bbd5-4cef-9b8c-b20a61c4325b"
+    ],
+    "box": [
+      66,
+      108,
+      692,
+      734
+    ],
+    "grouped": [],
+    "code": "F017"
+  },
+  {
+    "n": 36,
+    "id": "0ae1d210-8c38-4747-8bb2-d0243dcb5241",
+    "sha256": "421f59bde3f8f2024b48aaa0c265dcd6c21c6f5dff017a018ce27158cb9d5d05",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "5e97b49f-02de-4984-9876-96968ab1cc21"
+    ],
+    "box": [
+      108,
+      159,
+      734,
+      785
+    ],
+    "grouped": [],
+    "code": "F018"
+  },
+  {
+    "n": 37,
+    "id": "b5504968-371c-4b1a-bad9-1d2924a4ede2",
+    "sha256": "e07bbb573c17b888a9697ab532b5cb2f41474fd352893f916a6b58b3f7e8afeb",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "f5bf7419-a5d1-445c-973f-b09e80ec1a88"
+    ],
+    "box": [
+      66,
+      138,
+      692,
+      764
+    ],
+    "grouped": [],
+    "code": "F019"
+  },
+  {
+    "n": 38,
+    "id": "d6960610-7227-42d8-bc40-5d3ea3f3e7d1",
+    "sha256": "3f7bef7e7919fa317e3bcf71524d1e19fa7fb1f73bee840f2c0cd59ce49fc8df",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "d0126433-4532-4e63-bd81-ba09f868a499"
+    ],
+    "box": [
+      25,
+      138,
+      651,
+      764
+    ],
+    "grouped": [],
+    "code": "F020"
+  },
+  {
+    "n": 39,
+    "id": "b0b7fb0b-fffc-4b49-b27a-dfdca32bf20d",
+    "sha256": "f336c2a9d91a5461e7b75e153e0e4cd7f6387ab4e844d76883c76e0f3b4d1324",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "9fc507fd-0f0a-46ae-b11e-81281a103117"
+    ],
+    "box": [
+      46,
+      159,
+      672,
+      785
+    ],
+    "grouped": [],
+    "code": "F021"
+  },
+  {
+    "n": 40,
+    "id": "25754409-0fad-4536-816e-189ccf5b41ad",
+    "sha256": "d3ba4c66368d00a75cfe1b4892defed28545a8272c8a4d0fc72956f5a951ec7a",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "46735dcb-6c77-4181-8e72-41f86f730cd3"
+    ],
+    "box": [
+      87,
+      128,
+      713,
+      754
+    ],
+    "grouped": [],
+    "code": "F022"
+  },
+  {
+    "n": 41,
+    "id": "8612d7fa-3f61-4bda-9390-55fbe2586055",
+    "sha256": "1a83f05aff77e2f68f06bddb7a0452d6147528cdb905d48a3c5d22caef6db905",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "de05fa04-52cd-4e7b-beb9-cce4b29aa1d0"
+    ],
+    "box": [
+      56,
+      138,
+      682,
+      764
+    ],
+    "grouped": [],
+    "code": "F023"
+  },
+  {
+    "n": 42,
+    "id": "00edfb7e-5399-4733-8b1f-1a94cf48518e",
+    "sha256": "42727f10b429b3db6d4a053ca2bd84f103e46d88b63a763560a61515accb746b",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "dcbd51e6-7d49-45b0-a062-96b3714644d1"
+    ],
+    "box": [
+      14,
+      0,
+      337,
+      323
+    ],
+    "grouped": [],
+    "code": "F024"
+  },
+  {
+    "n": 44,
+    "id": "47cdbfe8-8eb1-4b7d-9f47-d57800bd5be8",
+    "sha256": "526b4290e454af87d07356925636825409e6aa07ea882b978784b3c590b46b34",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "909127a4-f692-42f2-b719-68eef021af11",
+      "e497e796-9c40-49ae-a1d2-c539aade782b"
+    ],
+    "box": [
+      12,
+      0,
+      335,
+      323
+    ],
+    "grouped": [],
+    "code": "F025"
+  },
+  {
+    "n": 45,
+    "id": "422a97ee-e73e-4859-95d5-cbdfeeb23fa2",
+    "sha256": "75024a1be0851762c3499d5965183f891ad3f78010b1f3e59acac5661dbff0fd",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "69061a71-e415-4f6a-9dfe-489588d3f8a4",
+      "9393b847-fa68-4bc5-84d1-33f8a9d99bf6"
+    ],
+    "box": [
+      7,
+      0,
+      330,
+      323
+    ],
+    "grouped": [],
+    "code": "F026"
+  },
+  {
+    "n": 46,
+    "id": "7e31df8a-01fc-4b90-941d-7ad8ab291c1f",
+    "sha256": "cf949dcba1ece3c5a61fcb1b0bb32e3ce01f599ed6e2d1ec13a33d1b7263f4da",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "c0d80708-b912-48f5-9d94-e4b425415a18"
+    ],
+    "box": [
+      7,
+      0,
+      330,
+      323
+    ],
+    "grouped": [],
+    "code": "F027"
+  },
+  {
+    "n": 47,
+    "id": "542ebc7f-f1bb-4da2-960d-8ded8a7e6da9",
+    "sha256": "9e82d0a2aac951fd30cd9f13d74ae944be530767062fce3de822ad2b0a61297f",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "02202370-e9ca-4460-a9fc-3aebe296fe51",
+      "36c7d90a-d0fa-49ba-a259-ae588ced5f0a",
+      "bba00890-f3f3-43b2-822d-6d1deb20f268"
+    ],
+    "box": [
+      148,
+      302,
+      610,
+      764
+    ],
+    "grouped": [
+      "004f415e-d39a-4604-b78a-d94db075d545",
+      "bba00890-f3f3-43b2-822d-6d1deb20f268",
+      "36c7d90a-d0fa-49ba-a259-ae588ced5f0a"
+    ],
+    "code": "F028"
+  },
+  {
+    "n": 48,
+    "id": "98f4d279-01c9-4762-99da-3fb30c5ec595",
+    "sha256": "24e68c945b455d81dca3424692fa5f50926c6d71f2255849a66ce838073d3edb",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "2830c7c2-cee6-4dd4-afcc-8085650537a5"
+    ],
+    "box": [
+      34,
+      61,
+      312,
+      339
+    ],
+    "grouped": [],
+    "code": "F029"
+  },
+  {
+    "n": 50,
+    "id": "b695ba3d-ff29-4fad-9fc3-622916caee8e",
+    "sha256": "e8f6b316613f422ad4fe62e12aad5e237c00116479fbf14752b1d25324dd8e74",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "f4cf3f30-9447-43e3-a3eb-678379582c00"
+    ],
+    "box": [
+      138,
+      77,
+      600,
+      539
+    ],
+    "grouped": [],
+    "code": "F030"
+  },
+  {
+    "n": 51,
+    "id": "f8492ca9-e104-4777-be9c-a613715359e1",
+    "sha256": "b843cea73a685d4fdb4f606f9fe1785c4e826ba1c96bd26374d652463842322c",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "dcd25879-0365-47bd-8d8f-a152e5d4bd68"
+    ],
+    "box": [
+      148,
+      261,
+      610,
+      723
+    ],
+    "grouped": [],
+    "code": "F031"
+  },
+  {
+    "n": 52,
+    "id": "83ee2d40-8900-40f2-8aae-789d6b6639d2",
+    "sha256": "78ec551dbc285092b894a353b830682397831eb54fd39d1255cd5e5ec5bf1ad5",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "8c631dd9-5ddf-4240-9b73-e5b713285562"
+    ],
+    "box": [
+      87,
+      36,
+      713,
+      662
+    ],
+    "grouped": [],
+    "code": "F032"
+  },
+  {
+    "n": 53,
+    "id": "331e3c56-53f2-422a-9e1b-6c7b643f2f22",
+    "sha256": "b8685907332174d47e6b23886ba66f46d85d84eb97bfb949dad1477d53b3a072",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "f06120aa-6e9c-4eae-b217-7f7d1845d1ef"
+    ],
+    "box": [
+      59,
+      7,
+      337,
+      285
+    ],
+    "grouped": [],
+    "code": "F033"
+  },
+  {
+    "n": 54,
+    "id": "cdea11ad-3c2e-4369-a899-931341c9385a",
+    "sha256": "e5d3cde20aa8028e8636d576873ce6d854c3712e0813877cf7d6202e6881b54a",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "3cb80632-9b06-476b-9ec3-4ab60310b681",
+      "405e340d-c00d-4849-9418-1aabd3f6e036"
+    ],
+    "box": [
+      43,
+      16,
+      321,
+      294
+    ],
+    "grouped": [
+      "9ae2fca7-3f66-4d03-ac38-6b45d2630a4d"
+    ],
+    "code": "F034"
+  },
+  {
+    "n": 55,
+    "id": "94b36e98-73cb-4688-98b0-9e7fe8c136b8",
+    "sha256": "7d355c912cfa11fe029352dd297b0e8b07383a933fcf756e2687e2ad54a8a087",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "6f65b7b3-7d42-4b0c-94fb-736075454bf9",
+      "c128de76-a212-4583-914b-fbf75c43d5d2"
+    ],
+    "box": [
+      5,
+      67,
+      739,
+      801
+    ],
+    "grouped": [
+      "72906c98-a5e4-41b5-8714-76d9feecfb0f"
+    ],
+    "code": "F035"
+  },
+  {
+    "n": 56,
+    "id": "cd18784d-93c8-4ef8-884f-0da435e2aaeb",
+    "sha256": "dbcee32258555f5904b6385c2099182bc43167a22bd39e53e0b12670c9cb7251",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "01979f4f-bdba-4da8-aa3f-5e8c557801c1",
+      "182a8df0-7251-42da-8eaa-01aedb146aeb"
+    ],
+    "box": [
+      5,
+      0,
+      739,
+      734
+    ],
+    "grouped": [
+      "db2b899b-2ca6-4037-8c31-43a144aeefc2"
+    ],
+    "code": "F036"
+  },
+  {
+    "n": 57,
+    "id": "f68efe97-0f34-41c1-8149-324aa685c7a2",
+    "sha256": "53a0c70a6b2c3c4e14a7526c519bdeb05d732ae209251308093f99a93c43b35c",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "221239ae-89c6-46e3-b0c9-90c47a5f0996"
+    ],
+    "box": [
+      30,
+      16,
+      308,
+      294
+    ],
+    "grouped": [],
+    "code": "F037"
+  },
+  {
+    "n": 58,
+    "id": "2af188d1-44ff-476d-99b1-0dee3f829888",
+    "sha256": "fdf753c114acbef9d8e719f716c4ca8e8d97e7cc400750562075b2d5cad42520",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "14173e03-287f-4fa1-9e25-8c9b4b830166",
+      "d8d243fa-16f9-4099-80f4-aeab0bdc9b23"
+    ],
+    "box": [
+      5,
+      0,
+      739,
+      734
+    ],
+    "grouped": [
+      "598c0292-3125-466d-a6ab-f8d01687a036"
+    ],
+    "code": "F038"
+  },
+  {
+    "n": 64,
+    "id": "8dc84556-02a5-4264-b4f6-dc7807204104",
+    "sha256": "90bfb2fb0384bde22875e6e625eef55caddb8e8636ea06431e3454547726c30c",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "d5369876-fb66-4907-bdbc-6b15ec8d3a9d",
+      "f57dd8bc-f8d2-46f5-bb02-f0180db82743"
+    ],
+    "box": [
+      66,
+      36,
+      692,
+      662
+    ],
+    "grouped": [],
+    "code": "F039"
+  },
+  {
+    "n": 65,
+    "id": "f08696c5-84aa-4e87-b9d0-644622a8fec7",
+    "sha256": "f356075e5714d12b9a05edc9a91bb25325b7fdab00f3c438d9d9557d46dde4bf",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "4d9265e4-4109-4309-a26d-26be88d8d2a0"
+    ],
+    "box": [
+      66,
+      66,
+      692,
+      692
+    ],
+    "grouped": [],
+    "code": "F040"
+  },
+  {
+    "n": 66,
+    "id": "aa67a246-40e9-4687-b3b5-b932e0da7dbe",
+    "sha256": "7a0f88fa96b85d2e8af6eaa3329593cc1c55c57dd2c71bc0c513b54bf6d6573b",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "d07459d0-7fc3-4e19-b755-bb6b6790f57e"
+    ],
+    "box": [
+      34,
+      0,
+      312,
+      278
+    ],
+    "grouped": [],
+    "code": "F041"
+  },
+  {
+    "n": 67,
+    "id": "fde7c1af-ae7f-4cf1-9723-1b28161bb3a6",
+    "sha256": "dfc00be2eb71dc6a88ec6bdb98260d16221b2235faf421c79edc5e03c6a31928",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "df664b8d-a60d-4d5a-a1c5-a885ec4e668c"
+    ],
+    "box": [
+      7,
+      0,
+      330,
+      323
+    ],
+    "grouped": [],
+    "code": "F042"
+  },
+  {
+    "n": 69,
+    "id": "70a79a68-afab-4d36-b522-1f8648c5eb76",
+    "sha256": "02843cea0fab666099693266ef0b0271ef9bc84ee62d3764c9d9ede1b4068603",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "2864f323-eba3-45dc-abe3-ce5dcaffec84",
+      "446ebe9c-cb17-417a-8969-b5a7ebf4c954",
+      "b93e9656-0ee8-489e-a5a8-79873827cb90",
+      "fbf77d25-c35a-484c-8855-560e8a17ecc9"
+    ],
+    "box": [
+      87,
+      220,
+      713,
+      846
+    ],
+    "grouped": [
+      "6705f627-6a0a-4e09-9453-3dc920de9787",
+      "ca6f2ef1-bc5f-4aef-9359-75a795cb98f6",
+      "cfb81266-a598-442f-ad94-95cdb3d9e3aa",
+      "2833ae29-68e1-41e2-aa05-5c6c82ab8678"
+    ],
+    "code": "F043"
+  },
+  {
+    "n": 78,
+    "id": "4b778847-30b9-40c4-b214-a0ebc277c8da",
+    "sha256": "1806dfc1ab8f565bf4be7ccf2539aafb172915679ca49e0d417e9f9f01f0b1be",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "0d587e3e-dda4-4b6a-a506-ebe47fb2e39d"
+    ],
+    "box": [
+      66,
+      46,
+      692,
+      672
+    ],
+    "grouped": [],
+    "code": "F044"
+  },
+  {
+    "n": 81,
+    "id": "dbbc9721-3ad0-4781-8da8-51f40d7aaa2e",
+    "sha256": "6332fbb7ff9d0ad856c1220d8914635bee6d11f43c8df5fe8f8f68f5dfe98b44",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "33cc05f1-785c-413f-804f-104d83add3c9"
+    ],
+    "box": [
+      66,
+      118,
+      692,
+      744
+    ],
+    "grouped": [
+      "48a26c98-b6fc-49de-ae8f-bc0aeba9be82"
+    ],
+    "code": "F045"
+  },
+  {
+    "n": 87,
+    "id": "448754f7-6469-4550-9be2-098e0f4394ed",
+    "sha256": "72dcc4bd6cfd8befa19bf541a0e56b0a4055c8a5584f8c10ca6009f350e109db",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "b21cc1fc-4566-4a57-8007-805cb9997324"
+    ],
+    "box": [
+      56,
+      118,
+      682,
+      744
+    ],
+    "grouped": [],
+    "code": "F046"
+  },
+  {
+    "n": 91,
+    "id": "a1c05ab7-7d08-4cce-b4af-4c0903be482e",
+    "sha256": "5a95707779e1a3a973e4e194c013ec5e15dedd732b59df53f336deb969ae0e4e",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "2f9003e6-647a-48eb-9923-6eb6ba11ecf5"
+    ],
+    "box": [
+      39,
+      61,
+      317,
+      339
+    ],
+    "grouped": [],
+    "code": "F047"
+  },
+  {
+    "n": 92,
+    "id": "5f7e8dc2-8a6b-4274-a929-587f1b7d7e80",
+    "sha256": "5a275a0e9f1d613aa3696fddff21175587aef3e8ea8dadbba451613fc58b98a8",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "0f9659dc-7f3e-4e67-a602-4123c928e40c"
+    ],
+    "box": [
+      30,
+      43,
+      308,
+      321
+    ],
+    "grouped": [
+      "09a34c29-f634-4c3c-b0c7-d35e3ec86e19"
+    ],
+    "code": "F048"
+  },
+  {
+    "n": 95,
+    "id": "b3c63f11-78ce-4bcd-b2ee-f332ebf4a6e1",
+    "sha256": "750a2cb5ab58711dba48a7df3328527d3dc12e3195784cef5aa721c6f975d969",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "364e200e-144c-4e4e-91d9-b9ee85869495"
+    ],
+    "box": [
+      66,
+      87,
+      692,
+      713
+    ],
+    "grouped": [],
+    "code": "F049"
+  },
+  {
+    "n": 96,
+    "id": "96e3a3ad-1b04-4e40-98fa-2b858fd55bc1",
+    "sha256": "2f9d10c62e78babdd0254152cc88c1df13f2c295925c6d147af84fba2c87282f",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "3239e168-c800-4934-aa67-b7b112cd5b9a"
+    ],
+    "box": [
+      66,
+      77,
+      692,
+      703
+    ],
+    "grouped": [],
+    "code": "F050"
+  },
+  {
+    "n": 97,
+    "id": "3df26cfb-e7e3-4e43-bb00-506db41c3b5f",
+    "sha256": "e562da1905337dcae250f69d39ede2495d7fe31845eb0b66a119db33e580cb3d",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "aa03dec4-0a03-4dd4-ad6e-af67a18cdbde"
+    ],
+    "box": [
+      77,
+      190,
+      703,
+      816
+    ],
+    "grouped": [],
+    "code": "F051"
+  },
+  {
+    "n": 99,
+    "id": "0c9088ca-3c28-466e-aa78-ef9d14943c8c",
+    "sha256": "0b7c49b5f3b957408ed971b59cf140bf03b3365cdd5623a214fc806891a13491",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "9765c4dd-2cb3-415d-baa0-d4bac1b6fafd"
+    ],
+    "box": [
+      56,
+      210,
+      682,
+      836
+    ],
+    "grouped": [],
+    "code": "F052"
+  },
+  {
+    "n": 100,
+    "id": "86745c65-9985-483c-96d6-984c5cd560eb",
+    "sha256": "1edaaf5107cda9f758fbfff255130fa6fe3514fd05a5b67f8b88e3f49f638e8f",
+    "date": "2026-12-14",
+    "width": 450,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "d933bf17-3cd0-4f32-8b77-da8823ea4523"
+    ],
+    "box": [
+      46,
+      0,
+      417,
+      371
+    ],
+    "grouped": [],
+    "code": "F053"
+  },
+  {
+    "n": 101,
+    "id": "2a9c18f4-9091-4b33-889e-1335dddf6fc7",
+    "sha256": "ef77ae0bbdb5663d2591e1d002895c2d8ca80cbf9309363c9111d620fd2662f4",
+    "date": "2026-12-14",
+    "width": 450,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "1b54551b-1c31-453b-889b-16f4628e33de"
+    ],
+    "box": [
+      46,
+      0,
+      417,
+      371
+    ],
+    "grouped": [],
+    "code": "F054"
+  },
+  {
+    "n": 104,
+    "id": "63e05642-f5f9-4e1d-9725-435c1e75429f",
+    "sha256": "b3ef82931063d709bc003cfb1ea437e57b1d46787fce119da8aab6b5a1e05c75",
+    "date": "2026-12-14",
+    "width": 450,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "15018349-30fe-4911-8aab-2817b2ce3224"
+    ],
+    "box": [
+      52,
+      0,
+      423,
+      371
+    ],
+    "grouped": [],
+    "code": "F055"
+  },
+  {
+    "n": 105,
+    "id": "5b4a3cb8-de7a-471e-8675-730868bbee41",
+    "sha256": "fc1a03003f5ae88420c0a93737e0c566e1a774b86efed0ccdd97c5e28e0833e8",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "cdac1d35-02fc-44c0-b7cf-3f69e688a21e"
+    ],
+    "box": [
+      26,
+      118,
+      754,
+      846
+    ],
+    "grouped": [],
+    "code": "F056"
+  },
+  {
+    "n": 106,
+    "id": "8a49efed-ac98-43fc-8a1d-09fcc4a29ba2",
+    "sha256": "fdc0fc8df6f87e346aa420bf51bcadc51c889195af886aed7438b696a1de176c",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "15ed08e4-034c-45b8-8b72-622269984b9f"
+    ],
+    "box": [
+      77,
+      220,
+      703,
+      846
+    ],
+    "grouped": [],
+    "code": "F057"
+  },
+  {
+    "n": 107,
+    "id": "8ffd065d-874a-4d22-a2a8-c1e10a4110b0",
+    "sha256": "5f26c15dac68ecca277d06c260946a664329a73606f2b50508a32271bbbb87b8",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "767fab90-a675-463b-a68a-841946313594"
+    ],
+    "box": [
+      87,
+      159,
+      713,
+      785
+    ],
+    "grouped": [],
+    "code": "F058"
+  },
+  {
+    "n": 108,
+    "id": "6cd342f4-2cb4-4d55-a9c7-ae115b05602f",
+    "sha256": "e52e1b9ebc3830f312cf21d468242b452d44eb1bfefb91372f4b114164f7d1c1",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "65f6236d-2016-4984-860d-c1bbc2ce0928"
+    ],
+    "box": [
+      26,
+      118,
+      754,
+      846
+    ],
+    "grouped": [],
+    "code": "F059"
+  },
+  {
+    "n": 110,
+    "id": "fa07be6e-69a4-4e3b-bf4b-bfb55a1c54f3",
+    "sha256": "43cb09e0345c05b4a8f29a8e92ce3cd509c14867ea814df0700ed10108abcefb",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "5993a48d-853a-4a06-b925-44a532d8a420",
+      "6715ec25-aa80-4b23-b1b0-c55e595bb351",
+      "6ff12825-e3bc-4fc2-8807-a2b15637b7d8",
+      "74d412f8-4fd2-4c95-af8f-533f7bce1ed1",
+      "d145e7ec-0a9d-4267-addd-0cfa973f1f92",
+      "ddd89007-eb55-4a4c-81b4-20f32d3f1588",
+      "f61dfe27-d88a-41fd-aac0-96ff3aa15559"
+    ],
+    "box": [
+      36,
+      36,
+      662,
+      662
+    ],
+    "grouped": [
+      "82697edf-67a5-4dc7-b848-0f5a00ebd48e",
+      "6908a267-1f1c-45e2-a19a-0af590cfc237",
+      "9cb2b232-bef4-49ea-b60b-f696e067e2a3",
+      "cc68716e-58b0-4acd-940f-f83017dc01aa",
+      "da785e2f-da28-4402-8d9a-bc149f42b4ad",
+      "2561b272-3752-413d-aa2f-e2f753ff47f0",
+      "4c03d06d-9327-4af8-8eeb-85a225d34617",
+      "4ff8d94b-cb57-4d3a-8b3e-40890febc182"
+    ],
+    "code": "F060"
+  },
+  {
+    "n": 111,
+    "id": "32ff2efd-88e9-4c4c-ae36-48037043a788",
+    "sha256": "e9d534361992a76fba07c662b8aa604e65abcbfda1e94778d880f3abeebfd5a9",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "86c32e00-566c-492c-bcbe-099ef41a53e7"
+    ],
+    "box": [
+      46,
+      159,
+      672,
+      785
+    ],
+    "grouped": [],
+    "code": "F061"
+  },
+  {
+    "n": 112,
+    "id": "c63a8128-bd72-4522-a621-125da873295f",
+    "sha256": "641262f08c4f85ffa1b683d335eed6aa6407f62c62477d08a0d55f55ef859916",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "37c8208c-fb94-4275-beca-a8632785cd98"
+    ],
+    "box": [
+      138,
+      241,
+      600,
+      703
+    ],
+    "grouped": [],
+    "code": "F062"
+  },
+  {
+    "n": 113,
+    "id": "311e069d-aa41-4389-a68f-447504b80aed",
+    "sha256": "2a7362e6c89b9902ec0195e3eb3d56b1d85dd35a493212f148aea575b9e0ee13",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "3fd8a582-4c11-46dc-807c-d7d16d8ad4fe"
+    ],
+    "box": [
+      87,
+      118,
+      713,
+      744
+    ],
+    "grouped": [],
+    "code": "F063"
+  },
+  {
+    "n": 114,
+    "id": "57a2d20f-59e0-4359-ba81-da298de89557",
+    "sha256": "c741e769866c26316a72749841d6f4d34f1c7b39cb33564233c63b1ca8b48ae6",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "bca72582-8899-49e2-8ad2-e9ba3ecd1a93",
+      "bd95243e-ee26-48de-8aad-7a5b4b6d8666",
+      "ca6894a0-801d-4416-a498-a5aaad0c5133",
+      "d43e6e83-e1c8-4e71-bb23-de75f2a95dc5"
+    ],
+    "box": [
+      25,
+      61,
+      303,
+      339
+    ],
+    "grouped": [],
+    "code": "F064"
+  },
+  {
+    "n": 115,
+    "id": "98406357-051e-4722-ba34-a44ccd678d18",
+    "sha256": "edfd7ab74e2625e04f7f99f3dc52ba50600fa53bca478da22c54a6305063151b",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "008eb9f3-3e2a-43e1-b013-775311141398",
+      "7d4382bf-bde4-4f26-a76c-d15c78388823",
+      "87d35279-fb40-4c64-9061-528e412006b5",
+      "8fab0e66-62d7-44dd-b0af-fe422a8f53e5"
+    ],
+    "box": [
+      16,
+      210,
+      744,
+      938
+    ],
+    "grouped": [
+      "e51c2f46-f08c-4f26-b296-112bc3d20816",
+      "18926d25-3624-4e53-95eb-81c3474d152a",
+      "79609a5e-543b-4c2b-a8d8-06fd30ac2825",
+      "43946bda-5140-41b6-8331-a3e575640162",
+      "2ac001bd-4b53-4a06-ba5d-436dfd07b411"
+    ],
+    "code": "F065"
+  },
+  {
+    "n": 116,
+    "id": "26389f9b-6a2c-4f67-8ec8-6c71d1debe2c",
+    "sha256": "3f810355f40a43da506611cdb61792513278e3691828244195dab6283b46e8ba",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "082c2511-9d9d-4726-a467-aeaa2a2db4d1",
+      "e7ffb473-b02f-46cc-b14a-71fa51c2417b"
+    ],
+    "box": [
+      0,
+      39,
+      323,
+      362
+    ],
+    "grouped": [],
+    "code": "F066"
+  },
+  {
+    "n": 118,
+    "id": "5c36ab6a-c29d-48a3-a58c-8a6d5768e7f5",
+    "sha256": "c95dd0838ae5e596c9512652307373e7a651b018b21f5ad4d0ae4b09aeda59a3",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [
+      "a9ba963f-1e2a-4bca-b70a-002c4e700784"
+    ],
+    "box": [
+      25,
+      66,
+      303,
+      344
+    ],
+    "grouped": [],
+    "code": "F067"
+  },
+  {
+    "n": 128,
+    "id": "f886f1ae-49ab-4d93-9153-703dbe08334e",
+    "sha256": "53bdebba67eed182312c2531eb25eee73ae2ff6e74de451fd160ccd651c427b8",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "ed8b0742-e7c3-4a5f-b1fd-ab9d8c41e0e8"
+    ],
+    "box": [
+      66,
+      138,
+      692,
+      764
+    ],
+    "grouped": [],
+    "code": "F068"
+  },
+  {
+    "n": 129,
+    "id": "bd85fa33-ea2a-41d9-9957-93a2ecd2bf97",
+    "sha256": "f7b5abaccbac03f3e1dddafe9aeccbb7837356a4de2c9f4d0086581a5a126124",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "bb75ab41-e3fb-4c77-a71e-2896046d32e5"
+    ],
+    "box": [
+      46,
+      149,
+      672,
+      775
+    ],
+    "grouped": [],
+    "code": "F069"
+  },
+  {
+    "n": 130,
+    "id": "5a5f5191-36d2-4233-933d-1331ed7cd520",
+    "sha256": "00e6f3dd940ea8eb942874f641661c4b989c1745b44a45985aeb75d9b3e9f435",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "7c81eddf-f518-4954-b2e6-5ee42e2ccbce"
+    ],
+    "box": [
+      16,
+      108,
+      744,
+      836
+    ],
+    "grouped": [],
+    "code": "F070"
+  },
+  {
+    "n": 131,
+    "id": "2917d498-3ef9-4039-8da4-e66ccece3c4e",
+    "sha256": "ea4ec3a692d5cd687c356fbcb071f248371127d1d3d81908d2b0c9b9bb7ca4b2",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [
+      "f7cc9c9b-6803-402f-bf32-e3bae5110b2f"
+    ],
+    "box": [
+      66,
+      87,
+      692,
+      713
+    ],
+    "grouped": [],
+    "code": "F071"
+  },
+  {
+    "n": 153,
+    "id": "2de069db-c8cf-42a0-bbc5-1c8b5bdcd7a7",
+    "sha256": "10e1b81a365349804f3667eca0a0ccba3c2a8e905ee2b3789b11bc7684f98c5a",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "0fcf7c73-c6fa-43ea-9b18-ecf3b095e2e3",
+      "342c026f-1272-4502-8dbd-66aa4b5654eb",
+      "ad7b9120-afb9-430d-9227-c0a2b40f76d7",
+      "be520c7c-16ac-4da0-b61f-419294e60d40",
+      "d542fed2-3577-4530-a188-e0f1a4b21110",
+      "e9328180-48b9-42cc-914c-dd269e13aff3"
+    ],
+    "box": [
+      67,
+      139,
+      698,
+      770
+    ],
+    "grouped": [],
+    "code": "F072"
+  },
+  {
+    "n": 161,
+    "id": "02345b02-f3ed-4bc6-a1b5-d98c548feaf2",
+    "sha256": "de34e6d6ebd5c3b216fdd0d380c151830ed1b424323cc50836f8fd428bd1bd16",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "9dbbebef-ccc0-4f08-a40f-71a23d490a65",
+      "af58277d-4bf9-45d8-88b7-382b926f6321"
+    ],
+    "box": [
+      57,
+      129,
+      688,
+      760
+    ],
+    "grouped": [],
+    "code": "F073"
+  },
+  {
+    "n": 173,
+    "id": "e3c9756a-f2ee-4dcd-90d8-a2aea1cc7e1e",
+    "sha256": "ad337e5ac6c8ba166a1babc2928ba4d89d3d913559d0615be2fadf9c7463511e",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "47186759-7a16-48a7-a830-886feb306ad7",
+      "63e8fff4-f97f-44f0-834e-f5eacb976082"
+    ],
+    "box": [
+      98,
+      67,
+      729,
+      698
+    ],
+    "grouped": [],
+    "code": "F074"
+  },
+  {
+    "n": 174,
+    "id": "b3377197-48c4-43cb-8ee2-f77d96ef0e66",
+    "sha256": "b7dd90341bba9ae45efafcd12fdb5e112c18286a78b2b9e2d7fdb7f6f74e4bae",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "4b051efe-253d-4964-87a5-3db26e929bda",
+      "7717425e-1930-4cb9-8665-9785430d8f4d"
+    ],
+    "box": [
+      46,
+      212,
+      677,
+      843
+    ],
+    "grouped": [],
+    "code": "F075"
+  },
+  {
+    "n": 175,
+    "id": "d70f1d87-4250-4824-bd57-e092d4f88833",
+    "sha256": "ccd0b7798ed3b2ee6efc20472ebd5b74825b9ef8f3033874b618375d8c10d8d5",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "5cb238ca-6f1a-43f1-8cb8-be79a4666741"
+    ],
+    "box": [
+      67,
+      88,
+      698,
+      719
+    ],
+    "grouped": [],
+    "code": "F076"
+  },
+  {
+    "n": 176,
+    "id": "2a351f4b-5d88-4a9d-ba6a-71044495fe34",
+    "sha256": "c684a9a842e45df108fa7d6043341172a5a88097a46af4d0bceb884b3af72f12",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "d1bedb01-4cb0-4c47-a59b-7fa7a93b6017",
+      "de8a8a05-9161-42ea-8343-21d3bda03abe"
+    ],
+    "box": [
+      57,
+      15,
+      688,
+      646
+    ],
+    "grouped": [],
+    "code": "F077"
+  },
+  {
+    "n": 177,
+    "id": "571ea8c6-5304-4b29-88c0-256ddefc3c59",
+    "sha256": "e6cf77dc899594a27f00a6bc1c6d76ecb5e43e6c9eb49bcf7f1ffd403d7eb4cf",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "1f57f26c-e514-49cb-bd84-a388f7606638",
+      "5b09b4db-0ab8-4aed-8d13-f65ad28ab2ca"
+    ],
+    "box": [
+      77,
+      181,
+      708,
+      812
+    ],
+    "grouped": [],
+    "code": "F078"
+  },
+  {
+    "n": 178,
+    "id": "b61ffad4-7c9c-4f46-9040-db8d519b1c05",
+    "sha256": "2bf0fe11d815ef1cae24f7791ce6b41e4eb3df3e31ecf202832ea8a3cc06955e",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "33fcaeb4-11d7-4755-ba64-d7df871adba3",
+      "53a3731e-3a96-4a9c-9e70-599763a0ecff"
+    ],
+    "box": [
+      57,
+      212,
+      688,
+      843
+    ],
+    "grouped": [],
+    "code": "F079"
+  },
+  {
+    "n": 179,
+    "id": "d79113a8-d467-4374-be0e-5be567b523ec",
+    "sha256": "30e83e4d7a23c1ce92b2e6a53ad7b5b44cb8e9dba68c3e7e25c63b34fcef7631",
+    "date": "2026-12-14",
+    "width": 765,
+    "height": 1360,
+    "source": "media_input",
+    "videos": [
+      "3cd695a7-dc66-4f84-93db-75a1cdd17c59",
+      "50462d98-989d-4387-a922-0076e1a323ef"
+    ],
+    "box": [
+      67,
+      129,
+      698,
+      760
+    ],
+    "grouped": [],
+    "code": "F080"
+  },
+  {
+    "n": 180,
+    "id": "e1e25ec8-e4ed-47c4-b3e6-3ae290be6822",
+    "sha256": "03fd7ef29e25d4fc0e4a832ea008d3eea4ccd1e18b5bad5105ae9aa2a9789172",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1260,
+    "source": "media_input",
+    "videos": [
+      "590bef09-4026-4d30-bbac-781b3d40e5ae"
+    ],
+    "box": [
+      175,
+      20,
+      564,
+      409
+    ],
+    "grouped": [],
+    "code": "F081"
+  },
+  {
+    "n": 181,
+    "id": "2772a067-ecf9-4d8b-a8bb-264bf51b4c33",
+    "sha256": "c4d68a1f65bb8f1b1e9735d82f63c9369988d02daf062d25ab00d0383ee414b4",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "2772a067-ecf9-4d8b-a8bb-264bf51b4c33",
+      "593d8f26-9c77-412e-b6b7-3da121bf51a6",
+      "75540644-c78e-4820-b07b-69c962e6fc0c"
+    ],
+    "box": [
+      53,
+      82,
+      647,
+      676
+    ],
+    "grouped": [
+      "593d8f26-9c77-412e-b6b7-3da121bf51a6",
+      "75540644-c78e-4820-b07b-69c962e6fc0c"
+    ],
+    "code": "F082"
+  },
+  {
+    "n": 183,
+    "id": "c871c04d-0593-4c9f-abb2-bfd544463d72",
+    "sha256": "d7f449bfcd1930e1e09f1799cfa779a855e833b40f82ac411a9c45b8aa258727",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "120dae77-e8ef-4518-8066-7f9a5dada00e",
+      "c871c04d-0593-4c9f-abb2-bfd544463d72"
+    ],
+    "box": [
+      53,
+      63,
+      647,
+      657
+    ],
+    "grouped": [
+      "120dae77-e8ef-4518-8066-7f9a5dada00e"
+    ],
+    "code": "F083"
+  },
+  {
+    "n": 187,
+    "id": "2b32eba8-4e69-4fb6-ba67-8772952714dd",
+    "sha256": "430c1dc052133ec72678557df45ba1ce8c4df09186d6587d9e28b2b816b4e621",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "2b32eba8-4e69-4fb6-ba67-8772952714dd"
+    ],
+    "box": [
+      0,
+      63,
+      691,
+      754
+    ],
+    "grouped": [],
+    "code": "F084"
+  },
+  {
+    "n": 188,
+    "id": "9763d72b-aae3-4333-b801-165e3615b349",
+    "sha256": "d8b2003d2d0454601e731d97885d37daac08b8c9ec67f481b056459243cf7e34",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "9763d72b-aae3-4333-b801-165e3615b349"
+    ],
+    "box": [
+      29,
+      83,
+      720,
+      774
+    ],
+    "grouped": [],
+    "code": "F085"
+  },
+  {
+    "n": 190,
+    "id": "74191557-43c1-45bf-bc2f-823c02a68e71",
+    "sha256": "868df6bef95cc0951e91921c69664799c0bd584ba672a3a0c00c804a45cfa774",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "74191557-43c1-45bf-bc2f-823c02a68e71"
+    ],
+    "box": [
+      0,
+      44,
+      691,
+      735
+    ],
+    "grouped": [],
+    "code": "F086"
+  },
+  {
+    "n": 191,
+    "id": "3bb4cc9e-f6c9-4359-999f-869b8f131665",
+    "sha256": "88df09471fc765701a9d3f14f02e47aa37b5cc3b24dff77a56ffa01e5a4373ea",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "3bb4cc9e-f6c9-4359-999f-869b8f131665"
+    ],
+    "box": [
+      63,
+      209,
+      657,
+      803
+    ],
+    "grouped": [],
+    "code": "F087"
+  },
+  {
+    "n": 203,
+    "id": "e4a50ecb-ee57-4261-9eae-e4bc9e160079",
+    "sha256": "562f98c157e4ff9cb76d9c96602fbd7177f689d0a97be6137ceaac3356cfcea0",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "e4a50ecb-ee57-4261-9eae-e4bc9e160079"
+    ],
+    "box": [
+      170,
+      141,
+      608,
+      579
+    ],
+    "grouped": [],
+    "code": "F088"
+  },
+  {
+    "n": 204,
+    "id": "8703cf1f-b4cb-4247-acc9-081967adc3a8",
+    "sha256": "f4d329f0c6dfcf78d3468f683f29d63a2be26549cfae6dab2465a308d2f5ea18",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "8703cf1f-b4cb-4247-acc9-081967adc3a8"
+    ],
+    "box": [
+      219,
+      170,
+      657,
+      608
+    ],
+    "grouped": [],
+    "code": "F089"
+  },
+  {
+    "n": 205,
+    "id": "5ca1f084-a5fe-4a91-ba02-1be1912cfc6e",
+    "sha256": "ba994722690af563160b3627b7e16ed688e2b111509cb684212a8c51cf28a463",
+    "date": "2026-12-14",
+    "width": 720,
+    "height": 1280,
+    "source": "video_frame",
+    "videos": [
+      "5ca1f084-a5fe-4a91-ba02-1be1912cfc6e"
+    ],
+    "box": [
+      29,
+      24,
+      720,
+      715
+    ],
+    "grouped": [],
+    "code": "F090"
+  },
+  {
+    "n": 2,
+    "id": "e66ab77a-1ad4-4bfb-86ba-adbeea9e8d55",
+    "sha256": "f2bd6f6467f5f95c02247ece7a608c2b24310fd546ca5f6fc65aaf4bf679ac2d",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      56,
+      190,
+      682,
+      816
+    ],
+    "grouped": [],
+    "code": "F091"
+  },
+  {
+    "n": 3,
+    "id": "551f8a7a-e05e-44f9-90fe-cb99ed5cb403",
+    "sha256": "76495a2adaf25f15808a63c728d7338d987522d692010bc5c8ddd9c97ddb6811",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      16,
+      87,
+      744,
+      815
+    ],
+    "grouped": [],
+    "code": "F092"
+  },
+  {
+    "n": 5,
+    "id": "c5353466-c64c-4580-9236-736c0e5f28b9",
+    "sha256": "f4d5e9437856a20f3e3119dcee775a45e8ce329935912892734d518e9bb97264",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      128,
+      713,
+      754
+    ],
+    "grouped": [],
+    "code": "F093"
+  },
+  {
+    "n": 14,
+    "id": "5658aeea-e92c-4f5b-b423-ed02162207fd",
+    "sha256": "c80ab8d88bfc0e9fa5b0505c35331718241b07fff2bf19df301db1229d57c171",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      415,
+      549,
+      877
+    ],
+    "grouped": [],
+    "code": "F094"
+  },
+  {
+    "n": 15,
+    "id": "549affed-794d-4af6-a6fc-2bb8907b91be",
+    "sha256": "8348e556ad110197b55c7955a1b89a6dd7aaeed3d579272fc0262979364482e8",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      118,
+      415,
+      580,
+      877
+    ],
+    "grouped": [],
+    "code": "F095"
+  },
+  {
+    "n": 16,
+    "id": "d9edd251-91f7-4c27-b451-a12d7c2414d3",
+    "sha256": "56fed1ebc0a896e17638cd28739325b117dab61f4d06a2ca524922b909de9561",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      39,
+      52,
+      317,
+      330
+    ],
+    "grouped": [],
+    "code": "F096"
+  },
+  {
+    "n": 17,
+    "id": "43cb1c3d-e75a-4e9c-8d89-8f2d08ebc0ad",
+    "sha256": "3d12fbbae250962ab9053463fa526ca29a64b30bdb4a306baba7ceb768c67a37",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      30,
+      61,
+      308,
+      339
+    ],
+    "grouped": [],
+    "code": "F097"
+  },
+  {
+    "n": 18,
+    "id": "b56e3d34-8fda-4130-b3a8-dc4c4fbee725",
+    "sha256": "6e746b5ffb65d819f6853435be47cd613a699e7a71e53975f5b86e707e97d145",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      43,
+      43,
+      321,
+      321
+    ],
+    "grouped": [],
+    "code": "F098"
+  },
+  {
+    "n": 22,
+    "id": "28667be0-d80d-4eb6-8606-1372a74085e3",
+    "sha256": "b308fe5f5fa4180b0522cf9af7bf887d31d24703035db6981dc828362e0911bd",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      7,
+      0,
+      330,
+      323
+    ],
+    "grouped": [],
+    "code": "F099"
+  },
+  {
+    "n": 25,
+    "id": "41c9f0aa-df79-4c60-b35f-fce31786e295",
+    "sha256": "279590148cb1419732ca5ec845d8721edf03ef70b94f447823aeb2542b203ec2",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      12,
+      0,
+      335,
+      323
+    ],
+    "grouped": [],
+    "code": "F100"
+  },
+  {
+    "n": 26,
+    "id": "2e49af24-6029-4c55-a774-d95d282dea26",
+    "sha256": "d0e0d3e102a9454aa5c91a44a8538de283e24450d840164aec69d6b2ca617e69",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      118,
+      343,
+      580,
+      805
+    ],
+    "grouped": [
+      "1f2264b1-67c9-4158-9bfd-848471a3f878"
+    ],
+    "code": "F101"
+  },
+  {
+    "n": 28,
+    "id": "8374c58f-f52a-49e1-ad58-a37f5b51a401",
+    "sha256": "cc1602f623a5e658878a438cc76bdc0b2cbaea84673129d4c86295c07da5eead",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      46,
+      46,
+      672,
+      672
+    ],
+    "grouped": [],
+    "code": "F102"
+  },
+  {
+    "n": 31,
+    "id": "7674ef2a-fdb4-4feb-8b88-f6a2dd50ec60",
+    "sha256": "e13b67088d4d5088d22a639adb17ae1370365a4db06993347cf274be9f9e6e47",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      43,
+      25,
+      321,
+      303
+    ],
+    "grouped": [],
+    "code": "F103"
+  },
+  {
+    "n": 43,
+    "id": "3a5eecda-0af6-448c-8742-a62c0ee91930",
+    "sha256": "38ac0ef455dceee5ee88accd17624b4707b01353de1e62b3d5709a8af5b770dc",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      12,
+      0,
+      335,
+      323
+    ],
+    "grouped": [],
+    "code": "F104"
+  },
+  {
+    "n": 49,
+    "id": "051a589d-9a8e-4334-b21a-dc981220130d",
+    "sha256": "845a6dc6ac5be6ed25c897a39f0f38af644d12996268edec6e7055eddea1b47a",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      138,
+      313,
+      600,
+      775
+    ],
+    "grouped": [],
+    "code": "F105"
+  },
+  {
+    "n": 59,
+    "id": "4926c304-aac8-4c3c-8c9e-162f416108e9",
+    "sha256": "853cbd88ff831ad344def580ec712d7abaa74c51452dae3a53ce972fa5bc6653",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      30,
+      25,
+      308,
+      303
+    ],
+    "grouped": [],
+    "code": "F106"
+  },
+  {
+    "n": 60,
+    "id": "de44fb0a-76bc-44f9-b4f1-2bff326dd6d8",
+    "sha256": "5c388532c5ff3ac68c2c4ecdd5d71970fcd3870ddbc3d9cafbea964fa1824a6f",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      138,
+      713,
+      764
+    ],
+    "grouped": [],
+    "code": "F107"
+  },
+  {
+    "n": 61,
+    "id": "e4e5dab7-697b-48ba-825a-d609820ea305",
+    "sha256": "c3a629a7cfc9e5cb209b6eaa7d9e7c8490a4192e9a14f120b8209fbeddbda40f",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      87,
+      713,
+      713
+    ],
+    "grouped": [],
+    "code": "F108"
+  },
+  {
+    "n": 62,
+    "id": "ade2c91a-1ac9-4b05-bb70-fd389c4cc64b",
+    "sha256": "a195f2bc1760859bde5892af803b19b049244d6b5d8e7d9a496fa9d391771b3d",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      66,
+      713,
+      692
+    ],
+    "grouped": [],
+    "code": "F109"
+  },
+  {
+    "n": 63,
+    "id": "1e0f9999-4824-47cc-8a9b-7020cac2033d",
+    "sha256": "34e1a21fde334a36c254ed87939459ec4f607a08f1f8d159eda20c163bbc121a",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      66,
+      97,
+      692,
+      723
+    ],
+    "grouped": [],
+    "code": "F110"
+  },
+  {
+    "n": 68,
+    "id": "4bad1024-1c08-42ec-ab35-a0717f50354a",
+    "sha256": "7824437ca71fbba60ab974a6d613bb5edef1a97a29912cf33acd8632368ce298",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      12,
+      0,
+      335,
+      323
+    ],
+    "grouped": [],
+    "code": "F111"
+  },
+  {
+    "n": 70,
+    "id": "ab4c8fce-0aee-4d03-9700-f6d80157f14f",
+    "sha256": "f468d09828acad19bcd3db5ad2e88f1b5d1e06cc6eea3bae77940ed0899c3949",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      52,
+      52,
+      257,
+      257
+    ],
+    "grouped": [
+      "33dfb36d-28cb-4330-ab17-3c273032e701"
+    ],
+    "code": "F112"
+  },
+  {
+    "n": 71,
+    "id": "1faaddfa-e0ad-4c89-bdeb-335a867a5c93",
+    "sha256": "55fcc18a7aa3a341d987a481b32312758d311bdd67ea3c9f5b7f7591f91d0b01",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      66,
+      36,
+      692,
+      662
+    ],
+    "grouped": [],
+    "code": "F113"
+  },
+  {
+    "n": 72,
+    "id": "de42ac9d-5df6-49c2-81f2-0ea565e9d453",
+    "sha256": "aecb94861875ddffa08e93183f0831b217e771fb2fba548d06dcb1bccb27957a",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      66,
+      66,
+      692,
+      692
+    ],
+    "grouped": [],
+    "code": "F114"
+  },
+  {
+    "n": 73,
+    "id": "4b2e2b86-ca2a-4eca-862d-e9307febedd1",
+    "sha256": "25530e17be3914f3415308c6f7be146c2448d7513e021bffde78bf576a8dd6bd",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      77,
+      87,
+      703,
+      713
+    ],
+    "grouped": [],
+    "code": "F115"
+  },
+  {
+    "n": 74,
+    "id": "8e452cbd-7177-4387-b3cf-3a76eb1ce460",
+    "sha256": "67acc57e16b1d0a64f24e33cf96ef3e60f5f3c021413c0f4652c1d965a2ed323",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      97,
+      56,
+      723,
+      682
+    ],
+    "grouped": [],
+    "code": "F116"
+  },
+  {
+    "n": 75,
+    "id": "7fe75454-1624-4ca0-a8ba-49c500f7dd6a",
+    "sha256": "0a80d894c709e89bb36c14d531c4a6463e9546c45e28c25619d2708aa41c6e46",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      56,
+      713,
+      682
+    ],
+    "grouped": [],
+    "code": "F117"
+  },
+  {
+    "n": 76,
+    "id": "e9698b44-2f2a-4f8f-b422-e20ed7814e97",
+    "sha256": "7c9942a0403f9c6e69f5c114afb7e6da545a0a9d00873c19049b5d5f2bf796e9",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      169,
+      292,
+      631,
+      754
+    ],
+    "grouped": [],
+    "code": "F118"
+  },
+  {
+    "n": 77,
+    "id": "0960cc22-bf3e-426d-8bd3-9adb769ab585",
+    "sha256": "7c00647337a1b867e0af3739eed98860663c027872f9dc120ceab82ecc50c7cf",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      77,
+      56,
+      703,
+      682
+    ],
+    "grouped": [],
+    "code": "F119"
+  },
+  {
+    "n": 79,
+    "id": "b2fa99f0-d5be-47f7-aadb-fbcf1ecd0942",
+    "sha256": "20fb1222bc1361ed2651e039f02144b00382457f3f1f19d8f09b49318556082f",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      56,
+      128,
+      682,
+      754
+    ],
+    "grouped": [],
+    "code": "F120"
+  },
+  {
+    "n": 80,
+    "id": "4759ee9d-ed72-436d-8b36-6b334c771ae9",
+    "sha256": "6ad25db52834dd8ae051a154518fa42b22e627c71253082df19701a3ee52c74c",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      148,
+      302,
+      610,
+      764
+    ],
+    "grouped": [
+      "e49de2ea-32b5-4c10-b084-319910763333",
+      "691fc4e8-4e48-4e65-a5a9-aa301acec2c7"
+    ],
+    "code": "F121"
+  },
+  {
+    "n": 82,
+    "id": "5157513f-7235-4532-8bca-f531962b148e",
+    "sha256": "1177c69067921e9f5694ed2e6bf5c65dd1f599fe5e1170343b1df34260a0af35",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      148,
+      292,
+      610,
+      754
+    ],
+    "grouped": [],
+    "code": "F122"
+  },
+  {
+    "n": 83,
+    "id": "789d383d-afbe-4b14-b2a4-bdefb666c4f7",
+    "sha256": "b8135c7d3819bdc0c758c8bf0c960ead77ecc7db4889df119fc43698ea33ae58",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      43,
+      75,
+      321,
+      353
+    ],
+    "grouped": [
+      "79eea3dd-5bb8-4bf1-8c70-48c3394440f0"
+    ],
+    "code": "F123"
+  },
+  {
+    "n": 89,
+    "id": "b892493c-ad8a-4d57-a56a-bd9094fa540c",
+    "sha256": "9e44ac118f9811f1b1c1cc6a2915316d83c717dc2e7612e94584f3a883d94929",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      7,
+      0,
+      330,
+      323
+    ],
+    "grouped": [],
+    "code": "F124"
+  },
+  {
+    "n": 90,
+    "id": "bf892e75-4a32-4e05-aa45-c9c0c8e378ba",
+    "sha256": "7c1f5268308eeb24791f6e5a755e825f0cf093c028cc38599f1b496435d4458b",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      179,
+      282,
+      641,
+      744
+    ],
+    "grouped": [],
+    "code": "F125"
+  },
+  {
+    "n": 98,
+    "id": "4ec26e28-ed44-43e9-9c27-5ba6aab93a66",
+    "sha256": "e0f331747b63be62d628f4806e1295915139e32f77b4180971c6c38db603c2e7",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      97,
+      138,
+      723,
+      764
+    ],
+    "grouped": [],
+    "code": "F126"
+  },
+  {
+    "n": 102,
+    "id": "9a9e9758-dc60-4ef7-9d35-5e3c0832f92d",
+    "sha256": "9d4e835a93a68ccae0a1e1e3ca478f92e6ac46af5c703300eefcf92ee8e5ba84",
+    "date": "2026-12-14",
+    "width": 450,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      40,
+      0,
+      411,
+      371
+    ],
+    "grouped": [
+      "430c630e-f7f6-4e40-adbb-0c4600c64c38"
+    ],
+    "code": "F127"
+  },
+  {
+    "n": 109,
+    "id": "fa91ddb0-9e65-4658-a571-fe1083bfbd78",
+    "sha256": "c2ff9eab772be58cc22aeed8acc5e6038138aaf322f7f70bfdd1e1fb05bba772",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      16,
+      231,
+      744,
+      959
+    ],
+    "grouped": [],
+    "code": "F128"
+  },
+  {
+    "n": 117,
+    "id": "a7313738-eced-4b44-b933-17cfe16cd698",
+    "sha256": "dc6de06b43ec6a5f4fc0f619eb23765b7418918db8258ba8c79cbff2f8c55539",
+    "date": "2026-12-14",
+    "width": 337,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      25,
+      61,
+      303,
+      339
+    ],
+    "grouped": [],
+    "code": "F129"
+  },
+  {
+    "n": 120,
+    "id": "d063b725-a8a1-459f-ac14-3a6030b22b2c",
+    "sha256": "cc77b41a39e8847b7627af14f7dd55b0b8649c6ab5d86f76000e7ac505a86fc4",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      26,
+      210,
+      754,
+      938
+    ],
+    "grouped": [
+      "99eabdde-a598-4e23-a7a7-cf98866e0178",
+      "f687fbf7-2529-4440-9ed5-1b47b05d5d13"
+    ],
+    "code": "F130"
+  },
+  {
+    "n": 123,
+    "id": "b6901df7-5e5f-45f8-b06d-f90b375e7a11",
+    "sha256": "01699685daa6582d5119b7f3ca9834ca81941e551e45a872c885747ac1079ce8",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      5,
+      67,
+      733,
+      795
+    ],
+    "grouped": [],
+    "code": "F131"
+  },
+  {
+    "n": 124,
+    "id": "9b90a787-3304-480c-b345-8508d62de7ec",
+    "sha256": "f463fb24281d89dbe9b33ad02f8b35c28bfea1247e57097c3ee7e2206e5fc238",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      108,
+      118,
+      734,
+      744
+    ],
+    "grouped": [],
+    "code": "F132"
+  },
+  {
+    "n": 125,
+    "id": "bc8a95fb-fc83-4a83-9917-460ec861eac8",
+    "sha256": "f73e6e4f02094a1c0a70b6dacfdbe81a2df59e0db158c133c3452e2acdefff1a",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      97,
+      159,
+      723,
+      785
+    ],
+    "grouped": [],
+    "code": "F133"
+  },
+  {
+    "n": 126,
+    "id": "d85867d0-428f-4289-b1d6-cb7cb33614af",
+    "sha256": "511e1f0341d17f11a51de6a3d88caa905df763166ede56c5b1ecb67458d2efc7",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      128,
+      220,
+      590,
+      682
+    ],
+    "grouped": [],
+    "code": "F134"
+  },
+  {
+    "n": 132,
+    "id": "87e45110-5a88-459d-ac3a-e274b5949a73",
+    "sha256": "b12d00227994c6e1259911f408f26cea59bc3c3a574cba7708bbe6031afc2724",
+    "date": "2026-12-14",
+    "width": 759,
+    "height": 1360,
+    "source": "image",
+    "videos": [],
+    "box": [
+      148,
+      210,
+      610,
+      672
+    ],
+    "grouped": [],
+    "code": "F135"
+  },
+  {
+    "n": 141,
+    "id": "16276eff-251a-4287-bbe9-fa8c29694c37",
+    "sha256": "f0e4a32d970323d10e62b59343af78bf6afa15661774f332ef5b6b5f3a7b8117",
+    "date": "2026-12-14",
+    "width": 840,
+    "height": 1050,
+    "source": "image",
+    "videos": [],
+    "box": [
+      28,
+      0,
+      834,
+      806
+    ],
+    "grouped": [],
+    "code": "F136"
+  },
+  {
+    "n": 142,
+    "id": "8c74b4fd-9906-48f6-abab-2bff643a52e4",
+    "sha256": "1e865c25165ed92f5042c0609490469de9e06896aac21feda0dae4e75af2b60b",
+    "date": "2026-12-14",
+    "width": 338,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      64,
+      73,
+      247,
+      256
+    ],
+    "grouped": [],
+    "code": "F137"
+  },
+  {
+    "n": 143,
+    "id": "d078cdd9-8518-4fdc-bc99-01850541dd35",
+    "sha256": "e5509762fe85542f67150b80c0c63c9966e190afbf5c178b726ddbd0726080dc",
+    "date": "2026-12-14",
+    "width": 338,
+    "height": 600,
+    "source": "image",
+    "videos": [],
+    "box": [
+      87,
+      68,
+      270,
+      251
+    ],
+    "grouped": [],
+    "code": "F138"
+  }
+]

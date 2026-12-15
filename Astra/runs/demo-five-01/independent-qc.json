@@ -1,0 +1,53 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "f76062b4cb2bcdb7ae8d98053ef659c2beae511830eb1911dc908e10a9a17038"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+      "job_id": "eac9ad34-fb01-4ff3-ad47-6aab37620400",
+      "seen": true,
+      "heard": true,
+      "decision": "hold",
+      "note": "She breaks into laughter at 5.5s and leans in as planned. Tamil vowels and endings drift at 0.3–2.9s and 5.6–6.9s. The brand sounds clipped at 8.5s. The dress has three openings and no visible front tie."
+    },
+    {
+      "id": "TE01",
+      "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+      "job_id": "23c0e726-e3b5-4e4d-9fd1-ca8463fa24bc",
+      "seen": true,
+      "heard": true,
+      "decision": "hold",
+      "note": "She reaches eye contact around 1.5s. The opening word sounds altered at 1.9s and the dimple line is garbled at 6.3–8s. Haima is audible at 8.5s. The top ends above the waistband."
+    },
+    {
+      "id": "KN01",
+      "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+      "job_id": "c04fba26-a638-45f1-a4b5-e430e64b5b5c",
+      "seen": true,
+      "heard": true,
+      "decision": "hold",
+      "note": "One finger opens into a hand below her chin at 4–6.5s. The first time reference is unclear at 0.3–1.7s. ಬೇಕಲ್ಲಾ and ಮಾಡೋಣ್ವಾ sound wrong at 4.4–5.8s and 9–10s. The black wrap differs from the draped dress."
+    },
+    {
+      "id": "ML01",
+      "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+      "job_id": "d85db289-74c6-402b-8046-5b5d254faaf5",
+      "seen": true,
+      "heard": true,
+      "decision": "hold",
+      "note": "The wink lands at 8.5s. The opening question at 0.4–2s and the punchline at 6.5–9.6s are largely unintelligible. Haima is audible at 3.5s. The folded sleeves are missing."
+    },
+    {
+      "id": "HI01",
+      "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+      "job_id": "1810dd7e-95ac-4dbb-be0b-0918247ce985",
+      "seen": true,
+      "heard": true,
+      "decision": "hold",
+      "note": "Closest spoken match. The selfie pose gives way to a smile at 6–7.5s. The opening and Haima are clear. At 7.9–9.9s मुस्कान sounds shortened to मुस्कन and the ending leaves little breathing room. A dark shadow crosses the dress."
+    }
+  ]
+}

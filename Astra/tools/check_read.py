@@ -12,11 +12,9 @@ def run():
  with tempfile.TemporaryDirectory() as temp, patch.object(d,'RUN',Path(temp)),patch.object(d,'active',lambda p:None), patch.object(casting,'HERE',Path(temp)):
   orig=Path(temp)/'first-reads';orig.mkdir()
   emit(orig/'brief.json',read(HERE/'runs/first-reads/brief.json'))
-  # Replay the historical fixture with its original lighting and fit, then
-  # check the same inputs against today's direction without rewriting history.
-  old=read(DATA/'style-notes.json')['owner']
-  with patch.object(casting,'BASE','Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions.'),patch.object(casting,'FIT',old['styling']),patch.object(casting,'LIGHT',dict(day='Soft daylight with believable shadow and no beauty filter.',night='Dim surroundings with soft side light on her face and enough separation to see the garment edges.')):
-   assert d.make(b)==saved
+  # Historical hashes remain frozen. Missing profiles must stop modern runs.
+  fails(lambda:d.make(b))
+  for i,item in enumerate(b['items']):item['casting']['profile']=casting.STYLE['rotation'][i%10]
   path=d.create(b)
   assert all('cool-neutral' in row['style'].lower() and 'natural cleavage' in row['style'] for row in read(path/'direction.json'))
   form=read(path/'review-form.json');r=form['reviews'][0]

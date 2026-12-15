@@ -1,0 +1,58 @@
+{
+  "original": {
+    "id": "HI01",
+    "language": "Hindi",
+    "file": "runs/pink-five-01/transcribed/HI01/Hindi.mp4",
+    "sha256": "87ced322def4bb96b835bef6d86e82da8d46db15d26efd957d6d26d195d90732",
+    "run": "pink-five-01",
+    "seconds": 5.58333,
+    "owner_decision": "approved",
+    "qc": "hold",
+    "note": "Blind transcription and slowed replay confirm plural एक्सप्रेशन्स at approximately 3.0–3.6s. The script says एक्सप्रेशन. Pronunciation is otherwise clear, including the brand and closing question.",
+    "caption_style": "pink",
+    "serial": 7
+  },
+  "mix": {
+    "source": "87ced322def4bb96b835bef6d86e82da8d46db15d26efd957d6d26d195d90732",
+    "track": {
+      "title": "Tum Hi Ho (Instrumental)",
+      "artist": "Mithoon",
+      "album": "Bollywood Unplugged",
+      "source": "https://music.apple.com/in/album/tum-hi-ho-instrumental/1168269706?i=1168269721&uo=4",
+      "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/hi-sample.m4a",
+      "sha256": "698d3622ec0d108231dacc5337ab6724ece71278b4c687d9fefcf3336e59aca1",
+      "offset": 4,
+      "rights": "Uncleared. Private audition only.",
+      "language": "hi"
+    },
+    "level_adjust_db": -18.49,
+    "peak_db": -6.15,
+    "mix_hash": "fc62bccd71acafdf108d160ae179c90a373b5e53467addc54783c9743ab2260e",
+    "audio": "SHA256=b211f07a3f21f3e9c9de3731438b954891c515783a6d8343c22093fb732f73a0",
+    "publication": false
+  },
+  "music_key": "hi",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_007_WEEK_50_V.mp4",
+      "sha256": "fc62bccd71acafdf108d160ae179c90a373b5e53467addc54783c9743ab2260e",
+      "frames": 134,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_007_WEEK_50_S.mp4",
+      "sha256": "1b811cc1af2b851626ea44a901070783e5c0ef4698e30b2cdc89ad687197fea4",
+      "frames": 134,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_007_WEEK_50_H.mp4",
+      "sha256": "e124ee7f2133390da95a7b120a2dcad45875c1781ef9f94eb339bfec93a8f61d",
+      "frames": 134,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

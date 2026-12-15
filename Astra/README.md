@@ -1,5 +1,7 @@
 # Astra regional production
 
+[Install or check a new checkout](../README.md) · [Conversation history](../PROJECT_HISTORY.md) · [Final Approval dashboard](dashboard/README.md)
+
 [Current owner decisions](Corrections.md) apply at every handoff. The current session alone writes copy. Use the saved lesson index by default. Keep the full archive for requested study or a specific unresolved writing question. Read the shared controls before directing or checking media. Approval precedes final three-ratio packaging.
 
 [Owner-approved cuts](approved/Approved.md) · [Current visual direction](source/owner-visual-direction.json)
@@ -12,7 +14,7 @@
 
 Tell the current session the audience, language mix, volume and desired result. For example, “Write 30 Tamil Haima invitations for adults unwinding after work.” Add “develop the selected scripts” when you want direction. Ask specifically before production. A writing request stops with writing. This local system has one operator session. The Master Brain writes the dialogue and coordinates three read-only specialists when an agent workflow is requested. No background workers, schedules, account calls or uploads start on opening the pages.
 
-The first operator checks the regional meaning, performs the timed read and records corrections. The second watches the complete edits independently and checks them against the approved script. The owner can be one of those two people. Their final decision is separate from any permission to spend. The operator running Codex can import the exported decisions, maintain the files and execute the commands below. A clicked button alone never records consent on disk.
+The first operator checks the regional meaning, performs the timed read and records corrections. The second watches the complete edits independently and checks them against the approved script. The owner can be one of those two people. Their final decision is separate from any permission to spend. The operator running Codex can import the exported decisions, maintain the files and execute the commands below. The Final Approval dashboard records the owner’s decision on the checked master. Other planning or review forms cannot start a delivery.
 
 ## How the master brain learns
 
@@ -92,18 +94,18 @@ The editor blocks missing caption samples, late starts and residual low-level in
 ```sh
 python3 tools/delivery.py evening-v1 TA01 edit cut.json
 python3 tools/delivery.py evening-v1 TA01 playback cut01
-python3 tools/delivery.py evening-v1 TA01 owner owner-decision.json
-python3 tools/delivery.py evening-v1 TA01 verify cut01
 ```
 
-After editing, have final QC fill final-qc-form.json, add the current agent identity and store it as final-qc.json. Listen without captions first. Uncertain pronunciation stays on hold. Then the second operator watches all three files and completes playback.json in the cut folder. Check native words, timing, lip sync, visible captions, ending, rights and realism. Leave failures unchecked. Change only the edit with a fresh attempt ID if the recorded take is sound. After playback succeeds, the owner records approve, revise or reject with a note and explicit receipt in a copy of owner-form.json. Verification rechecks source, language clearance, evidence and exact file hashes. A local approval does not publish anything.
+Complete the independent cut review in final-qc.json and the second listener’s playback record. Listen without captions first. Resolve pronunciation by ear, then inspect the native glyphs and the complete invitation. Keep each earlier attempt. A local owner form is historical evidence only.
+
+For each new master, mix once with an eligible language-matched track. Have independent final QC watch and listen to the exact mixed portrait, documenting its version, hash, speech, captions, ending, framing, rights and realism. Register the checked mix and its report through [the dashboard](dashboard/README.md). Keep uncertainty, defects and blocks visible. The dashboard records the owner’s **Approve and submit** action before the V, S and H files are made. Check the receipts before claiming Drive delivery.
 
 ## Verification and privacy
 
-Run `python3 tools/writer.py` to rebuild the first review. Run `python3 tools/test_writer.py`, `python3 tools/test_production.py`, `python3 tools/check.py`, `python3 tools/check_read.py` and `node tools/test_writer.cjs` for regression checks. Tests use disposable simulated records. The [casting test](scale-test.json) measures design combinations only. The production test exercises planning volume and one real local edit on synthetic media. Neither predicts live output quality. Keep original snapshots, wardrobe, private job IDs, assessment forms, generated media and the local database private. This build depends on this Mac’s reference paths.
+Run `python3 tools/writer.py` to rebuild the first review. Run `python3 tools/test_writer.py`, `python3 tools/test_production.py`, `python3 tools/check.py`, `python3 tools/check_read.py` and `node tools/test_writer.cjs` for regression checks. Tests use disposable simulated records. The [casting test](scale-test.json) measures design combinations only. The production test exercises planning volume and one real local edit on synthetic media. Neither predicts live output quality. Keep original snapshots, wardrobe, private job IDs, assessment forms, generated media and the local database private. The active writer, director and music tools resolve the bundled sources from this checkout. Archived research scripts can still refer to their original Mac.
 
-## Music rotation for new approvals
+## Music rotation for new masters
 
 The creative brief records demand in music-needs.json. Count each original once and round up the number of originals divided by six for each language. Select mood-matched recordings, confirm their language and source, and record the eligible keys. Source any missing tracks for that language. Rights for private listening and publication stay separate.
 
-Use tools/private_mix.py with an explicit new batch JSON path. The JSON supplies batch (a unique name that also seeds the shuffle), week, serials (approved original serials) and eligible_tracks (keys in approved/music/tracks.json). The editor saves rotation.json and reuses each portrait mix across all three sizes. A shortage produces needed.json before rendering. Keep the existing historical mix plan unchanged.
+Use tools/music_rotation.py and the mix function in tools/private_mix.py for the portrait before dashboard review. The standalone historical export command is reserved for previously approved work with an explicit batch JSON path. The JSON supplies batch (a unique name that also seeds the shuffle), week, serials (approved original serials) and eligible_tracks (keys in approved/music/tracks.json). The editor saves rotation.json and reuses each portrait mix across all three sizes. A shortage produces needed.json before rendering. Keep the existing historical mix plan unchanged.

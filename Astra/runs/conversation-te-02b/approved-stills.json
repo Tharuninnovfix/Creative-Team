@@ -1,0 +1,19 @@
+[
+  {
+    "job": "448754f7-6469-4550-9be2-098e0f4394ed",
+    "version": "729dfbd1bf776c390b0d3ea56a3eaa240ddd6d193d25afbfce3896ee78a1b651",
+    "still_digest": "762f72e195d57c68116919817d33cc36b266750c221cf7f9c8da8fdd57f972a1",
+    "sha256": "dd8c93ad0141024ab141e5b9871a072a1c6414b39a28cbc67dfb9d9475598e4e",
+    "comparison": "Distinct high-neck cotton kurti, long thick braid, defined eyes, visible lip edges and front teeth, even white light and unadorned room. Both crops keep the neckline and face clear.",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "id": "omni-five-01",
+  "app": "Haima",
+  "stage": "preview-only",
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+      "words": "ஒரே ஒரு தடவை “கோவமே இல்ல”ன்னு சிரிக்காம சொல்லேன். ஐயோ, எனக்கே சிரிப்பு வருது! ஹைமால வீடியோ கால் பண்ணலாமா?",
+      "casting": {
+        "origin": "omni-five-01",
+        "code": 865,
+        "hair": 8,
+        "finish": 6,
+        "tailoring": 4,
+        "guide": "C0057"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: long oval face, softly sculpted cheeks with a subtle hollow, softly hooded lids and a long brow line, a prominent straight profile, a narrow upper lip and a long smile line, a long curved chin. Hair and styling: short curls with an open forehead, soft plum liner and hammered silver hoops.",
+      "outfit": "R035",
+      "age": 34,
+      "shape": "Long line",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 34. Tall frame with a longer torso and a gentle curve into the hips. Sapphire satin nightdress, ivory lace edging and lined hem inset. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    },
+    {
+      "id": "TE01",
+      "lang": "te",
+      "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+      "words": "ఒక్కసారి మేడమ్ అనకుండా పిలవవా? “ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి! హైమాలో వీడియో కాల్ చేద్దామా?",
+      "casting": {
+        "origin": "omni-five-01",
+        "code": 1180,
+        "hair": 7,
+        "finish": 16,
+        "tailoring": 4,
+        "guide": "C1215"
+      },
+      "cast": "Fictional adult Telugu speaker. Face: compact round face, a pair of small dimples that appear in motion, gently downturned eyes and fine curved brows, a softly sloping profile, a resting mouth that lifts slightly on one side, a slim chin with a small central dimple. Hair and styling: side-parted waves falling just below the jaw, a fresh bare-face look with a narrow watch.",
+      "outfit": "R206",
+      "age": 24,
+      "shape": "Petite",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 24. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Ivory dotted halter dress with a fitted empire seam. Adapt the garment with a small stitched pleat at one hip. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter."
+    },
+    {
+      "id": "KN01",
+      "lang": "kn",
+      "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+      "words": "ಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ! ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ! ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+      "casting": {
+        "origin": "omni-five-01",
+        "code": 1890,
+        "hair": 17,
+        "finish": 12,
+        "tailoring": 3,
+        "guide": "C0149"
+      },
+      "cast": "Fictional adult Kannada speaker. Face: wide heart-shaped face, a gentle ridge below the eyes, wide-set eyes under soft arches, a slight convex bend at the bridge, a wide mouth with a softly curved upper lip, a softly rounded chin. Hair and styling: wavy lob with a single loose curl at the brow, softly smudged liner and glass bead drops.",
+      "outfit": "R034",
+      "age": 25,
+      "shape": "Hip led",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 25. Slightly narrower shoulders, natural waist and a fuller line through the hip. Grey marled halter dress with a knotted front and long tie. Adapt the garment with a tonal piped edge and shaped side seams. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    },
+    {
+      "id": "ML01",
+      "lang": "ml",
+      "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+      "words": "എന്നെ നോക്കി പാടാൻ നാണമാണോ? ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ? ഞാൻ കണ്ണടച്ചോളാം… ഒരെണ്ണം!",
+      "casting": {
+        "origin": "omni-five-01",
+        "code": 84,
+        "hair": 5,
+        "finish": 4,
+        "tailoring": 6,
+        "guide": "C0235"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: soft square face, a natural crease high on the right cheek, large dark eyes and a slight lift in the left brow, a straight, fine bridge, a gentle asymmetry at the left lip corner, a short rounded chin. Hair and styling: high curly ponytail with loose edges, a satin-finish lip and a narrow gold cuff.",
+      "outfit": "R056",
+      "age": 35,
+      "shape": "Balanced",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 35. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Midnight blue satin column with a folded off-shoulder neckline. Adapt the garment with a stitched tuck near the side seam. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    },
+    {
+      "id": "HI01",
+      "lang": "hi",
+      "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+      "words": "उफ़, फिर से सेल्फ़ी? हायमा पे वीडियो कॉल करें? मुझे पोज़ से पहले वाली मुस्कान देखनी है।",
+      "casting": {
+        "origin": "omni-five-01",
+        "code": 741,
+        "hair": 13,
+        "finish": 8,
+        "tailoring": 11,
+        "guide": "C0037"
+      },
+      "cast": "Fictional adult Hindi speaker. Face: diamond-shaped face, a shallow left dimple when amused, deep-set eyes and straight full brows, a softly curved profile, a relaxed mouth with naturally upturned corners, a tapered chin. Hair and styling: half-up twist secured with a small barrette, a terracotta tint and slim geometric studs.",
+      "outfit": "R384",
+      "age": 20,
+      "shape": "Soft waist",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 20. Rounded silhouette with a subtle waist transition and relaxed posture. Leaf-green ribbed athletic unitard with a scoop neckline. Adapt the garment with a clean contoured seam along the side. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Soft daylight with believable shadow and no beauty filter."
+    }
+  ],
+  "scope": {
+    "name": "omni-five-01",
+    "writing_request": "demo-five-01",
+    "purpose": "preview",
+    "ids": [
+      "TA01",
+      "TE01",
+      "KN01",
+      "ML01",
+      "HI01"
+    ],
+    "human_approval": false,
+    "permission": "Owner authorized five regional redos at up to 125 new credits total. Only Nano Banana Pro and OmniFlash.",
+    "cap": 125,
+    "per_item": 25
+  }
+}

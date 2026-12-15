@@ -5,6 +5,9 @@ fonts={'ta':'Tamil Sangam MN','te':'Kohinoor Telugu','ml':'Malayalam Sangam MN',
 def ff():
  exe=os.getenv('ASTRA_FFMPEG') or shutil.which('ffmpeg')
  if not exe:
+  local=ROOT/'.astra-local'/('ffmpeg.exe' if os.name=='nt' else 'ffmpeg')
+  if local.is_file():exe=str(local)
+ if not exe:
   known=Path.home()/'Documents/Codex/2026-11-30/hey/work/video-deps/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v9.0'
   if known.is_file():exe=str(known)
  require(exe,'Set ASTRA_FFMPEG to FFmpeg with subtitles support');return exe

@@ -1,0 +1,121 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "701edfa6a41a9b4ed33a948c1e2d6e283700f8b9ac066550d3cb642b8873e1ef"
+  },
+  "reviews": [
+    {
+      "pronunciation_ok": true,
+      "brand_ok": true,
+      "clean_ending": true,
+      "no_extra_speech": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "natural_skin_and_motion": true,
+      "all_captions_visible": true,
+      "seen": true,
+      "heard": true,
+      "two_framings": true,
+      "caption_match": true,
+      "lip_sync": true,
+      "id": "TA01",
+      "decision": "pass",
+      "sha256": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+      "note": "6.46s. Speech begins at 36ms. One closer framing at 4.71s. All five captions legible from frame zero. Seams and lip movement checked.",
+      "heard_cues": [
+        "தினமும் சாப்பிட்டியான்னு கேக்குறியே!",
+        "இன்னிக்கு என் தோசை எந்த ஊர் மேப் மாதிரி இருக்குன்னு சொல்லு.",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "pronunciation_note": "Transcribed with conventional spelling. At 0.04–1.16s தினமும் சாப்பிட்டியான்னு sounds like தெனமும் சாப்டியான்னு, a familiar conversational reduction. All words intelligible. Haima and the invitation are clear at 4.76–6.32s.",
+      "version": "407783c29d4e6555e4720a96fed38c585a1dcb0efbf1ad72547c969d4e9a4fa1",
+      "job_id": "e35b5f0d-66c4-4074-b3ed-4a1bf860c748",
+      "edit_folder": "preview",
+      "edit_digest": "d7e448be9d759705fbb13c65acb49c8a19dd5dedc1d6ac16c7e74bbc1f2d4ce2"
+    },
+    {
+      "pronunciation_ok": false,
+      "brand_ok": true,
+      "clean_ending": true,
+      "no_extra_speech": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "natural_skin_and_motion": true,
+      "all_captions_visible": true,
+      "seen": true,
+      "heard": true,
+      "two_framings": true,
+      "caption_match": true,
+      "lip_sync": true,
+      "id": "TE01",
+      "decision": "hold",
+      "sha256": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+      "note": "5.67s. Speech begins at 38ms. One closer framing at 1.33s. All five captions now render correctly, including హైమాలో. Native check needed on the opening verb.",
+      "heard_cues": [
+        "మెసేజ్ ఎందుకు చెరిపేసావ్?",
+        "నాకూ సిగ్గే, అందుకే ఈసారి నేనే అడిగేస్తున్నా.",
+        "హైమాలో వీడియో కాల్ చేద్దామా?"
+      ],
+      "pronunciation_note": "0.63–1.26s చెరిపేశావ్ sounds like చెరిపేసావ్. The consonant sounds closer to స than శ on slowed replay. Brand and invitation clear at 4.14–5.53s.",
+      "version": "d97c7d5eb029c67347a7af4dfc2b190b71aa7f9a0eb04aabcb22b5df8e679913",
+      "job_id": "90411733-0d63-4426-b904-1d339e952bea",
+      "edit_folder": "preview",
+      "edit_digest": "cd32743a6a15538fe69115cac5441fc0119c5206a93cadd2e3fe77795ce1472f"
+    },
+    {
+      "pronunciation_ok": true,
+      "brand_ok": true,
+      "clean_ending": true,
+      "no_extra_speech": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "natural_skin_and_motion": true,
+      "all_captions_visible": true,
+      "seen": true,
+      "heard": true,
+      "two_framings": true,
+      "caption_match": true,
+      "lip_sync": true,
+      "id": "KN01",
+      "decision": "pass",
+      "sha256": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+      "note": "6.25s. Speech begins around 40ms. One closer framing at 2.41s. All five captions now render correctly, including Kannada conjuncts and the brand. Seams and lip movement checked.",
+      "heard_cues": [
+        "ನನ್ನ ಹೆಸ್ರು ಮೌನ.",
+        "ನಾನು ಮಾತಾಡೋಕೆ ಶುರು ಮಾಡಿದ್ರೆ ಹೆಸ್ರು ತಪ್ಪಿಟ್ಟಿದ್ದಾರೆ ಅಂತೀರಾ!",
+        "ಇವತ್ತು ಸಂಜೆ ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+      ],
+      "pronunciation_note": "Transcribed with conventional spelling. 0–1.7s ನನ್, ನಾನ್ and ಮಾತಾಡಕ್ and 3.8–4.2s ಇವತ್ are familiar spoken reductions. Meaning and words remain clear. Haima and complete closing invitation audible at 4.56–6.1s.",
+      "version": "dd9dd94b4f2e17bd7f1a1e5e27ed384b8c5239c942b3ee52c0461d277ba2b011",
+      "job_id": "d59eb5e6-a73a-463c-bc3b-706d9c929c62",
+      "edit_folder": "preview",
+      "edit_digest": "a2ba6b820a4e6127598559b0e968a7771e5539fe82437dc258a3008bb13ec491"
+    },
+    {
+      "id": "ML01",
+      "decision": "hold",
+      "note": "Provider blocked generation. No video or audio evidence.",
+      "seen": false,
+      "heard": false,
+      "heard_cues": [],
+      "pronunciation_note": "Unavailable. All media checks unassessed.",
+      "version": "77fcda525e2c8277d9a1fb06030ca0ec23df789b77a338f2d6c48ac0d7b5e33d",
+      "job_id": "e207647c-7106-447d-87d5-3c934f1b2339"
+    },
+    {
+      "id": "HI01",
+      "decision": "hold",
+      "note": "Provider blocked generation. No video or audio evidence.",
+      "seen": false,
+      "heard": false,
+      "heard_cues": [],
+      "pronunciation_note": "Unavailable. All media checks unassessed.",
+      "version": "6ea9810c9656a5cc0119e020cd7553f4d71aed8a8093e1e94f5b1608c68c28ac",
+      "job_id": "866aa9e0-fbf1-48aa-bd76-6e7df608ce32"
+    }
+  ],
+  "production_approval": false
+}

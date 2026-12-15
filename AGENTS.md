@@ -1,5 +1,9 @@
 # Local regional studio
 
+## Starting a transferred checkout
+
+Use the [installation guide](README.md). When the operator requests setup or the first production order on a new machine, run the offline checks with Python 3.10+ from the root. Use `python3 astra.py setup` when the editor dependencies are missing. Verify the local winner index and current model controls before a new order. Resolve the indexed source records through Astra/tools/memory.py and the included portable archive. Never run an archived batch to initialize a checkout. A connected Higgsfield account supplies generation for a requested order. Opening this repo, connecting an account or performing an installation check never authorizes spending.
+
 ## Final approval and routine rework · 15 December 2026
 
 Apply the latest [owner decisions](Astra/Corrections.md). Treat a video order as permission for the requested work and routine corrections within its agreed limits. Quote before submitting. Keep a replacement available and stop an item after three failed attempts at a stage. Notify the owner before another paid attempt. Never repeat an uncertain submission, raise an explicit cap, top up or change models automatically.

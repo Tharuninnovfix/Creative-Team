@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+<title>Astra • Choose your references</title>
+<style>
+*{box-sizing:border-box}body{--bg:#f7f6f3;--ink:#242422;--line:#dfdeda;--green:#14624d;--pink:#e35278;margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main,header>div{margin:auto;max-width:1560px;padding:0 3.5vw}
+header{position:sticky;top:0;background:var(--bg);z-index:4;border-bottom:1px solid var(--line)}
+.row,nav,.actions,.tabs,.tags{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header .row{justify-content:space-between;padding:14px 0}
+.logo{font-size:16px;letter-spacing:.18em;font-weight:850}.logo i{font-style:normal;color:var(--pink);font-size:22px}.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:650;color:#696762}
+button,select,input,textarea{font:inherit;color:inherit}button,select,.btn{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 14px;font-weight:550;font-size:14px;white-space:nowrap}
+button:hover,.btn:hover{border-color:#84837d}button:disabled{opacity:.4;cursor:default}.primary{background:var(--ink);color:white;border:1px solid var(--ink)}.primary:hover{background:#454340}
+h1{font-size:clamp(30px,3.1vw,50px);line-height:1.1;letter-spacing:-.045em;margin:14px 0 12px}p{margin:0 0 10px;color:#5e5e58}
+.intro{display:flex;gap:30px;justify-content:space-between;align-items:end;padding:28px 0 24px}.stats{min-width:230px;padding:14px 0}.stats strong{color:var(--green)}
+.meter{background:#dfded9;height:6px;border-radius:7px;margin:10px 0;overflow:hidden}.meter div{height:100%;background:var(--green)}
+nav{justify-content:space-between;padding-bottom:14px}.tabs{gap:3px}.tabs button{background:transparent;border-color:transparent;color:#65635c}.tabs .on{background:#e8e7e3;color:var(--ink)}
+#grid{display:grid;gap:22px 16px;grid-template-columns:repeat(5,minmax(0,1fr))}article{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden;position:relative}
+article.approve{outline:3px solid var(--green);outline-offset:-2px}article.skip img{opacity:.46}
+.shot{width:100%;aspect-ratio:9/16;border:0;background:#e8e7e3;display:block;padding:0;position:relative;border-radius:0;cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:contain;display:block}.id,.marker{position:absolute;top:10px;left:10px;background:#151513c7;color:white;font-size:12px;font-weight:600;border-radius:6px;letter-spacing:.05em;padding:5px 8px}.marker{right:10px;left:auto;background:var(--green)}.skip .marker{background:#565551}
+.actions{padding:9px;gap:6px;flex-wrap:nowrap}.actions button{flex:1;padding:10px 3px;min-width:0}.actions .approve{background:#e7f3ed;border-color:transparent;color:#155b46;flex:1.3}.actions .approve.on{background:var(--green);color:#fff}.actions .skip.on{background:#625e59;color:white}
+#bottom{display:flex;justify-content:center;margin:32px 0;gap:20px;align-items:center}#notice{font-size:13px;color:var(--green)}footer{padding:24px 0 42px;border-top:1px solid var(--line);font-size:14px;color:#696762}
+dialog{border:0;padding:0;border-radius:18px;max-width:96vw;width:910px;max-height:96dvh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#151514cf}
+.detail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(310px,1fr)}.photo{background:#1e1c1a;text-align:center;display:block}.photo img{width:100%;height:90dvh;object-fit:contain;display:block}.side{padding:24px;align-self:center;max-height:90dvh;overflow:auto}
+.side .row{justify-content:space-between}.side h2{font-size:27px;margin:0;letter-spacing:-.04em}.side .actions{padding:18px 0}
+.tags{gap:6px;margin:14px 0}.tags button{font-size:13px;border-radius:50px;padding:7px 10px}.tags .on{background:#fce4ec;border-color:#e49aaf;color:#8b2d49}
+textarea{border:1px solid var(--line);border-radius:10px;padding:11px;width:100%;resize:vertical;min-height:75px;margin:7px 0 15px}
+small{color:#65635c}.side small{display:block;margin-top:12px}
+@media(min-width:1600px){#grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:1130px){#grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.intro{display:block;padding:18px 0}.stats{padding:5px 0}#notice{display:none}}
+@media(max-width:690px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}.detail{display:block}.photo img{height:49dvh}.side{padding:15px;max-height:none}header{position:static}button,.btn,select{font-size:12px;padding:9px 7px}.label{font-size:10px}.actions{padding:6px;gap:3px}.actions button{font-size:12px}.tabs{gap:0}.logo{font-size:13px}.marker,.id{font-size:10px;top:6px;padding:4px}.side .actions{padding:9px 0}.side h2{font-size:22px}}
+</style></head>
+<body><header><div><div class="row"><div class="logo"><i>✳</i> ASTRA</div><span id="notice" role="status"></span>
+<div class="tabs"><button id="load">Import</button><input hidden type="file" id="file" accept=".json"><button class="primary" id="save">Export selections ↓</button></div></div>
+<nav><div class="tabs" id="tabs"></div><div class="row"><button id="undo" disabled>Undo</button><button id="prev" aria-label="Previous page">←</button><select id="pages" aria-label="Page"></select><button id="next" aria-label="Next page">→</button></div></nav></div></header>
+<main><div class="intro"><div><div class="label">Higgsfield history &nbsp; / &nbsp; 16 Nov – 14 Dec 2026</div>
+<h1>Choose your reference looks</h1><p>Approve any looks you’d like Astra to learn from. Leave the rest untouched or skip them.<br>Open a photo to mark specific details. Export your selections when you’re ready.</p></div>
+<div class="stats"><div id="totals"></div><div class="meter"><div id="bar"></div></div><small id="status"></small></div></div>
+<noscript>Open this file in Chrome with JavaScript enabled to choose images.</noscript>
+<div id="grid"></div><div id="bottom"></div>
+<footer>Selections stay in this browser. Export a JSON file as a backup and share it in the Astra chat. Use Import to resume from a backup. Only explicitly approved references count toward your style preferences. No generation or uploads happen here.</footer></main>
+<dialog id="viewer"><div class="detail"><a class="photo" target="_blank" rel="noopener" title="Open full preview"><img id="full" alt=""></a>
+<div class="side"><div class="row"><h2 id="title"></h2><button id="close">Done ×</button></div><small id="meta"></small>
+<div class="actions" id="decision"></div><p id="state"></p>
+<b>Which details matter?</b><small>Optional. Choose specific details or leave blank for the overall look.</small><div class="tags" id="tags"></div>
+<label for="notes">Notes</label><textarea id="notes" maxlength="1000" placeholder="e.g. Keep the styling, use softer light"></textarea>
+<div class="row"><button id="back">← Previous</button><button id="forward">Next →</button></div>
+<small>Use A to approve, S to skip, and ← → to browse. Click the photo for full size.</small></div></div></dialog>
+<script>const data=__CATALOG__;
+const $=id=>document.getElementById(id), dlg=$('viewer'), names={all:'All',approve:'Approved',pending:'Unmarked',skip:'Skipped'},tags=['Expression','Hair','Makeup','Outfit','Fit','Pose','Lighting','Setting','Framing','Realism'], key='astra-higgsfield-select-01-'+data[0].sha256.slice(0,10);
+let marks={}, filter='all', page=0, pages=20, focusItem, order=[], historyStack=[], size=25,canStore=true;
+const blank=()=>({state:'pending',tags:[],note:''}), read=x=>marks[x.code]||blank();
+function valid(m){return m&&['approve','skip','pending'].includes(m.state)&&Array.isArray(m.tags)&&m.tags.every(t=>tags.includes(t))&&typeof m.note==='string'&&m.note.length<=1000}
+try{let saved=JSON.parse(localStorage.getItem(key)||'{}');if(saved.marks){for(let x of data)if(valid(saved.marks[x.code]))marks[x.code]=saved.marks[x.code];page=saved.page||0;filter=Object.keys(names).includes(saved.filter)?saved.filter:'all'}}catch{canStore=false}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify({page,filter,marks}));canStore=true}catch{canStore=false}
+ $('notice').textContent=canStore?'Saved in this browser':'Storage unavailable · export before closing';
+ $('status').textContent=canStore?'Resume here anytime or export a backup.':'Export before closing to keep your choices.';
+}
+function set(x,patch,record=true){
+ if(record){historyStack.push([x,read(x)]);if(historyStack.length>500)historyStack.shift()}
+ marks[x.code]={...read(x),...patch};save();$('undo').disabled=!historyStack.length
+}
+function decide(x,state){set(x,{state:read(x).state===state?'pending':state});render();if(dlg.open)detail()}
+function buttons(x){return ['approve','skip'].map(k=>'<button data-choice="'+k+'" class="'+k+(read(x).state===k?' on':'')+'" aria-pressed="'+(read(x).state===k)+'" aria-label="'+k+' '+x.code+'">'+(k==='approve'?'✓ Approve':'Skip')+'</button>').join('')}
+const list=()=>data.filter(x=>filter==='all'||read(x).state===filter);
+function card(x){
+ const m=read(x);
+ return '<article class="'+m.state+'" id="'+x.code+'"><button class="shot" aria-label="View '+x.code+'"><img decoding="async" src="thumb/'+x.code+'.jpg" alt="Portrait '+x.code+'"><span class="id">'+x.code+'</span>'+(m.state==='pending'?'':'<span class="marker">'+names[m.state]+'</span>')+'</button><div class="actions">'+buttons(x)+'</div></article>'
+}
+function render(){
+ let counts={all:data.length,approve:0,pending:0,skip:0};for(let x of data)counts[read(x).state]++;
+ $('tabs').innerHTML=Object.keys(names).map(k=>'<button data-filter="'+k+'" class="'+(filter===k?'on':'')+'">'+names[k]+' '+counts[k]+'</button>').join('');
+ const rows=list();pages=Math.max(1,Math.ceil(rows.length/size));page=Math.max(0,Math.min(pages-1,page));
+ $('totals').innerHTML='<strong>'+counts.approve+' approved</strong> · '+(data.length-counts.pending)+' / '+data.length+' reviewed';
+ $('bar').style.width=(100-counts.pending/5)+'%';
+ $('pages').innerHTML=Array.from({length:pages},(_,i)=>'<option value="'+i+'">Page '+(i+1)+' of '+pages+'</option>').join('');$('pages').value=page;
+ $('prev').disabled=page===0;$('next').disabled=page===pages-1;
+ $('grid').innerHTML=rows.slice(page*size,page*size+size).map(card).join('')||'<p>No images in this view yet.</p>';
+ $('bottom').innerHTML='<button id="bp" '+(page?'':'disabled')+'>← Previous</button><span>'+(page+1)+' / '+pages+'</span><button id="bn" '+(page+1===pages?'disabled':'')+'>Next →</button>';
+ $('bp').onclick=()=>go(page-1);$('bn').onclick=()=>go(page+1);save()
+}
+function go(n){page=n;render();window.scrollTo(0,0)}
+$('pages').onchange=e=>go(Number(e.target.value));$('prev').onclick=()=>go(page-1);$('next').onclick=()=>go(page+1);
+$('tabs').onclick=e=>{let f=e.target.dataset.filter;if(f){filter=f;go(0)}};
+$('undo').onclick=()=>{if(historyStack.length){let [x,m]=historyStack.pop();set(x,m,false);render();$('notice').textContent='Undid change to '+x.code}};
+$('grid').onclick=e=>{let b=e.target.closest('button');if(!b)return;let x=data.find(y=>y.code===b.closest('article').id);if(b.dataset.choice)decide(x,b.dataset.choice);else{order=list();focusItem=x;detail();dlg.showModal()}};
+function detail(){
+ let x=focusItem,m=read(x),idx=order.indexOf(x),path='images/'+x.id+'.webp';
+ $('title').textContent=x.code;$('meta').textContent=x.date+'  ·  '+x.width+' × '+x.height;
+ if($('full').getAttribute('src')!==path){$('full').src=path;$('full').alt=x.code;$('full').parentElement.href=path}
+ $('decision').innerHTML=buttons(x);$('state').textContent=names[m.state]+(m.state==='pending'?' · Choose Approve to include this look.':' · Click again to clear.');
+ $('tags').innerHTML=tags.map(t=>'<button aria-pressed="'+m.tags.includes(t)+'" class="'+(m.tags.includes(t)?'on':'')+'">'+t+'</button>').join('');
+ $('notes').value=m.note;$('back').disabled=!idx;$('forward').disabled=idx===order.length-1
+}
+$('decision').onclick=e=>{if(e.target.dataset.choice)decide(focusItem,e.target.dataset.choice)};
+$('tags').onclick=e=>{if(e.target.tagName!=='BUTTON')return;const t=e.target.textContent,old=read(focusItem).tags;set(focusItem,{tags:old.includes(t)?old.filter(x=>x!==t):old.concat(t)});detail()};
+$('notes').oninput=e=>set(focusItem,{note:e.target.value},false);
+function move(step){let x=order[order.indexOf(focusItem)+step];if(x){focusItem=x;detail()}}
+$('back').onclick=()=>move(-1);$('forward').onclick=()=>move(1);$('close').onclick=()=>dlg.close();
+dlg.onclose=()=>{let idx=list().indexOf(focusItem);if(idx!==-1){page=Math.floor(idx/size);render();$(focusItem.code)?.scrollIntoView({block:'nearest'})}};
+document.onkeydown=e=>{if(!dlg.open||e.target===$('notes')||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(k==='arrowright'||k==='arrowleft'){move(k==='arrowright'?1:-1);e.preventDefault()}if(!e.repeat&&(k==='a'||k==='s'))decide(focusItem,k==='a'?'approve':'skip')};
+$('save').onclick=()=>{
+ let items=data.filter(x=>marks[x.code]).map(x=>({code:x.code,id:x.id,sha256:x.sha256,...read(x)}));
+ let payload={batch:key,exported:new Date().toISOString(),purpose:'Visual preferences only',approved:items.filter(x=>x.state==='approve').map(x=>x.code),items};
+ let a=document.createElement('a');a.download='Astra-looks-01.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);$('notice').textContent='Export requested · '+payload.approved.length+' approved. Share the JSON in chat.';
+};
+$('load').onclick=()=>$('file').click();
+$('file').onchange=async e=>{let file=e.target.files[0];if(!file)return;try{
+ let payload=JSON.parse(await file.text());if(payload.batch!==key||!Array.isArray(payload.items))throw Error();
+ let incoming={};for(let m of payload.items){let x=data.find(y=>y.code===m.code);if(!x||x.id!==m.id||x.sha256!==m.sha256||!valid(m)||incoming[m.code])throw Error();incoming[m.code]={state:m.state,note:m.note,tags:m.tags}}
+ if(Object.keys(marks).length&&!confirm('Replace your current choices with this backup?'))return;marks=incoming;historyStack=[];$('undo').disabled=true;filter='all';go(0)
+ }catch{alert('Please select a valid Astra-looks-01 JSON export from this gallery.')}finally{e.target.value=''}};
+render();
+</script></body></html>

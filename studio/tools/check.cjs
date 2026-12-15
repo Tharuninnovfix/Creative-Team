@@ -1,0 +1,8 @@
+const {chromium}=require(process.env.HOME+'/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'),assert=require('node:assert/strict');
+(async()=>{const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});
+try{const page=await browser.newPage({viewport:{width:1200,height:900},offline:true});let errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto(require('url').pathToFileURL(process.cwd()+'/Studio.html').href);
+await page.screenshot({path:'audit/overview.png'});await page.click('[data-tab=library]');assert.equal(await page.locator('#list article').count(),26);assert.equal(await page.locator('#list img').evaluateAll(a=>a.filter(i=>i.naturalWidth>0).length),26);await page.selectOption('#language','ta');assert.equal(await page.locator('#list article').count(),6);await page.fill('#search','doorstep');assert.equal(await page.locator('#list article').count(),1);
+await page.fill('textarea','test');await page.click('[data-tab=ideas]');assert.equal(await page.locator('#list article').count(),30);await page.locator('#list article button').first().click();assert.equal(await page.locator('textarea').inputValue(),'test');
+await page.setViewportSize({width:390,height:844});for(const id of ['findings','library','ideas','flow']){await page.click('[data-tab='+id+']');assert(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))}assert.deepEqual(errors,[]);console.log('Desktop, mobile, 26 sheets, 30 concepts, note retention, filter and source navigation OK')
+}finally{await browser.close()}})()

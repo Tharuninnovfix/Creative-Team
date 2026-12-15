@@ -1,0 +1,44 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "701edfa6a41a9b4ed33a948c1e2d6e283700f8b9ac066550d3cb642b8873e1ef"
+  },
+  "reviews": [
+    {
+      "seen": true,
+      "heard": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "no_extra_speech": true,
+      "natural_skin_and_motion": true,
+      "natural_handheld": true,
+      "all_captions_visible": true,
+      "two_framings": true,
+      "lip_sync": true,
+      "id": "TE01",
+      "hash_prefix": "a197646aa478",
+      "decision": "hold",
+      "heard_cues": [
+        "పడుకునే ముందు ఇవాళ జరిగిన మంచి విషయం ఒక్కటి గుర్తు తెచ్చుకుంటాను.",
+        "నాకైతే ఒకటి దొరికింది. నీకివాళ ఏ క్షణం బాగా నచ్చింది?",
+        "హైమాలో నాకు చెప్తావా?"
+      ],
+      "pronunciation_note": "On isolated replay at 6.36–7.42 s, హైమాలో is clear but నాకు sounds reduced to నాక్ before చెప్తావా. The final వా is audible and fades by the boundary. Native review needed for the compressed vowel and cadence.",
+      "pronunciation_ok": false,
+      "brand_ok": true,
+      "clean_ending": true,
+      "unhurried_invitation": false,
+      "caption_match": false,
+      "note": "7.42 s, first voice 70 ms, longest low interval 190 ms, tail 10 ms. Invitation is rushed into 1.06 s. Captions display full locked forms, including నాకు. First-frame blink, centered presenter, one four-frame punch-in at 3.38 s. All 178 frames distinct. All seams and seven caption phrases checked. Source and mix hashes, model IDs and quote digests match. Portrait only. Original blocked TE01 remains separate.",
+      "display": "The invitation at 6.36 s sounds rushed. Check the last vowel of నాకు.",
+      "job_id": "b21cc1fc-4566-4a57-8007-805cb9997324",
+      "version": "729dfbd1bf776c390b0d3ea56a3eaa240ddd6d193d25afbfce3896ee78a1b651",
+      "mix_hash": "a197646aa4787454b46f59e3fda19fe888afab4e898c2f0084eaeeb096cffb81",
+      "edit_folder": "preview",
+      "edit_digest": "94b0dbc147987b477e16edbb8f60139a3057d9383b97ffac099d54d066b88b35",
+      "duration": 7.41667
+    }
+  ],
+  "production_approval": false
+}

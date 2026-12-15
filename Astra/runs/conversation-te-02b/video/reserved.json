@@ -1,0 +1,55 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "conversation-te-02b",
+    "ids": [
+      "TE01"
+    ],
+    "permission": "Up to 168 credits, including one replacement if blocked",
+    "cap": 28,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true,
+    "blocked_replacement_only": 0,
+    "replaces": "conversation-five-02/TE01",
+    "total_cap": 168
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TE01",
+      "version": "729dfbd1bf776c390b0d3ea56a3eaa240ddd6d193d25afbfce3896ee78a1b651",
+      "kind": "video",
+      "cues": [
+        "పడుకునే ముందు ఇవాళ జరిగిన మంచి విషయం ఒక్కటి గుర్తు తెచ్చుకుంటాను.",
+        "నాకైతే ఒకటి దొరికింది. నీకు ఇవాళ ఏ క్షణం బాగా నచ్చింది?",
+        "హైమాలో నాకు చెప్తావా?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Everyday Telugu, intimate and brisk. Articulate the longer opening clearly. Let a small smile form on నాకైతే without breaking speech. A slight head tilt carries his question straight into the invitation. Gentle uneven handheld drift. No humming or separate laugh. Give the last two seconds to the invitation. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Telugu:\nపడుకునే ముందు ఇవాళ జరిగిన మంచి విషయం ఒక్కటి గుర్తు తెచ్చుకుంటాను. నాకైతే ఒకటి దొరికింది. నీకు ఇవాళ ఏ క్షణం బాగా నచ్చింది? హైమాలో నాకు చెప్తావా?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "448754f7-6469-4550-9be2-098e0f4394ed"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:zOKhKP2-mdKpIGPEoRgvnA",
+      "credits_exact": 26,
+      "digest": "0156f7929ad84dcf0442fa30dbd8a65b558d78836606858b2d3bd8cee18153cc"
+    }
+  ],
+  "total": "26"
+}

@@ -1,0 +1,58 @@
+{
+  "original": {
+    "id": "TE01",
+    "language": "Telugu",
+    "file": "runs/eight-five-01/preview/TE01/Telugu.mp4",
+    "sha256": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+    "run": "eight-five-01",
+    "seconds": 5.66667,
+    "owner_decision": "approved",
+    "qc": "hold",
+    "note": "0.63–1.26s చెరిపేశావ్ sounds like చెరిపేసావ్. The consonant sounds closer to స than శ on slowed replay. Brand and invitation clear at 4.14–5.53s.",
+    "caption_style": "original yellow highlights",
+    "serial": 2
+  },
+  "mix": {
+    "source": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+    "track": {
+      "title": "Inkem Inkem Inkem Kavale (Instrumental - Violin)",
+      "artist": "King AJ - Ajanthan J",
+      "album": "Inkem Inkem Inkem Kavale (Instrumental - Violin) - Single",
+      "source": "https://music.apple.com/in/album/inkem-inkem-inkem-kavale-instrumental-violin/1736675404?i=1736675405&uo=4",
+      "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/te-sample.m4a",
+      "sha256": "d4b808246271999315ec2139df4feaf22cf8a84994bde718192364bce1921939",
+      "offset": 2,
+      "rights": "Uncleared. Private audition only.",
+      "language": "te"
+    },
+    "level_adjust_db": -21.3,
+    "peak_db": -8.27,
+    "mix_hash": "357dd0c26f29b2047097873e2618ad8bcc75d353bd7da70af7ac2b14ffe1dbd4",
+    "audio": "SHA256=52a6c5d71a7cec625c043d68ac1ad545db05d8a41e601021f56ca5a211ddee7d",
+    "publication": false
+  },
+  "music_key": "te",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_002_WEEK_50_V.mp4",
+      "sha256": "357dd0c26f29b2047097873e2618ad8bcc75d353bd7da70af7ac2b14ffe1dbd4",
+      "frames": 136,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_002_WEEK_50_S.mp4",
+      "sha256": "203406a9d6fbd2cd64946179edb3c8cd0bc6c9c79ea55d312606144877ceff0a",
+      "frames": 136,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_002_WEEK_50_H.mp4",
+      "sha256": "7039b4c7dbe6c2f1a6521c905aa177caa4dbfe402f00e17608c24869c3610991",
+      "frames": 136,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

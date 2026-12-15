@@ -92,7 +92,18 @@ def test(root):
   fails(lambda:y.edit(path,key,dict(s,job='other')))
   f=y.edit(path,key,s);cut=f.parent;attempt=s['attempt'];r=read(f)
   metrics['decoded_frames']={k:v['frames'] for k,v in read(cut/'evidence.json')['pictures'].items()}
-  assert set(metrics['decoded_frames'].values())=={192}
+  assert metrics['decoded_frames']=={'portrait':192}
+  assert not (cut/'square.mp4').exists() and not (cut/'wide.mp4').exists()
+  # A synthetic QA record exercises the gate only inside this temporary test.
+  from controller import agent, ROLES
+  fails(lambda:y.playback(path,key,attempt))
+  feedback=read(cut/'final-qc-form.json')
+  feedback.update(dict.fromkeys([*d.rules.EDIT_FLAGS,*d.rules.PLAYBACK_CHECKS],True))
+  feedback.update(agent=agent(ROLES[3]),decision='pass',seen=True,heard=True,note='TEST ONLY',
+      heard_cues=item['cues'],pronunciation_ok=True,brand_ok=True,clean_ending=True,
+      no_extra_speech=True,pronunciation_note='fixture',two_framings=True,caption_match=True,
+      lip_sync=True,styling_note='synthetic fixture')
+  emit(cut/'final-qc.json',feedback)
   r.update(editor='TEST',playback_notes='TEST',**dict.fromkeys(finish.checks,True));emit(f,r)
   fails(lambda:y.playback(path,key,attempt));r['editor']='OTHER TEST';emit(f,r)
   o=read(y.owner_form(path,key,attempt));fails(lambda:y.owner(path,key,o))

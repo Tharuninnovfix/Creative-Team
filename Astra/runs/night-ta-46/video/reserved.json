@@ -1,0 +1,53 @@
+{
+  "scope": {
+    "light": "night",
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "night-ta-46",
+    "ids": [
+      "TA01"
+    ],
+    "permission": "Approve up to 28 credits for one Tamil video",
+    "cap": 28,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+      "kind": "video",
+      "cues": [
+        "ஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா?",
+        "சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா?",
+        "ஹைமாவுக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு."
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "One adult woman addressing one man in natural Chennai Tamil. Warm, low, lightly husky and flirtatious. Begin immediately, aiming for 7.3–7.9 seconds of connected speech. A subtle chin lift accompanies the question. A small smile emerges as she volunteers to start. Make the greeting sound personal and carry directly into the invitation. Clear consonants, no whisper, separate laugh or drawn-out vowels. Stable eye-level medium master, centered throughout, no generated camera changes. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Speak quickly with a warm, low, lightly husky and playful voice. A direct, flirtatious invitation to one adult man. Keep every consonant clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Deliver a fast continuous line through 7.3 to 7.9 seconds with no pause between clauses. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. Only spoken dialogue in Tamil:\nஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா? சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா? ஹைமாவுக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு.",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "a4fea4c9-9bf0-43bb-b022-8e3fad575843"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:FnGxo6mVWtKbM_JzMAvx3A",
+      "credits_exact": 26,
+      "digest": "90b96d9f1bba7b1ce21a623a6359a748b76146a6d29b0bc47cfdfdc9cd549c2b"
+    }
+  ],
+  "total": "26"
+}
