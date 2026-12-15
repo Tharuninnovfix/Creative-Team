@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="23" viewBox="0 0 101 23">
+<title>Agent · Codex</title>
+<clipPath id="pill"><rect width="101" height="23" rx="5"/></clipPath>
+<g clip-path="url(#pill)"><rect width="101" height="23" fill="#29354d"/><rect x="48" width="53" height="23" fill="#495adc"/></g>
+<g font-family="Verdana,Arial,sans-serif" font-size="11.5" text-anchor="middle" fill="white">
+<text x="24" y="15.5">Agent</text><text x="74.5" y="15.5" font-weight="600">Codex</text></g>
+</svg>
