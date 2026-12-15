@@ -10,6 +10,7 @@ PORTABLE=HERE/'portable'
 def asset_path(value):
  # Resolve original manifest paths at use time, keeping the evidence immutable.
  p=Path(value)
+ if p.is_relative_to(ROOT):return p
  for prefix,location in ((Path('/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING'),ROOT),
                          (Path('/Users/apple/Documents'),PORTABLE)):
   try:tail=p.relative_to(prefix)

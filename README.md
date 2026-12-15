@@ -34,7 +34,7 @@ An offline operator can allocate writing slots with the command below. It writes
 python3 astra.py plan evening01 "Adults winding down after work" "Invite a personal conversation" ta=1 te=1 kn=1 ml=1 hi=1
 ```
 
-The Codex session supplies the writer and the specialist roles. The saved observations and exact source records travel with the project. The language model, Higgsfield account, available credits and provider model weights remain external. Connecting Higgsfield makes live generation available to the operator after the required script, direction and provider checks. No worker starts on login, installation or file open.
+The Codex session supplies the writer and the specialist roles. The saved observations and exact source records travel with the project. The writing desk plans up to 1,000 originals per language in groups of 25. A successful plan only verifies allocation. The language model, Higgsfield account, available credits and provider model weights remain external. Connecting Higgsfield makes live generation available to the operator after the required script, direction and provider checks. No worker starts on login, installation or file open.
 
 ## Production path
 

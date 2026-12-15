@@ -114,6 +114,11 @@ def check(install=False):
         verify(asset_path(song["file"]), song["sha256"])
     verify(APP / "study/.asr-compact/weights.safetensors", size=463463032)
     print("Verified 79 winners, 10,613 comparisons, 26 films, 185 wardrobe records and the music catalog.")
+    references = read(APP / "source/casting-library.json")
+    require(len(references) == 1000, "Incomplete casting library")
+    for item in references:
+        verify(APP / "references" / (item["id"] + ".webp"), item["checksum"])
+    print("Verified 1,000 casting references. Individual selections remain a separate decision.")
     with tempfile.TemporaryDirectory() as td:
         previous = production.REQUESTS
         try:
@@ -136,7 +141,12 @@ def inventory():
         p = (ROOT / path).resolve()
         require(p.is_relative_to(ROOT), "Invalid inventory path")
         verify(p, digest, size)
-    print("Verified", len(data["files"]), "files against the release inventory.")
+    from memory import asset_path
+    catalog = json.loads((APP / "runs/wardrobe-review-01/inventory.json").read_text())
+    require(len(catalog) == 2218, "Check the wardrobe evidence inventory")
+    for row in catalog:
+        verify(asset_path(row["path"]), row["sha"])
+    print("Verified", len(data["files"]), "files and 2,218 wardrobe inventory links.")
 
 
 def main():
