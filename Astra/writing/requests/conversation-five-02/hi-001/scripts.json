@@ -1,0 +1,34 @@
+[
+  {
+    "round": "conversation-five-02/hi-001",
+    "context": "606454b5f1935ff7b436ead1ae2d4212ffde30e1a243ef47ea776a041e344ce6",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "Two stops to go",
+    "parts": [
+      "घर पहुँचने में अभी दो स्टेशन बाकी हैं?",
+      "तब तक एक खेल खेलें? मैं तुम्हारी आवाज़ सुनके बताऊँगी कि तुम मुस्कुरा रहे हो या नहीं।",
+      "हायमा पे बात करोगे?"
+    ],
+    "callpart": 2,
+    "roman": "Ghar pahunchne mein abhi do station baaki hain? Tab tak ek khel khelen? Main tumhaari aawaaz sunke bataaungi ki tum muskura rahe ho ya nahin. Haayma pe baat karoge?",
+    "source": [
+      "HIN-09",
+      "HIN-02"
+    ],
+    "version": "892fcf13bcae6433ac2e079df4e3189889c5e189c0fdc40196eaacb283633ae5",
+    "flags": [],
+    "words": 29,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-025",
+      "similarity": 0.09,
+      "coverage": 0.073,
+      "exact": false
+    },
+    "variant_coverage": 0.121
+  }
+]

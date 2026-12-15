@@ -1,0 +1,62 @@
+{
+  "quote_matches_provider_payload": true,
+  "receipt": {
+    "jobs": [
+      {
+        "index": 0,
+        "job_id": "ed0b368b-1ac4-4f5c-9157-85e3caf8796c",
+        "status": "pending"
+      },
+      {
+        "index": 1,
+        "job_id": "fb51b25f-8b54-4312-a431-b0274eb28e61",
+        "status": "pending"
+      },
+      {
+        "index": 2,
+        "job_id": "2febb3ed-e9e2-4684-b43d-08a012e78d15",
+        "status": "pending"
+      },
+      {
+        "index": 3,
+        "job_id": "2e8d5b79-9c27-48c1-8d05-a7ad3f90c4be",
+        "status": "pending"
+      },
+      {
+        "index": 4,
+        "job_id": "49a499f7-abb3-48ab-93d6-409139223dd2",
+        "status": "pending"
+      }
+    ],
+    "submitted_count": 5,
+    "failed_count": 0,
+    "references_read": [
+      {
+        "ref": "quote:VoecNCJSEXJJJ5s_YPjK5w",
+        "chars": 4038,
+        "sha256": "af05748f6eb04f92aae6f2eeedd5d8ff695848e2253747ff8b0df25b5c052999"
+      },
+      {
+        "ref": "quote:-qbyyJQVfedfb9gLlY-ajg",
+        "chars": 4045,
+        "sha256": "624e20959083f84e8e22459b1bf139862c79181b64592fc469bb20c074fc67ab"
+      },
+      {
+        "ref": "quote:5Q-QVJCOegAbMwsUkEiQ9w",
+        "chars": 4132,
+        "sha256": "a77fd97ea760312f9d59895c5fec00c090cd324c6d3911239f9d968f54537d1d"
+      },
+      {
+        "ref": "quote:MHba_YPXluBl18MQFuJcag",
+        "chars": 4025,
+        "sha256": "5f438253a2e9c1af39208592b573242977205d384bb08c775e5ecd5c8100de86"
+      },
+      {
+        "ref": "quote:_mrBlnAwRLvKHrnJxUonCA",
+        "chars": 4054,
+        "sha256": "5dcf4f69c5cf44b5ce99374e8bce180e414ae6effa712325f689e0a5b96e281b"
+      }
+    ]
+  },
+  "note": "Live quotes checked before submission. Local reservation write delayed by rechecking offloaded exclusions. Matched every job against the exact preflight quote, digest and independent review. No duplicate calls."
+}

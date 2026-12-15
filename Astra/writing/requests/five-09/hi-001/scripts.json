@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-09/hi-001",
+    "context": "27e2b0e99b5f76e36a9aec48f64788e8e6626db0452d3e874dd4bd9b0cc62250",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "आवाज़ वाला नाम",
+    "parts": [
+      "अभी भी जाग रहे हो?",
+      "तुम मेरी आवाज़ सुनकर मेरा नाम रखो, मैं तुम्हारी सुनकर तुम्हारा। असली नाम बाद में।",
+      "हायमा पर बात करें?"
+    ],
+    "callpart": 2,
+    "roman": "Abhi bhi jaag rahe ho? Tum meri aawaaz sunkar mera naam rakho, main tumhaari sunkar tumhaara. Asli naam baad mein. Haima par baat karein?",
+    "source": [
+      "HIN-14",
+      "HIN-08"
+    ],
+    "version": "2a6c97c9293953f0121899de99fbab9359e553bd109d0fce40978027a5af5008",
+    "flags": [],
+    "words": 24,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "HI-B0177",
+      "similarity": 0.101,
+      "coverage": 0.121,
+      "exact": false
+    },
+    "variant_coverage": 0.114
+  }
+]

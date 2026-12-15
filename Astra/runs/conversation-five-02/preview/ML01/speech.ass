@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Malayalam Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.15,Spoken,,0,0,0,,{\fs78}എനിക്കൊരു പഴയ {\1c&HAD66FF&}പാട്ടിന്റെ{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.15,0:00:02.17,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}ആദ്യത്തെ{\1c&HFFFFFF&} വരി മാത്രമേ
+Dialogue: 0,0:00:02.17,0:00:02.84,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}ഓർമ്മയുള്ളൂ.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.84,0:00:03.76,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}ഞാനൊന്ന്{\1c&HFFFFFF&} മൂളിയാൽ
+Dialogue: 0,0:00:03.76,0:00:04.89,Spoken,,0,0,0,,{\fs78}ചിലപ്പോ {\1c&HAD66FF&}നിങ്ങൾക്ക്{\1c&HFFFFFF&}\Nപിടി കിട്ടും.
+Dialogue: 0,0:00:04.89,0:00:05.59,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}നമുക്കൊന്ന്{\1c&HFFFFFF&} നോക്കാം.
+Dialogue: 0,0:00:05.59,0:00:06.79,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}ഹൈമയിൽ{\1c&HFFFFFF&} സംസാരിച്ചാലോ?

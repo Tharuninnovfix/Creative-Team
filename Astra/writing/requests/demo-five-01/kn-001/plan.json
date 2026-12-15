@@ -1,0 +1,28 @@
+{
+  "request": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+  "cards": [
+    {
+      "exercise": {
+        "moment": "just before changing the subject",
+        "imagined_reply": "he guesses the wrong reason",
+        "possible_turn": "she makes room for him to finish"
+      },
+      "id": "KN01",
+      "batch": 1,
+      "source": [
+        "KAN-14",
+        "KAN-13"
+      ],
+      "hook": "contradiction",
+      "need": "company",
+      "opening_lesson": "The gap between saying something and living it can carry the story.",
+      "body_lesson": "Repeat a time-related word with changed meaning.",
+      "watch": [
+        "Do not diagnose the listener.",
+        "Avoid claims of constant access."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "Voiceover"
+    }
+  ]
+}

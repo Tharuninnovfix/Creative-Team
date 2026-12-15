@@ -1,0 +1,92 @@
+[
+  {
+    "index": 0,
+    "id": "TA01",
+    "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+    "kind": "image",
+    "cues": [
+      "ஒரே ஒரு தடவை “கோவமே இல்ல”ன்னு சிரிக்காம சொல்லேன்.",
+      "ஐயோ, எனக்கே சிரிப்பு வருது!",
+      "ஹைமால வீடியோ கால் பண்ணலாமா?"
+    ],
+    "params": {
+      "model": "nano_banana_pro",
+      "count": 1,
+      "aspect_ratio": "9:16",
+      "resolution": "2k",
+      "prompt": "Photoreal vertical 9:16 medium phone portrait at eye level, waist up. A fictional 34-year-old adult Indian woman. Fictional adult Tamil speaker. Face: long oval face, softly sculpted cheeks with a subtle hollow, softly hooded lids and a long brow line, a prominent straight profile, a narrow upper lip and a long smile line, a long curved chin. Hair and styling: short curls with an open forehead, soft plum liner and hammered silver hoops. Tall frame with a longer torso and a gentle curve into the hips. She wears a well-fitted, securely lined opaque Sapphire satin nightdress, ivory lace edging and lined hem inset. A Chennai apartment in the evening beside a warm shaded table lamp and a half-read book. Cool shadows beyond a curtained window. She presses her lips together to hide a smile, chin tucked a touch, eyes bright. Gentle window or practical side light, flattering natural skin texture, realistic facial detail. Eye line near upper third with clear headroom, mouth unobstructed. Friendly, intimate everyday phone footage. No visible phone, beauty filter, branding, text, subtitles, watermark or other people."
+    }
+  },
+  {
+    "index": 1,
+    "id": "TE01",
+    "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+    "kind": "image",
+    "cues": [
+      "ఒక్కసారి మేడమ్ అనకుండా పిలవవా?",
+      "“ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి!",
+      "హైమాలో వీడియో కాల్ చేద్దామా?"
+    ],
+    "params": {
+      "model": "nano_banana_pro",
+      "count": 1,
+      "aspect_ratio": "9:16",
+      "resolution": "2k",
+      "prompt": "Photoreal vertical 9:16 medium phone portrait at eye level, waist up. A fictional 24-year-old adult Indian woman. Fictional adult Telugu speaker. Face: compact round face, a pair of small dimples that appear in motion, gently downturned eyes and fine curved brows, a softly sloping profile, a resting mouth that lifts slightly on one side, a slim chin with a small central dimple. Hair and styling: side-parted waves falling just below the jaw, a fresh bare-face look with a narrow watch. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. She wears a well-fitted, securely lined opaque Ivory dotted halter dress with a fitted empire seam. A lived-in Hyderabad home, seated next to a sunlit window, a terracotta pot and sunlit leaves softly out of focus. She looks straight at the lens with a playful raised eyebrow, one cheek already dimpling. Gentle window or practical side light, flattering natural skin texture, realistic facial detail. Eye line near upper third with clear headroom, mouth unobstructed. Friendly, intimate everyday phone footage. No visible phone, beauty filter, branding, text, subtitles, watermark or other people."
+    }
+  },
+  {
+    "index": 2,
+    "id": "KN01",
+    "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+    "kind": "image",
+    "cues": [
+      "ಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ!",
+      "ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ!",
+      "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+    ],
+    "params": {
+      "model": "nano_banana_pro",
+      "count": 1,
+      "aspect_ratio": "9:16",
+      "resolution": "2k",
+      "prompt": "Photoreal vertical 9:16 medium phone portrait at eye level, waist up. A fictional 25-year-old adult Indian woman. Fictional adult Kannada speaker. Face: wide heart-shaped face, a gentle ridge below the eyes, wide-set eyes under soft arches, a slight convex bend at the bridge, a wide mouth with a softly curved upper lip, a softly rounded chin. Hair and styling: wavy lob with a single loose curl at the brow, softly smudged liner and glass bead drops. Slightly narrower shoulders, natural waist and a fuller line through the hip. She wears a well-fitted, securely lined opaque Grey marled halter dress with a knotted front and long tie. A Bengaluru flat at night by a wood bookshelf, amber lamp behind and soft warm light on both eyes. She tilts her head in amused disbelief, a relaxed hand at chest level. Gentle window or practical side light, flattering natural skin texture, realistic facial detail. Eye line near upper third with clear headroom, mouth unobstructed. Friendly, intimate everyday phone footage. No visible phone, beauty filter, branding, text, subtitles, watermark or other people."
+    }
+  },
+  {
+    "index": 3,
+    "id": "ML01",
+    "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+    "kind": "image",
+    "cues": [
+      "എന്നെ നോക്കി പാടാൻ നാണമാണോ?",
+      "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?",
+      "ഞാൻ കണ്ണടച്ചോളാം… ഒരെണ്ണം!"
+    ],
+    "params": {
+      "model": "nano_banana_pro",
+      "count": 1,
+      "aspect_ratio": "9:16",
+      "resolution": "2k",
+      "prompt": "Photoreal vertical 9:16 medium phone portrait at eye level, waist up. A fictional 35-year-old adult Indian woman. Fictional adult Malayalam speaker. Face: soft square face, a natural crease high on the right cheek, large dark eyes and a slight lift in the left brow, a straight, fine bridge, a gentle asymmetry at the left lip corner, a short rounded chin. Hair and styling: high curly ponytail with loose edges, a satin-finish lip and a narrow gold cuff. Balanced shoulders and hips, naturally defined waist and softly rounded outline. She wears a well-fitted, securely lined opaque Midnight blue satin column with a folded off-shoulder neckline. A Kerala verandah at dusk, warm wall light and a cane chair, dark garden foliage behind. Both eyes open, head tipped to one side, expectantly listening. Gentle window or practical side light, flattering natural skin texture, realistic facial detail. Eye line near upper third with clear headroom, mouth unobstructed. Friendly, intimate everyday phone footage. No visible phone, beauty filter, branding, text, subtitles, watermark or other people."
+    }
+  },
+  {
+    "index": 4,
+    "id": "HI01",
+    "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+    "kind": "image",
+    "cues": [
+      "उफ़, फिर से सेल्फ़ी?",
+      "हायमा पे वीडियो कॉल करें?",
+      "मुझे पोज़ से पहले वाली मुस्कान देखनी है।"
+    ],
+    "params": {
+      "model": "nano_banana_pro",
+      "count": 1,
+      "aspect_ratio": "9:16",
+      "resolution": "2k",
+      "prompt": "Photoreal vertical 9:16 medium phone portrait at eye level, waist up. A fictional 20-year-old adult Indian woman. Fictional adult Hindi speaker. Face: diamond-shaped face, a shallow left dimple when amused, deep-set eyes and straight full brows, a softly curved profile, a relaxed mouth with naturally upturned corners, a tapered chin. Hair and styling: half-up twist secured with a small barrette, a terracotta tint and slim geometric studs. Rounded silhouette with a subtle waist transition and relaxed posture. She wears a well-fitted, securely lined opaque Leaf-green ribbed athletic unitard with a scoop neckline. A sunlit apartment entryway after a morning walk, soft indirect window light, blurred plants and a canvas tote on a wall hook. She briefly holds a posed smile with her head angled as if taking a selfie. Gentle window or practical side light, flattering natural skin texture, realistic facial detail. Eye line near upper third with clear headroom, mouth unobstructed. Friendly, intimate everyday phone footage. No visible phone, beauty filter, branding, text, subtitles, watermark or other people."
+    }
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-09/kn-001",
+      "id": "KN01",
+      "version": "5bddea6459c9cabe7bd51df6f5eac131b96a486b94f7bc47980fcd3c0adf8ab6",
+      "lang": "kn",
+      "parts": [
+        "ದಿನವಿಡೀ ಫೋನಲ್ಲಿ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ.",
+        "ಆದ್ರೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ನನ್ನ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸುತ್ತೆ. ನಿಂಗೂ ಹಾಗೇನಾ?",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+      ],
+      "roman": "Dinavidee phonalli maataadi saakappaa antheeni. Aadre kelasa mugida mele nanna dina hegiththu antha yaarigaadru helbeku ansuththe. Ningoo haagenaa? Haimaadalli maataadonaa?",
+      "invitation": "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?",
+      "limit": 8,
+      "check": "Check the address and verb ending together. Preserve natural Kannada contractions. Read every borrowed word in context.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

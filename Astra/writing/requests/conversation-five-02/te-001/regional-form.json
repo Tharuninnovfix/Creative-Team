@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "conversation-five-02/te-001",
+      "id": "TE01",
+      "version": "b706c70b3bc367ff50e760d0ef86b9a3996de33795f7a2588b58f8583cd983ed",
+      "lang": "te",
+      "parts": [
+        "నేను అందంగా ఉన్నానని చెప్పాలనుకుంటున్నావా?",
+        "అయితే అందం అనే మాట వాడకుండా చెప్పగలవా? నాలో నీకు ఏం నచ్చిందో వినాలని ఉంది.",
+        "హైమాలో నాతో మాట్లాడతావా?"
+      ],
+      "roman": "Nenu andamgaa unnaanani cheppaalanukuntunnaavaa? Aithe andam ane maata vaadakundaa cheppagalavaa? Naalo neeku em nachchindo vinaalani undi. Haimālo naatho maatlaadathaavaa?",
+      "invitation": "హైమాలో నాతో మాట్లాడతావా?",
+      "limit": 8,
+      "check": "Pick nuvvu or meeru and keep the related verb endings. Check the length of the last question.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

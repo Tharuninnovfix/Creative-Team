@@ -1,0 +1,28 @@
+{
+  "request": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+  "cards": [
+    {
+      "exercise": {
+        "moment": "after somebody says they are fine",
+        "imagined_reply": "he offers a practical solution",
+        "possible_turn": "she catches herself doing it too"
+      },
+      "id": "TA01",
+      "batch": 1,
+      "source": [
+        "TAM-09",
+        "TAM-08"
+      ],
+      "hook": "small request",
+      "need": "curiosity",
+      "opening_lesson": "Test the listener’s willingness with a small conversational lead-in.",
+      "body_lesson": "Ask which kind of interaction fits the listener.",
+      "watch": [
+        "Avoid stacking questions.",
+        "Opening wording needs verification."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "Voiceover"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ten-03",
+    "ids": [
+      "TA01",
+      "TA02",
+      "TE01",
+      "TE02",
+      "KN01",
+      "KN02",
+      "ML01",
+      "ML02",
+      "HI01",
+      "HI02"
+    ],
+    "permission": "Up to 336 credits, including two fresh replacements if blocked",
+    "cap": 280,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true,
+    "blocked_replacement_only": 56,
+    "total_cap": 336
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "90ff5b735fa1cf1037e02e41ef391c4fbb6319257dc97346fe516e89af9df97c",
+      "kind": "video",
+      "cues": [
+        "நைட் ஷிப்ட்ல கடைசி ஒரு மணி நேரம் மட்டும் நகரவே மாட்டேங்குதுல்ல?",
+        "எனக்கும் அப்படித்தான். யாராவது பேச ஆரம்பிச்சா மட்டும் மணி பறக்கும்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Give the long opening a wry inflection. Shoulders ease as the idea of company brightens her voice. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Tamil:\nநைட் ஷிப்ட்ல கடைசி ஒரு மணி நேரம் மட்டும் நகரவே மாட்டேங்குதுல்ல? எனக்கும் அப்படித்தான். யாராவது பேச ஆரம்பிச்சா மட்டும் மணி பறக்கும். ஹைமால பேசலாமா?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "b0b7fb0b-fffc-4b49-b27a-dfdca32bf20d"
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "id": "TA02",
+      "version": "dadd2f7f74664062d061bc6911790e8da7758f69407cbc5950142770207350a6",
+      "kind": "video",
+      "cues": [
+        "என்னைக் கிண்டல் பண்ணணும்னு தோணுதா?",
+        "நான் சீரியஸா முகத்தை வச்சுக்க முயற்சி பண்றேன். எவ்வளவு நேரம் தாங்குறேன்னு பாப்போம்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Try to look serious while speaking. Let a grin escape on the challenge without laughing or stopping. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Tamil:\nஎன்னைக் கிண்டல் பண்ணணும்னு தோணுதா? நான் சீரியஸா முகத்தை வச்சுக்க முயற்சி பண்றேன். எவ்வளவு நேரம் தாங்குறேன்னு பாப்போம். ஹைமால பேசலாமா?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "d6960610-7227-42d8-bc40-5d3ea3f3e7d1"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "id": "TE01",
+      "version": "e08177416d9407901f53d8d01b2f39781cbd2ee55902c6a12614e07ac91376c1",
+      "kind": "video",
+      "cues": [
+        "రేపు మాట్లాడదాం అంటే ఏ రేపో ఎప్పుడైనా ఆలోచించావా?",
+        "మా ఫ్రెండ్స్‌కి ఆ రేపు ఎప్పటికీ రాదు. నాకైతే నీతో ఇప్పుడే మాట్లాడాలని ఉంది.",
+        "హైమాలో మాట్లాడదామా?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Shade each mention of tomorrow differently. Straighten slightly as the complaint turns into sincere interest, stressing ఇప్పుడే. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Telugu:\nరేపు మాట్లాడదాం అంటే ఏ రేపో ఎప్పుడైనా ఆలోచించావా? మా ఫ్రెండ్స్‌కి ఆ రేపు ఎప్పటికీ రాదు. నాకైతే నీతో ఇప్పుడే మాట్లాడాలని ఉంది. హైమాలో మాట్లాడదామా?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "b5504968-371c-4b1a-bad9-1d2924a4ede2"
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "id": "TE02",
+      "version": "3dce224cfc8343765cc50f26804de098565e935ca66cc5a50de68559236b7df9",
+      "kind": "video",
+      "cues": [
+        "మొదటి ప్రశ్న నీదా నాదా? సరే నాదే అనుకుందాం.",
+        "నీకు నాలా గలగలా మాట్లాడే అమ్మాయి ఇష్టమా లేక సిగ్గుపడే అమ్మాయి ఇష్టమా?",
+        "హైమాలో చెప్తావా?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Answer her own question immediately with a tiny nod. Let the lively delivery soften on the shy alternative without imitating another voice. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Telugu:\nమొదటి ప్రశ్న నీదా నాదా? సరే నాదే అనుకుందాం. నీకు నాలా గలగలా మాట్లాడే అమ్మాయి ఇష్టమా లేక సిగ్గుపడే అమ్మాయి ఇష్టమా? హైమాలో చెప్తావా?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "8612d7fa-3f61-4bda-9390-55fbe2586055"
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "id": "KN01",
+      "version": "2ff23dcaccf261b79ef6e8dd6edd6b2ae87f7431457b23aa2156a297b5e35767",
+      "kind": "video",
+      "cues": [
+        "ಪದಗಳ ಆಟ ಆಡೋಣ್ವಾ? ಮೊದಲ ಪದ ನನ್ನದು, ಮಳೆ.",
+        "ಈಗ ಳೆ ಅಂತ ಶುರು ಮಾಡೋ ಪದ ಹುಡುಕ್ತಿದ್ದೀರಾ? ಸರಿ, ಬೇರೆ ಪದ ಕೊಡ್ತೀನಿ.",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Clearly sound ಮಳೆ and the standalone ಳೆ. Tip her head as she catches the trap and offer the rescue without waiting. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Kannada:\nಪದಗಳ ಆಟ ಆಡೋಣ್ವಾ? ಮೊದಲ ಪದ ನನ್ನದು, ಮಳೆ. ಈಗ ಳೆ ಅಂತ ಶುರು ಮಾಡೋ ಪದ ಹುಡುಕ್ತಿದ್ದೀರಾ? ಸರಿ, ಬೇರೆ ಪದ ಕೊಡ್ತೀನಿ. ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "25754409-0fad-4536-816e-189ccf5b41ad"
+          }
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "id": "KN02",
+      "version": "cd8374ec3978ce69ebfaa728135a4173ce647e0a5054aee10dd522c30b9e6b68",
+      "kind": "video",
+      "cues": [
+        "ಕ್ರಿಕೆಟ್ ಅಂದ್ರೆ ನನಗೆ ಇಷ್ಟ ಇಲ್ಲ ಅಂತ ಹೇಳ್ತೀನಿ.",
+        "ಆದ್ರೆ ಕೊನೆ ಬಾಲಿಗೆ ಆರು ರನ್ ಬೇಕಾದ್ರೆ ನನಗಿಂತ ಜೋರಾಗಿ ಯಾರೂ ಕೂಗಲ್ಲ. ನಿಮ್ಮ ಟೀಮ್ ಯಾವುದು?",
+        "ಹೈಮಾದಲ್ಲಿ ಹೇಳ್ತೀರಾ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Lean in slightly as the last ball comes up. Let competitive delight emerge in speech without shouting, cheering or a sports cutaway. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Kannada:\nಕ್ರಿಕೆಟ್ ಅಂದ್ರೆ ನನಗೆ ಇಷ್ಟ ಇಲ್ಲ ಅಂತ ಹೇಳ್ತೀನಿ. ಆದ್ರೆ ಕೊನೆ ಬಾಲಿಗೆ ಆರು ರನ್ ಬೇಕಾದ್ರೆ ನನಗಿಂತ ಜೋರಾಗಿ ಯಾರೂ ಕೂಗಲ್ಲ. ನಿಮ್ಮ ಟೀಮ್ ಯಾವುದು? ಹೈಮಾದಲ್ಲಿ ಹೇಳ್ತೀರಾ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "b4ff8009-9adc-4387-a051-d28b59a42fa4"
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "id": "ML01",
+      "version": "1c1d52f5a5e721e3dbb90df4956a810c047770615e4d3f24bbf9ed3d78fc153a",
+      "kind": "video",
+      "cues": [
+        "എന്തുണ്ട് വിശേഷം എന്ന് ചോദിച്ചാൽ ഒന്നുമില്ലെന്ന് പറയല്ലേ.",
+        "ഇന്ന് എനിക്ക് പറ്റിയ ഒരു അബദ്ധം ആദ്യം ഞാൻ പറയാം. കേട്ടാൽ ചിരിച്ചു പോകും.",
+        "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Draw her chin in a fraction when admitting the mistake. Keep amusement in the voice without a separate laugh. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Malayalam:\nഎന്തുണ്ട് വിശേഷം എന്ന് ചോദിച്ചാൽ ഒന്നുമില്ലെന്ന് പറയല്ലേ. ഇന്ന് എനിക്ക് പറ്റിയ ഒരു അബദ്ധം ആദ്യം ഞാൻ പറയാം. കേട്ടാൽ ചിരിച്ചു പോകും. ഹൈമയിൽ സംസാരിച്ചാലോ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "ed97ae8f-3214-418c-80e4-d26ee2d27316"
+          }
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "id": "ML02",
+      "version": "b23a66404e61f3152e352547274f9e3bf331fc761b84fb228db622934137674d",
+      "kind": "video",
+      "cues": [
+        "എന്നെ കണ്ടിട്ട് ഏത് നാട്ടുകാരിയാണെന്ന് മനസ്സിലായോ?",
+        "വൈകിട്ട് വീട്ടിൽ അമ്മയെ വിളിക്കുമ്പോഴാ എന്റെ നാട്ടുഭാഷ പുറത്തു വരുന്നത്.",
+        "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Let a knowing smile emerge on അമ്മയെ. Keep the local cadence natural and carry the memory straight into the invitation. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Malayalam:\nഎന്നെ കണ്ടിട്ട് ഏത് നാട്ടുകാരിയാണെന്ന് മനസ്സിലായോ? വൈകിട്ട് വീട്ടിൽ അമ്മയെ വിളിക്കുമ്പോഴാ എന്റെ നാട്ടുഭാഷ പുറത്തു വരുന്നത്. ഹൈമയിൽ സംസാരിച്ചാലോ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "17355f1e-3b78-4958-95b2-e6174f070967"
+          }
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "id": "HI01",
+      "version": "ea9e9ca1e27b1655d7d39036cb383b2a1e53477525f34afe5438831e2be8aaba",
+      "kind": "video",
+      "cues": [
+        "नए शहर में रात को अपने घर की याद आती है ना?",
+        "मुझे अपनी बोली में कोई नाम से बुला ले, बस वही काफ़ी है।",
+        "हायमा पे बात करें?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Let the face soften on the thought of hearing her name. A tiny chin dip adds recognition without sounding sad or whispering. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Hindi:\nनए शहर में रात को अपने घर की याद आती है ना? मुझे अपनी बोली में कोई नाम से बुला ले, बस वही काफ़ी है। हायमा पे बात करें?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "0ae1d210-8c38-4747-8bb2-d0243dcb5241"
+          }
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "id": "HI02",
+      "version": "38c07ee932acea90a7b390e009e139afde2e0490c52fa6b8187969a91b82c846",
+      "kind": "video",
+      "cues": [
+        "कभी किसी को अपनी परेशानी बताई और बदले में पूरा लेक्चर मिल गया?",
+        "मुझे भी बड़ा गुस्सा आता है। आज तुम बोलो, मैं बस सुनूँगी।",
+        "हायमा पे बात करें?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Briefly tighten the mouth on the lecture complaint, release into a small reassuring nod on आज तुम बोलो. Keep speaking throughout. Run the questions together as speech to one person. Begin the final short question by 6.1 seconds so it lands clearly before the end. Hold vowel sounds and final consonants fully. No silence at punctuation. No screen UI. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Only spoken dialogue in Hindi:\nकभी किसी को अपनी परेशानी बताई और बदले में पूरा लेक्चर मिल गया? मुझे भी बड़ा गुस्सा आता है। आज तुम बोलो, मैं बस सुनूँगी। हायमा पे बात करें?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "d9474ddd-5acd-4e54-a33c-6ebfaeaae47a"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:hvCR6LEszuv3wtIXGNK8YQ",
+      "credits_exact": 26,
+      "digest": "b658660566d40a4c8f2cc6c9b3e6c05ebbc12b4cfce8614f1f4a44f8f4a2256f"
+    },
+    {
+      "index": 1,
+      "quote_ref": "quote:7eIffJsCirJks_A62RkBDA",
+      "credits_exact": 26,
+      "digest": "68fe857525d9239cf72f140ba422dd9a4e645433b00209c8b424752f26fc0087"
+    },
+    {
+      "index": 2,
+      "quote_ref": "quote:Cpd3W3amD7k8ukdvPAU3sA",
+      "credits_exact": 26,
+      "digest": "aebf8f7069f377073fc4584d2b63ad22609433a5a084fb7e4caf61aa2e47f51b"
+    },
+    {
+      "index": 3,
+      "quote_ref": "quote:fqtvQEcdic3EjPC_dRS3Nw",
+      "credits_exact": 26,
+      "digest": "1ccc276bd7a97fc82c21690062aab25e5633ce79a3ec00fed4a250349f1b0de6"
+    },
+    {
+      "index": 4,
+      "quote_ref": "quote:8jjWOZaNznNc2BdlITxDyA",
+      "credits_exact": 26,
+      "digest": "632160d61f42c8ee980ad010d1f2823523acaab013bd8f7575016eaa45f7e9d7"
+    },
+    {
+      "index": 5,
+      "quote_ref": "quote:OtMZQwMV0JXgNBRlQQ40uA",
+      "credits_exact": 26,
+      "digest": "3a8e4b95597324910da1ccdfb64e5f4f8c0db257a0a151280822a8893cfc59e4"
+    },
+    {
+      "index": 6,
+      "quote_ref": "quote:pIL0vooE9LJD4wQ4B80jqg",
+      "credits_exact": 26,
+      "digest": "9a250e074c49f48031ecf189140717aac60874a71b19c08549849d6f679bd33f"
+    },
+    {
+      "index": 7,
+      "quote_ref": "quote:9f8sk_03wWx3czOI-ZZcxg",
+      "credits_exact": 26,
+      "digest": "630b9db5378012a955f6ae83bc7fe261e86f53d87df8f0e0d5cd783ba4dd154f"
+    },
+    {
+      "index": 8,
+      "quote_ref": "quote:Qml4XX2GmXOPOZt9hCVlPQ",
+      "credits_exact": 26,
+      "digest": "38b09cb74af6571c1ad0939b17c8a40ee32b480bb5ed40744b6cbfe7ad69e053"
+    },
+    {
+      "index": 9,
+      "quote_ref": "quote:pfvHtio_1IusPeXdzCqu6Q",
+      "credits_exact": 26,
+      "digest": "7700b11fa95c4f11bfabb71b3d9014931345d282571724748cafb54fe75f39d2"
+    }
+  ],
+  "total": "260"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ta-earrings-01",
+  "app": "Haima",
+  "stage": "preview-only",
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+      "words": "தோடா, ஜிமிக்கியா? ரெண்டும்னு சொன்னா இப்படியே கிளம்பிடுவேன்! ஹைமால வீடியோ கால் பண்ணி நீயே சொல்லேன்.",
+      "casting": {
+        "origin": "ta-earrings-01",
+        "code": 842,
+        "hair": 5,
+        "finish": 18,
+        "tailoring": 9,
+        "guide": "C0356"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: compact round face, softly sculpted cheeks with a subtle hollow, dark expressive eyes set close together, a delicate bridge with a fuller nose tip, a broad lower lip with a fine upper edge, a soft point to the chin. Hair and styling: high curly ponytail with loose edges, light mascara and a pair of tiny huggie hoops.",
+      "outfit": "R032",
+      "age": 23,
+      "shape": "Soft waist",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman. Softly curvy with a fuller bust and hips, natural waist and realistic proportions. Design age 23. Rounded silhouette with a subtle waist transition and relaxed posture. Onyx satin cowl cami and matching relaxed shorts. Adapt the garment with a fine contrast topstitch along the waist. Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression. Dim surroundings with soft side light on her face and enough separation to see the garment edges."
+    }
+  ],
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ta-earrings-01",
+    "ids": [
+      "TA01"
+    ],
+    "permission": "Approve 34.5 credits for 1080p",
+    "cap": 34.5,
+    "per_item": 32.5,
+    "video_resolution": "1080p",
+    "no_retries": true
+  }
+}

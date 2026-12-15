@@ -1,0 +1,17 @@
+{
+  "file": "Videos/Tamil.mp4",
+  "sha256": "2ef3008deefb49a611c3c8232e9ffc131c31f6e8cb7e9475059ab82c96a276dc",
+  "frames": 172,
+  "pink_min": 339,
+  "one_caption_interval_per_frame": true,
+  "policy": "2026-12-14-review-08.json",
+  "speech_energy": {
+    "first_ms": 40,
+    "longest_low_ms": 200,
+    "tail_ms": 100
+  },
+  "dialogue_speed": 0.813953488372093,
+  "video_job": "0e8cff52-2cc4-4ba4-8239-29934bbadb74",
+  "recording": "Pothavillaye Karaoke",
+  "publication": false
+}

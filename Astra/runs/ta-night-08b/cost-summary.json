@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "credits": 2,
+      "quoted_model": "nano_banana_pro",
+      "job": "51a914c6-b8ab-4133-b0c1-e33f5b1ab441",
+      "verified_model": "nano_banana_pro",
+      "ref": "quote:_TlMCx5hzI8vdjq7UWu7IA"
+    },
+    {
+      "credits": 2,
+      "quoted_model": "nano_banana_pro",
+      "job": "9daad107-6256-47d7-8bb9-04a7c0299378",
+      "verified_model": "nano_banana_pro",
+      "ref": "quote:AEItD4GkOt2YNilPgsERGg"
+    },
+    {
+      "credits": 26,
+      "quoted_model": "gemini_omni_flash_1_2",
+      "job": "7de1ab5a-1741-4d57-9417-7636e84f07e5",
+      "verified_model": "gemini_omni_flash_1_2",
+      "ref": "quote:yXyMTbPovOUbT8LvWdA-wg"
+    }
+  ],
+  "total": 30,
+  "still_replacements": 1,
+  "video_retries": 0,
+  "scope": "Tamil private preview only"
+}

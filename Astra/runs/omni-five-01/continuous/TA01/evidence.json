@@ -1,0 +1,99 @@
+{
+  "kept_frames": [
+    [
+      24,
+      47
+    ],
+    [
+      50,
+      95
+    ],
+    [
+      133,
+      170
+    ],
+    [
+      195,
+      235
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.04167,
+  "cut_seconds": 2.83333,
+  "times": [
+    [
+      0,
+      0.98
+    ],
+    [
+      0.98,
+      1.87
+    ],
+    [
+      1.87,
+      2.85
+    ],
+    [
+      2.85,
+      4.41
+    ],
+    [
+      4.41,
+      6.04
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 313,
+      "dark": 877
+    },
+    {
+      "frame": 11,
+      "bright": 310,
+      "dark": 976
+    },
+    {
+      "frame": 34,
+      "bright": 411,
+      "dark": 1463
+    },
+    {
+      "frame": 56,
+      "bright": 490,
+      "dark": 1546
+    },
+    {
+      "frame": 87,
+      "bright": 569,
+      "dark": 2252
+    },
+    {
+      "frame": 125,
+      "bright": 759,
+      "dark": 2631
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "source": "226e4a4dcbb2719e96ddfd46e1374ca41308b9c6f53a234d171b8f131c9d3141",
+  "job": "5eed92d7-7978-47c2-a9e7-adb60cc689c7",
+  "image_job": "09697b1e-abb8-4498-9c6f-37c57c6d264b",
+  "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+  "audio": "SHA256=e000e3842630fbfca83ba9831eb227d350904ccae968510db2cf43262251cc9a",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.83333,
+  "phrases": [
+    "ஒரே ஒரு தடவை",
+    "“கோவமே இல்ல”ன்னு",
+    "சிரிக்காம சொல்லேன்.",
+    "ஐயோ, எனக்கே சிரிப்பு வருது!",
+    "ஹைமால வீடியோ கால் பண்ணலாமா?"
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "381303ede519458a7b4b6db3426b94cb8ff76a482ddf598a8af0a9391354cb90",
+  "state": "Private QC edit only. Speech holds retained."
+}

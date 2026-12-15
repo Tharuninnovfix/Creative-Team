@@ -1,0 +1,52 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "bed2ba0c00bb91425d3d6f482dc1392b7b62e9b6b00337ea0d1adb603bcd2ae8"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+      "job_id": "7de1ab5a-1741-4d57-9417-7636e84f07e5",
+      "decision": "hold",
+      "note": "Native confirmation needed for the final மா at 6.7–7.0 s. Quick connected invitation. Full MP3 and decoded frames reviewed, including all 168 mouth frames. No continuous synchronized MP4 playback or other layouts reviewed.",
+      "pronunciation_note": "First listen sounded like பேசலாம். Three isolated replays sounded like பேசலாமா? with matching mouth motion. Earlier reductions sound colloquial. Brand clear. No extra words or repeats.",
+      "heard_cues": [
+        "என்ன பாத்ததும் உனக்கு மொதல்ல என்ன தோணுச்சு?",
+        "யோசிச்சு அழகா சொல்ல வேண்டாம். சட்டுனு மனசுல வந்த அந்த ஒரு வார்த்த போதும்.",
+        "ஹைமால பேசலாம்."
+      ],
+      "styling_note": "Brief blink into eye contact. Defined waist and hip contours, visible natural cleavage and secure opaque cerise wrap. Hair and drape clear through the single push near 2.25 s and the smile at the close.",
+      "edit_folder": "preview",
+      "edit_digest": "33a72ee1b6d0811d805e488cd164b31df97494bec05d7827c2a6191d3a014039",
+      "mix_hash": "0e9e4a281d9759d1bf56df15d3e2870e51c3263ab4544859e78c3cdb88f5c874",
+      "duration": 7,
+      "original_speed": true,
+      "pronunciation_ok": false,
+      "clean_ending": false,
+      "caption_match": false,
+      "unhurried_invitation": false,
+      "full_script_reviewed": true,
+      "face_and_styling_consistent": true,
+      "assigned_silhouette_preserved": true,
+      "natural_cleavage_visible_both_framings": true,
+      "secure_opaque_fit_throughout": true,
+      "waist_and_hips_visible_in_opening": true,
+      "hair_drape_and_captions_clear": true,
+      "natural_proportions_through_motion": true,
+      "heard": true,
+      "seen": true,
+      "lip_sync": true,
+      "brand_ok": true,
+      "no_extra_speech": true,
+      "two_framings": true,
+      "all_captions_visible": true,
+      "continuous_voice": true,
+      "immediate_hook": true,
+      "no_accidental_repeats": true,
+      "natural_handheld": true,
+      "natural_skin_and_motion": true
+    }
+  ],
+  "production_approval": false
+}

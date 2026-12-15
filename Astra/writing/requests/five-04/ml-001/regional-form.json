@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-04/ml-001",
+      "id": "ML01",
+      "version": "7adfd0c47b9b3aaa25b2905e4888c02e4c46bf6268188219668523d618ec6aa4",
+      "lang": "ml",
+      "parts": [
+        "എന്നെ കണ്ടിട്ട് നല്ല പതിഞ്ഞ ശബ്ദമാണെന്ന് തോന്നിയോ?",
+        "ആദ്യം കുറച്ചു മടിയാ. ഒന്ന് പരിചയമായാൽ പിന്നെ എന്റെ ശബ്ദം അടുത്ത വീട്ടിലും കേൾക്കും.",
+        "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+      ],
+      "roman": "Enne kandittu nalla pathinja shabdamaanennu thonniyo? Aadyam kurachu madiyaa. Onnu parichayamaayaal pinne ente shabdam adutha veettilum kelkkum. Haimayil samsaarichaalo?",
+      "invitation": "ഹൈമയിൽ സംസാരിച്ചാലോ?",
+      "limit": 8,
+      "check": "Pick the listener relationship first. Read the connected sounds between words and leave room for the last syllable.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

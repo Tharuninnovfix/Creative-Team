@@ -1,0 +1,45 @@
+[
+  {
+    "job": "0a67dd39-c427-460e-bf86-09635427878d",
+    "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+    "still_digest": "d1f9357bf87f42102bc55abbd4f0c31155ba30732c0157cf65b8681226cf09c0",
+    "comparison": "Fresh adult face, open mouth, clear eyes, natural skin and flyaways. Neutral room light and believable grille and furniture. Coherent shoulders, teeth, fabric and arms. The blue drape covers part of the scoop neckline in both crops. The requested visible cleavage and fuller silhouette are absent. Proceed under the new final-review-only instruction within the original 28-credit cap.",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true,
+    "casting_matches_brief": false,
+    "reference_proportions": false,
+    "neckline_visible_both_crops": false,
+    "natural_cleavage_and_secure_opaque_fit_both_crops": false,
+    "eyes_and_expression_read_in_both_crops": true,
+    "skin_texture_and_hair_edges_natural": true,
+    "expression_fits_opening_words": true,
+    "styling_review": {
+      "job": "0a67dd39-c427-460e-bf86-09635427878d",
+      "sha256": "10f86e22fdcc55c0ad70e14f3009ec2a0bba175b4ea344002604ca6eea927ad1",
+      "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+      "differences": [
+        "casting_matches_brief",
+        "reference_proportions",
+        "neckline_visible_both_crops",
+        "natural_cleavage_and_secure_opaque_fit_both_crops"
+      ],
+      "note": "Owner requested completion without intermediate creative approval. Cobalt sari falls across the scoop. Less open neckline and softer bust outline than preferred. Approved garment, secure opaque blouse. Face and lighting read well in both proposed framings. Keep this difference visible in the review record.",
+      "adult": true,
+      "original": true,
+      "secure_opaque_fit": true,
+      "face_and_hair_match": true,
+      "natural_anatomy": true,
+      "both_crops_checked": true,
+      "only_styling_differs": true,
+      "disclose_in_final_review": true
+    }
+  }
+]

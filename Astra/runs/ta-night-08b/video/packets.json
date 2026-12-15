@@ -1,0 +1,28 @@
+[
+  {
+    "index": 0,
+    "id": "TA01",
+    "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+    "kind": "video",
+    "cues": [
+      "என்னைப் பார்த்ததும் உனக்கு முதல்ல என்ன தோணுச்சு?",
+      "யோசிச்சு அழகா சொல்ல வேண்டாம். சட்டுன்னு மனசுல வந்த அந்த ஒரு வார்த்தை போதும்.",
+      "ஹைமால பேசலாமா?"
+    ],
+    "params": {
+      "model": "gemini_omni_flash_1_2",
+      "count": 1,
+      "aspect_ratio": "9:16",
+      "resolution": "1080p",
+      "prompt": "One natural handheld phone take at eye and ear height, with minute irregular wrist drift. Begin the question immediately in conversational Chennai Tamil. Her expression softens as she takes the pressure off him, then a small spontaneous smile emerges as she asks for that first single word. Keep her gaze connected throughout, without a silent laugh, exaggerated gesture or waiting for an answer. Maintain the standing composition and garment continuity. Carry the thought directly into a gentle, unhurried invitation over the final two seconds. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Keep the neckline open and the fit secure throughout. Preserve the waist, hip contours and natural proportions in motion. The camera stays at eye level. Let warmth show in the eyes as speech begins. Let a small smile grow with the words if the line is playful. A quieter line can stay thoughtful. Never hold a grin or pause to pose. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Onset 0.00 s. Question flows into reply at 2.25 s, last invitation starts near 6.25 s. Quiet indoor room tone. Speak only this Tamil dialogue: என்னைப் பார்த்ததும் உனக்கு முதல்ல என்ன தோணுச்சு? யோசிச்சு அழகா சொல்ல வேண்டாம். சட்டுன்னு மனசுல வந்த அந்த ஒரு வார்த்தை போதும். ஹைமால பேசலாமா?",
+      "mode": "image-to-video",
+      "duration": 8,
+      "medias": [
+        {
+          "role": "start_image",
+          "value": "9daad107-6256-47d7-8bb9-04a7c0299378"
+        }
+      ]
+    }
+  }
+]

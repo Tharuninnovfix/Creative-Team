@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "conversation-five-02/hi-001",
+      "id": "HI01",
+      "version": "892fcf13bcae6433ac2e079df4e3189889c5e189c0fdc40196eaacb283633ae5",
+      "lang": "hi",
+      "parts": [
+        "घर पहुँचने में अभी दो स्टेशन बाकी हैं?",
+        "तब तक एक खेल खेलें? मैं तुम्हारी आवाज़ सुनके बताऊँगी कि तुम मुस्कुरा रहे हो या नहीं।",
+        "हायमा पे बात करोगे?"
+      ],
+      "roman": "Ghar pahunchne mein abhi do station baaki hain? Tab tak ek khel khelen? Main tumhaari aawaaz sunke bataaungi ki tum muskura rahe ho ya nahin. Haayma pe baat karoge?",
+      "invitation": "हायमा पे बात करोगे?",
+      "limit": 8,
+      "check": "Keep tum or aap consistent. Check agreement with the actual speaker, especially when quoting another voice.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

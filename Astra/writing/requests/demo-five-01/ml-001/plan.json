@@ -1,0 +1,28 @@
+{
+  "request": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+  "cards": [
+    {
+      "exercise": {
+        "moment": "on returning to an empty room",
+        "imagined_reply": "he starts answering and stops",
+        "possible_turn": "she gives the ordinary phrase a second meaning"
+      },
+      "id": "ML01",
+      "batch": 1,
+      "source": [
+        "MAL-02",
+        "MAL-11"
+      ],
+      "hook": "experiment",
+      "need": "curiosity",
+      "opening_lesson": "Turn an abstract recommendation into a small experiment.",
+      "body_lesson": "Move from what is visible to something the viewer has to hear.",
+      "watch": [
+        "Unclear transcription. Verify the original before wording use.",
+        "No guarantee of reaching the presenter."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

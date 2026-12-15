@@ -1,0 +1,21 @@
+{
+  "seed": "ta-night-08",
+  "languages": {
+    "ta": {
+      "originals": 1,
+      "required": 1,
+      "selected": [
+        "ta-night"
+      ],
+      "shortfall": 0
+    }
+  },
+  "picks": {
+    "TA01": "ta-night"
+  },
+  "ready": true,
+  "recordings": {
+    "ta-night": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46"
+  },
+  "scope": "Private review. Check any missing recordings by language and mood before export."
+}

@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "conversation-five-02/kn-001",
+      "id": "KN01",
+      "version": "6c818ac3fd8f4850ffda22298d3eade677903d3d6d87472dbbfe33f2087aeea0",
+      "lang": "kn",
+      "parts": [
+        "ನೀವು ಕಥೆ ಹೇಳೋ ಮಧ್ಯೆ ನಾನು ಬಾಯಿ ಹಾಕಿದ್ರೆ ಬೇಜಾರಾಗುತ್ತಾ?",
+        "ನಿಮ್ಮ ಕಥೆ ಚೆನ್ನಾಗಿದ್ರೆ ಮುಂದೇನಾಯ್ತು ಅಂತ ಕೇಳದೆ ಇರೋಕೆ ನನ್ನ ಕೈಲಿ ಆಗಲ್ಲ.",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣ್ವಾ?"
+      ],
+      "roman": "Neevu kathe helo madhye naanu baayi haakidre bejaaraaguttaa? Nimma kathe chennaagidre mundenaythu antha kelade iroke nanna kaili aagalla. Haimaadalli maathaadonvaa?",
+      "invitation": "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣ್ವಾ?",
+      "limit": 8,
+      "check": "Check the address and verb ending together. Preserve natural Kannada contractions. Read every borrowed word in context.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

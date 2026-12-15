@@ -1,0 +1,103 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "repair",
+    "ids": [
+      "KN01",
+      "ML01"
+    ],
+    "cap": 56,
+    "per_item": 28,
+    "permission": "Owner explicitly requested rework and internal repairs for failures. Two additional portraits and two takes, 56 credits within 168.",
+    "video_resolution": "1080p",
+    "writing_request": "five-09",
+    "batch_cap": 168,
+    "prior_cost": 92
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "KN01",
+      "version": "5bddea6459c9cabe7bd51df6f5eac131b96a486b94f7bc47980fcd3c0adf8ab6",
+      "kind": "video",
+      "cues": [
+        "ದಿನವಿಡೀ ಫೋನಲ್ಲಿ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ.",
+        "ಆದ್ರೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ನನ್ನ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸುತ್ತೆ. ನಿಂಗೂ ಹಾಗೇನಾ?",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Keep the neckline open and the fit secure throughout. Preserve the waist, hip contours and natural proportions in motion. The camera stays at eye level. Let warmth show in the eyes as speech begins. Let a small smile grow with the words if the line is playful. A quieter line can stay thoughtful. Never hold a grin or pause to pose. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. One native Kannada woman. Let the opening sound wry and familiar. Release the tension around the eyes at the contrast, letting the left lip corner warm as she talks about sharing her day. Keep the longer middle thought moving clearly. Link both final questions in one breath without waiting for an answer. Start the workday complaint on frame one. Soften her expression at the contrast as the thought continues. Connect the recognition question directly to the invitation, reserving roughly two seconds for its complete ending. Exact dialogue: ದಿನವಿಡೀ ಫೋನಲ್ಲಿ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ. ಆದ್ರೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ನನ್ನ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸುತ್ತೆ. ನಿಂಗೂ ಹಾಗೇನಾ? ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "5d1ce38e-34a4-4101-b4d6-388030b4d75f"
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "id": "ML01",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "kind": "video",
+      "cues": [
+        "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി.",
+        "തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ?",
+        "ഹൈമയിൽ സംസാരിക്കാമോ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Keep the neckline open and the fit secure throughout. Preserve the waist, hip contours and natural proportions in motion. The camera stays at eye level. Let warmth show in the eyes as speech begins. Let a small smile grow with the words if the line is playful. A quieter line can stay thoughtful. Never hold a grin or pause to pose. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. One native Malayalam woman. Tell the incident directly without waving or turning around. Let the eyes widen slightly at the realization and one cheek lift as the actual recipient becomes clear. Keep speaking through the amusement. Let curiosity replace embarrassment and join the two closing questions smoothly, retaining the complete brand suffix. Speak on frame one, carrying the mistaken wave straight into the realization. Let her cheeks register the joke without a laugh break or reenactment. Join the two questions smoothly and leave roughly two seconds for the full invitation, including the brand suffix and final vowel. Exact dialogue: എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി. തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ? ഹൈമയിൽ സംസാരിക്കാമോ?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "90beb605-a0b5-4d14-932d-386b70602b9b"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "digest": "7d564b546c2dbcfbd38f9c95f544e08df173df362bf9ebe2daa8bcd98e86dac5",
+      "model": "gemini_omni_flash_1_2",
+      "credits_exact": 26,
+      "quote_ref": "quote:PVL2pXIhIY34qxALtG9Hwg",
+      "provider_quote": {
+        "cost": {
+          "credits": 26,
+          "credits_exact": 26
+        },
+        "quote_ref": "quote:PVL2pXIhIY34qxALtG9Hwg"
+      }
+    },
+    {
+      "index": 1,
+      "digest": "b9acc67bbd4437ef5c8372cd5a50d2257b7e43d36dd538c5c7d3526e2dcfaf7d",
+      "model": "gemini_omni_flash_1_2",
+      "credits_exact": 26,
+      "quote_ref": "quote:kAdim5Dzxg5-vcnUltJF3A",
+      "provider_quote": {
+        "cost": {
+          "credits": 26,
+          "credits_exact": 26
+        },
+        "quote_ref": "quote:kAdim5Dzxg5-vcnUltJF3A"
+      }
+    }
+  ],
+  "total": "52"
+}

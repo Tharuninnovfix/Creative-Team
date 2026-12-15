@@ -1,0 +1,51 @@
+{
+  "request": "978d54526171df8faa187ff9d851722da807b24d34634447fe31964acdb37906",
+  "cards": [
+    {
+      "exercise": {
+        "moment": "just before changing the subject",
+        "imagined_reply": "he notices she is stalling",
+        "possible_turn": "she goes first to make it easier"
+      },
+      "id": "TA01",
+      "batch": 1,
+      "source": [
+        "TAM-10",
+        "TAM-14"
+      ],
+      "hook": "quiet hour",
+      "need": "company",
+      "opening_lesson": "A quiet hour establishes intimacy without a long introduction.",
+      "body_lesson": "A hint of impatience implies a shared moment.",
+      "watch": [
+        "No claims about who is online.",
+        "No waiting or online-status assertion."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    },
+    {
+      "exercise": {
+        "moment": "when plans change at the last minute",
+        "imagined_reply": "he guesses the wrong reason",
+        "possible_turn": "she explains what she left unsaid"
+      },
+      "id": "TA02",
+      "batch": 1,
+      "source": [
+        "TAM-11",
+        "TAM-15"
+      ],
+      "hook": "habit",
+      "need": "novelty",
+      "opening_lesson": "Offer a tiny change to a familiar routine.",
+      "body_lesson": "Offer company at a plausible hour.",
+      "watch": [
+        "Avoid treating people as items to try.",
+        "Keep a consistent form of address. Avoid live status."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

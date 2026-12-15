@@ -1,0 +1,34 @@
+[
+  {
+    "round": "demo-five-01/hi-001",
+    "context": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "Before the pose",
+    "parts": [
+      "उफ़, फिर से सेल्फ़ी?",
+      "हायमा पे वीडियो कॉल करें?",
+      "मुझे पोज़ से पहले वाली मुस्कान देखनी है।"
+    ],
+    "callpart": 1,
+    "roman": "Uff, phir se selfie? Haima pe video call karein? Mujhe pose se pehle waali muskaan dekhni hai.",
+    "source": [
+      "HIN-02",
+      "HIN-01"
+    ],
+    "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+    "flags": [],
+    "words": 17,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "HI-B0294",
+      "similarity": 0.065,
+      "coverage": 0.129,
+      "exact": false
+    },
+    "variant_coverage": 0.101
+  }
+]

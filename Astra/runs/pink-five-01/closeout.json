@@ -1,0 +1,53 @@
+{
+  "owner_approval": "pending",
+  "drive_upload": false,
+  "quoted_credits": 140,
+  "retries": 0,
+  "files": [
+    {
+      "file": "Videos/Tamil.mp4",
+      "sha256": "54961486e932c78c740df35069897a4abd98456c982d6f643b94cd9c389a3274"
+    },
+    {
+      "file": "Videos/Tamil.srt",
+      "sha256": "ec0e5fa84575dac1b01a0612160daaaeea0422b9374254d39894906dccfc7bd8"
+    },
+    {
+      "file": "Videos/Telugu.mp4",
+      "sha256": "4d0b2924b97a1c04c125b31919ee72fd16702814aa87f83cc39c9b396fa7df36"
+    },
+    {
+      "file": "Videos/Telugu.srt",
+      "sha256": "73f198837e226c23849dc9cabf5069779a1cc865ccc6fbbd1c73607820d0f58a"
+    },
+    {
+      "file": "Videos/Kannada.mp4",
+      "sha256": "fcea1a0fbba0cbe9d9e3cfa5ba791fc70424550dd604d17b8043ed94accbe932"
+    },
+    {
+      "file": "Videos/Kannada.srt",
+      "sha256": "522ddf4e7ee7e457aefb4366774e345071878182118883e3dae5ac29caaa072c"
+    },
+    {
+      "file": "Videos/Malayalam.mp4",
+      "sha256": "15d7da14851934fab906afcef1ba73afc42178c9e1c79b58b5d48839f9b31fa1"
+    },
+    {
+      "file": "Videos/Malayalam.srt",
+      "sha256": "ba63346b58590bae8efd2f07646e72a42370aad7fb46acb49d738b6df6acc872"
+    },
+    {
+      "file": "Videos/Hindi.mp4",
+      "sha256": "87ced322def4bb96b835bef6d86e82da8d46db15d26efd957d6d26d195d90732"
+    },
+    {
+      "file": "Videos/Hindi.srt",
+      "sha256": "1e5927a6e23357538a8f38a307ccf68afd4f7c69dd50defd1b03dd5dd1f72238"
+    },
+    {
+      "file": "Review.html",
+      "sha256": "c687f5ce7563ecd0ef10142e71e9457f5cedd3b3213027f926ec0d932810267d"
+    }
+  ],
+  "checks": "Verified final MP4 and audio hashes, Nano Banana Pro stills and OmniFlash 1.2 source videos. All five show balanced shoulders and centered faces across both framings, natural home surroundings, direct dialogue and no staged props. Decoded captions have pink highlights, white text, dark outlines and intact native glyphs from frame zero through the ending."
+}

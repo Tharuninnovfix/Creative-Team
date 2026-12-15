@@ -1,0 +1,120 @@
+{
+  "zoom": {
+    "frame": 54,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 40,
+    "longest_low_ms": 160,
+    "tail_ms": 120
+  },
+  "kept_frames": [
+    [
+      5,
+      58
+    ],
+    [
+      73,
+      133
+    ],
+    [
+      145,
+      180
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.16667,
+  "cut_seconds": 2.23667,
+  "times": [
+    [
+      0,
+      0.84
+    ],
+    [
+      0.84,
+      2.27
+    ],
+    [
+      2.27,
+      3.35
+    ],
+    [
+      3.35,
+      4.72
+    ],
+    [
+      4.72,
+      6.17
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 250,
+      "dark": 1298,
+      "pink": 421
+    },
+    {
+      "frame": 10,
+      "bright": 249,
+      "dark": 1294,
+      "pink": 408
+    },
+    {
+      "frame": 37,
+      "bright": 522,
+      "dark": 1854,
+      "pink": 357
+    },
+    {
+      "frame": 67,
+      "bright": 287,
+      "dark": 1189,
+      "pink": 278
+    },
+    {
+      "frame": 96,
+      "bright": 522,
+      "dark": 2009,
+      "pink": 531
+    },
+    {
+      "frame": 130,
+      "bright": 454,
+      "dark": 1146,
+      "pink": 229
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      1008,
+      1792,
+      32,
+      94
+    ]
+  },
+  "source": "3cd5d4f5ab19e7f658a9d502b40f03088b5b83a21423081116199b94e2d889d6",
+  "job": "65f6236d-2016-4984-860d-c1bbc2ce0928",
+  "image_job": "6cd342f4-2cb4-4d55-a9c7-ae115b05602f",
+  "version": "39d78c3bf55d831a89fe026d3b7ac0aae8f131c46234a97e37b5c4b8a673ce6f",
+  "audio": "SHA256=ac753a1e87cc116067d4c429daa3f161bef916cd2531ee3957008c01ae7a0c12",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.23667,
+  "phrases": [
+    "தூங்கப் போறப்பதான்",
+    "உங்களுக்கும் பேசத் தோணுமா?",
+    "எனக்கு அந்த நேரத்துலதான்",
+    "ஊர்க்கதையெல்லாம் ஞாபகம் வரும்.",
+    "ஹைமால என்கிட்ட பேசலாமா?"
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "bec19943c436e3ab4dc2e754be485bac26f99c455b0e0f560c455f2e6822f444",
+  "state": "Private QC edit only. Speech holds retained."
+}

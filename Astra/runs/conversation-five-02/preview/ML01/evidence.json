@@ -1,0 +1,147 @@
+{
+  "zoom": {
+    "frame": 68,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 80,
+    "longest_low_ms": 180,
+    "tail_ms": 80
+  },
+  "kept_frames": [
+    [
+      9,
+      75
+    ],
+    [
+      83,
+      134
+    ],
+    [
+      142,
+      158
+    ],
+    [
+      162,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.79167,
+  "cut_seconds": 2.83167,
+  "times": [
+    [
+      0,
+      1.15
+    ],
+    [
+      1.15,
+      2.17
+    ],
+    [
+      2.17,
+      2.84
+    ],
+    [
+      2.84,
+      3.76
+    ],
+    [
+      3.76,
+      4.89
+    ],
+    [
+      4.89,
+      5.59
+    ],
+    [
+      5.59,
+      6.79
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 996,
+      "dark": 654,
+      "pink": 352
+    },
+    {
+      "frame": 13,
+      "bright": 989,
+      "dark": 811,
+      "pink": 352
+    },
+    {
+      "frame": 39,
+      "bright": 855,
+      "dark": 862,
+      "pink": 438
+    },
+    {
+      "frame": 60,
+      "bright": 569,
+      "dark": 536,
+      "pink": 632
+    },
+    {
+      "frame": 79,
+      "bright": 783,
+      "dark": 1087,
+      "pink": 412
+    },
+    {
+      "frame": 103,
+      "bright": 986,
+      "dark": 1634,
+      "pink": 435
+    },
+    {
+      "frame": 125,
+      "bright": 690,
+      "dark": 1085,
+      "pink": 476
+    },
+    {
+      "frame": 148,
+      "bright": 969,
+      "dark": 1529,
+      "pink": 472
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      936,
+      1664,
+      106,
+      100
+    ],
+    "cool": 0.35
+  },
+  "source": "9f3ee32890cfe8575477921711d3251b18152d320fb30eaffb2d23efa103938d",
+  "job": "9765c4dd-2cb3-415d-baa0-d4bac1b6fafd",
+  "image_job": "0c9088ca-3c28-466e-aa78-ef9d14943c8c",
+  "version": "c7772ffef68362ccef23038ace9ec24add4e83abb319680590869e69fe07a97c",
+  "audio": "SHA256=c9272b7521be3e9ce515599c563440532cca608d0bd50d6a0480ebad04189746",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.83167,
+  "phrases": [
+    "എനിക്കൊരു പഴയ പാട്ടിന്റെ",
+    "ആദ്യത്തെ വരി മാത്രമേ",
+    "ഓർമ്മയുള്ളൂ.",
+    "ഞാനൊന്ന് മൂളിയാൽ",
+    "ചിലപ്പോ നിങ്ങൾക്ക് പിടി കിട്ടും.",
+    "നമുക്കൊന്ന് നോക്കാം.",
+    "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+  ],
+  "output": "Malayalam.mp4",
+  "sha256": "2970d7e48d82fa852dc8642036d884f57ba0a0005d2b660e40c0af7934dac955",
+  "state": "Private QC edit only. Speech holds retained."
+}

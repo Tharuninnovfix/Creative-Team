@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-04/hi-001",
+      "id": "HI01",
+      "version": "34444b55cfd04281b372abf2c6bb562844536ebdbfd4bc5d7153ae099842c0af",
+      "lang": "hi",
+      "parts": [
+        "अभी जो रील देखकर हँसे हो ना, वो मुझे मत भेजना।",
+        "तुम बताना क्या हुआ था। मुझे तो कहानी से ज़्यादा तुम्हारी हँसी सुननी है।",
+        "हायमा पे बात करें?"
+      ],
+      "roman": "Abhi jo reel dekhkar hanse ho na, woh mujhe mat bhejna. Tum bataana kya hua tha. Mujhe toh kahaani se zyaada tumhaari hansi sunni hai. Haayma pe baat karein?",
+      "invitation": "हायमा पे बात करें?",
+      "limit": 8,
+      "check": "Keep tum or aap consistent. Check agreement with the actual speaker, especially when quoting another voice.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

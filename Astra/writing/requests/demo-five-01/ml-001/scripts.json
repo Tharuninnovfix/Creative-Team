@@ -1,0 +1,34 @@
+[
+  {
+    "round": "demo-five-01/ml-001",
+    "context": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+    "id": "ML01",
+    "lang": "ml",
+    "title": "One eye shut",
+    "parts": [
+      "എന്നെ നോക്കി പാടാൻ നാണമാണോ?",
+      "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?",
+      "ഞാൻ കണ്ണടച്ചോളാം… ഒരെണ്ണം!"
+    ],
+    "callpart": 1,
+    "roman": "Enne nokki paadaan naanamaano? Haima-yil video call cheythaalo? Njaan kannadacholaam… orennam!",
+    "source": [
+      "MAL-02",
+      "MAL-11"
+    ],
+    "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+    "flags": [],
+    "words": 11,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "ML-E0048",
+      "similarity": 0.075,
+      "coverage": 0.129,
+      "exact": false
+    },
+    "variant_coverage": 0.135
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "conversation-five-02/ta-001",
+      "id": "TA01",
+      "version": "6b5cbc6e213bed4e357f355a5aff000f790a75f409edee6c02bbe5fbe63f6829",
+      "lang": "ta",
+      "parts": [
+        "வேலை முடிஞ்சு வந்ததும் எல்லாரும் சாப்பிட்டீங்களான்னு கேப்பாங்க இல்ல?",
+        "நான் கொஞ்சம் மாத்திக் கேக்குறேன். இன்னைக்கு உங்களுக்காக மட்டும் என்ன பண்ணீங்க?",
+        "ஹைமால என்கிட்ட சொல்லுங்களேன்."
+      ],
+      "roman": "Velai mudinju vandhadhum ellaarum saappitteengalaannu keppaanga illa? Naan konjam maathik kekkuren. Innaikku ungalukkaaga mattum enna panneenga? Haimaala enkitta sollungalen.",
+      "invitation": "ஹைமால என்கிட்ட சொல்லுங்களேன்.",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

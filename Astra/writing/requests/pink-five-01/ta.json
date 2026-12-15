@@ -1,0 +1,129 @@
+{
+  "finished_reference": {
+    "example": "10L-7voVAl2R0-thpTQ_8aUDNBNhTWLXV",
+    "opening": "Start inside a question the listener can answer. Replace the reassurance with a specific response.",
+    "camera": "A seated speaker touches her braid while talking. Framing gets closer without needing a new location.",
+    "second_example": "1Z0ETMp6Dvg-P0q1EOnrEGWYCcHpnjGqv",
+    "turn": "A photo strip supplies evidence for a joke about trying to stay serious. Put the reveal under the turn.",
+    "avoid": "Avoid the silent laugh before the explanation."
+  },
+  "production_controls": {
+    "duration_seconds": 8,
+    "models": {
+      "image": "nano_banana_pro",
+      "video": "gemini_omni_flash_1_2"
+    },
+    "camera": [
+      "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+      "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+    ],
+    "opening": "Meaningful speech from frame one. Target first sound within 100 ms. Review any pause above 210 ms. Cut unplanned duplicates only with heard timing.",
+    "still": "Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "voice": "Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Aim for seven to seven and a half seconds of clear dialogue, completing the last sound by 7.8 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text.",
+    "spoken_qc": "Listen to the whole actual take and compare every cue aloud. Hold pronunciation, brand, added, missing, unclear or clipped words.",
+    "captions": "Local FFmpeg and libass from verified native words. Verify frame zero, each phrase and every layout in the final encode.",
+    "dialogue": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery.",
+    "background": "Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow.",
+    "lighting": {
+      "day": "Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash.",
+      "night": "Ordinary cool-neutral white room light from one believable fixture, clear eyes and natural exposure. No amber lamp pools, rim lighting, skin smoothing or artificial blue tint."
+    },
+    "caption_highlight": "#FF66AD"
+  },
+  "language": "Tamil",
+  "style": {
+    "count": 16,
+    "formats": {
+      "UGC": 10,
+      "Voiceover": 3,
+      "Split-Screen": 3
+    },
+    "ugc_words_quartiles": [
+      14.0,
+      16.0,
+      18.8
+    ],
+    "hook_words_quartiles": [
+      5.0,
+      6.5,
+      7.0
+    ],
+    "question_hooks": 8,
+    "moves": {
+      "curiosity": 2,
+      "withhold": 1,
+      "reframe": 2,
+      "tease": 2,
+      "reciprocal": 1,
+      "choice": 1,
+      "permission": 1,
+      "late": 3,
+      "time": 1,
+      "reverse": 1,
+      "small-step": 1
+    },
+    "voice": "Use one relationship per script. An intimate உனக்கு and a teasing உங்களை change the distance between these speakers. Let the listener hear the shift before the app name.",
+    "hooks": {
+      "recognition": 1,
+      "mystery": 1,
+      "inconvenience": 1,
+      "preference": 1,
+      "small request": 2,
+      "quiet hour": 2,
+      "habit": 1,
+      "tease": 1
+    },
+    "needs": {
+      "attraction": 1,
+      "curiosity": 2,
+      "relief": 1,
+      "recognition": 1,
+      "company": 2,
+      "novelty": 1,
+      "attention": 1,
+      "ease": 1
+    },
+    "transitions": {
+      "recognition → curiosity": 1,
+      "mystery → withhold": 1,
+      "inconvenience → reframe": 1,
+      "preference → curiosity": 1,
+      "small request → permission": 1,
+      "quiet hour → late": 2,
+      "habit → time": 1,
+      "tease → tease": 1,
+      "small request → small-step": 1
+    },
+    "source_endings": {
+      "start talking": 1,
+      "discovery": 1,
+      "open conversation": 1,
+      "promised match": 1,
+      "trial": 2,
+      "availability": 2,
+      "download": 2
+    }
+  },
+  "exercise_rule": "Explore one fresh situation. Change the exercise when it clashes with the brief. Keep the imagined listener silent.",
+  "prior_feedback": [],
+  "regional_notes": [],
+  "preference_weights": {
+    "TAM-01": 0.5,
+    "TAM-02": 0.5,
+    "TAM-03": 0.5,
+    "TAM-04": 0.5,
+    "TAM-05": 0.5,
+    "TAM-06": 0.5,
+    "TAM-07": 0.5,
+    "TAM-08": 0.5,
+    "TAM-09": 0.5,
+    "TAM-10": 0.5,
+    "TAM-11": 0.5,
+    "TAM-12": 0.5,
+    "TAM-13": 0.5,
+    "TAM-14": 0.5,
+    "TAM-15": 0.5,
+    "TAM-16": 0.5
+  },
+  "owner_notes": []
+}

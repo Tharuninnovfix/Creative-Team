@@ -1,0 +1,36 @@
+{
+  "request": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Start inside a question the listener can answer. Replace the reassurance with a specific response.",
+        "revision": "Avoid the silent laugh before the explanation.",
+        "source_id": "10L-7voVAl2R0-thpTQ_8aUDNBNhTWLXV",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "after somebody says they are fine",
+        "imagined_reply": "he pretends to misunderstand",
+        "possible_turn": "she admits what she hoped he would ask"
+      },
+      "id": "TA01",
+      "batch": 1,
+      "source": [
+        "TAM-02",
+        "TAM-01"
+      ],
+      "hook": "mystery",
+      "need": "curiosity",
+      "opening_lesson": "Give the viewer an unresolved question they want to answer.",
+      "body_lesson": "Recognize a fleeting impulse before it disappears.",
+      "watch": [
+        "Pay off curiosity before selling.",
+        "No assurance of contact with a specific person."
+      ],
+      "owner_direction": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery.",
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

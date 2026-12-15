@@ -1,0 +1,34 @@
+[
+  {
+    "round": "pink-five-01/te-001",
+    "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+    "id": "TE01",
+    "lang": "te",
+    "title": "The better question",
+    "parts": [
+      "రోజెలా గడిచిందని అందరూ అడుగుతారు కదా?",
+      "నాకైతే నిన్నెవరు నవ్వించారో తెలుసుకోవాలి.",
+      "హైమాలో వీడియో కాల్ చేద్దామా?"
+    ],
+    "callpart": 2,
+    "roman": "Rojelaa gadichindani andaroo adugutaaru kadaa? Naakaithe ninnevaru navvinchaaro telusukovaali. Haimaalo video call cheddaamaa?",
+    "source": [
+      "TEL-13",
+      "TEL-07"
+    ],
+    "version": "5c1c461b1cd9483da5eb4790561551cf01be5632087cc4e28cf177b155f93f6b",
+    "flags": [],
+    "words": 13,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1082",
+      "similarity": 0.14,
+      "coverage": 0.141,
+      "exact": false
+    },
+    "variant_coverage": 0.125
+  }
+]

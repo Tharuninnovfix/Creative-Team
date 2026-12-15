@@ -1,0 +1,7 @@
+{
+ "withdrawn":["voice-study","first-reads","rehearsal-01"],
+ "reason":"Owner rejected the five-script direction and requested a rebuild from the winning scripts. Retain prior versions only for comparison and exclusion.",
+ "exclude_themes":["smile while lying","ribbon demonstration","guess a song from a dance","show a flower or bud","judge an audition"],
+ "legacy_plans":["tamil-30","cast-30"],
+ "scope":"Writing comes first. The prior visual studies confer no script approval."
+}

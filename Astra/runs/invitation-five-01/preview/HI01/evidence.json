@@ -1,0 +1,150 @@
+{
+  "zoom": {
+    "frame": 46,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 70,
+    "longest_low_ms": 200,
+    "tail_ms": 180
+  },
+  "kept_frames": [
+    [
+      6,
+      52
+    ],
+    [
+      61,
+      68
+    ],
+    [
+      73,
+      127
+    ],
+    [
+      129,
+      149
+    ],
+    [
+      156,
+      191
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.75,
+  "cut_seconds": 1.925,
+  "times": [
+    [
+      0,
+      0.9
+    ],
+    [
+      0.9,
+      1.93
+    ],
+    [
+      1.93,
+      2.65
+    ],
+    [
+      2.65,
+      3.59
+    ],
+    [
+      3.59,
+      4.5
+    ],
+    [
+      4.5,
+      5.29
+    ],
+    [
+      5.29,
+      6.75
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 960,
+      "dark": 595,
+      "pink": 401
+    },
+    {
+      "frame": 10,
+      "bright": 971,
+      "dark": 614,
+      "pink": 402
+    },
+    {
+      "frame": 33,
+      "bright": 994,
+      "dark": 939,
+      "pink": 399
+    },
+    {
+      "frame": 54,
+      "bright": 537,
+      "dark": 827,
+      "pink": 250
+    },
+    {
+      "frame": 74,
+      "bright": 858,
+      "dark": 770,
+      "pink": 263
+    },
+    {
+      "frame": 97,
+      "bright": 708,
+      "dark": 889,
+      "pink": 342
+    },
+    {
+      "frame": 117,
+      "bright": 705,
+      "dark": 900,
+      "pink": 145
+    },
+    {
+      "frame": 144,
+      "bright": 1285,
+      "dark": 1315,
+      "pink": 338
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      972,
+      1728,
+      108,
+      50
+    ]
+  },
+  "source": "22f62c765a330219c36ecfdefe5b708d906bef11ac41ed518948647160df87a6",
+  "job": "767fab90-a675-463b-a68a-841946313594",
+  "image_job": "8ffd065d-874a-4d22-a2a8-c1e10a4110b0",
+  "version": "1ef12fa432dbe3703b4c44fd4559bd13767cabb18fa22dd02a4e0c78058de4f1",
+  "audio": "SHA256=d8b8342eb234718fb54dcb1a652d2bc8d9ff83f41f45ee87a4656a6f29ed6a76",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.925,
+  "phrases": [
+    "ऑफिस की बातें तो मैं",
+    "बिल्कुल नहीं सुनूँगी।",
+    "हाँ, अगर तुम्हें",
+    "अपने बॉस की नकल",
+    "उतारनी आती है,",
+    "तो मैं सुन रही हूँ।",
+    "हायमा पे मुझसे बात करोगे?"
+  ],
+  "output": "Hindi.mp4",
+  "sha256": "49550af32a2fc9067a9d1ef32a8f71e74bef1805ebc8010957590d4f17887f43",
+  "state": "Private QC edit only. Speech holds retained."
+}

@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "eight-five-01/ml-001",
+      "id": "ML01",
+      "version": "77fcda525e2c8277d9a1fb06030ca0ec23df789b77a338f2d6c48ac0d7b5e33d",
+      "lang": "ml",
+      "parts": [
+        "ചായ തണുക്കാൻ നേരമുണ്ട്.",
+        "ഇവിടെ മഴ തുടങ്ങി, നിനക്കീ മഴയൊന്ന് കാണിച്ചു തരാൻ തോന്നി.",
+        "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?"
+      ],
+      "roman": "Chaaya thanukkaan neramundu. Ivide mazha thudangi, ninakkee mazhayonnu kaanichu tharaan thonni. Haimayil video call cheythaalo?",
+      "invitation": "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?",
+      "limit": 8,
+      "check": "Pick the listener relationship first. Read the connected sounds between words and leave room for the last syllable.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

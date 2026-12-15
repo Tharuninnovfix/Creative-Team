@@ -1,0 +1,10 @@
+{
+  "name": "demo-ta-01",
+  "app": "Haima",
+  "audience": "Adult Tamil-speaking men",
+  "objective": "Two separate ten-second Haima demo concepts. Earn a private video conversation through playful chemistry and a specific moment.",
+  "limit": 10,
+  "split": {
+    "ta": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "conversation-five-02",
+  "app": "Haima",
+  "audience": "One adult male listener in each language",
+  "objective": "Haima, 8-second continuous thought with one personal invitation. Quick native exchange, fill the middle with specific meaning. No props, no unexplained past conversation. Allow two seconds to close.",
+  "limit": 8,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

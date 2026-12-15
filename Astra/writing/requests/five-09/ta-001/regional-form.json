@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-09/ta-001",
+      "id": "TA01",
+      "version": "8f146588aed14e6aa78a0976bb479cf3299070fb8a457aefb11d7264a18d208c",
+      "lang": "ta",
+      "parts": [
+        "போனை வைக்க மனசில்லாம நீயும் அப்புறம்னு கேப்பியா?",
+        "நானும் கேப்பேன். பேச விஷயம் இருக்காது. அந்தக் குரலை இன்னும் கொஞ்சம் கேக்கணும்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "roman": "Phonai vaikka manasillaama neeyum appuramnu keppiya? Naanum keppen. Pesa vishayam irukkaadhu. Andhak kuralai innum konjam kekkanum. Haimaala pesalaamaa?",
+      "invitation": "ஹைமால பேசலாமா?",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

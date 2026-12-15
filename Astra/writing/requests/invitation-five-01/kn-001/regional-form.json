@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "invitation-five-01/kn-001",
+      "id": "KN01",
+      "version": "80058bcad8466a39d49d1e4fc2a563c977249b6f0b3e52b609d961a090002ebd",
+      "lang": "kn",
+      "parts": [
+        "ಹುಡುಗಿ ಇಷ್ಟ ಆದ್ರೆ ಮಾತೇ ಬರಲ್ವಾ?",
+        "ನನಗೂ ಅಷ್ಟೇ ಕಣ್ರೀ. ಈಗ ನೋಡಿ, ನಿಮ್ಮ ಹೆಸ್ರು ಕೇಳೋಕೂ ನಾಚಿಕೆ ಆಗ್ತಿದೆ.",
+        "ಹೈಮಾದಲ್ಲಿ ನನ್ನ ಜೊತೆ ಮಾತಾಡ್ತೀರಾ?"
+      ],
+      "roman": "Hudugi ishta aadre maathe baralvaa? Nanagoo ashte kanree. Eega nodi, nimma hesru kelokoo naachike aagthide. Haimaadalli nanna jothe maathaadtheeraa?",
+      "invitation": "ಹೈಮಾದಲ್ಲಿ ನನ್ನ ಜೊತೆ ಮಾತಾಡ್ತೀರಾ?",
+      "limit": 8,
+      "check": "Check the address and verb ending together. Preserve natural Kannada contractions. Read every borrowed word in context.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

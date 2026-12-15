@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "pink-five-01/kn-001",
+      "id": "KN01",
+      "version": "beb56c9187d165066ad67e0d8f0a052803ce39096b0995224901aa48f76501ed",
+      "lang": "kn",
+      "parts": [
+        "ನಂಗೊಂದು ಕೆಟ್ಟ ಅಭ್ಯಾಸ ಇದೆ.",
+        "ಜೋಕ್ ಹೇಳೋ ಮೊದಲೇ ನಾನೇ ನಕ್ಕುಬಿಡ್ತೀನಿ!",
+        "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+      ],
+      "roman": "Nangondu ketta abhyaasa ide. Joke helo modale naane nakkubidteeni! Haimaadalli video call maadonvaa?",
+      "invitation": "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+      "limit": 8,
+      "check": "Check the address and verb ending together. Preserve natural Kannada contractions. Read every borrowed word in context.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

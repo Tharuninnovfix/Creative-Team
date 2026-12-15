@@ -1,0 +1,34 @@
+[
+  {
+    "round": "ta-night-07/ta-001",
+    "context": "0d9c40559872d2204b608656d3b13bbbc078054edbb1fda61e05877354f89980",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "பேச ஒரு சாக்கு",
+    "parts": [
+      "உனக்கு ஒருத்தரைப் பிடிச்சா என்ன பண்ணுவ?",
+      "நான் பேச ஏதாவது சாக்கு தேடுவேன். இந்தக் கேள்வியே ஒரு சாக்குதான்.",
+      "ஹைமால பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Unakku oruthara pidichaa enna pannuva? Naan pesa edhaavadhu saakku theduven. Indha kelviye oru saakkudhaan. Haimaala pesalaamaa?",
+    "source": [
+      "TAM-09",
+      "TAM-08"
+    ],
+    "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+    "flags": [],
+    "words": 16,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-E0014",
+      "similarity": 0.123,
+      "coverage": 0.403,
+      "exact": false
+    },
+    "variant_coverage": 0.069
+  }
+]

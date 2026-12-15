@@ -1,0 +1,19 @@
+{
+  "source": "99e6cc23b0c3f956419d3fb84945eca8ca0352185138b9900d0616966de8a05f",
+  "track": {
+    "title": "Mohini (Karaoke Version)",
+    "artist": "G.V. Prakash Kumar",
+    "album": "Meendum Oru Kadhal Kadhai (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/mohini-karaoke-version/1072680430?i=1072680566&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-night-sample.m4a",
+    "sha256": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "ta"
+  },
+  "level_adjust_db": -3.66,
+  "peak_db": -6.94,
+  "mix_hash": "b4402c8df41732a37b8bb9a36c58a62de545e9423174599a3a7382624c2c7a89",
+  "audio": "SHA256=1a03090072dba80f140e75f338352d9612006832079336a0095fc82cbc58c810",
+  "publication": false
+}

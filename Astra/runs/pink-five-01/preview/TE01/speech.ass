@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Kohinoor Telugu,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.07,Spoken,,0,0,0,,{\fs94}రోజెలా {\1c&HAD66FF&}గడిచిందని{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.07,0:00:02.34,Spoken,,0,0,0,,{\fs94}అందరూ {\1c&HAD66FF&}అడుగుతారు{\1c&HFFFFFF&} కదా?
+Dialogue: 0,0:00:02.34,0:00:03.35,Spoken,,0,0,0,,{\fs94}నాకైతే {\1c&HAD66FF&}నిన్నెవరు{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.35,0:00:04.72,Spoken,,0,0,0,,{\fs92}{\1c&HAD66FF&}నవ్వించారో{\1c&HFFFFFF&} తెలుసుకోవాలి.
+Dialogue: 0,0:00:04.72,0:00:06.25,Spoken,,0,0,0,,{\fs94}{\1c&HAD66FF&}హైమాలో{\1c&HFFFFFF&} వీడియో కాల్\Nచేద్దామా?

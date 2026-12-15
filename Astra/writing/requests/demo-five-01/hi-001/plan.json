@@ -1,0 +1,28 @@
+{
+  "request": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+  "cards": [
+    {
+      "exercise": {
+        "moment": "during a rare free minute",
+        "imagined_reply": "he thinks she means somebody else",
+        "possible_turn": "she catches herself doing it too"
+      },
+      "id": "HI01",
+      "batch": 1,
+      "source": [
+        "HIN-02",
+        "HIN-01"
+      ],
+      "hook": "reaction",
+      "need": "ease",
+      "opening_lesson": "An understated reaction can convey relief.",
+      "body_lesson": "Begin with a believable frustration and a small decision.",
+      "watch": [
+        "Avoid endorsements and promises of satisfaction.",
+        "No fake experience or same-day result."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

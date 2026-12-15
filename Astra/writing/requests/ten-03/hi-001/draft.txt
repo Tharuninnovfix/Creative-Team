@@ -1,0 +1,4 @@
+HI01|HIN-08 HIN-06|The sound of home|नए शहर में रात को अपने घर की याद आती है ना?|मुझे अपनी बोली में कोई नाम से बुला ले, बस वही काफ़ी है।|हायमा पे बात करें?
+Naye shehar mein raat ko apne ghar ki yaad aati hai na? Mujhe apni boli mein koi naam se bula le, bas wahi kaafi hai. Haayma pe baat karein?
+HI02|HIN-13 HIN-03|Let me finish|कभी किसी को अपनी परेशानी बताई और बदले में पूरा लेक्चर मिल गया?|मुझे भी बड़ा गुस्सा आता है। आज तुम बोलो, मैं बस सुनूँगी।|हायमा पे बात करें?
+Kabhi kisi ko apni pareshaani bataayi aur badle mein poora lecture mil gaya? Mujhe bhi bada gussa aata hai. Aaj tum bolo, main bas sunoongi. Haayma pe baat karein?

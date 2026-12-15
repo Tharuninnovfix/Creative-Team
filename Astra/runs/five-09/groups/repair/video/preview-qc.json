@@ -1,0 +1,59 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "bed2ba0c00bb91425d3d6f482dc1392b7b62e9b6b00337ea0d1adb603bcd2ae8"
+  },
+  "reviews": [
+    {
+      "id": "KN01",
+      "job_id": "7ac92641-a1d3-4516-9ef2-1897264c89a5",
+      "version": "5bddea6459c9cabe7bd51df6f5eac131b96a486b94f7bc47980fcd3c0adf8ab6",
+      "decision": "hold",
+      "seen": true,
+      "heard": true,
+      "note": "Native Kannada confirmation only. 6.65–7.04 seconds. The final ಣಾ releases cleanly at 7.55–7.58 after the recut.",
+      "heard_cues": [
+        "ದಿನವಿಡೀ ಫೋನಲ್ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ.",
+        "ಆದ್ರೆ ಕೆಲ್ಸ ಮುಗಿದ್ಮೇಲೆ ನನ್ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸತ್ತೆ.",
+        "ನಿಂಗೂ ಹಾಗೇನಾ? ಹೈಮಾದಲ್ ಮಾತಾಡೋಣಾ?"
+      ],
+      "pronunciation_note": "The brand is clear but ಹೈಮಾದಲ್ sounds contracted for ಹೈಮಾದಲ್ಲಿ. Conversational reductions in opening and response need native confirmation.",
+      "styling_note": "Pink dress shows the waist and fuller hips at opening. Curls clear through the 2.125 s push and final smile. All seven captions legible.",
+      "pronunciation_ok": null,
+      "caption_match": null,
+      "edit_folder": "ending",
+      "edit_digest": "845aec3613cb28cec30fa8ed69f949970b2624939ba967b62f037e9d42ae66a9",
+      "mix_hash": "a46a98b1159439d43d1fe3d81cb74fda404742a65691e948074184b428c7bb5a",
+      "full_script_reviewed": true,
+      "face_and_styling_consistent": true,
+      "assigned_silhouette_preserved": true,
+      "natural_cleavage_visible_both_framings": true,
+      "secure_opaque_fit_throughout": true,
+      "waist_and_hips_visible_in_opening": true,
+      "hair_drape_and_captions_clear": true,
+      "natural_proportions_through_motion": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "natural_skin_and_motion": true,
+      "all_captions_visible": true,
+      "unhurried_invitation": true,
+      "natural_handheld": true,
+      "brand_ok": true,
+      "no_extra_speech": true,
+      "clean_ending": true,
+      "lip_sync": true,
+      "two_framings": true
+    },
+    {
+      "id": "ML01",
+      "job_id": "421bd222-96ae-45c8-b7ac-10efdb36079c",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "decision": "hold",
+      "seen": false,
+      "heard": false,
+      "note": "Flagged by provider. No video or speech returned."
+    }
+  ],
+  "production_approval": false
+}

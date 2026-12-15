@@ -1,0 +1,43 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "demo-five-01/ta-001",
+      "id": "TA01",
+      "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+      "lang": "ta",
+      "parts": [
+        "ஒரே ஒரு தடவை “கோவமே இல்ல”ன்னு சிரிக்காம சொல்லேன்.",
+        "ஐயோ, எனக்கே சிரிப்பு வருது!",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "roman": "Ore oru thadavai “kovame illa”nnu sirikkaama sollen. Aiyo, enakke sirippu varudhu! Haima-la video call pannalaamaa?",
+      "invitation": "ஹைமால வீடியோ கால் பண்ணலாமா?",
+      "limit": 10,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "five-09",
+  "app": "Haima",
+  "stage": "preview-only",
+  "limit": 8,
+  "items": [
+    {
+      "id": "ML01",
+      "lang": "ml",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "words": "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി. തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ? ഹൈമയിൽ സംസാരിക്കാമോ?",
+      "casting": {
+        "origin": "five-09",
+        "code": 957,
+        "hair": 25,
+        "finish": 8,
+        "tailoring": 2,
+        "guide": "C0317",
+        "profile": "defined"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: short heart-shaped face, broad, softly defined cheekbones, large dark eyes and a slight lift in the left brow, a softly curved profile, a distinct central dip in the upper lip, a softly rounded chin. Hair and styling: long low braid with a loose crown, a terracotta tint and slim geometric studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Cast a fresh fictional adult Indian woman with a naturally fair complexion, expressive eyes and softly defined brows. Use subtle eye definition, a natural lip tint and visible skin texture. Let the eyes carry the warmth. Vary facial proportions and smile shape. No skin whitening, overexposure or smoothing.",
+      "outfit": "R388",
+      "age": 23,
+      "shape": "Hip led",
+      "light": "night",
+      "wardrobe": "A glamorous original adult Indian woman with realistic anatomy and the assigned proportions. A curvy, defined-waist silhouette with a full supported bust and rounded hips on a medium frame. Design age 23. Slightly narrower shoulders, natural waist and a fuller line through the hip. Wine satin nightdress with a dark scalloped lace neckline. Adapt the garment with a subtle diagonal panel at the waist. Choose a polished, fitted cut with a defined waist and a readable hip line. Use a broad sweetheart, open V, low square or wide scoop appropriate to the garment. Keep the drape at the outer shoulder and hair clear of the neckline. The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    }
+  ],
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ml-03",
+    "ids": [
+      "ML01"
+    ],
+    "cap": 2,
+    "per_item": 28,
+    "permission": "Owner requests rework of ML01 portrait within the current batch cap. Keep Kannada. Reserve 52 credits for motion.",
+    "video_resolution": "1080p",
+    "writing_request": "five-09",
+    "batch_cap": 168,
+    "prior_cost": 96
+  },
+  "rule_version": "ea4a5b306bc3cb19611496b35787448cb18e718e1f2ad691f60cc9243dcdac22"
+}

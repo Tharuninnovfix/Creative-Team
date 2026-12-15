@@ -1,0 +1,35 @@
+{
+  "request": "557a60bb83a77125f4fd4a174f61b91655b2c753a1324b219699594623dd1518",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Start inside a question the listener can answer. Replace the reassurance with a specific response.",
+        "revision": "Avoid the silent laugh before the explanation.",
+        "source_id": "10L-7voVAl2R0-thpTQ_8aUDNBNhTWLXV",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "when someone remembers a tiny detail",
+        "imagined_reply": "he answers too politely",
+        "possible_turn": "she lets him choose how to start"
+      },
+      "id": "TA01",
+      "batch": 1,
+      "source": [
+        "TAM-11",
+        "TAM-02"
+      ],
+      "hook": "habit",
+      "need": "novelty",
+      "opening_lesson": "Offer a tiny change to a familiar routine.",
+      "body_lesson": "Give the viewer an unresolved question they want to answer.",
+      "watch": [
+        "Avoid treating people as items to try.",
+        "Pay off curiosity before selling."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

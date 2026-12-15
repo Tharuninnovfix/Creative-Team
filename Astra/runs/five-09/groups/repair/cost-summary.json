@@ -1,0 +1,113 @@
+{
+  "cap": 168,
+  "scope": "Up to 168 credits, including one full replacement if blocked",
+  "line_items": [
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "ed0b368b-1ac4-4f5c-9157-85e3caf8796c",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "fb51b25f-8b54-4312-a431-b0274eb28e61",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "2febb3ed-e9e2-4684-b43d-08a012e78d15",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "2e8d5b79-9c27-48c1-8d05-a7ad3f90c4be",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "49a499f7-abb3-48ab-93d6-409139223dd2",
+      "price": 2
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "4af2abc7-3048-44ca-9e12-52d86751aeec",
+      "price": 26
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "5d86cda0-8556-4182-bb52-28b8f4926b21",
+      "price": 26
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "e8b46dd8-170d-47eb-a304-a0e3ede29840",
+      "price": 26
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "90beb605-a0b5-4d14-932d-386b70602b9b",
+      "price": 2,
+      "id": "ML01",
+      "receipt": "groups/repair/attempts/ml-03/image"
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "4c1c28ef-fa0a-40a3-af7d-fda55ecdc95e",
+      "price": 2,
+      "id": "KN01",
+      "receipt": "groups/repair/attempts/portrait-01/image"
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "376c9156-adf6-4e33-aa65-85074c1df076",
+      "price": 2,
+      "id": "ML01",
+      "receipt": "groups/repair/attempts/portrait-01/image"
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "5d1ce38e-34a4-4101-b4d6-388030b4d75f",
+      "price": 2,
+      "id": "KN01",
+      "receipt": "groups/repair/attempts/portrait-02/image"
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "cd407df5-62ee-446a-9883-d2cf4154ba58",
+      "price": 2,
+      "id": "ML01",
+      "receipt": "groups/repair/attempts/portrait-02/image"
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "7ac92641-a1d3-4516-9ef2-1897264c89a5",
+      "price": 26,
+      "id": "KN01",
+      "receipt": "groups/repair/video"
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "421bd222-96ae-45c8-b7ac-10efdb36079c",
+      "price": 26,
+      "id": "ML01",
+      "receipt": "groups/repair/video"
+    }
+  ],
+  "total_quoted_submitted": 150,
+  "rework_scope": "Owner ordered Kannada and Malayalam repairs within batch cap. Five new portrait jobs, including replacements, and two new video jobs.",
+  "uncommitted": 18
+}

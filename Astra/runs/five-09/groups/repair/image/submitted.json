@@ -1,0 +1,14 @@
+[
+  {
+    "model": "nano_banana_pro",
+    "index": 0,
+    "job_id": "5d1ce38e-34a4-4101-b4d6-388030b4d75f",
+    "status": "pending"
+  },
+  {
+    "model": "nano_banana_pro",
+    "index": 1,
+    "job_id": "90beb605-a0b5-4d14-932d-386b70602b9b",
+    "status": "pending"
+  }
+]

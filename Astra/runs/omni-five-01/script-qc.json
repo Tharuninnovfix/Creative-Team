@@ -1,0 +1,43 @@
+{
+  "writer": {
+    "role": "astra_regional_writer",
+    "instructions": "cc6724bfeda001ae3de08debbb71a7d6f2ce5b5b6e124803ae39f9a48c801440"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "fba3e174f1925e3694aa330a4b76a4fb930b2160270cedf42f6d52d4122cc0da"
+  },
+  "scope": "AI review only, timing unmeasured",
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+      "decision": "pass",
+      "note": "The familiar challenge turns naturally when she laughs first. Ten seconds looks plausible with a brief laugh."
+    },
+    {
+      "id": "TE01",
+      "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+      "decision": "pass",
+      "note": "The familiar “ఓయ్” now brings out her dimples, giving the video call a clear payoff. The Roman reading matches. Ten seconds looks plausible with a brief pause. AI text review only, untimed."
+    },
+    {
+      "id": "KN01",
+      "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+      "decision": "pass",
+      "note": "కೈ ಸನ್ನೆಗೇ is intelligible colloquial Kannada. The one-minute versus five-minute tease works. Preserve the emphatic final ಗೇ in delivery."
+    },
+    {
+      "id": "ML01",
+      "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+      "decision": "pass",
+      "note": "The one-eye reveal answers his shyness and gives the call a visual payoff. Leave a beat before ഒരെണ്ണം."
+    },
+    {
+      "id": "HI01",
+      "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+      "decision": "pass",
+      "note": "The shift from a posed selfie to the fleeting smile is clear and conversational. The invitation fits naturally between them."
+    }
+  ]
+}

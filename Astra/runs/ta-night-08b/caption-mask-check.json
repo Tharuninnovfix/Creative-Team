@@ -1,0 +1,12 @@
+{
+  "pink": {
+    "frames": 168,
+    "minimum_pixels": 347,
+    "minimum_match": 0.9893
+  },
+  "white": {
+    "frames": 168,
+    "minimum_pixels": 444,
+    "minimum_match": 0.9942
+  }
+}

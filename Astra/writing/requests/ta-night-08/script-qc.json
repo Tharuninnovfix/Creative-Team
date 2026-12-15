@@ -1,0 +1,18 @@
+{
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "9220455a4f9f806b59763eb403541889a663030d1aa2f10c9ec3397cca7195b0"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "d49ea4905d1aa3e56032c56cab953339ba35803e58afef595efbae53718d7643"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+      "decision": "pass",
+      "note": "The first-impression question leads naturally to asking for one spontaneous word, giving him a reason to talk. Colloquial Tamil and Roman reading agree. No overlap or claim flags. Carry the reply straight through without waiting, then verify the full invitation and retained duration by ear."
+    }
+  ]
+}

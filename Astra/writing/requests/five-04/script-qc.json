@@ -1,0 +1,42 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "15241135e234c3d43fbf987eebbf705a1a62406dca0f3b266ac485eaebf7ae7b",
+      "decision": "pass",
+      "note": "The formal and familiar pronouns create one playful choice. Preserve the audible நீங்க and நீ distinction without pausing for an answer."
+    },
+    {
+      "id": "TE01",
+      "version": "b7fd658a34d8b08ebdb981a3d50489dc40a4c3dc62d6ab50cb9e6417c3b3b249",
+      "decision": "pass",
+      "note": "The hypothetical sulk sets up her playful alternative to apologising. Keep the longer middle phrase connected and the invitation relaxed."
+    },
+    {
+      "id": "KN01",
+      "version": "eea0a3799c2227ece9f377e9a2fcf369defa425b77b8d606487731a634246e2b",
+      "decision": "pass",
+      "note": "The full stop makes the misunderstood tone concrete. Let the listener hear the smile in the reply."
+    },
+    {
+      "id": "ML01",
+      "version": "7adfd0c47b9b3aaa25b2905e4888c02e4c46bf6268188219668523d618ec6aa4",
+      "decision": "pass",
+      "note": "Her initial shyness sets up the next-door punchline. Keep the longer second sentence clear without raising her voice."
+    },
+    {
+      "id": "HI01",
+      "version": "34444b55cfd04281b372abf2c6bb562844536ebdbfd4bc5d7153ae099842c0af",
+      "decision": "pass",
+      "note": "She wants to hear his laugh as he retells the reel. That directly motivates the invitation. Keep the two middle sentences connected and leave the close unhurried."
+    }
+  ],
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "f8b03de5d2b71b51ec8f64178370611d69e5510072ef0afc7977750cbc33ecd0"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "malayalam",
+    "ids": [
+      "ML01"
+    ],
+    "cap": 28,
+    "per_item": 28,
+    "permission": "Owner requests redo following blocked job with no payment entered. One complete replacement using the confirmed payment entries. No ledger refund assumed as observed.",
+    "video_resolution": "1080p",
+    "writing_request": "five-09",
+    "batch_cap": 168,
+    "prior_cost": 124
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "ML01",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "kind": "image",
+      "cues": [
+        "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി.",
+        "തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ?",
+        "ഹൈമയിൽ സംസാരിക്കാമോ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Original 23-year-old adult Malayalam-speaking woman. Keep the berry short-sleeved day dress with a broad, open square neckline, straight horizontal front edge and clearly defined corners. Secure opaque tailoring, natural waist and comfortable fit. Stand upright in a cool-lit Kerala family room at night, a sofa in depth and a dark window. Frame at eye level from hair through upper thighs with approximately 4% headroom. Center the eyes and balance both shoulders. Long braid behind the shoulder, hands relaxed. Capture the first spoken vowel with lively, slightly amused eyes and a relaxed jaw. No held smile, model pose or excess ceiling. Fictional adult Malayalam speaker. Face: short heart-shaped face, broad, softly defined cheekbones, large dark eyes and a slight lift in the left brow, a softly curved profile, a distinct central dip in the upper lip, a softly rounded chin. Hair and styling: long low braid with a loose crown, a terracotta tint and slim geometric studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Cast a fresh fictional adult Indian woman with a naturally fair complexion, expressive eyes and softly defined brows. Use subtle eye definition, a natural lip tint and visible skin texture. Let the eyes carry the warmth. Vary facial proportions and smile shape. No skin whitening, overexposure or smoothing. A curvy, defined-waist silhouette with a full supported bust and rounded hips on a medium frame. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Keep both eyes clear and connected to the lens, brows soft, cheeks textured and jaw relaxed. Favour a calm, attentive gaze or a hint of an uneven smile while the first sound forms. A slight head angle is optional. Keep the mouth free to speak. The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face. Ordinary short sleeve berry tailored sheath dress. One person. No text or props."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "digest": "932a484e20ac6be55d936c7df8898dbcf7c91d137eb87dd3aabae07c5587a5f3",
+      "model": "nano_banana_pro",
+      "credits_exact": 2,
+      "quote_ref": "quote:F0n6WYlT36BoULw_cOiE4Q",
+      "provider_quote": {
+        "cost": {
+          "credits": 2,
+          "credits_exact": 2
+        },
+        "quote_ref": "quote:F0n6WYlT36BoULw_cOiE4Q"
+      }
+    }
+  ],
+  "total": "2"
+}

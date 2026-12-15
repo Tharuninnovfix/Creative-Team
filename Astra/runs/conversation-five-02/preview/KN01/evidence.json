@@ -1,0 +1,142 @@
+{
+  "zoom": {
+    "frame": 67,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "target",
+  "energy": {
+    "first_ms": 70,
+    "longest_low_ms": 180,
+    "tail_ms": 10
+  },
+  "kept_frames": [
+    [
+      4,
+      70
+    ],
+    [
+      77,
+      161
+    ],
+    [
+      165,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 7.375,
+  "cut_seconds": 2.79167,
+  "times": [
+    [
+      0,
+      0.97
+    ],
+    [
+      0.97,
+      1.85
+    ],
+    [
+      1.85,
+      2.8
+    ],
+    [
+      2.8,
+      3.8
+    ],
+    [
+      3.8,
+      4.99
+    ],
+    [
+      4.99,
+      6.29
+    ],
+    [
+      6.29,
+      7.38
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 1584,
+      "dark": 1093,
+      "pink": 414
+    },
+    {
+      "frame": 11,
+      "bright": 1584,
+      "dark": 1110,
+      "pink": 413
+    },
+    {
+      "frame": 33,
+      "bright": 1234,
+      "dark": 939,
+      "pink": 500
+    },
+    {
+      "frame": 55,
+      "bright": 891,
+      "dark": 798,
+      "pink": 1007
+    },
+    {
+      "frame": 79,
+      "bright": 513,
+      "dark": 1487,
+      "pink": 610
+    },
+    {
+      "frame": 105,
+      "bright": 1168,
+      "dark": 1495,
+      "pink": 933
+    },
+    {
+      "frame": 135,
+      "bright": 1107,
+      "dark": 1150,
+      "pink": 330
+    },
+    {
+      "frame": 164,
+      "bright": 1766,
+      "dark": 1479,
+      "pink": 804
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      900,
+      1600,
+      88,
+      244
+    ]
+  },
+  "source": "82b160b3b43ae860ebc99be0225c450e81fe414b45eb2df30d5810112fde558e",
+  "job": "aa03dec4-0a03-4dd4-ad6e-af67a18cdbde",
+  "image_job": "3df26cfb-e7e3-4e43-bb00-506db41c3b5f",
+  "version": "6c818ac3fd8f4850ffda22298d3eade677903d3d6d87472dbbfe33f2087aeea0",
+  "audio": "SHA256=0e2c84292bd01a14127bbcfe1bfda7bcb76cbac6634ec42eae51d70f8c9e48b4",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.79167,
+  "phrases": [
+    "ನೀವು ಕಥೆ ಹೇಳೋ ಮಧ್ಯೆ",
+    "ನಾನು ಬಾಯಿ ಹಾಕಿದ್ರೆ",
+    "ಬೇಜಾರಾಗುತ್ತಾ?",
+    "ನಿಮ್ಮ ಕಥೆ ಚೆನ್ನಾಗಿದ್ರೆ",
+    "ಮುಂದೇನಾಯ್ತು ಅಂತ ಕೇಳದೆ",
+    "ಇರೋಕೆ ನನ್ನ ಕೈಲಿ ಆಗಲ್ಲ.",
+    "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣ್ವಾ?"
+  ],
+  "output": "Kannada.mp4",
+  "sha256": "460735f41824332947ad919f5f03f0c68b42716df4b5a459060a06888928ba4d",
+  "state": "Private QC edit only. Speech holds retained."
+}

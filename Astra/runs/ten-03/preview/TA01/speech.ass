@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Tamil Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.79,Spoken,,0,0,0,,{\fs98}நைட் {\1c&HAD66FF&}ஷிப்ட்ல{\1c&HFFFFFF&}
+Dialogue: 0,0:00:00.79,0:00:02.05,Spoken,,0,0,0,,{\fs98}கடைசி ஒரு மணி\Nநேரம் {\1c&HAD66FF&}மட்டும்{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.05,0:00:03.26,Spoken,,0,0,0,,{\fs90}நகரவே {\1c&HAD66FF&}மாட்டேங்குதுல்ல?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.26,0:00:04.08,Spoken,,0,0,0,,{\fs90}எனக்கும் {\1c&HAD66FF&}அப்படித்தான்.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.08,0:00:05.15,Spoken,,0,0,0,,{\fs90}யாராவது பேச {\1c&HAD66FF&}ஆரம்பிச்சா{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.15,0:00:06.10,Spoken,,0,0,0,,{\fs91}மட்டும் மணி {\1c&HAD66FF&}பறக்கும்.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.10,0:00:07.17,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}ஹைமால{\1c&HFFFFFF&} பேசலாமா?

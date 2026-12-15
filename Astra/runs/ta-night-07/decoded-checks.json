@@ -1,0 +1,16 @@
+{
+  "file": "Videos/Tamil.mp4",
+  "sha256": "b82e719a98f71cc755d1bab5773e4f41f4cee9523114b0f39c8d240751e6b757",
+  "frames": 144,
+  "pink_min": 339,
+  "one_caption_interval_per_frame": true,
+  "speech_energy": {
+    "first_ms": 80,
+    "longest_low_ms": 180,
+    "tail_ms": 180
+  },
+  "dialogue_speed": 1.0,
+  "video_job": "0e8cff52-2cc4-4ba4-8239-29934bbadb74",
+  "recording": "Pothavillaye Karaoke",
+  "publication": false
+}

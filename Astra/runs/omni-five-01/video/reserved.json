@@ -1,0 +1,188 @@
+{
+  "scope": {
+    "name": "omni-five-01",
+    "writing_request": "demo-five-01",
+    "purpose": "preview",
+    "ids": [
+      "TA01",
+      "TE01",
+      "KN01",
+      "ML01",
+      "HI01"
+    ],
+    "human_approval": false,
+    "permission": "Owner authorized five regional redos at up to 125 new credits total. Only Nano Banana Pro and OmniFlash.",
+    "cap": 125,
+    "per_item": 25
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+      "kind": "video",
+      "cues": [
+        "ஒரே ஒரு தடவை “கோவமே இல்ல”ன்னு சிரிக்காம சொல்லேன்.",
+        "ஐயோ, எனக்கே சிரிப்பு வருது!",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "prompt": "Lift your gaze promptly from the book to the lens before speaking, holding back a grin. Vertical 10-second live-action phone video. Preserve this adult speaker, clothing, setting and light. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. One woman speaks directly into the lens in native Tamil. In everyday Chennai Tamil, start mock-serious with the challenge, then lose the contest herself. Let a little breath of laughter interrupt the second thought, soften the last question. No prolonged pause. Clean close-mic speech with precise lip sync and faint real room tone. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. Begin promptly, finish by 9.6 seconds and leave quiet room tone at the end. No paraphrase, translation, added voice, music or on-screen text. Only the following dialogue is spoken, exactly as written.\nஒரே ஒரு தடவை “கோவமே இல்ல”ன்னு சிரிக்காம சொல்லேன். ஐயோ, எனக்கே சிரிப்பு வருது! ஹைமால வீடியோ கால் பண்ணலாமா?",
+        "mode": "image-to-video",
+        "duration": 10,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "09697b1e-abb8-4498-9c6f-37c57c6d264b"
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "id": "TE01",
+      "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+      "kind": "video",
+      "cues": [
+        "ఒక్కసారి మేడమ్ అనకుండా పిలవవా?",
+        "“ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి!",
+        "హైమాలో వీడియో కాల్ చేద్దామా?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "prompt": "Look at the viewer and show the dimple as you say the second line. Vertical 10-second live-action phone video. Preserve this adult speaker, clothing, setting and light. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. One woman speaks directly into the lens in native Telugu. In fluent native conversational Telugu, gently tease his formal way of addressing her. She voices the familiar nickname herself. Let both dimples appear naturally on the second phrase, then invite him warmly. Clean close-mic speech with precise lip sync and faint real room tone. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. Begin promptly, finish by 9.6 seconds and leave quiet room tone at the end. No paraphrase, translation, added voice, music or on-screen text. Only the following dialogue is spoken, exactly as written.\nఒక్కసారి మేడమ్ అనకుండా పిలవవా? “ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి! హైమాలో వీడియో కాల్ చేద్దామా?",
+        "mode": "image-to-video",
+        "duration": 10,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "363da5aa-82c1-4308-a0e8-548b816e249a"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "id": "KN01",
+      "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+      "kind": "video",
+      "cues": [
+        "ಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ!",
+        "ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ!",
+        "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "prompt": "Keep fingers clear of the lips. Vertical 10-second live-action phone video. Preserve this adult speaker, clothing, setting and light. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. One woman speaks directly into the lens in native Kannada. In natural spoken Bengaluru Kannada, stress the contrast of one minute and five minutes with amused surprise. One small gesture below the chin. Keep the playful plural question fully voiced. Clean close-mic speech with precise lip sync and faint real room tone. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. Begin promptly, finish by 9.6 seconds and leave quiet room tone at the end. No paraphrase, translation, added voice, music or on-screen text. Only the following dialogue is spoken, exactly as written.\nಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ! ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ! ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+        "mode": "image-to-video",
+        "duration": 10,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "7ec64304-8ceb-4a1f-a94c-7c22e7d5d0b6"
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "id": "ML01",
+      "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+      "kind": "video",
+      "cues": [
+        "എന്നെ നോക്കി പാടാൻ നാണമാണോ?",
+        "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?",
+        "ഞാൻ കണ്ണടച്ചോളാം… ഒരെണ്ണം!"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "prompt": "Turn to the lens immediately, then close just one eye on the last word. Vertical 10-second live-action phone video. Preserve this adult speaker, clothing, setting and light. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. One woman speaks directly into the lens in native Malayalam. Use unforced native colloquial Kerala Malayalam. Ask about his shyness with genuine interest. Offer the call lightly. Just before the final word leave a short beat and give one teasing wink. Do not sing. Clean close-mic speech with precise lip sync and faint real room tone. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. Begin promptly, finish by 9.6 seconds and leave quiet room tone at the end. No paraphrase, translation, added voice, music or on-screen text. Only the following dialogue is spoken, exactly as written.\nഎന്നെ നോക്കി പാടാൻ നാണമാണോ? ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ? ഞാൻ കണ്ണടച്ചോളാം… ഒരെണ്ണം!",
+        "mode": "image-to-video",
+        "duration": 10,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "14122c8a-648f-4bba-8dc2-f7672f4e7241"
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "id": "HI01",
+      "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+      "kind": "video",
+      "cues": [
+        "उफ़, फिर से सेल्फ़ी?",
+        "हायमा पे वीडियो कॉल करें?",
+        "मुझे पोज़ से पहले वाली मुस्कान देखनी है।"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "prompt": "Start with a posed smile that turns into an affectionate eye roll and then a real smile. Vertical 10-second live-action phone video. Preserve this adult speaker, clothing, setting and light. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. One woman speaks directly into the lens in native Hindi. Use everyday native Hindi. Drop the selfie pose with an affectionate sigh, ask the invitation, then smile unexpectedly as she explains. Say the full long vowel in the word for smile. Keep the final verb audible. Clean close-mic speech with precise lip sync and faint real room tone. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. Begin promptly, finish by 9.6 seconds and leave quiet room tone at the end. No paraphrase, translation, added voice, music or on-screen text. Only the following dialogue is spoken, exactly as written.\nउफ़, फिर से सेल्फ़ी? हायमा पे वीडियो कॉल करें? मुझे पोज़ से पहले वाली मुस्कान देखनी है।",
+        "mode": "image-to-video",
+        "duration": 10,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "6a88b7dc-dcf3-4c0f-9a58-faf0eb00151a"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:Tr-sn7bGwM9_UP1pP2U3PQ",
+      "credits_exact": 22.5,
+      "model": "gemini_omni_flash_1_2",
+      "digest": "276bf67b3e874f07aeb3f0f48b350ea3b937cdbe9912cc7d537a733c40ff4332"
+    },
+    {
+      "index": 1,
+      "quote_ref": "quote:lVIMFXjrQtpKtcIInoFymQ",
+      "credits_exact": 22.5,
+      "model": "gemini_omni_flash_1_2",
+      "digest": "554a8bb96fbbbe6f7ce139d9fb17e97609d7ccaa4270c866b42822dc6b716cbb"
+    },
+    {
+      "index": 2,
+      "quote_ref": "quote:KPRrEvkDDCjknLqks90Wbw",
+      "credits_exact": 22.5,
+      "model": "gemini_omni_flash_1_2",
+      "digest": "3e0fcbffb7bd6c28acb17cf17028ba61b90b802be2c5b00ea98dd19b4340beb9"
+    },
+    {
+      "index": 3,
+      "quote_ref": "quote:LeHjI0T2c0QbA3dijWA1hg",
+      "credits_exact": 22.5,
+      "model": "gemini_omni_flash_1_2",
+      "digest": "d201a9a7e5203ac96d6a5fb3d57bd71791a7b021d2820737a9e388d033c71834"
+    },
+    {
+      "index": 4,
+      "quote_ref": "quote:oqeaFUSqL5kqrXKZgV763A",
+      "credits_exact": 22.5,
+      "model": "gemini_omni_flash_1_2",
+      "digest": "64433a0447d479db545a9b5464b122615bacaa1ee7a3a1895a6580c468cbcf9e"
+    }
+  ],
+  "total": "112.5"
+}

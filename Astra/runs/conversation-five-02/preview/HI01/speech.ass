@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Devanagari Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.88,Spoken,,0,0,0,,{\fs74}घर {\1c&HAD66FF&}पहुँचने{\1c&HFFFFFF&} में अभी
+Dialogue: 0,0:00:00.88,0:00:02.11,Spoken,,0,0,0,,{\fs74}दो {\1c&HAD66FF&}स्टेशन{\1c&HFFFFFF&} बाकी हैं?
+Dialogue: 0,0:00:02.11,0:00:03.26,Spoken,,0,0,0,,{\fs74}तब तक एक खेल {\1c&HAD66FF&}खेलें?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.26,0:00:04.36,Spoken,,0,0,0,,{\fs74}मैं {\1c&HAD66FF&}तुम्हारी{\1c&HFFFFFF&} आवाज़ सुनके
+Dialogue: 0,0:00:04.36,0:00:04.95,Spoken,,0,0,0,,{\fs74}{\1c&HAD66FF&}बताऊँगी{\1c&HFFFFFF&} कि तुम
+Dialogue: 0,0:00:04.95,0:00:06.10,Spoken,,0,0,0,,{\fs74}{\1c&HAD66FF&}मुस्कुरा{\1c&HFFFFFF&} रहे हो या नहीं।
+Dialogue: 0,0:00:06.10,0:00:07.21,Spoken,,0,0,0,,{\fs74}{\1c&HAD66FF&}हायमा{\1c&HFFFFFF&} पे बात करोगे?

@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Noto Sans Kannada,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.83,Spoken,,0,0,0,,{\fs90}ಮೆಸೇಜ್ {\1c&HAD66FF&}ಕೊನೆಯಲ್ಲಿ{\1c&HFFFFFF&}
+Dialogue: 0,0:00:00.83,0:00:02.08,Spoken,,0,0,0,,{\fs81}ಒಂದು ಚುಕ್ಕೆ {\1c&HAD66FF&}ಹಾಕಿದ್ರೆ{\1c&HFFFFFF&} ಸಾಕು,
+Dialogue: 0,0:00:02.08,0:00:03.47,Spoken,,0,0,0,,{\fs90}ಕೋಪ ಬಂದಿದ್ಯಾ\Nಅಂತ {\1c&HAD66FF&}ಕೇಳ್ತಾರೆ.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.47,0:00:04.97,Spoken,,0,0,0,,{\fs90}ಅದೇ ಮಾತನ್ನ\Nನಗ್ತಾ {\1c&HAD66FF&}ಹೇಳಿದ್ರೆ{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.97,0:00:05.94,Spoken,,0,0,0,,{\fs90}ಎಷ್ಟು {\1c&HAD66FF&}ವ್ಯತ್ಯಾಸ{\1c&HFFFFFF&} ಅಲ್ವಾ?
+Dialogue: 0,0:00:05.94,0:00:07.04,Spoken,,0,0,0,,{\fs90}{\1c&HAD66FF&}ಹೈಮಾದಲ್ಲಿ{\1c&HFFFFFF&} ಮಾತಾಡೋಣಾ?

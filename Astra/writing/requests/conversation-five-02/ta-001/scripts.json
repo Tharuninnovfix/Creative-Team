@@ -1,0 +1,34 @@
+[
+  {
+    "round": "conversation-five-02/ta-001",
+    "context": "606454b5f1935ff7b436ead1ae2d4212ffde30e1a243ef47ea776a041e344ce6",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "One different question after work",
+    "parts": [
+      "வேலை முடிஞ்சு வந்ததும் எல்லாரும் சாப்பிட்டீங்களான்னு கேப்பாங்க இல்ல?",
+      "நான் கொஞ்சம் மாத்திக் கேக்குறேன். இன்னைக்கு உங்களுக்காக மட்டும் என்ன பண்ணீங்க?",
+      "ஹைமால என்கிட்ட சொல்லுங்களேன்."
+    ],
+    "callpart": 2,
+    "roman": "Velai mudinju vandhadhum ellaarum saappitteengalaannu keppaanga illa? Naan konjam maathik kekkuren. Innaikku ungalukkaaga mattum enna panneenga? Haimaala enkitta sollungalen.",
+    "source": [
+      "TAM-15",
+      "TAM-11"
+    ],
+    "version": "6b5cbc6e213bed4e357f355a5aff000f790a75f409edee6c02bbe5fbe63f6829",
+    "flags": [],
+    "words": 19,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-E0037",
+      "similarity": 0.143,
+      "coverage": 0.164,
+      "exact": false
+    },
+    "variant_coverage": 0.065
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "request": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Locate the listener in a recognisable time or sound. Offer company for that moment.",
+        "revision": "Avoid multiple imperatives and repeated product mentions.",
+        "source_id": "1gykTPisDCSpMrKKznRiecLaw6omAIin1",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "when an old nickname comes back",
+        "imagined_reply": "he answers too politely",
+        "possible_turn": "she gives the ordinary phrase a second meaning"
+      },
+      "id": "HI01",
+      "batch": 1,
+      "source": [
+        "HIN-09",
+        "HIN-11"
+      ],
+      "hook": "spare time",
+      "need": "company",
+      "opening_lesson": "Connect unused time to an activity with a clear start.",
+      "body_lesson": "An abandoned action can explain why another channel fits.",
+      "watch": [
+        "Watch the listener’s gender. Avoid availability promises.",
+        "Do not imply instant access."
+      ],
+      "owner_direction": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery.",
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "Split-Screen"
+    }
+  ]
+}

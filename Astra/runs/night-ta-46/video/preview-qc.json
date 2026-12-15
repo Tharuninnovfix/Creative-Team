@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "701edfa6a41a9b4ed33a948c1e2d6e283700f8b9ac066550d3cb642b8873e1ef"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+      "job_id": "1e45984b-bd8e-4470-9480-ee111210b0a6",
+      "hash_prefix": "55360712928e",
+      "decision": "hold",
+      "note": "Both decoded captions at 5.8s now match the spoken ஹைமாக்கு வா. The original script says ஹைமாவுக்கு வா. The missing வு syllable remains a speech hold pending native review.",
+      "heard_cues": [
+        "ஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா?",
+        "சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா?",
+        "ஹைமாக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு."
+      ],
+      "pronunciation_note": "Both decoded captions at 5.8s now match the spoken ஹைமாக்கு வா. The original script says ஹைமாவுக்கு வா. The missing வு syllable remains a speech hold pending native review.",
+      "pronunciation_ok": false,
+      "brand_ok": true,
+      "clean_ending": true,
+      "no_extra_speech": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "natural_skin_and_motion": true,
+      "all_captions_visible": true,
+      "seen": true,
+      "heard": true,
+      "two_framings": true,
+      "caption_match": true,
+      "lip_sync": true,
+      "hashes": [
+        "55360712928e",
+        "5fbd85d271a0"
+      ],
+      "edit_folder": "transcribed",
+      "edit_digest": "8aeadd76f7ed6e8bc367c78b58c7d9b15391b73c58ca8b533b988857ca40be1c"
+    }
+  ],
+  "production_approval": false
+}

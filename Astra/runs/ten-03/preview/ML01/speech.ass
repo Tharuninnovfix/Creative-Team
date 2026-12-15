@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Malayalam Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.13,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}എന്തുണ്ട്{\1c&HFFFFFF&} വിശേഷം എന്ന്
+Dialogue: 0,0:00:01.13,0:00:02.49,Spoken,,0,0,0,,{\fs78}ചോദിച്ചാൽ {\1c&HAD66FF&}ഒന്നുമില്ലെന്ന്{\1c&HFFFFFF&}\Nപറയല്ലേ.
+Dialogue: 0,0:00:02.49,0:00:03.30,Spoken,,0,0,0,,{\fs78}ഇന്ന് {\1c&HAD66FF&}എനിക്ക്{\1c&HFFFFFF&} പറ്റിയ
+Dialogue: 0,0:00:03.30,0:00:04.52,Spoken,,0,0,0,,{\fs78}ഒരു {\1c&HAD66FF&}അബദ്ധം{\1c&HFFFFFF&}\Nആദ്യം ഞാൻ പറയാം.
+Dialogue: 0,0:00:04.52,0:00:05.46,Spoken,,0,0,0,,{\fs78}കേട്ടാൽ {\1c&HAD66FF&}ചിരിച്ചു{\1c&HFFFFFF&} പോകും.
+Dialogue: 0,0:00:05.46,0:00:06.71,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}ഹൈമയിൽ{\1c&HFFFFFF&} സംസാരിച്ചാലോ?

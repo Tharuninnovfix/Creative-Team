@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TA01",
+    "version": "a1717f4f201dd79262a48be56f87a5aa578fd161173a838a07b0fd2c8dd8c9c7",
+    "job_id": "5eed92d7-7978-47c2-a9e7-adb60cc689c7",
+    "heard_cues": [
+      "ஒரே ஒரு தடவ கோவமே இல்லன்னு சிரிக்காம சொல்லேன்.",
+      "ஐயோ எனக்கே சிரிப்பு வருது.",
+      "ஹைமால வீடியோ கால் பண்ணலாமா?"
+    ],
+    "pronunciation_ok": true,
+    "brand_ok": true,
+    "clean_ending": true,
+    "no_extra_speech": true,
+    "heard": true,
+    "seen": true,
+    "decision": "hold",
+    "audio_verdict": "intelligible · verify contractions",
+    "pronunciation_note": "At 1.4–1.8s தடவை sounds like conversational தடவ. At 3.5–3.9s சொல்லேன் ends softly. The full invitation is clear at 8.2–9.7s. Check the colloquial ending against the written line.",
+    "note": "At 1.4–1.8s தடவை sounds like conversational தடவ. At 3.5–3.9s சொல்லேன் ends softly. The full invitation is clear at 8.2–9.7s. Check the colloquial ending against the written line."
+  },
+  {
+    "id": "TE01",
+    "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+    "job_id": "82f358a1-822a-45ad-884c-188ae4018ed9",
+    "heard_cues": [
+      "ఒక్కసారి మేడమ్ అనకుండా పిలవవా?",
+      "ఓయ్ అంటే చాలు. నా బుగ్గల్లో సొట్టల్ పడతై.",
+      "హైమాలో వీడియో కాల్ చేద్దామా?"
+    ],
+    "pronunciation_ok": false,
+    "brand_ok": true,
+    "clean_ending": true,
+    "no_extra_speech": true,
+    "heard": true,
+    "seen": true,
+    "decision": "hold",
+    "audio_verdict": "pronunciation review",
+    "pronunciation_note": "At 5.5–6.4s సొట్టలు పడతాయి sounds reduced to సొట్టల్ పడతై. Check the final syllables. The invitation is clear at 7.2–9.1s.",
+    "note": "At 5.5–6.4s సొట్టలు పడతాయి sounds reduced to సొట్టల్ పడతై. Check the final syllables. The invitation is clear at 7.2–9.1s."
+  },
+  {
+    "id": "KN01",
+    "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+    "job_id": "eb371c1b-4181-4788-8eb1-ec0b34c6ae5d",
+    "heard_cues": [
+      "ಒಂದೇ ನಿಮಿಷದ್ ಕಥೆ ಅಂದ್ರಿ.",
+      "ಕೈ ಸನ್ನೆಗೆ ಐದ್ ನಿಮಿಷ ಬೇಕಲ್ಲಾ?",
+      "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+    ],
+    "pronunciation_ok": true,
+    "brand_ok": true,
+    "clean_ending": true,
+    "no_extra_speech": true,
+    "heard": true,
+    "seen": true,
+    "decision": "hold",
+    "audio_verdict": "intelligible · verify contractions",
+    "pronunciation_note": "At 0.8–1.3s ನಿಮಿಷದ and 3.2–3.6s ಐದು have colloquial vowel reductions. All words are intelligible. The invitation is clear at 5.6–7.4s. Check the shortened endings.",
+    "note": "At 0.8–1.3s ನಿಮಿಷದ and 3.2–3.6s ಐದು have colloquial vowel reductions. All words are intelligible. The invitation is clear at 5.6–7.4s. Check the shortened endings."
+  },
+  {
+    "id": "ML01",
+    "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+    "job_id": "7a452737-fe82-4748-8689-10fa6a3eed89",
+    "heard_cues": [
+      "എന്നെ നോക്കി പാടാൻ നാണോ ആണോ?",
+      "ഹൈമയിൽ വീഡിയോ കോൾ ഇതാലോ?",
+      "ഞാൻ കണ്ണടച്ചോളാം. ഒരെണ്ണം."
+    ],
+    "pronunciation_ok": false,
+    "brand_ok": false,
+    "clean_ending": true,
+    "no_extra_speech": true,
+    "heard": true,
+    "seen": true,
+    "decision": "hold",
+    "audio_verdict": "pronunciation review",
+    "pronunciation_note": "At 1.5–2.1s നാണമാണോ sounds split. Recheck the brand at 2.7–3.2s. At 3.9–4.4s ചെയ്താലോ sounds like ഇതാലോ. The last word is audible at 8.3–8.8s.",
+    "note": "At 1.5–2.1s നാണമാണോ sounds split. Recheck the brand at 2.7–3.2s. At 3.9–4.4s ചെയ്താലോ sounds like ഇതാലോ. The last word is audible at 8.3–8.8s."
+  },
+  {
+    "id": "HI01",
+    "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+    "job_id": "5b0767bd-bbbc-4bda-a98f-390a290a8e40",
+    "heard_cues": [
+      "उफ़, फिर से सेल्फ़ी?",
+      "हायमा पे विडियो कॉल करें?",
+      "मुझे पोस से पहले वाली मुस्कान देखनी है।"
+    ],
+    "pronunciation_ok": false,
+    "brand_ok": true,
+    "clean_ending": true,
+    "no_extra_speech": true,
+    "heard": true,
+    "seen": true,
+    "decision": "hold",
+    "audio_verdict": "pronunciation review",
+    "pronunciation_note": "Brand and invitation clear at 3.3–4.5s. At 6.4–6.9s पोज़ से sounds like पोस से. Check the ज़ sound. The ending is complete.",
+    "note": "Brand and invitation clear at 3.3–4.5s. At 6.4–6.9s पोज़ से sounds like पोस से. Check the ज़ sound. The ending is complete."
+  }
+]

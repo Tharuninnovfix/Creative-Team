@@ -1,0 +1,38 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "701edfa6a41a9b4ed33a948c1e2d6e283700f8b9ac066550d3cb642b8873e1ef"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+      "job_id": "c4690233-536a-4072-a459-f3349b224189",
+      "decision": "hold",
+      "note": "AI preview only. The hair and neck repair clears visual QC. Earrings remain consistent. First speech at 50–60ms. One framing change at 1.33s. Five readable Tamil captions from frame zero through the ending. Encoded video and audio hashes verified. Only the speech uncertainty remains.",
+      "heard_cues": [
+        "தோடா, ஜிமிக்கியா?",
+        "ரெண்டுன்னு சொன்னா இப்படியே கிளம்பிடுவேன்!",
+        "ஹைமால வீடியோ கால் பண்ணி நீயே சொல்லேன்."
+      ],
+      "pronunciation_note": "At 1.39–1.80s ரெண்டும்னு sounds like colloquial ரெண்டுன்னு. Meaning is clear, but the exact nasal cluster remains uncertain. Native listening required. Haima, invitation and final syllable are clear.",
+      "pronunciation_ok": false,
+      "brand_ok": true,
+      "clean_ending": true,
+      "no_extra_speech": true,
+      "immediate_hook": true,
+      "continuous_voice": true,
+      "no_accidental_repeats": true,
+      "natural_skin_and_motion": true,
+      "all_captions_visible": true,
+      "seen": true,
+      "heard": true,
+      "two_framings": true,
+      "caption_match": true,
+      "lip_sync": true,
+      "edit_folder": "preview",
+      "edit_digest": "2b1e04677a485db95e47846dcbe74b72563df9fb124d8c099164f00bb409c1cb"
+    }
+  ],
+  "production_approval": false
+}

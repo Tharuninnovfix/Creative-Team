@@ -1,0 +1,107 @@
+{
+  "previous": null,
+  "stamp": {
+    "controls": "3481de859e1889e8fd0502585df6e1a6708fb7b9899e811bfa618ddc0feba006",
+    "direction": "7353ca26c3732f2d000d1ec6de9f8a9a7436b8506fe8b309afc64ae5e8b9d176",
+    "decisions": "280cc7988d6e61ff607ea1b6df2858035ea37a26cd7b61424c695c6570db7b30"
+  },
+  "controls": {
+    "duration_seconds": 8,
+    "models": {
+      "image": "nano_banana_pro",
+      "video": "gemini_omni_flash_1_2"
+    },
+    "camera": [
+      "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+      "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+    ],
+    "opening": "Meaningful speech from frame one. Target first sound within 100 ms. Review any pause above 210 ms. Cut unplanned duplicates only with heard timing.",
+    "still": "Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+    "voice": "Speak quickly with a warm, low, lightly husky and playful voice. A direct, flirtatious invitation to one adult man. Keep every consonant clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Deliver a fast continuous line through 7.3 to 7.9 seconds with no pause between clauses. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text.",
+    "spoken_qc": "Listen to the whole actual take and compare every cue aloud. Hold pronunciation, brand, added, missing, unclear or clipped words.",
+    "captions": "Local FFmpeg and libass from verified native words. Verify frame zero, each phrase and every layout in the final encode.",
+    "pace": {
+      "ta": [
+        19,
+        23
+      ],
+      "te": [
+        17,
+        21
+      ],
+      "kn": [
+        18,
+        22
+      ],
+      "ml": [
+        18,
+        22
+      ],
+      "hi": [
+        26,
+        30
+      ]
+    },
+    "night_share": 0.65,
+    "editor": "One small editor-driven punch-in over four frames at the turn. Stable camera and two framings. Music in the spoken language. On approval lock one portrait master, then copy its identical audio into square and landscape.",
+    "dialogue": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery. Start with a complete, relatable need now. Let her offer the actual first exchange, then explicitly invite him to come talk to her on Haima. No fictional earlier chat, unexplained quotes or unrelated CTA. Avoid the dosa premise and the prior Tamil nothing opener.",
+    "background": "Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow.",
+    "lighting": {
+      "day": "Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash.",
+      "night": "Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    "caption_highlight": "#FF66AD"
+  },
+  "direction": {
+    "date": "2026-12-13",
+    "composition": "Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "caption_highlight": "#FF66AD",
+    "scope": "Future Haima solo UGC. Supersedes warm lighting, prop-driven performance and food hooks. Preserve the previous age mix and approved garment registry.",
+    "reference": "eight-five-01 / TE01. Owner selected the natural daylight and believable posture of the woman in the cane chair. Use only for tone. Vary the presenter, room, outfit and posture.",
+    "dialogue": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery. Start with a complete, relatable need now. Let her offer the actual first exchange, then explicitly invite him to come talk to her on Haima. No fictional earlier chat, unexplained quotes or unrelated CTA. Avoid the dosa premise and the prior Tamil nothing opener.",
+    "background": "Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow.",
+    "silhouette": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions.",
+    "styling": "Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing.",
+    "light": {
+      "day": "Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash.",
+      "night": "Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    "source_notes": [
+      "CREATIVE AUTOMATION / research/wardrobe/owner-selected-20261208/selected-references.json — 65 selected references. Preserve current additions and exclusions.",
+      "CREATIVE AUTOMATION / work/regional-writing-sprint-20261202/background-references/visual-findings.json — neutral interiors and available light, including at night.",
+      "INNOVFIX REELS STUDIO / research/ugc-references/visual-notes.tsv — ordinary daylight and slight handheld corrections.",
+      "INNOVFIX REELS STUDIO / research/wardrobe/LOOKBOOK.md — separate garment, room and lighting. The 100 pending Hima crops remain outside approved rotation."
+    ],
+    "night_share": 0.65,
+    "night_range": [
+      0.6,
+      0.7
+    ],
+    "hair": "Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+    "performance": "Speak quickly with a warm, low, lightly husky and playful voice. A direct, flirtatious invitation to one adult man. Keep every consonant clear. No whisper, scripted pose or drawn-out vowels.",
+    "editor": "One small editor-driven punch-in over four frames at the turn. Stable camera and two framings. Music in the spoken language. On approval lock one portrait master, then copy its identical audio into square and landscape.",
+    "pace": {
+      "ta": [
+        19,
+        23
+      ],
+      "te": [
+        17,
+        21
+      ],
+      "kn": [
+        18,
+        22
+      ],
+      "ml": [
+        18,
+        22
+      ],
+      "hi": [
+        26,
+        30
+      ]
+    }
+  },
+  "decisions": "# Astra owner decisions\n\n## 13 December 2026 · Night and Tamil writing\n\nThe current session writes all original copy and revisions. A reviewer checks meaning and pronunciation without supplying lines. Use the stored lessons for ordinary jobs. Reopen the winning scripts on request or to resolve a specific creative question. Keep the original wording out of the draft unless the owner asks to reproduce it. Vary ideas and sometimes follow a winner's conversation structure closely.\n\nThe rejected Tamil opening about saying “nothing” depended on a conversation the viewer never heard. The dosa hook relied on a prop. Start with a recognizable problem or desire. Give the speaker a reason to respond. Let her demonstrate how the conversation could begin. Her single invitation must bring him to talk to her on Haima. Read the hook and ending together without the picture. If a generic app line could replace the invitation without losing the point, revise the writing.\n\n| Stage | Standing instruction |\n| --- | --- |\n| Manager | Preserve owner feedback separately from performance evidence. Pin each new request to the current rule version. Use Nano Banana Pro and OmniFlash only. No paid retries by default. |\n| Writer | Use the language-specific pace target as a drafting estimate. Fit a quick connected thought into the entire eight-second take. Add useful dialogue for a short read. Avoid filler and accidental repeats. |\n| Script QC | Explain what a new viewer understands immediately, how her reply helps and why talking to her follows. Reject unexplained callbacks and unrelated invitations. |\n| Casting | Target 65% night in each batch, within 60–70% where whole counts allow. Default a single to night. Keep the adult age mix. Long hair visibly past the shoulders or a long braid. Maintain the approved fitted, glamorous look and visible natural cleavage with secure opaque garments. |\n| Director | Center both eyes and shoulders, use ordinary cool-neutral Indian interiors and a dark exterior at night. Playful direct address to one adult man. Warm, low, slightly husky and quick. No whispering, prop demonstrations, generated zoom or forced movements. |\n| Editor | Remove only confirmed gaps and stutters. Never slow or pad a line. Use a single four-frame, 12.5% push at the conversational turn. Shape white native captions with pink highlights after the zoom. Add a matched regional film backing track with ducking and fades. Preserve the clean source. |\n| Final QC | Listen blind, recheck against native words, verify first syllable within 100 ms and no gap over 210 ms. Flag any cut under seven seconds for writing review. Check hair, light, mouth, zoom, music, native glyphs and the full invitation. |\n| Delivery | After approval, lock one portrait mix and copy identical audio into square and landscape layouts. Preserve the full foreground and use blurred sidebars. Keep technical holds, music permissions, owner decisions and Drive delivery separate. |\n\nThe original seven approvals stand. The second Telugu cut is rejected. The approved Tamil cuts provide no positive writing examples.\n\n## Applying later corrections\n\nChange only the affected rules in source/owner-visual-direction.json or the editor. Date the change here. Run python3 tools/lock_policy.py with a new revision name to preserve the complete prior settings and write a new snapshot. Recheck tests. New requests inherit the new version. Earlier approvals remain bound to the exact media hashes.\n"
+}

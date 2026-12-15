@@ -1,0 +1,34 @@
+[
+  {
+    "round": "conversation-five-02/ml-001",
+    "context": "606454b5f1935ff7b436ead1ae2d4212ffde30e1a243ef47ea776a041e344ce6",
+    "id": "ML01",
+    "lang": "ml",
+    "title": "When a tune gets stuck",
+    "parts": [
+      "എനിക്കൊരു പഴയ പാട്ടിന്റെ ആദ്യത്തെ വരി മാത്രമേ ഓർമ്മയുള്ളൂ.",
+      "ഞാനൊന്ന് മൂളിയാൽ ചിലപ്പോ നിങ്ങൾക്ക് പിടി കിട്ടും. നമുക്കൊന്ന് നോക്കാം.",
+      "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+    ],
+    "callpart": 2,
+    "roman": "Enikkoru pazhaya paattinte aadyathe vari maathrame ormmayulloo. Njaanonnu mooliyaal chilappo ningalkku pidi kittum. Namukkonnu nokkaam. Haimayil samsaarichaalo?",
+    "source": [
+      "MAL-05",
+      "MAL-10"
+    ],
+    "version": "c7772ffef68362ccef23038ace9ec24add4e83abb319680590869e69fe07a97c",
+    "flags": [],
+    "words": 17,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "ML-E0028",
+      "similarity": 0.075,
+      "coverage": 0.087,
+      "exact": false
+    },
+    "variant_coverage": 0.096
+  }
+]

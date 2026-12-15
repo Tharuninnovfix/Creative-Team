@@ -1,0 +1,14 @@
+{
+  "name": "pink-five-01",
+  "app": "Haima",
+  "audience": "One adult regional listener",
+  "objective": "Fresh personal Haima invitation, no props or food. Get straight to the point. Eight seconds with no pauses. Centered speaker, natural Indian setting and cool daylight.",
+  "limit": 8,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

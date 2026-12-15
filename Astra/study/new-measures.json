@@ -1,0 +1,7927 @@
+{
+  "1mWnFCT2_hmfxYVkvWbj9urLf4Jt6rD7a": {
+    "duration": 16.292,
+    "vad": [],
+    "onset": null,
+    "gap": null,
+    "coverage": null,
+    "scan": {
+      "open_brightness": 161.51,
+      "open_contrast": 55.92,
+      "edge_detail": 5.54,
+      "sample_change": 46.49
+    }
+  },
+  "1amgodxdKAAdcak9Xn3cGhYHiNiqeGfQu": {
+    "duration": 21.943,
+    "vad": [
+      [
+        0.706,
+        3.102
+      ],
+      [
+        3.362,
+        4.062
+      ],
+      [
+        4.258,
+        8.094
+      ],
+      [
+        8.578,
+        11.742
+      ],
+      [
+        12.002,
+        15.486
+      ],
+      [
+        15.906,
+        19.198
+      ]
+    ],
+    "onset": 0.706,
+    "gap": 0.484,
+    "coverage": 0.7689,
+    "scan": {
+      "open_brightness": 180.14,
+      "open_contrast": 74.67,
+      "edge_detail": 5.74,
+      "sample_change": 34.13
+    }
+  },
+  "1Kqwmfy-7rAyznxbfSy5eKGRJt02k5RCO": {
+    "duration": 21.6,
+    "vad": [
+      [
+        4.098,
+        6.174
+      ],
+      [
+        6.85,
+        8.958
+      ],
+      [
+        11.138,
+        13.406
+      ],
+      [
+        14.274,
+        19.998
+      ]
+    ],
+    "onset": 4.098,
+    "gap": 2.18,
+    "coverage": 0.5637,
+    "scan": {
+      "open_brightness": 62.74,
+      "open_contrast": 42.2,
+      "edge_detail": 7.15,
+      "sample_change": 25.73
+    }
+  },
+  "10CWs0dQLuXgGMq2Q08AdAYh3VSTok2M8": {
+    "duration": 7.737,
+    "vad": [
+      [
+        0.066,
+        7.737
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0,
+    "coverage": 0.9915,
+    "scan": {
+      "open_brightness": 38.69,
+      "open_contrast": 40.87,
+      "edge_detail": 5.17,
+      "sample_change": 79.44
+    }
+  },
+  "1fY8IFA4iak9Oi3RRylPp_O1FNcryh_cp": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.13,
+        4.67
+      ],
+      [
+        4.898,
+        7.006
+      ],
+      [
+        7.202,
+        11.902
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.228,
+    "coverage": 0.7697,
+    "scan": {
+      "open_brightness": 116.45,
+      "open_contrast": 79.39,
+      "edge_detail": 11.42,
+      "sample_change": 21.38
+    }
+  },
+  "1d8sGswafqnXqiS9M3gojWAxoYHw2wRP8": {
+    "duration": 14.721,
+    "vad": [
+      [
+        2.05,
+        4.35
+      ],
+      [
+        4.578,
+        8.83
+      ],
+      [
+        9.09,
+        11.966
+      ]
+    ],
+    "onset": 2.05,
+    "gap": 0.26,
+    "coverage": 0.6404,
+    "scan": {
+      "open_brightness": 140.22,
+      "open_contrast": 73.86,
+      "edge_detail": 6.83,
+      "sample_change": 31.04
+    }
+  },
+  "10vnxEUwSfg5J0vO-E8tcYs4qs6Gz6wke": {
+    "duration": 16.416,
+    "vad": [
+      [
+        1.506,
+        3.998
+      ],
+      [
+        4.45,
+        5.118
+      ],
+      [
+        5.474,
+        6.942
+      ],
+      [
+        7.17,
+        10.494
+      ],
+      [
+        10.818,
+        15.55
+      ],
+      [
+        15.81,
+        16.19
+      ]
+    ],
+    "onset": 1.506,
+    "gap": 0.452,
+    "coverage": 0.7958,
+    "scan": {
+      "open_brightness": 93.54,
+      "open_contrast": 44.57,
+      "edge_detail": 8.91,
+      "sample_change": 18.27
+    }
+  },
+  "15W09Iq87VCgi--AlRsxJeqg5Z6RLLq9M": {
+    "duration": 14.35,
+    "vad": [
+      [
+        4.226,
+        5.694
+      ],
+      [
+        5.922,
+        6.59
+      ],
+      [
+        6.818,
+        7.07
+      ],
+      [
+        7.522,
+        9.534
+      ],
+      [
+        9.986,
+        11.582
+      ]
+    ],
+    "onset": 4.226,
+    "gap": 0.452,
+    "coverage": 0.4178,
+    "scan": {
+      "open_brightness": 140.59,
+      "open_contrast": 76.5,
+      "edge_detail": 6.51,
+      "sample_change": 28.16
+    }
+  },
+  "1q8pg5-caT9UywG5PNdarwZBQFJRl8LD_": {
+    "duration": 5.333,
+    "vad": [
+      [
+        0.642,
+        5.333
+      ]
+    ],
+    "onset": 0.642,
+    "gap": 0,
+    "coverage": 0.8796,
+    "scan": {
+      "open_brightness": 53.34,
+      "open_contrast": 43.76,
+      "edge_detail": 4.77,
+      "sample_change": 15.13
+    }
+  },
+  "1CoZEgOdrqcPmEVO02nMFhM77JY7bTgu8": {
+    "duration": 14.605,
+    "vad": [
+      [
+        0.61,
+        1.822
+      ],
+      [
+        2.146,
+        3.038
+      ],
+      [
+        3.874,
+        6.206
+      ],
+      [
+        6.786,
+        9.758
+      ],
+      [
+        9.986,
+        11.838
+      ]
+    ],
+    "onset": 0.61,
+    "gap": 0.836,
+    "coverage": 0.634,
+    "scan": {
+      "open_brightness": 114.29,
+      "open_contrast": 67.55,
+      "edge_detail": 5.63,
+      "sample_change": 26.47
+    }
+  },
+  "1t279NQ-BHV2E-y6fZE7a7LK_HZhO1HZo": {
+    "duration": 21.233,
+    "vad": [
+      [
+        0.034,
+        2.366
+      ],
+      [
+        3.106,
+        19.902
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.74,
+    "coverage": 0.9008,
+    "scan": {
+      "open_brightness": 134.79,
+      "open_contrast": 58.53,
+      "edge_detail": 10.55,
+      "sample_change": 41.74
+    }
+  },
+  "1vhtTRDyaFE6YcvsJsfpH-HJOwNsmRSaD": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.194,
+        11.902
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0,
+    "coverage": 0.7941,
+    "scan": {
+      "open_brightness": 135.21,
+      "open_contrast": 64.25,
+      "edge_detail": 9.97,
+      "sample_change": 19.68
+    }
+  },
+  "1g5PfLwEpA5GJU7XtrVk2MjLZ0mYD3zr-": {
+    "duration": 21.233,
+    "vad": [
+      [
+        0.162,
+        1.47
+      ],
+      [
+        1.73,
+        5.982
+      ],
+      [
+        6.178,
+        10.11
+      ],
+      [
+        10.402,
+        13.054
+      ],
+      [
+        13.538,
+        16.606
+      ],
+      [
+        17.026,
+        19.934
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0.484,
+    "coverage": 0.8534,
+    "scan": {
+      "open_brightness": 120.68,
+      "open_contrast": 36.42,
+      "edge_detail": 11.61,
+      "sample_change": 38.99
+    }
+  },
+  "1P1RJ4m9v7Erq8sNnNyqAHFhSViKqeTxA": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.442,
+        3.166
+      ],
+      [
+        4.706,
+        8.414
+      ],
+      [
+        8.738,
+        9.758
+      ],
+      [
+        9.986,
+        11.838
+      ]
+    ],
+    "onset": 1.442,
+    "gap": 1.54,
+    "coverage": 0.5632,
+    "scan": {
+      "open_brightness": 80.28,
+      "open_contrast": 66.59,
+      "edge_detail": 7.36,
+      "sample_change": 51.57
+    }
+  },
+  "1ZsUzAKg3KAs0sIfvkhU3xj_j2MER3KyG": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.098,
+        2.814
+      ],
+      [
+        3.01,
+        11.582
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.196,
+    "coverage": 0.7866,
+    "scan": {
+      "open_brightness": 60.89,
+      "open_contrast": 54.05,
+      "edge_detail": 9.36,
+      "sample_change": 44.28
+    }
+  },
+  "1osQ3w4fXn0K1Zc3Q15Nksj78aZlh40j6": {
+    "duration": 5.266,
+    "vad": [
+      [
+        0.77,
+        5.266
+      ]
+    ],
+    "onset": 0.77,
+    "gap": 0,
+    "coverage": 0.8538,
+    "scan": {
+      "open_brightness": 106.62,
+      "open_contrast": 54.88,
+      "edge_detail": 14.82,
+      "sample_change": 22.81
+    }
+  },
+  "1wW0gLMVHUmlzCHuifsn5cCmHvsic7-jH": {
+    "duration": 19.367,
+    "vad": [
+      [
+        0.034,
+        17.246
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.8887,
+    "scan": {
+      "open_brightness": 119.66,
+      "open_contrast": 47.52,
+      "edge_detail": 5.75,
+      "sample_change": 59.14
+    }
+  },
+  "1IcGIUX0awGaY2Aq7aeUI4zpMr9KgnS0t": {
+    "duration": 19.551,
+    "vad": [
+      [
+        0.482,
+        4.382
+      ],
+      [
+        4.738,
+        7.902
+      ],
+      [
+        8.194,
+        10.75
+      ],
+      [
+        12.386,
+        13.502
+      ],
+      [
+        13.826,
+        16.766
+      ]
+    ],
+    "onset": 0.482,
+    "gap": 1.636,
+    "coverage": 0.6995,
+    "scan": {
+      "open_brightness": 118.17,
+      "open_contrast": 48.45,
+      "edge_detail": 12.14,
+      "sample_change": 37.86
+    }
+  },
+  "1Het6j3Eid_9tYzKaefq8GagHNjfN-885": {
+    "duration": 19.644,
+    "vad": [
+      [
+        0.61,
+        1.502
+      ],
+      [
+        2.082,
+        5.598
+      ],
+      [
+        5.922,
+        6.398
+      ],
+      [
+        6.85,
+        7.294
+      ],
+      [
+        7.682,
+        8.126
+      ],
+      [
+        8.898,
+        13.086
+      ],
+      [
+        13.602,
+        16.862
+      ]
+    ],
+    "onset": 0.61,
+    "gap": 0.772,
+    "coverage": 0.673,
+    "scan": {
+      "open_brightness": 71.44,
+      "open_contrast": 51.02,
+      "edge_detail": 5.88,
+      "sample_change": 39.05
+    }
+  },
+  "1tF_5eAyd-d69aWxCb1KjZ36ylms97sRb": {
+    "duration": 12.5,
+    "vad": [
+      [
+        0.578,
+        1.022
+      ],
+      [
+        1.218,
+        2.59
+      ],
+      [
+        2.882,
+        4.702
+      ],
+      [
+        5.09,
+        5.758
+      ],
+      [
+        6.338,
+        7.518
+      ],
+      [
+        7.842,
+        8.702
+      ],
+      [
+        9.314,
+        10.462
+      ],
+      [
+        10.722,
+        11.294
+      ],
+      [
+        11.49,
+        12.5
+      ]
+    ],
+    "onset": 0.578,
+    "gap": 0.612,
+    "coverage": 0.7259,
+    "scan": {
+      "open_brightness": 93.11,
+      "open_contrast": 43.6,
+      "edge_detail": 6.44,
+      "sample_change": 22.02
+    }
+  },
+  "1QM1GoTm4C1iYNAfNQmTqLutug1TrBlaO": {
+    "duration": 14.721,
+    "vad": [
+      [
+        2.786,
+        6.014
+      ],
+      [
+        6.21,
+        7.454
+      ],
+      [
+        7.682,
+        8.862
+      ],
+      [
+        9.09,
+        11.934
+      ]
+    ],
+    "onset": 2.786,
+    "gap": 0.228,
+    "coverage": 0.5771,
+    "scan": {
+      "open_brightness": 128.82,
+      "open_contrast": 61.84,
+      "edge_detail": 9.8,
+      "sample_change": 32.34
+    }
+  },
+  "1eQle_OTxN4iJQuoDHjxvPYwc_Rq_aKgg": {
+    "duration": 24.45,
+    "vad": [
+      [
+        1.794,
+        3.422
+      ],
+      [
+        3.65,
+        4.51
+      ],
+      [
+        4.866,
+        11.678
+      ],
+      [
+        11.874,
+        12.478
+      ],
+      [
+        12.962,
+        15.134
+      ],
+      [
+        15.394,
+        17.278
+      ],
+      [
+        17.922,
+        21.694
+      ]
+    ],
+    "onset": 1.794,
+    "gap": 0.644,
+    "coverage": 0.7252,
+    "scan": {
+      "open_brightness": 62.52,
+      "open_contrast": 62.78,
+      "edge_detail": 9.4,
+      "sample_change": 17.81
+    }
+  },
+  "1FVxcV3IsvDzjDa559I8jeSjkkhQHo1nk": {
+    "duration": 21.267,
+    "vad": [
+      [
+        0.29,
+        5.854
+      ],
+      [
+        6.338,
+        9.15
+      ],
+      [
+        9.378,
+        15.038
+      ],
+      [
+        15.266,
+        17.534
+      ],
+      [
+        17.762,
+        18.526
+      ],
+      [
+        18.754,
+        20.126
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.484,
+    "coverage": 0.8671,
+    "scan": {
+      "open_brightness": 150.54,
+      "open_contrast": 56.71,
+      "edge_detail": 9.08,
+      "sample_change": 35.07
+    }
+  },
+  "1nt3A60bERopa_waqPyqJdIkMbPv-JiGL": {
+    "duration": 12.092,
+    "vad": [
+      [
+        2.786,
+        3.038
+      ],
+      [
+        3.33,
+        4.51
+      ]
+    ],
+    "onset": 2.786,
+    "gap": 0.292,
+    "coverage": 0.1184,
+    "scan": {
+      "open_brightness": 139.71,
+      "open_contrast": 62.48,
+      "edge_detail": 6.29,
+      "sample_change": 41.68
+    }
+  },
+  "1-POz07GlwMu1yDB8zWAenTcPt6fthDoI": {
+    "duration": 8.704,
+    "vad": [
+      [
+        0.802,
+        2.526
+      ],
+      [
+        2.818,
+        8.704
+      ]
+    ],
+    "onset": 0.802,
+    "gap": 0.292,
+    "coverage": 0.8743,
+    "scan": {
+      "open_brightness": 83.89,
+      "open_contrast": 47.55,
+      "edge_detail": 6.95,
+      "sample_change": 25.31
+    }
+  },
+  "1S9o_KqiEvRmaO_vsvO2bOwJKBcQ7NOdb": {
+    "duration": 45.678,
+    "vad": [
+      [
+        0.0,
+        45.678
+      ]
+    ],
+    "onset": 0.0,
+    "gap": 0,
+    "coverage": 1.0,
+    "scan": {
+      "open_brightness": 37.14,
+      "open_contrast": 59.97,
+      "edge_detail": 2.61,
+      "sample_change": 2.96
+    }
+  },
+  "1FLoyXMblUbUJDG_Sg8xIPhWMsR1aGq4a": {
+    "duration": 17.913,
+    "vad": [
+      [
+        1.474,
+        12.67
+      ],
+      [
+        12.866,
+        16.542
+      ]
+    ],
+    "onset": 1.474,
+    "gap": 0.196,
+    "coverage": 0.8302,
+    "scan": {
+      "open_brightness": 147.2,
+      "open_contrast": 65.97,
+      "edge_detail": 16.21,
+      "sample_change": 63.33
+    }
+  },
+  "1B2a2LpbMt32iFNgP0i2ZxV9QQ4anleUx": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.418,
+        2.558
+      ],
+      [
+        3.074,
+        3.902
+      ],
+      [
+        4.098,
+        4.99
+      ],
+      [
+        5.25,
+        6.846
+      ],
+      [
+        7.138,
+        9.086
+      ],
+      [
+        10.018,
+        11.87
+      ]
+    ],
+    "onset": 0.418,
+    "gap": 0.932,
+    "coverage": 0.6278,
+    "scan": {
+      "open_brightness": 129.64,
+      "open_contrast": 66.5,
+      "edge_detail": 10.95,
+      "sample_change": 16.19
+    }
+  },
+  "1IQjA5uQXDLmWZc8xnIeWQ_WOfc9C_PHM": {
+    "duration": 14.721,
+    "vad": [
+      [
+        0.29,
+        1.79
+      ],
+      [
+        2.082,
+        3.71
+      ],
+      [
+        4.002,
+        6.75
+      ],
+      [
+        7.202,
+        9.758
+      ],
+      [
+        10.05,
+        11.902
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.452,
+    "coverage": 0.6986,
+    "scan": {
+      "open_brightness": 127.6,
+      "open_contrast": 57.1,
+      "edge_detail": 10.02,
+      "sample_change": 28.31
+    }
+  },
+  "1BgYywJAfcjY1Ux4QCPnLE7J_H4tcJmUB": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.354,
+        2.238
+      ],
+      [
+        2.626,
+        11.87
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.388,
+    "coverage": 0.7547,
+    "scan": {
+      "open_brightness": 106.35,
+      "open_contrast": 70.36,
+      "edge_detail": 9.88,
+      "sample_change": 25.43
+    }
+  },
+  "1yWUEqdAtEempFfrTkaWNs99efPmllRyW": {
+    "duration": 22.367,
+    "vad": [
+      [
+        0.674,
+        3.838
+      ],
+      [
+        4.354,
+        8.19
+      ],
+      [
+        9.634,
+        12.222
+      ],
+      [
+        12.77,
+        13.822
+      ],
+      [
+        14.21,
+        18.558
+      ],
+      [
+        18.882,
+        21.022
+      ]
+    ],
+    "onset": 0.674,
+    "gap": 1.444,
+    "coverage": 0.7658,
+    "scan": {
+      "open_brightness": 130.38,
+      "open_contrast": 60.91,
+      "edge_detail": 10.56,
+      "sample_change": 41.15
+    }
+  },
+  "11_PaR5VOyXmGRBLRrVAVmnUA6HX7aWNs": {
+    "duration": 19.574,
+    "vad": [
+      [
+        1.058,
+        3.582
+      ],
+      [
+        3.81,
+        5.758
+      ],
+      [
+        5.986,
+        8.446
+      ],
+      [
+        8.866,
+        9.854
+      ],
+      [
+        10.37,
+        11.71
+      ],
+      [
+        12.386,
+        13.022
+      ],
+      [
+        13.25,
+        14.622
+      ],
+      [
+        15.01,
+        16.83
+      ]
+    ],
+    "onset": 1.058,
+    "gap": 0.676,
+    "coverage": 0.6686,
+    "scan": {
+      "open_brightness": 60.26,
+      "open_contrast": 49.15,
+      "edge_detail": 7.63,
+      "sample_change": 34.11
+    }
+  },
+  "1sjTqftjJGTKch56JNKqxagH-d59-jxEY": {
+    "duration": 5.166,
+    "vad": [
+      [
+        0.098,
+        5.166
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0,
+    "coverage": 0.981,
+    "scan": {
+      "open_brightness": 93.14,
+      "open_contrast": 64.52,
+      "edge_detail": 10.94,
+      "sample_change": 24.38
+    }
+  },
+  "1329Tz7amr9Zv0ZepLsFv5T44WzGKsInf": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.194,
+        2.558
+      ],
+      [
+        2.754,
+        7.422
+      ],
+      [
+        7.778,
+        11.87
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0.356,
+    "coverage": 0.7545,
+    "scan": {
+      "open_brightness": 140.82,
+      "open_contrast": 74.15,
+      "edge_detail": 10.01,
+      "sample_change": 28.69
+    }
+  },
+  "1W6nIsAeb-Y3246_M0hnFIX-urG9F6miA": {
+    "duration": 12.0,
+    "vad": [
+      [
+        0.098,
+        1.278
+      ],
+      [
+        2.082,
+        2.814
+      ],
+      [
+        3.074,
+        4.286
+      ],
+      [
+        4.738,
+        6.174
+      ],
+      [
+        6.53,
+        8.062
+      ],
+      [
+        8.29,
+        10.302
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.804,
+    "coverage": 0.6753,
+    "scan": {
+      "open_brightness": 101.57,
+      "open_contrast": 55.46,
+      "edge_detail": 5.1,
+      "sample_change": 29.25
+    }
+  },
+  "1NIwCwZxQDLzgGk91JR6JfGWkbl6v_p9F": {
+    "duration": 19.342,
+    "vad": [
+      [
+        0.61,
+        8.062
+      ],
+      [
+        8.546,
+        9.982
+      ],
+      [
+        10.274,
+        16.67
+      ]
+    ],
+    "onset": 0.61,
+    "gap": 0.484,
+    "coverage": 0.7902,
+    "scan": {
+      "open_brightness": 73.19,
+      "open_contrast": 48.44,
+      "edge_detail": 6.66,
+      "sample_change": 26.4
+    }
+  },
+  "11tMXRn1b0w5BkdNZ-zL0JViWvnFZ_OMi": {
+    "duration": 17.16,
+    "vad": [
+      [
+        0.002,
+        12.35
+      ],
+      [
+        12.578,
+        15.774
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0.228,
+    "coverage": 0.9058,
+    "scan": {
+      "open_brightness": 92.17,
+      "open_contrast": 65.87,
+      "edge_detail": 13.42,
+      "sample_change": 40.51
+    }
+  },
+  "17DeBcEHkg89JQDKQ5MwSuP6l1VWbkux4": {
+    "duration": 18.622,
+    "vad": [
+      [
+        0.354,
+        1.758
+      ],
+      [
+        2.178,
+        15.87
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.42,
+    "coverage": 0.8107,
+    "scan": {
+      "open_brightness": 69.87,
+      "open_contrast": 59.48,
+      "edge_detail": 11.81,
+      "sample_change": 37.29
+    }
+  },
+  "1wnsyIfcRhrAYRgpO4ddLulXKxsdr0d7g": {
+    "duration": 20.689,
+    "vad": [
+      [
+        0.226,
+        6.846
+      ],
+      [
+        7.202,
+        11.038
+      ],
+      [
+        11.586,
+        12.158
+      ],
+      [
+        12.418,
+        14.43
+      ],
+      [
+        16.034,
+        17.95
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 1.604,
+    "coverage": 0.7229,
+    "scan": {
+      "open_brightness": 105.59,
+      "open_contrast": 64.82,
+      "edge_detail": 12.07,
+      "sample_change": 48.51
+    }
+  },
+  "1l0Ad27skTmTmtXh5r6OEz1wv3_5o_JiC": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.194,
+        2.622
+      ],
+      [
+        2.882,
+        5.214
+      ],
+      [
+        5.538,
+        7.614
+      ],
+      [
+        7.874,
+        11.838
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0.324,
+    "coverage": 0.7325,
+    "scan": {
+      "open_brightness": 109.66,
+      "open_contrast": 82.28,
+      "edge_detail": 8.32,
+      "sample_change": 41.84
+    }
+  },
+  "1dHb28aUiBGXMn6D6SiHo73jwV_GrgJW1": {
+    "duration": 10.675,
+    "vad": [
+      [
+        0.034,
+        2.302
+      ],
+      [
+        2.754,
+        10.398
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.452,
+    "coverage": 0.9285,
+    "scan": {
+      "open_brightness": 84.9,
+      "open_contrast": 45.25,
+      "edge_detail": 9.91,
+      "sample_change": 80.06
+    }
+  },
+  "1v0dBAyPsz2RCQ7E7pZc6k4Ai1Wu_3R8m": {
+    "duration": 13.667,
+    "vad": [
+      [
+        0.226,
+        12.318
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 0,
+    "coverage": 0.8848,
+    "scan": {
+      "open_brightness": 124.44,
+      "open_contrast": 49.72,
+      "edge_detail": 9.57,
+      "sample_change": 26.2
+    }
+  },
+  "1yBMOnwJ6BsQpBtFiCo634w-WGuuN_cb8": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.034,
+        0.606
+      ],
+      [
+        1.09,
+        11.838
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.484,
+    "coverage": 0.7678,
+    "scan": {
+      "open_brightness": 96.76,
+      "open_contrast": 60.13,
+      "edge_detail": 8.49,
+      "sample_change": 48.62
+    }
+  },
+  "1G_kJ_pRMLlLiediAxlsizhsdy8FkR9rl": {
+    "duration": 18.133,
+    "vad": [
+      [
+        0.354,
+        1.982
+      ],
+      [
+        2.37,
+        4.478
+      ],
+      [
+        8.738,
+        11.454
+      ],
+      [
+        12.226,
+        12.99
+      ],
+      [
+        13.25,
+        14.558
+      ],
+      [
+        14.914,
+        17.918
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 4.26,
+    "coverage": 0.6357,
+    "scan": {
+      "open_brightness": 100.73,
+      "open_contrast": 50.0,
+      "edge_detail": 11.93,
+      "sample_change": 25.6
+    }
+  },
+  "1HNhu1YGFoZSf_8wDLrIxyPrWSMTdq6Tg": {
+    "duration": 6.042,
+    "vad": [
+      [
+        0.866,
+        1.374
+      ]
+    ],
+    "onset": 0.866,
+    "gap": 0,
+    "coverage": 0.0841,
+    "scan": {
+      "open_brightness": 114.25,
+      "open_contrast": 63.33,
+      "edge_detail": 5.68,
+      "sample_change": 22.55
+    }
+  },
+  "1cKy4XB_tZBHvsgG1uwe4skY8npBrdtmq": {
+    "duration": 21.734,
+    "vad": [
+      [
+        0.29,
+        6.526
+      ],
+      [
+        6.722,
+        11.966
+      ],
+      [
+        12.226,
+        14.302
+      ],
+      [
+        15.042,
+        19.006
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.74,
+    "coverage": 0.8061,
+    "scan": {
+      "open_brightness": 123.86,
+      "open_contrast": 57.63,
+      "edge_detail": 8.9,
+      "sample_change": 46.14
+    }
+  },
+  "1PI6F8BHIUsAOHCTt-MIwkBaQZ8uETseO": {
+    "duration": 15.875,
+    "vad": [],
+    "onset": null,
+    "gap": null,
+    "coverage": null,
+    "scan": {
+      "open_brightness": 30.65,
+      "open_contrast": 31.25,
+      "edge_detail": 7.4,
+      "sample_change": 9.59
+    }
+  },
+  "1ynI4Jn3gr4KVsgqLtieUqRPMiF6FEK84": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.866,
+        3.23
+      ],
+      [
+        3.65,
+        5.278
+      ],
+      [
+        5.57,
+        7.134
+      ],
+      [
+        7.362,
+        8.414
+      ],
+      [
+        8.706,
+        9.566
+      ],
+      [
+        10.05,
+        11.838
+      ]
+    ],
+    "onset": 0.866,
+    "gap": 0.484,
+    "coverage": 0.5853,
+    "scan": {
+      "open_brightness": 107.61,
+      "open_contrast": 57.1,
+      "edge_detail": 13.3,
+      "sample_change": 56.17
+    }
+  },
+  "18wlRsStfCVxiUkPNV5EAmpB23KC8Q8Fr": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.474,
+        2.59
+      ],
+      [
+        3.714,
+        5.054
+      ],
+      [
+        5.634,
+        6.814
+      ],
+      [
+        8.258,
+        10.11
+      ]
+    ],
+    "onset": 1.474,
+    "gap": 1.444,
+    "coverage": 0.3722,
+    "scan": {
+      "open_brightness": 109.57,
+      "open_contrast": 85.67,
+      "edge_detail": 7.71,
+      "sample_change": 54.68
+    }
+  },
+  "1wrHllqSf7Hb63CiBX44wE2crR17S146I": {
+    "duration": 10.125,
+    "vad": [
+      [
+        1.314,
+        2.75
+      ],
+      [
+        3.01,
+        4.222
+      ],
+      [
+        4.738,
+        6.59
+      ],
+      [
+        7.01,
+        7.39
+      ],
+      [
+        7.97,
+        8.734
+      ],
+      [
+        8.962,
+        10.125
+      ]
+    ],
+    "onset": 1.314,
+    "gap": 0.58,
+    "coverage": 0.6723,
+    "scan": {
+      "open_brightness": 90.75,
+      "open_contrast": 52.78,
+      "edge_detail": 9.09,
+      "sample_change": 48.71
+    }
+  },
+  "1tg8g4SCkVNG1M6wkfbYhRDb6NzRVTTZm": {
+    "duration": 14.605,
+    "vad": [
+      [
+        0.034,
+        0.542
+      ],
+      [
+        3.298,
+        9.214
+      ],
+      [
+        9.986,
+        11.806
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 2.756,
+    "coverage": 0.5645,
+    "scan": {
+      "open_brightness": 140.23,
+      "open_contrast": 77.34,
+      "edge_detail": 8.55,
+      "sample_change": 30.99
+    }
+  },
+  "1AJreIO_x-BoeXyv3IvnuuihA37G2W1ct": {
+    "duration": 10.656,
+    "vad": [
+      [
+        0.098,
+        3.07
+      ],
+      [
+        3.426,
+        10.656
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.356,
+    "coverage": 0.9574,
+    "scan": {
+      "open_brightness": 96.69,
+      "open_contrast": 47.02,
+      "edge_detail": 13.03,
+      "sample_change": 56.78
+    }
+  },
+  "1if2C6Uwma-ECTVVlHAVG5vYw1u9qIQg8": {
+    "duration": 19.667,
+    "vad": [
+      [
+        0.418,
+        9.566
+      ],
+      [
+        10.402,
+        16.83
+      ]
+    ],
+    "onset": 0.418,
+    "gap": 0.836,
+    "coverage": 0.792,
+    "scan": {
+      "open_brightness": 112.12,
+      "open_contrast": 60.36,
+      "edge_detail": 11.15,
+      "sample_change": 38.21
+    }
+  },
+  "1hPZRwsuCAMNMXtwOFiLc1us-SZHqP1Y-": {
+    "duration": 20.0,
+    "vad": [
+      [
+        0.162,
+        2.878
+      ],
+      [
+        3.17,
+        5.886
+      ],
+      [
+        7.746,
+        9.086
+      ],
+      [
+        10.082,
+        13.15
+      ],
+      [
+        13.41,
+        20.0
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 1.86,
+    "coverage": 0.8215,
+    "scan": {
+      "open_brightness": 90.64,
+      "open_contrast": 50.07,
+      "edge_detail": 7.54,
+      "sample_change": 41.85
+    }
+  },
+  "1XPjG6vvBQiPG7zBZHFB3xi_8-KeJUGn5": {
+    "duration": 13.667,
+    "vad": [
+      [
+        0.194,
+        5.726
+      ],
+      [
+        5.954,
+        12.318
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0.228,
+    "coverage": 0.8704,
+    "scan": {
+      "open_brightness": 136.37,
+      "open_contrast": 60.28,
+      "edge_detail": 14.57,
+      "sample_change": 27.44
+    }
+  },
+  "1D10PTO0Iz1JgMxmRaDleQPob5SvCqz9h": {
+    "duration": 19.574,
+    "vad": [
+      [
+        0.098,
+        2.11
+      ],
+      [
+        2.338,
+        4.35
+      ],
+      [
+        6.178,
+        7.774
+      ],
+      [
+        8.194,
+        12.03
+      ],
+      [
+        12.61,
+        13.63
+      ],
+      [
+        15.01,
+        16.798
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 1.828,
+    "coverage": 0.6265,
+    "scan": {
+      "open_brightness": 80.42,
+      "open_contrast": 44.76,
+      "edge_detail": 11.24,
+      "sample_change": 42.07
+    }
+  },
+  "1_OnDbD6hGBHFs6uNZJ1S63QuuXV9oAeA": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.002,
+        3.262
+      ],
+      [
+        3.49,
+        5.022
+      ],
+      [
+        5.314,
+        11.806
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0.292,
+    "coverage": 0.7136,
+    "scan": {
+      "open_brightness": 139.44,
+      "open_contrast": 70.63,
+      "edge_detail": 8.96,
+      "sample_change": 41.0
+    }
+  },
+  "1UowprG3t-XQcpPYOznueL3mGzCqaz9Kp": {
+    "duration": 18.483,
+    "vad": [
+      [
+        0.514,
+        4.222
+      ],
+      [
+        4.45,
+        6.174
+      ],
+      [
+        6.434,
+        7.934
+      ],
+      [
+        8.162,
+        10.718
+      ],
+      [
+        12.13,
+        13.63
+      ],
+      [
+        13.826,
+        15.742
+      ]
+    ],
+    "onset": 0.514,
+    "gap": 1.412,
+    "coverage": 0.6982,
+    "scan": {
+      "open_brightness": 90.92,
+      "open_contrast": 54.85,
+      "edge_detail": 7.87,
+      "sample_change": 45.37
+    }
+  },
+  "1mL5McD-0esj48OxnoKOMcrptjvW1zgOL": {
+    "duration": 8.947,
+    "vad": [
+      [
+        0.194,
+        2.814
+      ],
+      [
+        3.234,
+        6.334
+      ],
+      [
+        6.594,
+        8.947
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0.42,
+    "coverage": 0.9023,
+    "scan": {
+      "open_brightness": 94.22,
+      "open_contrast": 58.76,
+      "edge_detail": 7.6,
+      "sample_change": 51.32
+    }
+  },
+  "1fPBot1L1IMmxuOOZMzeLTQUsOo0eqXZI": {
+    "duration": 9.958,
+    "vad": [
+      [
+        1.506,
+        5.502
+      ],
+      [
+        5.794,
+        7.518
+      ],
+      [
+        7.778,
+        9.958
+      ]
+    ],
+    "onset": 1.506,
+    "gap": 0.292,
+    "coverage": 0.7933,
+    "scan": {
+      "open_brightness": 88.73,
+      "open_contrast": 60.25,
+      "edge_detail": 9.86,
+      "sample_change": 37.54
+    }
+  },
+  "1tKHdlsy0t6P4BlxOTqxYFD91RfFTUqtV": {
+    "duration": 14.033,
+    "vad": [
+      [
+        0.002,
+        0.638
+      ],
+      [
+        0.866,
+        4.99
+      ],
+      [
+        5.314,
+        13.31
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0.324,
+    "coverage": 0.909,
+    "scan": {
+      "open_brightness": 71.71,
+      "open_contrast": 52.01,
+      "edge_detail": 8.66,
+      "sample_change": 32.38
+    }
+  },
+  "1Kh1zE4-_1XWOIMEebDbU80y_HpoRaJWD": {
+    "duration": 19.342,
+    "vad": [
+      [
+        0.322,
+        9.886
+      ],
+      [
+        10.402,
+        13.022
+      ],
+      [
+        13.442,
+        13.982
+      ],
+      [
+        14.21,
+        16.574
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0.516,
+    "coverage": 0.7801,
+    "scan": {
+      "open_brightness": 159.52,
+      "open_contrast": 62.82,
+      "edge_detail": 7.26,
+      "sample_change": 39.74
+    }
+  },
+  "1IFYZcby_4ohZDcWxMIMLlyJf1DVkA4CO": {
+    "duration": 15.046,
+    "vad": [
+      [
+        0.13,
+        2.046
+      ],
+      [
+        2.242,
+        10.142
+      ],
+      [
+        10.562,
+        11.678
+      ],
+      [
+        12.258,
+        13.438
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.58,
+    "coverage": 0.805,
+    "scan": {
+      "open_brightness": 117.58,
+      "open_contrast": 68.07,
+      "edge_detail": 5.45,
+      "sample_change": 35.36
+    }
+  },
+  "1yq7DTXltyw26_7UI_SUdzLYNs9IBnca-": {
+    "duration": 18.633,
+    "vad": [
+      [
+        0.29,
+        3.902
+      ],
+      [
+        4.13,
+        8.158
+      ],
+      [
+        8.61,
+        10.302
+      ],
+      [
+        10.498,
+        12.382
+      ],
+      [
+        12.61,
+        14.59
+      ],
+      [
+        14.914,
+        17.31
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.452,
+    "coverage": 0.8368,
+    "scan": {
+      "open_brightness": 125.55,
+      "open_contrast": 67.1,
+      "edge_detail": 18.09,
+      "sample_change": 41.74
+    }
+  },
+  "1OU_O1_o1r4JFp8cgGBB5Chsjv4PEdrZQ": {
+    "duration": 9.708,
+    "vad": [
+      [
+        0.226,
+        4.926
+      ],
+      [
+        5.314,
+        6.078
+      ],
+      [
+        7.778,
+        8.062
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 1.7,
+    "coverage": 0.5921,
+    "scan": {
+      "open_brightness": 38.48,
+      "open_contrast": 53.17,
+      "edge_detail": 4.42,
+      "sample_change": 36.23
+    }
+  },
+  "1CAZoRvRmojGKK2ECwdnnyJmnu41fmnkd": {
+    "duration": 10.272,
+    "vad": [
+      [
+        0.002,
+        9.982
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0,
+    "coverage": 0.9716,
+    "scan": {
+      "open_brightness": 110.36,
+      "open_contrast": 53.76,
+      "edge_detail": 12.12,
+      "sample_change": 83.24
+    }
+  },
+  "1JPM7i9E3MK1SgEfvgkq1d-QqmRyyWqng": {
+    "duration": 8.785,
+    "vad": [
+      [
+        0.322,
+        6.59
+      ],
+      [
+        7.01,
+        8.785
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0.42,
+    "coverage": 0.9155,
+    "scan": {
+      "open_brightness": 121.56,
+      "open_contrast": 63.08,
+      "edge_detail": 10.55,
+      "sample_change": 46.75
+    }
+  },
+  "19AJQnahgsU11wEa8HcDgexlfsuYkBrS8": {
+    "duration": 58.351,
+    "vad": [
+      [
+        0.0,
+        0.318
+      ],
+      [
+        0.706,
+        26.046
+      ],
+      [
+        26.402,
+        58.351
+      ]
+    ],
+    "onset": 0.0,
+    "gap": 0.388,
+    "coverage": 0.9872,
+    "scan": {
+      "open_brightness": 37.19,
+      "open_contrast": 59.95,
+      "edge_detail": 2.49,
+      "sample_change": 4.01
+    }
+  },
+  "1voYf594GxkRNRdM0NRwrjrR5HnMlTsaC": {
+    "duration": 10.005,
+    "vad": [
+      [
+        3.234,
+        3.998
+      ],
+      [
+        4.45,
+        5.982
+      ],
+      [
+        6.466,
+        8.382
+      ],
+      [
+        8.802,
+        9.758
+      ]
+    ],
+    "onset": 3.234,
+    "gap": 0.484,
+    "coverage": 0.5165,
+    "scan": {
+      "open_brightness": 160.77,
+      "open_contrast": 51.37,
+      "edge_detail": 6.44,
+      "sample_change": 36.5
+    }
+  },
+  "1H3oWPj0Ph68fQu6svdBKZ7ffdMD4IIQe": {
+    "duration": 18.16,
+    "vad": [
+      [
+        0.034,
+        12.446
+      ],
+      [
+        12.642,
+        15.39
+      ],
+      [
+        15.618,
+        16.766
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.228,
+    "coverage": 0.898,
+    "scan": {
+      "open_brightness": 134.44,
+      "open_contrast": 60.95,
+      "edge_detail": 10.77,
+      "sample_change": 43.46
+    }
+  },
+  "1zijAV8VPQeJWyVytAJx3qHNmYEvDcSLO": {
+    "duration": 19.551,
+    "vad": [
+      [
+        0.13,
+        2.462
+      ],
+      [
+        2.658,
+        10.846
+      ],
+      [
+        12.514,
+        14.142
+      ],
+      [
+        15.01,
+        16.798
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 1.668,
+    "coverage": 0.7128,
+    "scan": {
+      "open_brightness": 128.85,
+      "open_contrast": 56.0,
+      "edge_detail": 11.78,
+      "sample_change": 32.77
+    }
+  },
+  "14ECfvwP5ibpV3ioIiTmS1HuMkom_SFnX": {
+    "duration": 22.268,
+    "vad": [
+      [
+        0.386,
+        7.71
+      ],
+      [
+        8.226,
+        10.174
+      ],
+      [
+        10.434,
+        12.958
+      ],
+      [
+        13.378,
+        15.134
+      ],
+      [
+        15.362,
+        19.518
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.516,
+    "coverage": 0.7952,
+    "scan": {
+      "open_brightness": 101.03,
+      "open_contrast": 62.83,
+      "edge_detail": 7.9,
+      "sample_change": 39.23
+    }
+  },
+  "1jktBG7-LMa_ALexGPm8pa39REzVMsILo": {
+    "duration": 21.85,
+    "vad": [
+      [
+        0.098,
+        14.43
+      ],
+      [
+        14.946,
+        16.19
+      ],
+      [
+        16.45,
+        19.102
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.516,
+    "coverage": 0.8342,
+    "scan": {
+      "open_brightness": 72.63,
+      "open_contrast": 45.9,
+      "edge_detail": 8.36,
+      "sample_change": 49.9
+    }
+  },
+  "1s6iMQWkfcAF1QndFvvlNAr1_tgUdjTD1": {
+    "duration": 7.504,
+    "vad": [
+      [
+        0.002,
+        7.504
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0,
+    "coverage": 0.9997,
+    "scan": {
+      "open_brightness": 30.8,
+      "open_contrast": 45.07,
+      "edge_detail": 5.25,
+      "sample_change": 8.94
+    }
+  },
+  "1rvHf_smtrv2_vA09CoIEmVUfXtyiFWNi": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.066,
+        2.462
+      ],
+      [
+        2.818,
+        4.574
+      ],
+      [
+        4.93,
+        9.15
+      ],
+      [
+        9.986,
+        11.806
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.836,
+    "coverage": 0.6445,
+    "scan": {
+      "open_brightness": 58.66,
+      "open_contrast": 58.32,
+      "edge_detail": 7.82,
+      "sample_change": 51.46
+    }
+  },
+  "1dO3Bad6sTWdVEdAr-22WwVwg2O033gOn": {
+    "duration": 19.633,
+    "vad": [
+      [
+        0.13,
+        5.854
+      ],
+      [
+        6.114,
+        11.934
+      ],
+      [
+        12.29,
+        18.302
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.356,
+    "coverage": 0.8942,
+    "scan": {
+      "open_brightness": 117.76,
+      "open_contrast": 70.53,
+      "edge_detail": 12.07,
+      "sample_change": 51.06
+    }
+  },
+  "1-qFH3y5Z_kIQ_-SnpYRd0qQ9ARcbY_yt": {
+    "duration": 19.6,
+    "vad": [
+      [
+        1.058,
+        1.886
+      ],
+      [
+        2.562,
+        6.398
+      ],
+      [
+        7.042,
+        8.638
+      ],
+      [
+        9.026,
+        14.302
+      ],
+      [
+        14.626,
+        19.6
+      ]
+    ],
+    "onset": 1.058,
+    "gap": 0.676,
+    "coverage": 0.8423,
+    "scan": {
+      "open_brightness": 104.6,
+      "open_contrast": 44.31,
+      "edge_detail": 10.89,
+      "sample_change": 34.82
+    }
+  },
+  "1P5KCI05bSAfUI3vVBeJCZ0w8_skBhTzb": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.346,
+        3.262
+      ],
+      [
+        3.714,
+        3.998
+      ],
+      [
+        4.674,
+        5.982
+      ],
+      [
+        7.01,
+        8.062
+      ],
+      [
+        8.674,
+        9.278
+      ],
+      [
+        9.506,
+        11.39
+      ]
+    ],
+    "onset": 1.346,
+    "gap": 1.028,
+    "coverage": 0.478,
+    "scan": {
+      "open_brightness": 85.39,
+      "open_contrast": 55.7,
+      "edge_detail": 4.33,
+      "sample_change": 50.33
+    }
+  },
+  "19jMp16Ql2E9gBFgMJop-J7gzfshwGpJr": {
+    "duration": 13.633,
+    "vad": [
+      [
+        0.322,
+        1.47
+      ],
+      [
+        1.666,
+        12.318
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0.196,
+    "coverage": 0.8655,
+    "scan": {
+      "open_brightness": 125.42,
+      "open_contrast": 62.41,
+      "edge_detail": 12.04,
+      "sample_change": 26.68
+    }
+  },
+  "19pb_HMcw7p9PxbVNzouy_p6YwBkp2roi": {
+    "duration": 12.033,
+    "vad": [
+      [
+        0.034,
+        10.078
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.8347,
+    "scan": {
+      "open_brightness": 74.17,
+      "open_contrast": 63.26,
+      "edge_detail": 6.73,
+      "sample_change": 69.84
+    }
+  },
+  "1KKgkxewuCaB3wf3QBM7VqL0Qr2X_rR6P": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.034,
+        2.174
+      ],
+      [
+        2.69,
+        4.766
+      ],
+      [
+        5.186,
+        6.27
+      ],
+      [
+        6.498,
+        7.422
+      ],
+      [
+        7.842,
+        8.83
+      ],
+      [
+        9.154,
+        9.726
+      ],
+      [
+        9.986,
+        11.582
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.516,
+    "coverage": 0.6537,
+    "scan": {
+      "open_brightness": 150.08,
+      "open_contrast": 99.51,
+      "edge_detail": 10.18,
+      "sample_change": 42.89
+    }
+  },
+  "19Atc1xHVgKYQGYjkB6M9BHGoHvMSNb_B": {
+    "duration": 19.388,
+    "vad": [
+      [
+        0.098,
+        14.11
+      ],
+      [
+        15.074,
+        16.606
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.964,
+    "coverage": 0.8017,
+    "scan": {
+      "open_brightness": 140.75,
+      "open_contrast": 69.55,
+      "edge_detail": 6.73,
+      "sample_change": 63.14
+    }
+  },
+  "1ZYTyoAbmzWGfT2A1N925dRAE1Wg-UZdI": {
+    "duration": 19.714,
+    "vad": [
+      [
+        0.098,
+        14.43
+      ],
+      [
+        15.042,
+        17.022
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.612,
+    "coverage": 0.8274,
+    "scan": {
+      "open_brightness": 90.12,
+      "open_contrast": 75.72,
+      "edge_detail": 11.2,
+      "sample_change": 50.6
+    }
+  },
+  "1jmeBuq2eXejoIfHK4CGU2dnHWjF43ir9": {
+    "duration": 14.721,
+    "vad": [
+      [
+        2.594,
+        4.35
+      ],
+      [
+        4.546,
+        6.718
+      ],
+      [
+        7.298,
+        11.902
+      ]
+    ],
+    "onset": 2.594,
+    "gap": 0.58,
+    "coverage": 0.5796,
+    "scan": {
+      "open_brightness": 85.41,
+      "open_contrast": 69.47,
+      "edge_detail": 11.04,
+      "sample_change": 30.65
+    }
+  },
+  "1h4wPeA1HihO81tzrQ4nhzOtLV2Y-jwxg": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.514,
+        1.726
+      ],
+      [
+        1.954,
+        2.686
+      ],
+      [
+        3.17,
+        4.606
+      ],
+      [
+        5.058,
+        7.39
+      ],
+      [
+        7.81,
+        9.822
+      ],
+      [
+        10.018,
+        11.902
+      ]
+    ],
+    "onset": 0.514,
+    "gap": 0.484,
+    "coverage": 0.6517,
+    "scan": {
+      "open_brightness": 119.99,
+      "open_contrast": 68.04,
+      "edge_detail": 11.29,
+      "sample_change": 19.18
+    }
+  },
+  "1FQd1GBjph_b5IpdXC430efXRqDs7HFK_": {
+    "duration": 11.643,
+    "vad": [
+      [
+        0.002,
+        10.782
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0,
+    "coverage": 0.9259,
+    "scan": {
+      "open_brightness": 145.13,
+      "open_contrast": 44.88,
+      "edge_detail": 5.84,
+      "sample_change": 35.9
+    }
+  },
+  "1no84dX_81bLEmWJgATObe0PQwax5uAgQ": {
+    "duration": 8.36,
+    "vad": [
+      [
+        1.634,
+        3.134
+      ],
+      [
+        3.906,
+        6.59
+      ],
+      [
+        6.85,
+        7.806
+      ]
+    ],
+    "onset": 1.634,
+    "gap": 0.772,
+    "coverage": 0.6148,
+    "scan": {
+      "open_brightness": 92.2,
+      "open_contrast": 36.55,
+      "edge_detail": 9.01,
+      "sample_change": 31.31
+    }
+  },
+  "1I4MX8lvCz160bMhhLKzxzN5LMXpMibqP": {
+    "duration": 19.621,
+    "vad": [
+      [
+        0.418,
+        7.998
+      ],
+      [
+        8.194,
+        10.142
+      ],
+      [
+        10.37,
+        11.646
+      ],
+      [
+        12.034,
+        13.086
+      ],
+      [
+        13.282,
+        14.206
+      ],
+      [
+        14.978,
+        16.862
+      ]
+    ],
+    "onset": 0.418,
+    "gap": 0.772,
+    "coverage": 0.7474,
+    "scan": {
+      "open_brightness": 103.53,
+      "open_contrast": 75.08,
+      "edge_detail": 17.24,
+      "sample_change": 43.31
+    }
+  },
+  "1AIzoxtZOejPM3YX2bBWin1SEDO7dv4tE": {
+    "duration": 21.367,
+    "vad": [
+      [
+        0.386,
+        16.03
+      ],
+      [
+        16.386,
+        19.998
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.356,
+    "coverage": 0.9012,
+    "scan": {
+      "open_brightness": 119.92,
+      "open_contrast": 48.02,
+      "edge_detail": 6.35,
+      "sample_change": 28.78
+    }
+  },
+  "1QV8-UHPUUficp6XQ4c1xctVn1ld9Nk8C": {
+    "duration": 12.333,
+    "vad": [
+      [
+        3.33,
+        5.47
+      ],
+      [
+        5.698,
+        8.67
+      ],
+      [
+        9.058,
+        9.566
+      ],
+      [
+        10.146,
+        10.974
+      ],
+      [
+        11.17,
+        12.333
+      ]
+    ],
+    "onset": 3.33,
+    "gap": 0.58,
+    "coverage": 0.6171,
+    "scan": {
+      "open_brightness": 132.99,
+      "open_contrast": 62.17,
+      "edge_detail": 10.95,
+      "sample_change": 31.54
+    }
+  },
+  "1yuQ5YFZ_80hUR0m8sLcqJ2XjETiRUJYg": {
+    "duration": 10.382,
+    "vad": [
+      [
+        0.13,
+        3.486
+      ],
+      [
+        3.778,
+        10.382
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.292,
+    "coverage": 0.9594,
+    "scan": {
+      "open_brightness": 59.35,
+      "open_contrast": 44.7,
+      "edge_detail": 6.3,
+      "sample_change": 25.23
+    }
+  },
+  "1YoatYW_FJSlKin3nfRu8nUcEi2Qw7VB8": {
+    "duration": 20.41,
+    "vad": [
+      [
+        0.354,
+        4.126
+      ],
+      [
+        4.418,
+        9.47
+      ],
+      [
+        9.89,
+        11.806
+      ],
+      [
+        12.546,
+        17.63
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.74,
+    "coverage": 0.7753,
+    "scan": {
+      "open_brightness": 99.01,
+      "open_contrast": 73.27,
+      "edge_detail": 10.78,
+      "sample_change": 36.82
+    }
+  },
+  "1kDrdWjJPzPfqc9hcfuRRcXbryprWQzXD": {
+    "duration": 11.033,
+    "vad": [
+      [
+        0.162,
+        10.238
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0,
+    "coverage": 0.9132,
+    "scan": {
+      "open_brightness": 108.05,
+      "open_contrast": 60.65,
+      "edge_detail": 10.29,
+      "sample_change": 34.33
+    }
+  },
+  "1qEvVSvZXQTZrUuvWVljabwISWdWDeXbr": {
+    "duration": 15.905,
+    "vad": [
+      [
+        0.034,
+        2.11
+      ],
+      [
+        2.338,
+        10.75
+      ],
+      [
+        11.33,
+        13.15
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.58,
+    "coverage": 0.7738,
+    "scan": {
+      "open_brightness": 97.1,
+      "open_contrast": 62.81,
+      "edge_detail": 11.8,
+      "sample_change": 36.23
+    }
+  },
+  "1eq9NQHvNE7d30JkgbDHz7lX4lw0ArXO-": {
+    "duration": 6.312,
+    "vad": [
+      [
+        0.13,
+        1.502
+      ],
+      [
+        4.002,
+        4.19
+      ],
+      [
+        4.514,
+        6.312
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 2.5,
+    "coverage": 0.532,
+    "scan": {
+      "open_brightness": 80.8,
+      "open_contrast": 57.1,
+      "edge_detail": 5.87,
+      "sample_change": 46.33
+    }
+  },
+  "16Woo5gxlYIXKcUZ1UAEUx3zruHXjvZBz": {
+    "duration": 11.458,
+    "vad": [
+      [
+        0.674,
+        1.15
+      ],
+      [
+        1.986,
+        5.054
+      ],
+      [
+        7.938,
+        10.046
+      ]
+    ],
+    "onset": 0.674,
+    "gap": 2.884,
+    "coverage": 0.4933,
+    "scan": {
+      "open_brightness": 65.29,
+      "open_contrast": 54.49,
+      "edge_detail": 5.75,
+      "sample_change": 55.26
+    }
+  },
+  "1oeWWUoWzMwZMgVFY05B8L37sPfdqDEH7": {
+    "duration": 19.621,
+    "vad": [
+      [
+        1.698,
+        2.878
+      ],
+      [
+        3.074,
+        4.478
+      ],
+      [
+        4.706,
+        8.03
+      ],
+      [
+        9.794,
+        11.71
+      ],
+      [
+        11.97,
+        13.63
+      ],
+      [
+        14.466,
+        16.83
+      ]
+    ],
+    "onset": 1.698,
+    "gap": 1.764,
+    "coverage": 0.6038,
+    "scan": {
+      "open_brightness": 81.77,
+      "open_contrast": 53.75,
+      "edge_detail": 4.68,
+      "sample_change": 33.39
+    }
+  },
+  "1hhJw73yL43V67y29ozVSSG1FB9xcRiMB": {
+    "duration": 7.792,
+    "vad": [
+      [
+        0.322,
+        2.782
+      ],
+      [
+        2.978,
+        7.198
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0.196,
+    "coverage": 0.8573,
+    "scan": {
+      "open_brightness": 97.74,
+      "open_contrast": 52.96,
+      "edge_detail": 16.23,
+      "sample_change": 14.16
+    }
+  },
+  "1vgticIGZgySGVYgDrCytqujRvhyo3rPl": {
+    "duration": 16.96,
+    "vad": [
+      [
+        0.002,
+        2.622
+      ],
+      [
+        3.362,
+        5.246
+      ],
+      [
+        5.666,
+        12.958
+      ],
+      [
+        13.41,
+        15.582
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0.74,
+    "coverage": 0.8236,
+    "scan": {
+      "open_brightness": 34.32,
+      "open_contrast": 57.77,
+      "edge_detail": 3.0,
+      "sample_change": 16.21
+    }
+  },
+  "16VA3u5QCMAmkpfkcqAKUKcmDD_QiZmOi": {
+    "duration": 7.811,
+    "vad": [
+      [
+        1.954,
+        7.811
+      ]
+    ],
+    "onset": 1.954,
+    "gap": 0,
+    "coverage": 0.7498,
+    "scan": {
+      "open_brightness": 159.6,
+      "open_contrast": 59.16,
+      "edge_detail": 6.65,
+      "sample_change": 16.92
+    }
+  },
+  "1pZH9VLWW2KFBYA7N_UNnbpAjLFcvU4CH": {
+    "duration": 15.813,
+    "vad": [
+      [
+        2.082,
+        2.878
+      ],
+      [
+        3.394,
+        4.574
+      ],
+      [
+        4.866,
+        5.822
+      ],
+      [
+        6.21,
+        8.126
+      ],
+      [
+        8.45,
+        9.694
+      ],
+      [
+        10.178,
+        11.838
+      ]
+    ],
+    "onset": 2.082,
+    "gap": 0.516,
+    "coverage": 0.4902,
+    "scan": {
+      "open_brightness": 103.01,
+      "open_contrast": 61.57,
+      "edge_detail": 13.75,
+      "sample_change": 54.25
+    }
+  },
+  "1iG_KLNs301rpz5lKVWl7pDaJh_2nSFz3": {
+    "duration": 10.042,
+    "vad": [
+      [
+        0.162,
+        1.054
+      ],
+      [
+        1.698,
+        2.814
+      ],
+      [
+        3.362,
+        3.934
+      ],
+      [
+        4.546,
+        4.958
+      ],
+      [
+        6.274,
+        7.23
+      ],
+      [
+        7.49,
+        8.414
+      ],
+      [
+        8.706,
+        9.79
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 1.316,
+    "coverage": 0.5931,
+    "scan": {
+      "open_brightness": 104.88,
+      "open_contrast": 60.35,
+      "edge_detail": 8.89,
+      "sample_change": 47.75
+    }
+  },
+  "1-Id_WrfhvndWMYfDqssCnFG8ZETiAa57": {
+    "duration": 15.917,
+    "vad": [
+      [
+        0.994,
+        2.942
+      ],
+      [
+        6.626,
+        7.934
+      ],
+      [
+        8.194,
+        9.694
+      ],
+      [
+        14.05,
+        15.262
+      ]
+    ],
+    "onset": 0.994,
+    "gap": 4.356,
+    "coverage": 0.375,
+    "scan": {
+      "open_brightness": 81.9,
+      "open_contrast": 51.57,
+      "edge_detail": 7.67,
+      "sample_change": 39.38
+    }
+  },
+  "1T_cFTtEazk7rKFORPJlMnWm3Vn3z671L": {
+    "duration": 10.208,
+    "vad": [
+      [
+        0.226,
+        0.51
+      ],
+      [
+        5.57,
+        5.982
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 5.06,
+    "coverage": 0.0682,
+    "scan": {
+      "open_brightness": 3.25,
+      "open_contrast": 23.19,
+      "edge_detail": 1.33,
+      "sample_change": 25.12
+    }
+  },
+  "1tewwosj1mqlop5PWuBR5gB4a2iGhPrPX": {
+    "duration": 19.667,
+    "vad": [
+      [
+        0.45,
+        1.406
+      ],
+      [
+        1.634,
+        8.062
+      ],
+      [
+        8.322,
+        9.918
+      ],
+      [
+        10.402,
+        16.734
+      ]
+    ],
+    "onset": 0.45,
+    "gap": 0.484,
+    "coverage": 0.7786,
+    "scan": {
+      "open_brightness": 73.63,
+      "open_contrast": 56.74,
+      "edge_detail": 7.32,
+      "sample_change": 43.16
+    }
+  },
+  "11xuTUOoPKO3zvrG5KY8Pu2nVzNKejXyf": {
+    "duration": 39.841,
+    "vad": [
+      [
+        0.002,
+        11.966
+      ],
+      [
+        12.29,
+        28.894
+      ],
+      [
+        29.122,
+        39.841
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0.324,
+    "coverage": 0.9861,
+    "scan": {
+      "open_brightness": 33.9,
+      "open_contrast": 56.61,
+      "edge_detail": 2.56,
+      "sample_change": 3.74
+    }
+  },
+  "1RNhdm1sh8ITaGMjzxTskwBQsUPFvQTLx": {
+    "duration": 19.574,
+    "vad": [
+      [
+        0.61,
+        3.294
+      ],
+      [
+        4.226,
+        5.79
+      ],
+      [
+        6.178,
+        7.902
+      ],
+      [
+        8.482,
+        12.126
+      ],
+      [
+        12.546,
+        14.782
+      ],
+      [
+        15.01,
+        16.798
+      ]
+    ],
+    "onset": 0.61,
+    "gap": 0.932,
+    "coverage": 0.6968,
+    "scan": {
+      "open_brightness": 123.39,
+      "open_contrast": 56.77,
+      "edge_detail": 11.29,
+      "sample_change": 33.58
+    }
+  },
+  "1EVpkjpizQDkBF3XrL3jzAUCjLuqQeHYt": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.482,
+        2.622
+      ],
+      [
+        2.85,
+        7.678
+      ],
+      [
+        7.938,
+        11.87
+      ]
+    ],
+    "onset": 0.482,
+    "gap": 0.26,
+    "coverage": 0.7393,
+    "scan": {
+      "open_brightness": 112.06,
+      "open_contrast": 77.6,
+      "edge_detail": 10.84,
+      "sample_change": 19.43
+    }
+  },
+  "1aOz2oR1CsPqGA_IBL6VvvU36tBVB_jcC": {
+    "duration": 8.857,
+    "vad": [
+      [
+        0.13,
+        8.638
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0,
+    "coverage": 0.9606,
+    "scan": {
+      "open_brightness": 50.04,
+      "open_contrast": 29.53,
+      "edge_detail": 4.33,
+      "sample_change": 66.24
+    }
+  },
+  "16ffmUnt_u7nkDk7DWjz39hwSIDhTKebl": {
+    "duration": 10.033,
+    "vad": [
+      [
+        0.322,
+        9.63
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0,
+    "coverage": 0.9277,
+    "scan": {
+      "open_brightness": 126.61,
+      "open_contrast": 67.66,
+      "edge_detail": 10.54,
+      "sample_change": 15.18
+    }
+  },
+  "1Fzd2cDoE3HzWpDd7E3mHqailyeKsbOrY": {
+    "duration": 18.785,
+    "vad": [
+      [
+        0.482,
+        3.134
+      ],
+      [
+        3.554,
+        12.35
+      ],
+      [
+        12.578,
+        15.966
+      ]
+    ],
+    "onset": 0.482,
+    "gap": 0.42,
+    "coverage": 0.7898,
+    "scan": {
+      "open_brightness": 107.89,
+      "open_contrast": 61.49,
+      "edge_detail": 12.63,
+      "sample_change": 47.07
+    }
+  },
+  "1sUAhTpbn_uIvSLgAyMOyUrISG0dHDubZ": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.29,
+        3.39
+      ],
+      [
+        3.97,
+        4.926
+      ],
+      [
+        5.218,
+        6.814
+      ],
+      [
+        7.33,
+        9.694
+      ],
+      [
+        9.986,
+        11.582
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.58,
+    "coverage": 0.6698,
+    "scan": {
+      "open_brightness": 127.04,
+      "open_contrast": 71.38,
+      "edge_detail": 11.41,
+      "sample_change": 27.86
+    }
+  },
+  "1WmRqyxbPQbNCHepZ-KFla3Xr52UhF6-u": {
+    "duration": 13.607,
+    "vad": [
+      [
+        0.866,
+        2.046
+      ],
+      [
+        5.282,
+        6.142
+      ],
+      [
+        6.562,
+        7.422
+      ],
+      [
+        7.906,
+        8.51
+      ],
+      [
+        9.314,
+        10.846
+      ]
+    ],
+    "onset": 0.866,
+    "gap": 3.236,
+    "coverage": 0.3701,
+    "scan": {
+      "open_brightness": 127.61,
+      "open_contrast": 67.35,
+      "edge_detail": 9.31,
+      "sample_change": 31.5
+    }
+  },
+  "16DsycO44_xvNpk3ERSvXCdWjtnb4FI4o": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.034,
+        2.302
+      ],
+      [
+        2.69,
+        4.222
+      ],
+      [
+        4.45,
+        7.166
+      ],
+      [
+        7.426,
+        9.822
+      ],
+      [
+        10.018,
+        11.87
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.388,
+    "coverage": 0.7301,
+    "scan": {
+      "open_brightness": 156.32,
+      "open_contrast": 68.31,
+      "edge_detail": 11.67,
+      "sample_change": 17.37
+    }
+  },
+  "1iULPGsKFgg7nlPfg6QrPE0VaQDDYhr45": {
+    "duration": 10.005,
+    "vad": [
+      [
+        3.266,
+        4.414
+      ],
+      [
+        4.834,
+        10.005
+      ]
+    ],
+    "onset": 3.266,
+    "gap": 0.42,
+    "coverage": 0.6316,
+    "scan": {
+      "open_brightness": 103.72,
+      "open_contrast": 68.55,
+      "edge_detail": 12.06,
+      "sample_change": 40.46
+    }
+  },
+  "1d_Lts6K0pslPi5kWNRSp-P22I9BxVj0h": {
+    "duration": 9.024,
+    "vad": [
+      [
+        0.866,
+        9.024
+      ]
+    ],
+    "onset": 0.866,
+    "gap": 0,
+    "coverage": 0.904,
+    "scan": {
+      "open_brightness": 79.99,
+      "open_contrast": 50.16,
+      "edge_detail": 5.32,
+      "sample_change": 27.08
+    }
+  },
+  "1Ur_Ww9NiS2gpvl3WdZgdYNPMa-73KRsI": {
+    "duration": 9.343,
+    "vad": [
+      [
+        0.098,
+        9.343
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0,
+    "coverage": 0.9895,
+    "scan": {
+      "open_brightness": 123.6,
+      "open_contrast": 48.81,
+      "edge_detail": 8.09,
+      "sample_change": 27.93
+    }
+  },
+  "1RpxIHGEblkE22jfTr2wxk47uUnZQhQcS": {
+    "duration": 14.605,
+    "vad": [
+      [
+        0.674,
+        1.726
+      ],
+      [
+        1.954,
+        3.262
+      ],
+      [
+        3.49,
+        5.438
+      ],
+      [
+        5.858,
+        11.838
+      ]
+    ],
+    "onset": 0.674,
+    "gap": 0.42,
+    "coverage": 0.7044,
+    "scan": {
+      "open_brightness": 79.02,
+      "open_contrast": 62.59,
+      "edge_detail": 14.29,
+      "sample_change": 38.05
+    }
+  },
+  "1lyfQ3KjmK79T-zVufTAFNT3ICg_J-FXV": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.162,
+        11.838
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0,
+    "coverage": 0.7919,
+    "scan": {
+      "open_brightness": 128.14,
+      "open_contrast": 70.87,
+      "edge_detail": 11.36,
+      "sample_change": 42.37
+    }
+  },
+  "19u2n4Qm-ogHVLDA2vSDfl1WpIo3A-96d": {
+    "duration": 61.672,
+    "vad": [
+      [
+        0.066,
+        41.47
+      ],
+      [
+        41.794,
+        58.206
+      ],
+      [
+        59.074,
+        61.438
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.868,
+    "coverage": 0.9758,
+    "scan": {
+      "open_brightness": 40.95,
+      "open_contrast": 65.22,
+      "edge_detail": 2.2,
+      "sample_change": 5.29
+    }
+  },
+  "1sh5ut57-h2Zwwi4J_uItYYPN9d6YNp73": {
+    "duration": 85.46,
+    "vad": [
+      [
+        0.258,
+        0.862
+      ],
+      [
+        1.442,
+        2.014
+      ],
+      [
+        2.338,
+        19.486
+      ],
+      [
+        19.81,
+        39.262
+      ],
+      [
+        39.49,
+        40.99
+      ],
+      [
+        41.25,
+        57.918
+      ],
+      [
+        58.594,
+        85.118
+      ]
+    ],
+    "onset": 0.258,
+    "gap": 0.676,
+    "coverage": 0.965,
+    "scan": {
+      "open_brightness": 38.51,
+      "open_contrast": 62.21,
+      "edge_detail": 2.64,
+      "sample_change": 7.64
+    }
+  },
+  "1fhZbDH7Y-rA_UnKGsRRwapCApLp7oFKb": {
+    "duration": 9.576,
+    "vad": [
+      [
+        0.162,
+        9.576
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0,
+    "coverage": 0.9831,
+    "scan": {
+      "open_brightness": 85.85,
+      "open_contrast": 68.21,
+      "edge_detail": 8.99,
+      "sample_change": 52.56
+    }
+  },
+  "1TxoIUqtny1Kyg-hA4HlYRZ1oItpPEUuq": {
+    "duration": 10.019,
+    "vad": [
+      [
+        2.882,
+        8.03
+      ],
+      [
+        8.354,
+        10.019
+      ]
+    ],
+    "onset": 2.882,
+    "gap": 0.324,
+    "coverage": 0.68,
+    "scan": {
+      "open_brightness": 137.2,
+      "open_contrast": 64.5,
+      "edge_detail": 11.3,
+      "sample_change": 38.74
+    }
+  },
+  "19LEOyX0Tlka97bHG-tP_ipQQPfYBgp04": {
+    "duration": 19.574,
+    "vad": [
+      [
+        0.418,
+        3.71
+      ],
+      [
+        3.938,
+        5.182
+      ],
+      [
+        5.57,
+        8.03
+      ],
+      [
+        8.354,
+        9.342
+      ],
+      [
+        11.842,
+        13.566
+      ],
+      [
+        15.074,
+        16.798
+      ]
+    ],
+    "onset": 0.418,
+    "gap": 2.5,
+    "coverage": 0.584,
+    "scan": {
+      "open_brightness": 136.22,
+      "open_contrast": 55.48,
+      "edge_detail": 12.12,
+      "sample_change": 33.35
+    }
+  },
+  "1kFPm15ZZ4VPkGE3JjR85EL_i4l9nMuEt": {
+    "duration": 59.643,
+    "vad": [
+      [
+        0.002,
+        59.643
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0,
+    "coverage": 1.0,
+    "scan": {
+      "open_brightness": 37.72,
+      "open_contrast": 61.1,
+      "edge_detail": 2.45,
+      "sample_change": 5.54
+    }
+  },
+  "1NiOl8twYqntBDvIvWJq9JTjYjjKkQUDi": {
+    "duration": 10.027,
+    "vad": [
+      [
+        7.458,
+        7.742
+      ]
+    ],
+    "onset": 7.458,
+    "gap": 0,
+    "coverage": 0.0283,
+    "scan": {
+      "open_brightness": 103.11,
+      "open_contrast": 45.6,
+      "edge_detail": 6.08,
+      "sample_change": 5.51
+    }
+  },
+  "1PKfsQb2mH2xBhEP3y9Hd-KXqwvfNkeSM": {
+    "duration": 8.042,
+    "vad": [
+      [
+        0.482,
+        2.942
+      ]
+    ],
+    "onset": 0.482,
+    "gap": 0,
+    "coverage": 0.3059,
+    "scan": {
+      "open_brightness": 170.82,
+      "open_contrast": 83.16,
+      "edge_detail": 7.73,
+      "sample_change": 38.98
+    }
+  },
+  "1ONjJPDbwhAD2fxfVmF8K7xn-rUCK3q1u": {
+    "duration": 18.4,
+    "vad": [
+      [
+        0.258,
+        8.254
+      ],
+      [
+        8.61,
+        17.054
+      ]
+    ],
+    "onset": 0.258,
+    "gap": 0.356,
+    "coverage": 0.8935,
+    "scan": {
+      "open_brightness": 167.06,
+      "open_contrast": 50.93,
+      "edge_detail": 7.68,
+      "sample_change": 39.04
+    }
+  },
+  "1RLyg4kwrOhfYJuNOBAWuop4h200G3Aai": {
+    "duration": 14.721,
+    "vad": [
+      [
+        2.85,
+        6.654
+      ],
+      [
+        6.882,
+        11.934
+      ]
+    ],
+    "onset": 2.85,
+    "gap": 0.228,
+    "coverage": 0.6016,
+    "scan": {
+      "open_brightness": 106.24,
+      "open_contrast": 67.38,
+      "edge_detail": 15.46,
+      "sample_change": 33.48
+    }
+  },
+  "1QFVVNvBiFbIg-c-zNIAG7LLUROz3HjVd": {
+    "duration": 10.232,
+    "vad": [
+      [
+        0.13,
+        9.374
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0,
+    "coverage": 0.9034,
+    "scan": {
+      "open_brightness": 20.01,
+      "open_contrast": 43.48,
+      "edge_detail": 2.2,
+      "sample_change": 73.74
+    }
+  },
+  "1vb_-SvJu8kWsJdyLthXRVY_1U9TaG0N1": {
+    "duration": 13.633,
+    "vad": [
+      [
+        0.226,
+        3.198
+      ],
+      [
+        3.458,
+        5.022
+      ],
+      [
+        5.282,
+        12.318
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 0.26,
+    "coverage": 0.8488,
+    "scan": {
+      "open_brightness": 123.08,
+      "open_contrast": 62.22,
+      "edge_detail": 15.37,
+      "sample_change": 29.98
+    }
+  },
+  "1q3IhZx5tAuLAH2cXNnQ80oJZCpPtO6V6": {
+    "duration": 15.042,
+    "vad": [
+      [
+        0.034,
+        0.766
+      ],
+      [
+        1.25,
+        2.558
+      ],
+      [
+        2.914,
+        4.35
+      ],
+      [
+        4.802,
+        5.822
+      ],
+      [
+        6.338,
+        7.038
+      ],
+      [
+        7.554,
+        8.99
+      ],
+      [
+        9.282,
+        9.918
+      ],
+      [
+        10.562,
+        11.166
+      ],
+      [
+        11.746,
+        12.862
+      ],
+      [
+        14.21,
+        15.042
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 1.348,
+    "coverage": 0.6529,
+    "scan": {
+      "open_brightness": 97.16,
+      "open_contrast": 46.8,
+      "edge_detail": 9.58,
+      "sample_change": 44.44
+    }
+  },
+  "1B-7s4P4h8wKaXUd1Ml7LM5Xe1iDq2-Dl": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.098,
+        1.79
+      ],
+      [
+        2.402,
+        3.422
+      ],
+      [
+        4.194,
+        6.174
+      ],
+      [
+        6.37,
+        7.358
+      ],
+      [
+        7.778,
+        9.15
+      ],
+      [
+        10.05,
+        11.806
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.9,
+    "coverage": 0.557,
+    "scan": {
+      "open_brightness": 108.02,
+      "open_contrast": 53.07,
+      "edge_detail": 13.54,
+      "sample_change": 57.01
+    }
+  },
+  "1h4KmulihDA8if3FxRCXSEwbU0rTn5boe": {
+    "duration": 14.373,
+    "vad": [
+      [
+        4.13,
+        5.918
+      ],
+      [
+        6.626,
+        8.254
+      ],
+      [
+        8.61,
+        9.598
+      ],
+      [
+        9.986,
+        11.646
+      ]
+    ],
+    "onset": 4.13,
+    "gap": 0.708,
+    "coverage": 0.4219,
+    "scan": {
+      "open_brightness": 120.29,
+      "open_contrast": 64.23,
+      "edge_detail": 5.99,
+      "sample_change": 27.71
+    }
+  },
+  "1JMYE48qJXtj8MEijwP1jag8JpdzqDS0u": {
+    "duration": 19.667,
+    "vad": [
+      [
+        0.45,
+        2.878
+      ],
+      [
+        3.234,
+        8.062
+      ],
+      [
+        8.674,
+        10.526
+      ],
+      [
+        11.554,
+        12.478
+      ],
+      [
+        13.538,
+        16.798
+      ]
+    ],
+    "onset": 0.45,
+    "gap": 1.06,
+    "coverage": 0.6759,
+    "scan": {
+      "open_brightness": 123.38,
+      "open_contrast": 52.97,
+      "edge_detail": 11.34,
+      "sample_change": 33.14
+    }
+  },
+  "1lbs3Myrt-mrBAPKIxnno64geE1njcXX3": {
+    "duration": 18.669,
+    "vad": [
+      [
+        0.45,
+        11.07
+      ],
+      [
+        11.394,
+        15.934
+      ]
+    ],
+    "onset": 0.45,
+    "gap": 0.324,
+    "coverage": 0.812,
+    "scan": {
+      "open_brightness": 101.34,
+      "open_contrast": 59.02,
+      "edge_detail": 18.83,
+      "sample_change": 42.89
+    }
+  },
+  "1JWPPpSdvAo42m4O6__-vKfjf_OesPzcm": {
+    "duration": 15.813,
+    "vad": [
+      [
+        1.09,
+        3.678
+      ],
+      [
+        3.938,
+        5.022
+      ],
+      [
+        5.378,
+        6.494
+      ],
+      [
+        6.722,
+        7.678
+      ],
+      [
+        8.418,
+        9.598
+      ],
+      [
+        10.05,
+        11.838
+      ]
+    ],
+    "onset": 1.09,
+    "gap": 0.74,
+    "coverage": 0.5509,
+    "scan": {
+      "open_brightness": 126.67,
+      "open_contrast": 61.27,
+      "edge_detail": 14.42,
+      "sample_change": 56.63
+    }
+  },
+  "1Q9jYJTNLtO-p7M5Q9sHRKXl_J9EY_t2-": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.066,
+        3.166
+      ],
+      [
+        3.394,
+        11.838
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.228,
+    "coverage": 0.783,
+    "scan": {
+      "open_brightness": 58.7,
+      "open_contrast": 44.65,
+      "edge_detail": 8.63,
+      "sample_change": 58.52
+    }
+  },
+  "1fCW1B4xL-nA6651wjtyKgwf6JrxrMWko": {
+    "duration": 22.042,
+    "vad": [
+      [
+        0.546,
+        1.022
+      ],
+      [
+        7.906,
+        9.438
+      ],
+      [
+        10.21,
+        10.75
+      ],
+      [
+        18.306,
+        20.19
+      ],
+      [
+        20.642,
+        22.042
+      ]
+    ],
+    "onset": 0.546,
+    "gap": 7.556,
+    "coverage": 0.2646,
+    "scan": {
+      "open_brightness": 194.54,
+      "open_contrast": 69.81,
+      "edge_detail": 4.3,
+      "sample_change": 38.16
+    }
+  },
+  "1lbfTULVwJDCvMyY0dPIE9HySJqssE2Ez": {
+    "duration": 14.35,
+    "vad": [
+      [
+        3.554,
+        5.214
+      ],
+      [
+        5.474,
+        11.582
+      ]
+    ],
+    "onset": 3.554,
+    "gap": 0.26,
+    "coverage": 0.5413,
+    "scan": {
+      "open_brightness": 131.05,
+      "open_contrast": 70.79,
+      "edge_detail": 9.92,
+      "sample_change": 32.28
+    }
+  },
+  "1VvWtgStoTcM953KyIdIgIhrvGV8MQ0YK": {
+    "duration": 13.676,
+    "vad": [
+      [
+        0.098,
+        1.982
+      ],
+      [
+        2.402,
+        3.07
+      ],
+      [
+        3.426,
+        4.222
+      ],
+      [
+        4.418,
+        5.278
+      ],
+      [
+        5.954,
+        7.422
+      ],
+      [
+        7.778,
+        8.798
+      ],
+      [
+        9.314,
+        10.91
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.676,
+    "coverage": 0.6063,
+    "scan": {
+      "open_brightness": 140.67,
+      "open_contrast": 62.05,
+      "edge_detail": 7.75,
+      "sample_change": 17.95
+    }
+  },
+  "1xy5bQeeYKzHkLgAlDs7mEDo5-SDDwPqy": {
+    "duration": 9.413,
+    "vad": [
+      [
+        2.082,
+        8.382
+      ],
+      [
+        8.93,
+        9.413
+      ]
+    ],
+    "onset": 2.082,
+    "gap": 0.548,
+    "coverage": 0.7206,
+    "scan": {
+      "open_brightness": 90.95,
+      "open_contrast": 57.38,
+      "edge_detail": 7.32,
+      "sample_change": 19.17
+    }
+  },
+  "1AgSm5nA45qBJ1Z9s096iYEoKFNk6IEKr": {
+    "duration": 11.0,
+    "vad": [
+      [
+        0.034,
+        3.87
+      ],
+      [
+        4.162,
+        7.742
+      ],
+      [
+        7.97,
+        9.182
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.292,
+    "coverage": 0.7844,
+    "scan": {
+      "open_brightness": 101.32,
+      "open_contrast": 60.83,
+      "edge_detail": 10.48,
+      "sample_change": 48.83
+    }
+  },
+  "12DvVyoq9nMKazVizhQz4-gwycbuhVF_0": {
+    "duration": 18.2,
+    "vad": [
+      [
+        1.154,
+        3.87
+      ],
+      [
+        4.066,
+        5.822
+      ],
+      [
+        6.402,
+        10.078
+      ],
+      [
+        10.434,
+        14.782
+      ],
+      [
+        15.01,
+        16.67
+      ]
+    ],
+    "onset": 1.154,
+    "gap": 0.58,
+    "coverage": 0.7778,
+    "scan": {
+      "open_brightness": 76.77,
+      "open_contrast": 46.91,
+      "edge_detail": 5.52,
+      "sample_change": 31.83
+    }
+  },
+  "1Gd_jsi5Cg-vbxajB5qKGypLbNoLH73WH": {
+    "duration": 10.292,
+    "vad": [
+      [
+        0.194,
+        10.292
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0,
+    "coverage": 0.9812,
+    "scan": {
+      "open_brightness": 86.18,
+      "open_contrast": 57.98,
+      "edge_detail": 9.21,
+      "sample_change": 70.85
+    }
+  },
+  "1HbnYvOXi-KmtSmn2HqjRAgICcrgan4QC": {
+    "duration": 13.24,
+    "vad": [
+      [
+        0.034,
+        12.414
+      ],
+      [
+        12.642,
+        13.24
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.228,
+    "coverage": 0.9802,
+    "scan": {
+      "open_brightness": 119.59,
+      "open_contrast": 51.34,
+      "edge_detail": 7.04,
+      "sample_change": 24.46
+    }
+  },
+  "1v-0CiMY4MaTDxIP6GWlqSZya9p5nt4K0": {
+    "duration": 13.6,
+    "vad": [
+      [
+        3.106,
+        12.286
+      ]
+    ],
+    "onset": 3.106,
+    "gap": 0,
+    "coverage": 0.675,
+    "scan": {
+      "open_brightness": 105.39,
+      "open_contrast": 57.09,
+      "edge_detail": 8.04,
+      "sample_change": 40.96
+    }
+  },
+  "18agCr66fygT_6SAy4mL4eFNWBjdiI_qe": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.034,
+        11.838
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.8006,
+    "scan": {
+      "open_brightness": 112.16,
+      "open_contrast": 65.17,
+      "edge_detail": 12.88,
+      "sample_change": 43.23
+    }
+  },
+  "1QfOdi3X0m629fvB_iYYR4QorkgNqoZBX": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.034,
+        11.87
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.8028,
+    "scan": {
+      "open_brightness": 141.71,
+      "open_contrast": 55.92,
+      "edge_detail": 9.49,
+      "sample_change": 20.14
+    }
+  },
+  "12i-sLOqt2aq08O3EwgrayLleFI10BCVK": {
+    "duration": 15.8,
+    "vad": [
+      [
+        0.098,
+        13.182
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0,
+    "coverage": 0.8281,
+    "scan": {
+      "open_brightness": 98.39,
+      "open_contrast": 59.2,
+      "edge_detail": 10.44,
+      "sample_change": 48.54
+    }
+  },
+  "1VH-Zykx4mXRnz0d9_sqobsJ1aW7R6WPL": {
+    "duration": 16.96,
+    "vad": [
+      [
+        0.194,
+        15.55
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0,
+    "coverage": 0.9054,
+    "scan": {
+      "open_brightness": 112.94,
+      "open_contrast": 65.09,
+      "edge_detail": 14.71,
+      "sample_change": 42.11
+    }
+  },
+  "1wBB-Xy3884DwQfqEphnjkgj4dnP6nyxX": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.25,
+        4.19
+      ],
+      [
+        5.474,
+        7.038
+      ],
+      [
+        7.33,
+        7.87
+      ],
+      [
+        9.986,
+        11.838
+      ]
+    ],
+    "onset": 1.25,
+    "gap": 2.116,
+    "coverage": 0.4677,
+    "scan": {
+      "open_brightness": 137.92,
+      "open_contrast": 62.94,
+      "edge_detail": 6.65,
+      "sample_change": 42.55
+    }
+  },
+  "13hn-4IAM1ycKuI3-KxDpf6h89ePzgQ2x": {
+    "duration": 16.033,
+    "vad": [
+      [
+        0.098,
+        1.982
+      ],
+      [
+        2.178,
+        4.158
+      ],
+      [
+        4.674,
+        8.35
+      ],
+      [
+        8.834,
+        10.91
+      ],
+      [
+        11.106,
+        12.19
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.516,
+    "coverage": 0.6674,
+    "scan": {
+      "open_brightness": 84.4,
+      "open_contrast": 48.32,
+      "edge_detail": 6.06,
+      "sample_change": 36.81
+    }
+  },
+  "1djcSOsj-uxDPtictlaFV_Vbxx2pH3Znu": {
+    "duration": 12.422,
+    "vad": [
+      [
+        0.13,
+        4.446
+      ],
+      [
+        4.674,
+        6.718
+      ],
+      [
+        6.914,
+        9.63
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.228,
+    "coverage": 0.7306,
+    "scan": {
+      "open_brightness": 78.66,
+      "open_contrast": 51.57,
+      "edge_detail": 5.65,
+      "sample_change": 34.94
+    }
+  },
+  "1Cr01DOy7wrfQhPoVFXbBmsuvsMDnywAL": {
+    "duration": 13.25,
+    "vad": [],
+    "onset": null,
+    "gap": null,
+    "coverage": null,
+    "scan": {
+      "open_brightness": 47.13,
+      "open_contrast": 30.55,
+      "edge_detail": 3.64,
+      "sample_change": 2.9
+    }
+  },
+  "1Ee1iyeEXvzGKL6y4IEWf3M-ZCLhbPPkN": {
+    "duration": 10.027,
+    "vad": [
+      [
+        0.13,
+        10.027
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0,
+    "coverage": 0.9871,
+    "scan": {
+      "open_brightness": 119.35,
+      "open_contrast": 64.56,
+      "edge_detail": 13.26,
+      "sample_change": 18.93
+    }
+  },
+  "17tLOspoBOWivXdmI8wyasdJ9M1xrOLLA": {
+    "duration": 14.535,
+    "vad": [
+      [
+        2.722,
+        7.71
+      ],
+      [
+        8.066,
+        8.766
+      ]
+    ],
+    "onset": 2.722,
+    "gap": 0.356,
+    "coverage": 0.3913,
+    "scan": {
+      "open_brightness": 97.53,
+      "open_contrast": 66.56,
+      "edge_detail": 10.7,
+      "sample_change": 32.55
+    }
+  },
+  "1VMg_TR3MoWghlcEyPSJSGUnnn73JRkuT": {
+    "duration": 18.204,
+    "vad": [
+      [
+        0.642,
+        7.486
+      ],
+      [
+        7.778,
+        12.35
+      ]
+    ],
+    "onset": 0.642,
+    "gap": 0.292,
+    "coverage": 0.6271,
+    "scan": {
+      "open_brightness": 97.32,
+      "open_contrast": 56.85,
+      "edge_detail": 10.4,
+      "sample_change": 50.31
+    }
+  },
+  "1gfP1DdRnVVl_SjHX8VRR3r8R9ZQql8Cn": {
+    "duration": 21.2,
+    "vad": [
+      [
+        0.066,
+        3.678
+      ],
+      [
+        5.058,
+        13.022
+      ],
+      [
+        13.314,
+        15.87
+      ],
+      [
+        16.162,
+        20.03
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 1.38,
+    "coverage": 0.8491,
+    "scan": {
+      "open_brightness": 137.98,
+      "open_contrast": 52.14,
+      "edge_detail": 11.04,
+      "sample_change": 40.92
+    }
+  },
+  "1b-xMrugktumruOzK69rFbpcj0wa47OFU": {
+    "duration": 19.833,
+    "vad": [
+      [
+        0.29,
+        3.07
+      ],
+      [
+        3.426,
+        17.822
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.356,
+    "coverage": 0.866,
+    "scan": {
+      "open_brightness": 127.0,
+      "open_contrast": 55.8,
+      "edge_detail": 10.04,
+      "sample_change": 44.45
+    }
+  },
+  "1u_cYuN8k8wt0U5K6TPEm90fHXSCOn9o0": {
+    "duration": 14.721,
+    "vad": [
+      [
+        2.306,
+        4.382
+      ],
+      [
+        5.09,
+        7.326
+      ],
+      [
+        7.618,
+        9.79
+      ],
+      [
+        10.05,
+        11.902
+      ]
+    ],
+    "onset": 2.306,
+    "gap": 0.708,
+    "coverage": 0.5663,
+    "scan": {
+      "open_brightness": 103.42,
+      "open_contrast": 62.45,
+      "edge_detail": 12.47,
+      "sample_change": 43.36
+    }
+  },
+  "1qDWixevQNp8cj2TwJINWCRicODE4V4ep": {
+    "duration": 20.549,
+    "vad": [
+      [
+        0.066,
+        3.134
+      ],
+      [
+        3.682,
+        9.118
+      ],
+      [
+        9.41,
+        17.79
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.548,
+    "coverage": 0.8216,
+    "scan": {
+      "open_brightness": 55.89,
+      "open_contrast": 40.78,
+      "edge_detail": 5.9,
+      "sample_change": 40.27
+    }
+  },
+  "13sIUXJsaLDeSwRJVixj1d-viiLcZFAID": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.386,
+        3.39
+      ],
+      [
+        3.586,
+        5.438
+      ],
+      [
+        5.698,
+        11.838
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.26,
+    "coverage": 0.7458,
+    "scan": {
+      "open_brightness": 93.54,
+      "open_contrast": 64.7,
+      "edge_detail": 11.36,
+      "sample_change": 46.03
+    }
+  },
+  "17ksROGqId6e0_FYjvglk7P0_LfZpqAWV": {
+    "duration": 5.866,
+    "vad": [
+      [
+        0.002,
+        5.866
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0,
+    "coverage": 0.9997,
+    "scan": {
+      "open_brightness": 81.19,
+      "open_contrast": 62.21,
+      "edge_detail": 7.06,
+      "sample_change": 22.76
+    }
+  },
+  "14xYrxhaq0LgjOzGM6SaI20sCV_fCH2fX": {
+    "duration": 18.274,
+    "vad": [
+      [
+        0.258,
+        13.118
+      ],
+      [
+        13.922,
+        15.998
+      ]
+    ],
+    "onset": 0.258,
+    "gap": 0.804,
+    "coverage": 0.8173,
+    "scan": {
+      "open_brightness": 56.34,
+      "open_contrast": 43.36,
+      "edge_detail": 5.52,
+      "sample_change": 41.29
+    }
+  },
+  "1mzYAA1oT9Uqd9PgrwRsxsEy1s9neTblG": {
+    "duration": 9.458,
+    "vad": [
+      [
+        0.258,
+        1.278
+      ],
+      [
+        2.37,
+        4.062
+      ],
+      [
+        4.482,
+        8.862
+      ]
+    ],
+    "onset": 0.258,
+    "gap": 1.092,
+    "coverage": 0.7498,
+    "scan": {
+      "open_brightness": 127.0,
+      "open_contrast": 68.73,
+      "edge_detail": 15.63,
+      "sample_change": 42.99
+    }
+  },
+  "1mWbn4t8wpNuFNr4eFFGNZxTv9gaUMgu-": {
+    "duration": 6.61,
+    "vad": [
+      [
+        0.13,
+        1.278
+      ],
+      [
+        1.826,
+        2.686
+      ],
+      [
+        3.202,
+        3.998
+      ],
+      [
+        5.858,
+        6.366
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 1.86,
+    "coverage": 0.5011,
+    "scan": {
+      "open_brightness": 92.28,
+      "open_contrast": 82.14,
+      "edge_detail": 7.82,
+      "sample_change": 14.06
+    }
+  },
+  "1GSDE3_kjBNbQc8hgeGUigiZ8ZSDtCP4u": {
+    "duration": 10.005,
+    "vad": [
+      [
+        0.226,
+        2.462
+      ],
+      [
+        2.946,
+        4.894
+      ],
+      [
+        5.154,
+        7.006
+      ],
+      [
+        7.394,
+        8.478
+      ],
+      [
+        8.802,
+        9.63
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 0.484,
+    "coverage": 0.7944,
+    "scan": {
+      "open_brightness": 56.95,
+      "open_contrast": 49.69,
+      "edge_detail": 6.78,
+      "sample_change": 10.45
+    }
+  },
+  "1wrziZtUkLtijnbult4bGovxRjTspbF9y": {
+    "duration": 7.346,
+    "vad": [
+      [
+        0.13,
+        3.102
+      ],
+      [
+        3.682,
+        5.278
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.58,
+    "coverage": 0.6218,
+    "scan": {
+      "open_brightness": 85.13,
+      "open_contrast": 83.18,
+      "edge_detail": 8.24,
+      "sample_change": 13.41
+    }
+  },
+  "1CFw1BNNJT6QvMUruYifBo8QEAMZcgcr0": {
+    "duration": 8.555,
+    "vad": [
+      [
+        0.098,
+        2.302
+      ],
+      [
+        2.562,
+        8.555
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.26,
+    "coverage": 0.9582,
+    "scan": {
+      "open_brightness": 104.31,
+      "open_contrast": 54.39,
+      "edge_detail": 4.53,
+      "sample_change": 29.13
+    }
+  },
+  "1DvZliUNWcQFNIM8gMwqNRKbbgwoJHcmN": {
+    "duration": 19.737,
+    "vad": [
+      [
+        0.098,
+        11.838
+      ],
+      [
+        13.186,
+        14.11
+      ],
+      [
+        15.074,
+        17.054
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 1.348,
+    "coverage": 0.742,
+    "scan": {
+      "open_brightness": 74.92,
+      "open_contrast": 51.74,
+      "edge_detail": 9.28,
+      "sample_change": 35.28
+    }
+  },
+  "11JHIvTMMm17omo3ZBGohr3CIlEYZJbNU": {
+    "duration": 18.553,
+    "vad": [
+      [
+        0.706,
+        15.774
+      ]
+    ],
+    "onset": 0.706,
+    "gap": 0,
+    "coverage": 0.8122,
+    "scan": {
+      "open_brightness": 81.94,
+      "open_contrast": 56.82,
+      "edge_detail": 13.03,
+      "sample_change": 37.45
+    }
+  },
+  "1qJ5GYTkvn_l107gGqo2ZjizMZxlB4fA8": {
+    "duration": 22.867,
+    "vad": [
+      [
+        1.794,
+        4.478
+      ],
+      [
+        6.722,
+        7.102
+      ],
+      [
+        7.714,
+        8.414
+      ],
+      [
+        8.77,
+        9.982
+      ],
+      [
+        11.01,
+        11.582
+      ],
+      [
+        11.874,
+        13.886
+      ],
+      [
+        14.178,
+        15.038
+      ],
+      [
+        17.09,
+        17.534
+      ],
+      [
+        17.762,
+        18.494
+      ],
+      [
+        18.818,
+        22.867
+      ]
+    ],
+    "onset": 1.794,
+    "gap": 2.244,
+    "coverage": 0.5967,
+    "scan": {
+      "open_brightness": 75.45,
+      "open_contrast": 60.94,
+      "edge_detail": 8.09,
+      "sample_change": 20.43
+    }
+  },
+  "1hrzcsk-wI0GP4_EBFX3BeUmUknldidA5": {
+    "duration": 16.96,
+    "vad": [
+      [
+        0.066,
+        12.862
+      ],
+      [
+        13.154,
+        15.582
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.292,
+    "coverage": 0.8976,
+    "scan": {
+      "open_brightness": 39.91,
+      "open_contrast": 64.67,
+      "edge_detail": 3.62,
+      "sample_change": 12.33
+    }
+  },
+  "1_MZYFGsR158KQhCxGfP82MiABWySvj1i": {
+    "duration": 13.7,
+    "vad": [
+      [
+        0.354,
+        2.558
+      ],
+      [
+        2.914,
+        5.246
+      ],
+      [
+        5.538,
+        9.79
+      ],
+      [
+        10.146,
+        12.382
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.356,
+    "coverage": 0.8047,
+    "scan": {
+      "open_brightness": 136.24,
+      "open_contrast": 65.75,
+      "edge_detail": 9.75,
+      "sample_change": 24.0
+    }
+  },
+  "1mMqqvI2d4W7km6RFFv4mFe_3D5wZFXcW": {
+    "duration": 20.0,
+    "vad": [
+      [
+        0.162,
+        0.734
+      ],
+      [
+        0.962,
+        2.142
+      ],
+      [
+        2.53,
+        2.878
+      ],
+      [
+        3.33,
+        19.038
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0.452,
+    "coverage": 0.8904,
+    "scan": {
+      "open_brightness": 58.03,
+      "open_contrast": 40.36,
+      "edge_detail": 8.7,
+      "sample_change": 31.18
+    }
+  },
+  "1ymbRA_PmZz3TPVZfiJ4FMOCrH_fphf-8": {
+    "duration": 11.6,
+    "vad": [
+      [
+        0.866,
+        2.846
+      ],
+      [
+        3.746,
+        6.142
+      ],
+      [
+        6.85,
+        9.406
+      ]
+    ],
+    "onset": 0.866,
+    "gap": 0.9,
+    "coverage": 0.5976,
+    "scan": {
+      "open_brightness": 80.2,
+      "open_contrast": 54.39,
+      "edge_detail": 8.83,
+      "sample_change": 85.3
+    }
+  },
+  "1Mp_8scZ4_Zpudq9grtyEt-b9X-Qpv2N0": {
+    "duration": 15.708,
+    "vad": [
+      [
+        0.098,
+        5.694
+      ],
+      [
+        7.234,
+        8.958
+      ],
+      [
+        9.346,
+        13.694
+      ],
+      [
+        15.202,
+        15.486
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 1.54,
+    "coverage": 0.7609,
+    "scan": {
+      "open_brightness": 127.63,
+      "open_contrast": 62.98,
+      "edge_detail": 13.91,
+      "sample_change": 63.05
+    }
+  },
+  "15Uk2-8UkcdvTqB4EdylJvxwEQX68cWFC": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.578,
+        2.046
+      ],
+      [
+        2.69,
+        5.214
+      ],
+      [
+        5.474,
+        7.23
+      ],
+      [
+        7.65,
+        11.87
+      ]
+    ],
+    "onset": 0.578,
+    "gap": 0.644,
+    "coverage": 0.6761,
+    "scan": {
+      "open_brightness": 87.6,
+      "open_contrast": 69.18,
+      "edge_detail": 9.16,
+      "sample_change": 20.97
+    }
+  },
+  "1P2mz24xnw3TwWMMM392k3MhOMi-hKFof": {
+    "duration": 14.35,
+    "vad": [
+      [
+        4.93,
+        5.982
+      ],
+      [
+        6.338,
+        9.374
+      ],
+      [
+        9.986,
+        11.582
+      ]
+    ],
+    "onset": 4.93,
+    "gap": 0.612,
+    "coverage": 0.3961,
+    "scan": {
+      "open_brightness": 104.23,
+      "open_contrast": 64.26,
+      "edge_detail": 12.55,
+      "sample_change": 37.99
+    }
+  },
+  "1SCVEmJCqd928Ryv6Qqxuzg4pVTnR2eQw": {
+    "duration": 9.0,
+    "vad": [
+      [
+        1.282,
+        1.63
+      ],
+      [
+        1.922,
+        3.07
+      ],
+      [
+        4.29,
+        5.662
+      ],
+      [
+        7.65,
+        7.838
+      ]
+    ],
+    "onset": 1.282,
+    "gap": 1.988,
+    "coverage": 0.3396,
+    "scan": {
+      "open_brightness": 173.37,
+      "open_contrast": 56.49,
+      "edge_detail": 5.53,
+      "sample_change": 63.72
+    }
+  },
+  "1A22RAdGG_w0UabQvAP8a3DIK7LJrXksL": {
+    "duration": 6.538,
+    "vad": [
+      [
+        0.066,
+        6.538
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0,
+    "coverage": 0.9899,
+    "scan": {
+      "open_brightness": 88.74,
+      "open_contrast": 65.53,
+      "edge_detail": 6.75,
+      "sample_change": 10.61
+    }
+  },
+  "1ydibabpL6hlkhikNOW-UtHfz1dKDnYmJ": {
+    "duration": 14.419,
+    "vad": [
+      [
+        0.034,
+        8.062
+      ],
+      [
+        8.45,
+        11.646
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.388,
+    "coverage": 0.7784,
+    "scan": {
+      "open_brightness": 106.39,
+      "open_contrast": 84.5,
+      "edge_detail": 11.71,
+      "sample_change": 39.57
+    }
+  },
+  "1EfdqPXR7M4SA-4CXBwL4VIiJP00AZC88": {
+    "duration": 10.027,
+    "vad": [
+      [
+        0.386,
+        2.43
+      ],
+      [
+        2.754,
+        4.862
+      ],
+      [
+        5.122,
+        7.326
+      ],
+      [
+        7.65,
+        10.027
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.324,
+    "coverage": 0.871,
+    "scan": {
+      "open_brightness": 77.87,
+      "open_contrast": 57.37,
+      "edge_detail": 17.01,
+      "sample_change": 22.33
+    }
+  },
+  "1Wd0EqreNla0VWfGVoMgcYoS_YJtYeTMj": {
+    "duration": 15.0,
+    "vad": [
+      [
+        1.538,
+        2.558
+      ],
+      [
+        2.978,
+        4.03
+      ],
+      [
+        5.122,
+        5.918
+      ],
+      [
+        6.466,
+        7.038
+      ],
+      [
+        7.586,
+        8.574
+      ],
+      [
+        9.25,
+        9.726
+      ],
+      [
+        10.05,
+        11.934
+      ]
+    ],
+    "onset": 1.538,
+    "gap": 1.092,
+    "coverage": 0.4525,
+    "scan": {
+      "open_brightness": 130.82,
+      "open_contrast": 72.81,
+      "edge_detail": 7.6,
+      "sample_change": 26.23
+    }
+  },
+  "1ESlM08tgbEead4b6LqX0365hHWFPuAi5": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.034,
+        0.254
+      ],
+      [
+        3.49,
+        6.878
+      ],
+      [
+        7.202,
+        9.502
+      ],
+      [
+        9.954,
+        11.582
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 3.236,
+    "coverage": 0.5252,
+    "scan": {
+      "open_brightness": 103.74,
+      "open_contrast": 68.1,
+      "edge_detail": 10.06,
+      "sample_change": 26.99
+    }
+  },
+  "1MfTfkBDWzTZkHKScn-Qexpi10LmXlc0m": {
+    "duration": 11.905,
+    "vad": [
+      [
+        0.322,
+        1.918
+      ],
+      [
+        2.498,
+        3.678
+      ],
+      [
+        7.65,
+        11.454
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 3.972,
+    "coverage": 0.5527,
+    "scan": {
+      "open_brightness": 80.39,
+      "open_contrast": 48.71,
+      "edge_detail": 5.84,
+      "sample_change": 42.22
+    }
+  },
+  "1Vgf24h6NAL5DpGessG4DheXnGCBvv4PJ": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.378,
+        4.766
+      ],
+      [
+        5.538,
+        7.102
+      ],
+      [
+        7.394,
+        8.382
+      ],
+      [
+        10.018,
+        11.838
+      ]
+    ],
+    "onset": 1.378,
+    "gap": 1.636,
+    "coverage": 0.5263,
+    "scan": {
+      "open_brightness": 83.52,
+      "open_contrast": 65.85,
+      "edge_detail": 6.4,
+      "sample_change": 55.33
+    }
+  },
+  "1FOiin651U6ITpAp_QpJcZhHDoUWBIlcO": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.642,
+        1.726
+      ],
+      [
+        2.018,
+        2.878
+      ],
+      [
+        3.106,
+        4.478
+      ],
+      [
+        4.802,
+        7.006
+      ],
+      [
+        7.522,
+        9.726
+      ],
+      [
+        10.018,
+        11.87
+      ]
+    ],
+    "onset": 0.642,
+    "gap": 0.516,
+    "coverage": 0.6495,
+    "scan": {
+      "open_brightness": 118.91,
+      "open_contrast": 69.72,
+      "edge_detail": 13.86,
+      "sample_change": 20.63
+    }
+  },
+  "14Eidnuh3qNGPKDvlMiLDDgRV9IYDjp_c": {
+    "duration": 23.25,
+    "vad": [
+      [
+        0.13,
+        10.686
+      ],
+      [
+        10.978,
+        19.806
+      ],
+      [
+        20.098,
+        22.686
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.292,
+    "coverage": 0.945,
+    "scan": {
+      "open_brightness": 131.88,
+      "open_contrast": 75.49,
+      "edge_detail": 9.66,
+      "sample_change": 40.82
+    }
+  },
+  "1iKXPXMLPzqtSkvANTiWoOe8UxbuuqjmU": {
+    "duration": 11.375,
+    "vad": [
+      [
+        1.25,
+        3.134
+      ],
+      [
+        3.714,
+        4.126
+      ],
+      [
+        4.706,
+        7.646
+      ],
+      [
+        8.194,
+        8.382
+      ],
+      [
+        9.218,
+        10.014
+      ],
+      [
+        10.21,
+        11.375
+      ]
+    ],
+    "onset": 1.25,
+    "gap": 0.836,
+    "coverage": 0.6492,
+    "scan": {
+      "open_brightness": 112.48,
+      "open_contrast": 69.83,
+      "edge_detail": 6.2,
+      "sample_change": 38.24
+    }
+  },
+  "1to0zb9ADROAW7GbPGIkzPgvWRIgaZizs": {
+    "duration": 19.667,
+    "vad": [
+      [
+        0.514,
+        7.838
+      ],
+      [
+        8.162,
+        12.19
+      ],
+      [
+        12.514,
+        14.334
+      ]
+    ],
+    "onset": 0.514,
+    "gap": 0.324,
+    "coverage": 0.6698,
+    "scan": {
+      "open_brightness": 125.21,
+      "open_contrast": 69.48,
+      "edge_detail": 21.19,
+      "sample_change": 60.73
+    }
+  },
+  "1BZvwq7axF7ngtUdJ4GMtLQCDKSHSXGYS": {
+    "duration": 19.667,
+    "vad": [
+      [
+        0.098,
+        6.43
+      ],
+      [
+        6.85,
+        10.686
+      ],
+      [
+        10.882,
+        16.542
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.42,
+    "coverage": 0.8048,
+    "scan": {
+      "open_brightness": 146.62,
+      "open_contrast": 72.97,
+      "edge_detail": 8.73,
+      "sample_change": 36.11
+    }
+  },
+  "1qUkLM6s3rN_l0wsoU4FNMJjChiaMsDIQ": {
+    "duration": 13.282,
+    "vad": [
+      [
+        0.962,
+        4.99
+      ],
+      [
+        5.282,
+        7.006
+      ],
+      [
+        7.234,
+        10.494
+      ]
+    ],
+    "onset": 0.962,
+    "gap": 0.292,
+    "coverage": 0.6785,
+    "scan": {
+      "open_brightness": 129.21,
+      "open_contrast": 67.09,
+      "edge_detail": 8.5,
+      "sample_change": 29.41
+    }
+  },
+  "1k8KBXwrLrZQWcroWSUhlBnWzafTPTpaX": {
+    "duration": 15.364,
+    "vad": [
+      [
+        7.074,
+        11.742
+      ],
+      [
+        11.938,
+        15.364
+      ]
+    ],
+    "onset": 7.074,
+    "gap": 0.196,
+    "coverage": 0.5268,
+    "scan": {
+      "open_brightness": 85.56,
+      "open_contrast": 55.06,
+      "edge_detail": 9.6,
+      "sample_change": 33.36
+    }
+  },
+  "1zUX3S2VBAzSBvDbmFHYaeAPaatkA8Wxa": {
+    "duration": 20.0,
+    "vad": [
+      [
+        0.098,
+        0.574
+      ],
+      [
+        1.058,
+        8.798
+      ],
+      [
+        9.41,
+        13.63
+      ],
+      [
+        14.05,
+        16.734
+      ],
+      [
+        17.154,
+        18.622
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.612,
+    "coverage": 0.8294,
+    "scan": {
+      "open_brightness": 0.44,
+      "open_contrast": 5.55,
+      "edge_detail": 0.27,
+      "sample_change": 28.71
+    }
+  },
+  "1C1XAHf-mMdiJJQa7gF4XGCDfQ4ycIbLC": {
+    "duration": 19.667,
+    "vad": [
+      [
+        0.162,
+        7.71
+      ],
+      [
+        8.066,
+        16.798
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0.356,
+    "coverage": 0.8278,
+    "scan": {
+      "open_brightness": 141.62,
+      "open_contrast": 70.94,
+      "edge_detail": 7.4,
+      "sample_change": 38.47
+    }
+  },
+  "1WoDXB4DXRUd5W9jZ5E5vxmIik4z5o1qH": {
+    "duration": 12.292,
+    "vad": [
+      [
+        2.69,
+        4.382
+      ],
+      [
+        4.61,
+        5.054
+      ],
+      [
+        6.05,
+        8.478
+      ],
+      [
+        8.866,
+        9.694
+      ],
+      [
+        10.114,
+        10.91
+      ],
+      [
+        11.138,
+        12.292
+      ]
+    ],
+    "onset": 2.69,
+    "gap": 0.996,
+    "coverage": 0.5973,
+    "scan": {
+      "open_brightness": 80.01,
+      "open_contrast": 52.41,
+      "edge_detail": 7.31,
+      "sample_change": 41.1
+    }
+  },
+  "1m_O_kcbwAIoljzZjaYHSCI9Sjv3jx9fu": {
+    "duration": 21.8,
+    "vad": [
+      [
+        0.258,
+        5.534
+      ],
+      [
+        5.794,
+        7.902
+      ],
+      [
+        8.098,
+        11.454
+      ],
+      [
+        11.682,
+        20.414
+      ]
+    ],
+    "onset": 0.258,
+    "gap": 0.26,
+    "coverage": 0.8932,
+    "scan": {
+      "open_brightness": 136.6,
+      "open_contrast": 60.04,
+      "edge_detail": 19.36,
+      "sample_change": 55.46
+    }
+  },
+  "1FTuuWHoavCL91SJxQud5UfgTY2bezCpZ": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.418,
+        2.91
+      ],
+      [
+        3.266,
+        5.054
+      ],
+      [
+        5.346,
+        7.134
+      ],
+      [
+        7.554,
+        9.758
+      ],
+      [
+        9.954,
+        11.838
+      ]
+    ],
+    "onset": 0.418,
+    "gap": 0.42,
+    "coverage": 0.6888,
+    "scan": {
+      "open_brightness": 77.12,
+      "open_contrast": 60.3,
+      "edge_detail": 9.37,
+      "sample_change": 44.55
+    }
+  },
+  "1wqualRjTvZ4inepZVViBjm3X9psQtw89": {
+    "duration": 19.644,
+    "vad": [
+      [
+        0.546,
+        4.094
+      ],
+      [
+        4.77,
+        8.158
+      ],
+      [
+        8.834,
+        11.102
+      ],
+      [
+        11.682,
+        16.894
+      ]
+    ],
+    "onset": 0.546,
+    "gap": 0.676,
+    "coverage": 0.7339,
+    "scan": {
+      "open_brightness": 112.17,
+      "open_contrast": 67.56,
+      "edge_detail": 9.37,
+      "sample_change": 36.2
+    }
+  },
+  "1bTCINOsB2RnLSzi5i6SxnfBda2M0Xioy": {
+    "duration": 13.25,
+    "vad": [
+      [
+        0.354,
+        1.534
+      ],
+      [
+        2.082,
+        3.39
+      ],
+      [
+        5.538,
+        6.366
+      ],
+      [
+        6.914,
+        7.774
+      ],
+      [
+        10.434,
+        12.318
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 2.66,
+    "coverage": 0.4574,
+    "scan": {
+      "open_brightness": 88.81,
+      "open_contrast": 31.29,
+      "edge_detail": 5.49,
+      "sample_change": 20.09
+    }
+  },
+  "1wOk7BSKqUXhrMf2JFWZaOLBGUx7DQSTB": {
+    "duration": 30.232,
+    "vad": [
+      [
+        0.482,
+        30.232
+      ]
+    ],
+    "onset": 0.482,
+    "gap": 0,
+    "coverage": 0.984,
+    "scan": {
+      "open_brightness": 37.74,
+      "open_contrast": 61.42,
+      "edge_detail": 2.24,
+      "sample_change": 3.0
+    }
+  },
+  "1yDGDBzix1kaZAZOTyBKOr8Edk8CeqK-3": {
+    "duration": 15.267,
+    "vad": [
+      [
+        0.066,
+        13.118
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0,
+    "coverage": 0.8549,
+    "scan": {
+      "open_brightness": 65.19,
+      "open_contrast": 52.47,
+      "edge_detail": 12.88,
+      "sample_change": 84.2
+    }
+  },
+  "1t-riToWVJnqd4Q7N8896Dvy1Az4WMFTh": {
+    "duration": 18.633,
+    "vad": [
+      [
+        0.482,
+        4.286
+      ],
+      [
+        4.514,
+        13.118
+      ],
+      [
+        13.666,
+        17.246
+      ]
+    ],
+    "onset": 0.482,
+    "gap": 0.548,
+    "coverage": 0.858,
+    "scan": {
+      "open_brightness": 141.01,
+      "open_contrast": 58.71,
+      "edge_detail": 8.6,
+      "sample_change": 41.59
+    }
+  },
+  "1lXRlGdWAFYZgjK3bHjrfpkWTuQ0x9pBt": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.378,
+        6.174
+      ],
+      [
+        6.626,
+        8.03
+      ],
+      [
+        8.29,
+        11.838
+      ]
+    ],
+    "onset": 1.378,
+    "gap": 0.452,
+    "coverage": 0.6612,
+    "scan": {
+      "open_brightness": 101.82,
+      "open_contrast": 65.05,
+      "edge_detail": 8.81,
+      "sample_change": 47.29
+    }
+  },
+  "19KXCwMuK6oYifYhg1aaImct9uTRnNC6D": {
+    "duration": 18.28,
+    "vad": [
+      [
+        0.162,
+        3.454
+      ],
+      [
+        4.802,
+        8.574
+      ],
+      [
+        9.218,
+        11.678
+      ],
+      [
+        11.906,
+        13.182
+      ],
+      [
+        13.666,
+        15.39
+      ],
+      [
+        15.81,
+        17.118
+      ],
+      [
+        17.41,
+        18.28
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 1.348,
+    "coverage": 0.8043,
+    "scan": {
+      "open_brightness": 127.92,
+      "open_contrast": 52.93,
+      "edge_detail": 11.4,
+      "sample_change": 20.83
+    }
+  },
+  "1DP2IyOCmwRVQCdQI7cEvmhhbqndiq5O8": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.098,
+        1.022
+      ],
+      [
+        1.218,
+        4.638
+      ],
+      [
+        4.834,
+        7.07
+      ],
+      [
+        7.33,
+        9.374
+      ],
+      [
+        9.602,
+        11.87
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.26,
+    "coverage": 0.7387,
+    "scan": {
+      "open_brightness": 70.0,
+      "open_contrast": 57.63,
+      "edge_detail": 10.66,
+      "sample_change": 32.36
+    }
+  },
+  "1NLHKkASr8sqJul_XXcwUS5qVdfvLVl4e": {
+    "duration": 7.637,
+    "vad": [
+      [
+        0.226,
+        0.702
+      ],
+      [
+        1.762,
+        3.486
+      ],
+      [
+        3.682,
+        4.574
+      ],
+      [
+        5.634,
+        5.854
+      ],
+      [
+        6.146,
+        6.366
+      ],
+      [
+        6.818,
+        7.07
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 1.06,
+    "coverage": 0.4955,
+    "scan": {
+      "open_brightness": 57.91,
+      "open_contrast": 60.43,
+      "edge_detail": 6.41,
+      "sample_change": 12.31
+    }
+  },
+  "1Aek9HZBy7BVvB82kL0_CMVXEGlxEvI1_": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.034,
+        2.334
+      ],
+      [
+        2.562,
+        4.542
+      ],
+      [
+        4.802,
+        11.998
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.26,
+    "coverage": 0.7784,
+    "scan": {
+      "open_brightness": 125.83,
+      "open_contrast": 79.22,
+      "edge_detail": 9.58,
+      "sample_change": 25.06
+    }
+  },
+  "1NDhYshYJmmT54OotyQG8uILMNeeeX993": {
+    "duration": 45.042,
+    "vad": [
+      [
+        1.25,
+        2.974
+      ],
+      [
+        12.13,
+        12.478
+      ],
+      [
+        12.77,
+        14.11
+      ],
+      [
+        16.738,
+        17.95
+      ],
+      [
+        18.69,
+        20.318
+      ],
+      [
+        22.466,
+        23.486
+      ],
+      [
+        24.13,
+        24.51
+      ],
+      [
+        38.018,
+        38.814
+      ],
+      [
+        39.586,
+        40.766
+      ],
+      [
+        43.266,
+        43.774
+      ],
+      [
+        44.002,
+        44.798
+      ]
+    ],
+    "onset": 1.25,
+    "gap": 13.508,
+    "coverage": 0.2427,
+    "scan": {
+      "open_brightness": 159.48,
+      "open_contrast": 57.72,
+      "edge_detail": 10.03,
+      "sample_change": 53.91
+    }
+  },
+  "14bwRDTxF9ujexPmZFyrTFbtBuw8ec1mn": {
+    "duration": 10.0,
+    "vad": [
+      [
+        7.906,
+        9.758
+      ]
+    ],
+    "onset": 7.906,
+    "gap": 0,
+    "coverage": 0.1852,
+    "scan": {
+      "open_brightness": 87.1,
+      "open_contrast": 49.27,
+      "edge_detail": 4.35,
+      "sample_change": 19.96
+    }
+  },
+  "1hyr23ZbQPKJV5eQ_v38X5EYxUQC4IArH": {
+    "duration": 10.333,
+    "vad": [
+      [
+        0.066,
+        1.214
+      ],
+      [
+        1.41,
+        4.062
+      ],
+      [
+        4.322,
+        8.158
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.26,
+    "coverage": 0.739,
+    "scan": {
+      "open_brightness": 95.91,
+      "open_contrast": 44.04,
+      "edge_detail": 7.1,
+      "sample_change": 14.57
+    }
+  },
+  "1uswqE-FfeMB82SGsuvu3dCr0nd1uG7BW": {
+    "duration": 20.155,
+    "vad": [
+      [
+        0.354,
+        5.47
+      ],
+      [
+        5.698,
+        9.982
+      ],
+      [
+        10.178,
+        12.382
+      ],
+      [
+        12.802,
+        15.326
+      ],
+      [
+        15.586,
+        17.406
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.42,
+    "coverage": 0.7913,
+    "scan": {
+      "open_brightness": 67.36,
+      "open_contrast": 56.22,
+      "edge_detail": 7.62,
+      "sample_change": 34.73
+    }
+  },
+  "1j-XEQnPZOarSDCxpS16W7KM9hXPJYwhr": {
+    "duration": 9.292,
+    "vad": [
+      [
+        0.162,
+        1.47
+      ],
+      [
+        1.826,
+        7.038
+      ]
+    ],
+    "onset": 0.162,
+    "gap": 0.356,
+    "coverage": 0.7017,
+    "scan": {
+      "open_brightness": 79.55,
+      "open_contrast": 44.4,
+      "edge_detail": 8.29,
+      "sample_change": 14.95
+    }
+  },
+  "1vRg4eQPGGakOCtIEUZAH9uV-OEhOopJ2": {
+    "duration": 21.71,
+    "vad": [
+      [
+        0.226,
+        3.646
+      ],
+      [
+        3.874,
+        11.646
+      ],
+      [
+        11.97,
+        12.414
+      ],
+      [
+        12.61,
+        18.974
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 0.324,
+    "coverage": 0.8291,
+    "scan": {
+      "open_brightness": 103.58,
+      "open_contrast": 56.47,
+      "edge_detail": 10.98,
+      "sample_change": 48.97
+    }
+  },
+  "1PuSqXGFy45yDKcGoZPRWNCD5QPgzxkok": {
+    "duration": 15.967,
+    "vad": [
+      [
+        0.098,
+        13.278
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0,
+    "coverage": 0.8255,
+    "scan": {
+      "open_brightness": 94.74,
+      "open_contrast": 52.28,
+      "edge_detail": 6.4,
+      "sample_change": 73.81
+    }
+  },
+  "1evPEsOKt4GreEgrUquWtSswFqjfjsPef": {
+    "duration": 9.116,
+    "vad": [
+      [
+        0.322,
+        0.51
+      ],
+      [
+        1.378,
+        2.27
+      ],
+      [
+        6.69,
+        7.518
+      ],
+      [
+        7.97,
+        8.766
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 4.42,
+    "coverage": 0.2966,
+    "scan": {
+      "open_brightness": 100.17,
+      "open_contrast": 53.17,
+      "edge_detail": 9.43,
+      "sample_change": 50.89
+    }
+  },
+  "1gxzcYpq_kq0fz8RJ7v8VLsCEMR9XcD2t": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.194,
+        2.494
+      ],
+      [
+        2.754,
+        7.198
+      ],
+      [
+        7.682,
+        11.902
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0.484,
+    "coverage": 0.7436,
+    "scan": {
+      "open_brightness": 135.28,
+      "open_contrast": 58.91,
+      "edge_detail": 15.75,
+      "sample_change": 30.72
+    }
+  },
+  "1h3VGSjnsPxRU3kHxy0iyet5lGPGlfOpa": {
+    "duration": 15.813,
+    "vad": [
+      [
+        1.154,
+        2.302
+      ],
+      [
+        2.85,
+        4.414
+      ],
+      [
+        4.994,
+        5.79
+      ],
+      [
+        6.082,
+        6.878
+      ],
+      [
+        7.106,
+        7.902
+      ],
+      [
+        8.194,
+        9.662
+      ],
+      [
+        10.018,
+        11.838
+      ]
+    ],
+    "onset": 1.154,
+    "gap": 0.58,
+    "coverage": 0.5305,
+    "scan": {
+      "open_brightness": 120.04,
+      "open_contrast": 65.0,
+      "edge_detail": 9.06,
+      "sample_change": 53.47
+    }
+  },
+  "10K8cM2yQ1OVsWEadEj2GQEBLvJCHA6UE": {
+    "duration": 10.105,
+    "vad": [
+      [
+        0.034,
+        10.105
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.9966,
+    "scan": {
+      "open_brightness": 75.86,
+      "open_contrast": 42.58,
+      "edge_detail": 8.39,
+      "sample_change": 114.37
+    }
+  },
+  "1BmF2xITIhSiWBqASXRf7JezeUBBSEORc": {
+    "duration": 14.605,
+    "vad": [
+      [
+        0.738,
+        1.502
+      ],
+      [
+        4.802,
+        5.598
+      ],
+      [
+        6.178,
+        7.678
+      ],
+      [
+        8.194,
+        9.182
+      ],
+      [
+        9.954,
+        11.838
+      ]
+    ],
+    "onset": 0.738,
+    "gap": 3.3,
+    "coverage": 0.4062,
+    "scan": {
+      "open_brightness": 73.02,
+      "open_contrast": 62.16,
+      "edge_detail": 7.02,
+      "sample_change": 39.41
+    }
+  },
+  "1fm6SMvmYStO5kxLeZxwOWu6lVHuuKdA5": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.194,
+        2.462
+      ],
+      [
+        2.818,
+        5.118
+      ],
+      [
+        5.73,
+        7.422
+      ],
+      [
+        7.778,
+        11.838
+      ]
+    ],
+    "onset": 0.194,
+    "gap": 0.612,
+    "coverage": 0.6999,
+    "scan": {
+      "open_brightness": 122.75,
+      "open_contrast": 68.84,
+      "edge_detail": 13.77,
+      "sample_change": 41.06
+    }
+  },
+  "1xrV7yUG2P4PcQpeUKHXtolE8z76cc_dW": {
+    "duration": 8.547,
+    "vad": [
+      [
+        0.034,
+        4.286
+      ],
+      [
+        4.514,
+        6.974
+      ],
+      [
+        7.17,
+        8.547
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.228,
+    "coverage": 0.9464,
+    "scan": {
+      "open_brightness": 122.99,
+      "open_contrast": 46.95,
+      "edge_detail": 6.98,
+      "sample_change": 38.97
+    }
+  },
+  "10I-lIc9gRY2b9Y6feoBwT7blZgcxuqqB": {
+    "duration": 18.204,
+    "vad": [
+      [
+        0.354,
+        3.326
+      ],
+      [
+        3.618,
+        5.182
+      ],
+      [
+        5.378,
+        11.87
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.292,
+    "coverage": 0.6058,
+    "scan": {
+      "open_brightness": 102.07,
+      "open_contrast": 55.52,
+      "edge_detail": 9.11,
+      "sample_change": 34.57
+    }
+  },
+  "1EMl2akMxRsi-GZ1Pmuodbcvf7KVEd_Hh": {
+    "duration": 13.033,
+    "vad": [
+      [
+        0.098,
+        1.886
+      ],
+      [
+        2.466,
+        10.43
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.58,
+    "coverage": 0.7482,
+    "scan": {
+      "open_brightness": 56.46,
+      "open_contrast": 46.15,
+      "edge_detail": 6.7,
+      "sample_change": 46.23
+    }
+  },
+  "19XtEx6OukRPjhbLQcjcgI6UQRGrZ7P7Y": {
+    "duration": 9.708,
+    "vad": [
+      [
+        0.226,
+        4.926
+      ],
+      [
+        5.314,
+        6.078
+      ],
+      [
+        7.778,
+        8.062
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 1.7,
+    "coverage": 0.5921,
+    "scan": {
+      "open_brightness": 64.55,
+      "open_contrast": 59.9,
+      "edge_detail": 8.6,
+      "sample_change": 69.91
+    }
+  },
+  "12RZyfQb_An2hb8nx7c_smF6VCVg7c1mU": {
+    "duration": 12.292,
+    "vad": [
+      [
+        3.778,
+        5.758
+      ],
+      [
+        6.114,
+        7.39
+      ],
+      [
+        7.65,
+        8.67
+      ],
+      [
+        10.114,
+        10.91
+      ],
+      [
+        11.138,
+        12.292
+      ]
+    ],
+    "onset": 3.778,
+    "gap": 1.444,
+    "coverage": 0.5065,
+    "scan": {
+      "open_brightness": 73.75,
+      "open_contrast": 43.9,
+      "edge_detail": 5.54,
+      "sample_change": 37.45
+    }
+  },
+  "1cli1VqSPHLxcRua2MjwL5wgdRS8Pl5bk": {
+    "duration": 13.633,
+    "vad": [
+      [
+        1.986,
+        2.526
+      ],
+      [
+        2.754,
+        12.35
+      ]
+    ],
+    "onset": 1.986,
+    "gap": 0.228,
+    "coverage": 0.7435,
+    "scan": {
+      "open_brightness": 130.23,
+      "open_contrast": 51.37,
+      "edge_detail": 9.71,
+      "sample_change": 42.93
+    }
+  },
+  "1t7VrE_TwVC8_EaWJkHwrW48pjgHl57p7": {
+    "duration": 12.167,
+    "vad": [
+      [
+        0.226,
+        1.63
+      ],
+      [
+        1.954,
+        3.582
+      ],
+      [
+        3.842,
+        5.63
+      ],
+      [
+        7.81,
+        12.167
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 2.18,
+    "coverage": 0.7543,
+    "scan": {
+      "open_brightness": 117.99,
+      "open_contrast": 64.82,
+      "edge_detail": 7.59,
+      "sample_change": 40.79
+    }
+  },
+  "1ssAj3zvGV46wzDm3vTp04D9yWfRl3dQr": {
+    "duration": 18.667,
+    "vad": [
+      [
+        0.354,
+        5.95
+      ],
+      [
+        6.146,
+        10.654
+      ],
+      [
+        10.946,
+        13.566
+      ],
+      [
+        15.17,
+        15.966
+      ],
+      [
+        16.162,
+        17.31
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 1.604,
+    "coverage": 0.7858,
+    "scan": {
+      "open_brightness": 166.98,
+      "open_contrast": 60.45,
+      "edge_detail": 8.03,
+      "sample_change": 34.45
+    }
+  },
+  "1Z0ETMp6Dvg-P0q1EOnrEGWYCcHpnjGqv": {
+    "duration": 9.417,
+    "vad": [
+      [
+        0.13,
+        1.726
+      ],
+      [
+        1.954,
+        2.43
+      ],
+      [
+        3.17,
+        8.798
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.74,
+    "coverage": 0.8177,
+    "scan": {
+      "open_brightness": 57.15,
+      "open_contrast": 50.06,
+      "edge_detail": 9.01,
+      "sample_change": 22.95
+    }
+  },
+  "1BijIFBgq3GPJ7igMTXyB1sKFVSXG93n7": {
+    "duration": 19.621,
+    "vad": [
+      [
+        0.642,
+        8.158
+      ],
+      [
+        8.45,
+        10.942
+      ],
+      [
+        11.266,
+        16.862
+      ]
+    ],
+    "onset": 0.642,
+    "gap": 0.324,
+    "coverage": 0.7953,
+    "scan": {
+      "open_brightness": 74.31,
+      "open_contrast": 62.47,
+      "edge_detail": 8.06,
+      "sample_change": 36.04
+    }
+  },
+  "1rfYwzJG8EdicUKWjdBl3wkMOfWmRiTdk": {
+    "duration": 15.52,
+    "vad": [
+      [
+        0.29,
+        8.126
+      ],
+      [
+        8.418,
+        11.71
+      ],
+      [
+        11.97,
+        14.142
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.292,
+    "coverage": 0.857,
+    "scan": {
+      "open_brightness": 39.3,
+      "open_contrast": 68.15,
+      "edge_detail": 3.69,
+      "sample_change": 14.7
+    }
+  },
+  "1KfanFI4JRKRXl-dQ0z2YagQUdfEeqQTt": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.226,
+        2.59
+      ],
+      [
+        3.266,
+        5.054
+      ],
+      [
+        5.346,
+        7.166
+      ],
+      [
+        7.522,
+        9.502
+      ],
+      [
+        9.986,
+        11.582
+      ]
+    ],
+    "onset": 0.226,
+    "gap": 0.676,
+    "coverage": 0.6654,
+    "scan": {
+      "open_brightness": 100.57,
+      "open_contrast": 65.49,
+      "edge_detail": 16.16,
+      "sample_change": 42.84
+    }
+  },
+  "1-xBaBoRR-0XZEtycMud7W8saxlHdn2h8": {
+    "duration": 9.25,
+    "vad": [
+      [
+        0.066,
+        2.75
+      ],
+      [
+        3.074,
+        6.974
+      ],
+      [
+        7.234,
+        9.054
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.324,
+    "coverage": 0.9085,
+    "scan": {
+      "open_brightness": 124.18,
+      "open_contrast": 62.7,
+      "edge_detail": 8.36,
+      "sample_change": 34.26
+    }
+  },
+  "1a6B8MTrClY73jYV15rDY-pgxVkw8cb8J": {
+    "duration": 6.55,
+    "vad": [
+      [
+        0.77,
+        6.55
+      ]
+    ],
+    "onset": 0.77,
+    "gap": 0,
+    "coverage": 0.8824,
+    "scan": {
+      "open_brightness": 121.5,
+      "open_contrast": 56.78,
+      "edge_detail": 9.14,
+      "sample_change": 32.39
+    }
+  },
+  "1qEOs8CVNv68he8sf-Nea7jQThu1-4JAP": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.354,
+        2.654
+      ],
+      [
+        2.946,
+        4.83
+      ],
+      [
+        5.218,
+        6.942
+      ],
+      [
+        7.49,
+        9.534
+      ],
+      [
+        10.05,
+        11.518
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.548,
+    "coverage": 0.5957,
+    "scan": {
+      "open_brightness": 62.4,
+      "open_contrast": 62.24,
+      "edge_detail": 8.1,
+      "sample_change": 46.48
+    }
+  },
+  "1eMnxFMdPYu8YaMmCaZrd4VMrHIdbTXuT": {
+    "duration": 8.392,
+    "vad": [
+      [
+        0.418,
+        0.894
+      ],
+      [
+        2.69,
+        3.422
+      ],
+      [
+        3.778,
+        4.126
+      ],
+      [
+        4.354,
+        4.766
+      ],
+      [
+        4.994,
+        5.246
+      ],
+      [
+        6.05,
+        6.942
+      ]
+    ],
+    "onset": 0.418,
+    "gap": 1.796,
+    "coverage": 0.3708,
+    "scan": {
+      "open_brightness": 87.44,
+      "open_contrast": 79.58,
+      "edge_detail": 8.88,
+      "sample_change": 12.54
+    }
+  },
+  "1DdU29_Z4h9LfQRldubKNHNDdvoXW5aFN": {
+    "duration": 21.246,
+    "vad": [
+      [
+        0.066,
+        1.758
+      ],
+      [
+        2.402,
+        4.254
+      ],
+      [
+        4.898,
+        7.678
+      ],
+      [
+        7.938,
+        18.494
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.644,
+    "coverage": 0.7945,
+    "scan": {
+      "open_brightness": 55.8,
+      "open_contrast": 53.57,
+      "edge_detail": 5.99,
+      "sample_change": 42.1
+    }
+  },
+  "1IoUROc2sdH9rxNLi55SLMyALYrlDsLXJ": {
+    "duration": 14.605,
+    "vad": [
+      [
+        0.802,
+        3.358
+      ],
+      [
+        3.906,
+        6.462
+      ],
+      [
+        6.818,
+        11.87
+      ]
+    ],
+    "onset": 0.802,
+    "gap": 0.548,
+    "coverage": 0.6959,
+    "scan": {
+      "open_brightness": 83.59,
+      "open_contrast": 56.06,
+      "edge_detail": 7.1,
+      "sample_change": 28.27
+    }
+  },
+  "19dgcR4f8gHltbcZKhjQVhG_uSIzP7TYC": {
+    "duration": 9.102,
+    "vad": [
+      [
+        0.034,
+        9.102
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.9963,
+    "scan": {
+      "open_brightness": 66.48,
+      "open_contrast": 30.15,
+      "edge_detail": 3.55,
+      "sample_change": 42.75
+    }
+  },
+  "16pBEQQhQbzMN497kVhS3MGY-MW6Ds3Zu": {
+    "duration": 8.0,
+    "vad": [
+      [
+        0.0,
+        2.494
+      ],
+      [
+        2.85,
+        4.318
+      ],
+      [
+        4.802,
+        6.91
+      ]
+    ],
+    "onset": 0.0,
+    "gap": 0.484,
+    "coverage": 0.7588,
+    "scan": {
+      "open_brightness": 87.31,
+      "open_contrast": 41.14,
+      "edge_detail": 7.42,
+      "sample_change": 28.43
+    }
+  },
+  "1_vhS_4rYTXYbrPX253WDH2vZkRMhdLZm": {
+    "duration": 13.64,
+    "vad": [
+      [
+        0.29,
+        12.254
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0,
+    "coverage": 0.8771,
+    "scan": {
+      "open_brightness": 44.9,
+      "open_contrast": 71.75,
+      "edge_detail": 3.45,
+      "sample_change": 19.15
+    }
+  },
+  "1scPuS24Xa3eWVtCov4sV6zck_xM7kzHB": {
+    "duration": 19.388,
+    "vad": [
+      [
+        0.322,
+        2.142
+      ],
+      [
+        2.434,
+        5.534
+      ],
+      [
+        5.794,
+        11.742
+      ],
+      [
+        12.226,
+        14.27
+      ],
+      [
+        15.042,
+        16.606
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0.772,
+    "coverage": 0.7466,
+    "scan": {
+      "open_brightness": 68.28,
+      "open_contrast": 55.18,
+      "edge_detail": 7.1,
+      "sample_change": 62.16
+    }
+  },
+  "1caYL2TzQydEQfivkT0gKng-yN4r8DiHJ": {
+    "duration": 13.633,
+    "vad": [
+      [
+        0.258,
+        12.318
+      ]
+    ],
+    "onset": 0.258,
+    "gap": 0,
+    "coverage": 0.8846,
+    "scan": {
+      "open_brightness": 110.41,
+      "open_contrast": 61.17,
+      "edge_detail": 9.52,
+      "sample_change": 27.14
+    }
+  },
+  "1wTCqFqJVzsq001nPaqBlW4AUI75_HJSk": {
+    "duration": 10.027,
+    "vad": [
+      [
+        0.386,
+        1.95
+      ],
+      [
+        2.21,
+        4.254
+      ],
+      [
+        4.674,
+        6.046
+      ],
+      [
+        6.626,
+        7.518
+      ],
+      [
+        8.002,
+        10.027
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.58,
+    "coverage": 0.7876,
+    "scan": {
+      "open_brightness": 75.52,
+      "open_contrast": 46.08,
+      "edge_detail": 6.83,
+      "sample_change": 13.3
+    }
+  },
+  "1xNMru3gVjiCzoORkKUGQluBYRSrBeuBp": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.322,
+        2.654
+      ],
+      [
+        3.746,
+        4.254
+      ],
+      [
+        4.514,
+        6.526
+      ],
+      [
+        7.554,
+        8.318
+      ],
+      [
+        8.706,
+        9.662
+      ],
+      [
+        9.986,
+        11.614
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 1.092,
+    "coverage": 0.5714,
+    "scan": {
+      "open_brightness": 71.45,
+      "open_contrast": 50.07,
+      "edge_detail": 5.44,
+      "sample_change": 29.19
+    }
+  },
+  "1so9WQknS4qYahqugZtUxgYrIfUCPP-Zs": {
+    "duration": 11.033,
+    "vad": [
+      [
+        0.098,
+        1.47
+      ],
+      [
+        1.73,
+        9.694
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.26,
+    "coverage": 0.8462,
+    "scan": {
+      "open_brightness": 124.98,
+      "open_contrast": 57.37,
+      "edge_detail": 10.29,
+      "sample_change": 53.0
+    }
+  },
+  "1jmFUETwvDcEIaSQrZL-yaE1LosPPNLKM": {
+    "duration": 9.0,
+    "vad": [
+      [
+        0.034,
+        9.0
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0,
+    "coverage": 0.9962,
+    "scan": {
+      "open_brightness": 105.53,
+      "open_contrast": 46.14,
+      "edge_detail": 9.3,
+      "sample_change": 22.52
+    }
+  },
+  "1evxp4Q3VOakl_9wwPL8uV-6Y4ntaX5xt": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.066,
+        11.902
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0,
+    "coverage": 0.8028,
+    "scan": {
+      "open_brightness": 102.93,
+      "open_contrast": 58.08,
+      "edge_detail": 12.97,
+      "sample_change": 25.64
+    }
+  },
+  "1-DhYDNhGS5bjrl1MSMqaxE3lIftqybRm": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.354,
+        3.582
+      ],
+      [
+        3.842,
+        11.87
+      ]
+    ],
+    "onset": 0.354,
+    "gap": 0.26,
+    "coverage": 0.7634,
+    "scan": {
+      "open_brightness": 93.76,
+      "open_contrast": 63.03,
+      "edge_detail": 14.92,
+      "sample_change": 48.88
+    }
+  },
+  "1gUToO7RbS9UbALjyoRuvxgjtf-8LIQRB": {
+    "duration": 14.373,
+    "vad": [
+      [
+        2.146,
+        2.846
+      ],
+      [
+        3.586,
+        4.094
+      ],
+      [
+        4.546,
+        6.142
+      ],
+      [
+        6.658,
+        7.902
+      ],
+      [
+        8.29,
+        11.006
+      ]
+    ],
+    "onset": 2.146,
+    "gap": 0.74,
+    "coverage": 0.4706,
+    "scan": {
+      "open_brightness": 81.83,
+      "open_contrast": 54.63,
+      "edge_detail": 5.85,
+      "sample_change": 28.07
+    }
+  },
+  "1SNb-rPbiHWrOwKgCzRVCDgmoIwCddI8s": {
+    "duration": 18.483,
+    "vad": [
+      [
+        0.098,
+        15.71
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0,
+    "coverage": 0.8447,
+    "scan": {
+      "open_brightness": 65.39,
+      "open_contrast": 59.28,
+      "edge_detail": 10.52,
+      "sample_change": 40.72
+    }
+  },
+  "1_7XJ1HV40OVeLS5vwNVcbxZrpqwSI6JC": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.29,
+        2.654
+      ],
+      [
+        3.17,
+        4.702
+      ],
+      [
+        5.282,
+        7.07
+      ],
+      [
+        7.554,
+        9.374
+      ],
+      [
+        10.018,
+        11.902
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.644,
+    "coverage": 0.6367,
+    "scan": {
+      "open_brightness": 137.75,
+      "open_contrast": 69.53,
+      "edge_detail": 11.06,
+      "sample_change": 17.19
+    }
+  },
+  "1N499H4lb_WNaVklkRbZqt3EOd-2rsN2a": {
+    "duration": 18.958,
+    "vad": [
+      [
+        0.386,
+        3.102
+      ],
+      [
+        3.49,
+        3.902
+      ],
+      [
+        4.194,
+        12.638
+      ],
+      [
+        13.506,
+        16.19
+      ],
+      [
+        16.418,
+        17.566
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.868,
+    "coverage": 0.8125,
+    "scan": {
+      "open_brightness": 40.4,
+      "open_contrast": 67.56,
+      "edge_detail": 3.61,
+      "sample_change": 16.32
+    }
+  },
+  "1jUcdEPSrrc-zZNI7k7hkhu30RpVMXBo1": {
+    "duration": 18.367,
+    "vad": [
+      [
+        0.706,
+        2.814
+      ],
+      [
+        3.234,
+        5.054
+      ],
+      [
+        5.25,
+        6.782
+      ],
+      [
+        7.618,
+        8.894
+      ],
+      [
+        9.25,
+        13.47
+      ],
+      [
+        13.794,
+        15.614
+      ]
+    ],
+    "onset": 0.706,
+    "gap": 0.836,
+    "coverage": 0.6956,
+    "scan": {
+      "open_brightness": 114.18,
+      "open_contrast": 67.47,
+      "edge_detail": 9.96,
+      "sample_change": 31.19
+    }
+  },
+  "1ZQoq7RcVMzAM_cKczxjn-VMJ_d8nnfM4": {
+    "duration": 19.7,
+    "vad": [
+      [
+        0.29,
+        1.118
+      ],
+      [
+        1.442,
+        3.55
+      ],
+      [
+        3.778,
+        9.438
+      ],
+      [
+        9.73,
+        12.798
+      ],
+      [
+        13.026,
+        18.366
+      ]
+    ],
+    "onset": 0.29,
+    "gap": 0.324,
+    "coverage": 0.8631,
+    "scan": {
+      "open_brightness": 86.67,
+      "open_contrast": 57.4,
+      "edge_detail": 7.14,
+      "sample_change": 46.45
+    }
+  },
+  "1A0PPA2ieZCxFCUkWaYNzbcLB6nDzLHW-": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.45,
+        2.302
+      ],
+      [
+        2.818,
+        4.766
+      ],
+      [
+        5.058,
+        6.91
+      ],
+      [
+        7.426,
+        9.31
+      ],
+      [
+        10.018,
+        11.87
+      ]
+    ],
+    "onset": 0.45,
+    "gap": 0.708,
+    "coverage": 0.6367,
+    "scan": {
+      "open_brightness": 147.61,
+      "open_contrast": 64.72,
+      "edge_detail": 12.21,
+      "sample_change": 15.36
+    }
+  },
+  "1LaPqp9PttWtnkyYdhpRcgUYsRBOF1vQz": {
+    "duration": 15.52,
+    "vad": [
+      [
+        0.322,
+        12.606
+      ],
+      [
+        13.218,
+        14.142
+      ]
+    ],
+    "onset": 0.322,
+    "gap": 0.612,
+    "coverage": 0.851,
+    "scan": {
+      "open_brightness": 53.95,
+      "open_contrast": 84.52,
+      "edge_detail": 3.0,
+      "sample_change": 17.63
+    }
+  },
+  "16ze-julcS4RNGDwrh9TX_R54Oz3sjWcP": {
+    "duration": 21.333,
+    "vad": [
+      [
+        0.066,
+        1.374
+      ],
+      [
+        1.666,
+        3.262
+      ],
+      [
+        4.546,
+        4.99
+      ],
+      [
+        5.282,
+        9.438
+      ],
+      [
+        10.498,
+        20.158
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 1.284,
+    "coverage": 0.8046,
+    "scan": {
+      "open_brightness": 102.9,
+      "open_contrast": 50.74,
+      "edge_detail": 11.32,
+      "sample_change": 37.15
+    }
+  },
+  "1rZwVW_7cm3PYj0pGWi0QjODIi9wYIExo": {
+    "duration": 23.788,
+    "vad": [
+      [
+        0.002,
+        5.31
+      ],
+      [
+        5.538,
+        7.934
+      ],
+      [
+        8.194,
+        13.118
+      ],
+      [
+        13.346,
+        15.806
+      ],
+      [
+        16.13,
+        20.766
+      ],
+      [
+        21.506,
+        22.078
+      ],
+      [
+        22.37,
+        23.038
+      ]
+    ],
+    "onset": 0.002,
+    "gap": 0.74,
+    "coverage": 0.8813,
+    "scan": {
+      "open_brightness": 41.31,
+      "open_contrast": 65.99,
+      "edge_detail": 2.41,
+      "sample_change": 3.06
+    }
+  },
+  "1YgdrDSnE--Dio-0Hn3bGdDkaw7kuA1hu": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.386,
+        5.022
+      ],
+      [
+        5.474,
+        8.094
+      ],
+      [
+        8.482,
+        11.806
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.452,
+    "coverage": 0.6691,
+    "scan": {
+      "open_brightness": 95.66,
+      "open_contrast": 56.32,
+      "edge_detail": 12.25,
+      "sample_change": 53.36
+    }
+  },
+  "1KRID8RSyegYVWjY0b_OHlG4LO-99nQEA": {
+    "duration": 15.042,
+    "vad": [
+      [
+        0.098,
+        1.63
+      ],
+      [
+        2.402,
+        3.838
+      ],
+      [
+        4.194,
+        4.766
+      ],
+      [
+        8.098,
+        8.894
+      ],
+      [
+        10.85,
+        11.134
+      ],
+      [
+        12.994,
+        15.042
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 3.332,
+    "coverage": 0.4433,
+    "scan": {
+      "open_brightness": 85.31,
+      "open_contrast": 51.53,
+      "edge_detail": 9.12,
+      "sample_change": 48.92
+    }
+  },
+  "1g0-X8Natas79pHHpG6acGzD4NrC6TYyK": {
+    "duration": 14.744,
+    "vad": [
+      [
+        1.122,
+        2.654
+      ],
+      [
+        2.85,
+        7.742
+      ],
+      [
+        8.002,
+        12.318
+      ]
+    ],
+    "onset": 1.122,
+    "gap": 0.26,
+    "coverage": 0.7284,
+    "scan": {
+      "open_brightness": 134.88,
+      "open_contrast": 77.26,
+      "edge_detail": 7.52,
+      "sample_change": 21.86
+    }
+  },
+  "1q24SB3RRH_BbkbidvE_lvczSv5AL8iL0": {
+    "duration": 15.813,
+    "vad": [
+      [
+        1.026,
+        2.398
+      ],
+      [
+        2.786,
+        4.414
+      ],
+      [
+        5.058,
+        6.75
+      ],
+      [
+        6.978,
+        8.03
+      ],
+      [
+        8.226,
+        9.47
+      ],
+      [
+        10.018,
+        11.806
+      ]
+    ],
+    "onset": 1.026,
+    "gap": 0.644,
+    "coverage": 0.555,
+    "scan": {
+      "open_brightness": 118.87,
+      "open_contrast": 48.29,
+      "edge_detail": 13.16,
+      "sample_change": 53.92
+    }
+  },
+  "1kJ7SzQbS6kJdZbCHd0585KXEtqCaJigs": {
+    "duration": 10.027,
+    "vad": [
+      [
+        0.642,
+        1.854
+      ],
+      [
+        2.754,
+        3.934
+      ],
+      [
+        5.698,
+        6.622
+      ],
+      [
+        6.85,
+        8.766
+      ],
+      [
+        9.154,
+        10.027
+      ]
+    ],
+    "onset": 0.642,
+    "gap": 1.764,
+    "coverage": 0.6089,
+    "scan": {
+      "open_brightness": 116.62,
+      "open_contrast": 60.35,
+      "edge_detail": 6.38,
+      "sample_change": 36.37
+    }
+  },
+  "1f_YVhUCXGGI7DIuFIz-tXg6PmFXb3A4b": {
+    "duration": 14.367,
+    "vad": [
+      [
+        1.41,
+        3.646
+      ],
+      [
+        4.034,
+        8.638
+      ],
+      [
+        8.93,
+        13.054
+      ]
+    ],
+    "onset": 1.41,
+    "gap": 0.388,
+    "coverage": 0.7632,
+    "scan": {
+      "open_brightness": 132.13,
+      "open_contrast": 74.27,
+      "edge_detail": 9.22,
+      "sample_change": 52.34
+    }
+  },
+  "1z3Fj1BnfW-PvsAETu6DUvMSoxzFQKzcB": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.066,
+        1.598
+      ],
+      [
+        1.858,
+        2.782
+      ],
+      [
+        3.106,
+        4.67
+      ],
+      [
+        4.994,
+        6.942
+      ],
+      [
+        7.426,
+        9.566
+      ],
+      [
+        9.954,
+        11.87
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.484,
+    "coverage": 0.6339,
+    "scan": {
+      "open_brightness": 135.73,
+      "open_contrast": 67.97,
+      "edge_detail": 9.23,
+      "sample_change": 42.77
+    }
+  },
+  "1IRgMZ-wBm2P6qSwMs2ureBN5VR-tMmAo": {
+    "duration": 29.112,
+    "vad": [
+      [
+        0.546,
+        29.112
+      ]
+    ],
+    "onset": 0.546,
+    "gap": 0,
+    "coverage": 0.9812,
+    "scan": {
+      "open_brightness": 33.88,
+      "open_contrast": 56.92,
+      "edge_detail": 2.27,
+      "sample_change": 5.5
+    }
+  },
+  "1DHnktMdZuj5wlvR9GfCW04Bb_h-RtiXN": {
+    "duration": 50.476,
+    "vad": [
+      [
+        0.034,
+        43.262
+      ],
+      [
+        43.458,
+        50.476
+      ]
+    ],
+    "onset": 0.034,
+    "gap": 0.196,
+    "coverage": 0.9954,
+    "scan": {
+      "open_brightness": 35.38,
+      "open_contrast": 57.83,
+      "edge_detail": 2.32,
+      "sample_change": 2.5
+    }
+  },
+  "1r4sKIgE5OnheRp2OFL1EMUNuQkOALUgp": {
+    "duration": 24.149,
+    "vad": [
+      [
+        0.13,
+        2.75
+      ],
+      [
+        3.042,
+        8.446
+      ],
+      [
+        8.994,
+        10.206
+      ],
+      [
+        10.626,
+        21.406
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.548,
+    "coverage": 0.8289,
+    "scan": {
+      "open_brightness": 149.58,
+      "open_contrast": 83.95,
+      "edge_detail": 9.8,
+      "sample_change": 39.89
+    }
+  },
+  "1h_FoR_JMcYxV0YK0d7btrJ6MRL5sI1Cm": {
+    "duration": 15.813,
+    "vad": [
+      [
+        0.386,
+        2.526
+      ],
+      [
+        2.946,
+        4.734
+      ],
+      [
+        5.09,
+        7.294
+      ],
+      [
+        7.714,
+        9.502
+      ],
+      [
+        10.018,
+        11.838
+      ]
+    ],
+    "onset": 0.386,
+    "gap": 0.516,
+    "coverage": 0.616,
+    "scan": {
+      "open_brightness": 138.87,
+      "open_contrast": 62.93,
+      "edge_detail": 13.9,
+      "sample_change": 43.37
+    }
+  },
+  "1dj7iPml5qC9BCLt0StwA2nkchmlCjODF": {
+    "duration": 20.0,
+    "vad": [
+      [
+        1.026,
+        3.102
+      ],
+      [
+        3.426,
+        6.91
+      ],
+      [
+        7.33,
+        9.982
+      ],
+      [
+        10.37,
+        15.358
+      ],
+      [
+        15.81,
+        19.422
+      ]
+    ],
+    "onset": 1.026,
+    "gap": 0.452,
+    "coverage": 0.8406,
+    "scan": {
+      "open_brightness": 140.79,
+      "open_contrast": 54.35,
+      "edge_detail": 10.27,
+      "sample_change": 39.43
+    }
+  },
+  "19ZgF_zpy6-Ywp4VKAwwbBmUx4Uuuidl3": {
+    "duration": 21.333,
+    "vad": [
+      [
+        0.13,
+        6.814
+      ],
+      [
+        7.042,
+        14.206
+      ],
+      [
+        14.402,
+        20.094
+      ]
+    ],
+    "onset": 0.13,
+    "gap": 0.228,
+    "coverage": 0.9159,
+    "scan": {
+      "open_brightness": 169.67,
+      "open_contrast": 59.84,
+      "edge_detail": 6.44,
+      "sample_change": 29.46
+    }
+  },
+  "1JIqjzugmLJMHIbBz6E5AG2iYXnkfLsQr": {
+    "duration": 7.966,
+    "vad": [
+      [
+        0.098,
+        4.158
+      ],
+      [
+        4.514,
+        7.966
+      ]
+    ],
+    "onset": 0.098,
+    "gap": 0.356,
+    "coverage": 0.943,
+    "scan": {
+      "open_brightness": 46.5,
+      "open_contrast": 30.56,
+      "edge_detail": 2.74,
+      "sample_change": 7.15
+    }
+  },
+  "1i3XcHPX5yPRNWEANtZ_pxnt_ybVBe7PU": {
+    "duration": 14.35,
+    "vad": [
+      [
+        3.874,
+        8.35
+      ],
+      [
+        8.802,
+        11.582
+      ]
+    ],
+    "onset": 3.874,
+    "gap": 0.452,
+    "coverage": 0.5056,
+    "scan": {
+      "open_brightness": 56.92,
+      "open_contrast": 48.38,
+      "edge_detail": 7.73,
+      "sample_change": 38.08
+    }
+  },
+  "1A7b76xu1zI-MseFqwc59qPFtym4Gm-DL": {
+    "duration": 15.813,
+    "vad": [
+      [
+        2.914,
+        5.822
+      ],
+      [
+        6.018,
+        9.758
+      ],
+      [
+        10.082,
+        11.838
+      ]
+    ],
+    "onset": 2.914,
+    "gap": 0.324,
+    "coverage": 0.5315,
+    "scan": {
+      "open_brightness": 84.84,
+      "open_contrast": 47.27,
+      "edge_detail": 13.79,
+      "sample_change": 54.4
+    }
+  },
+  "1dqTSx3ySAo5sXW2UwwO_WWCT6T85TqX4": {
+    "duration": 22.546,
+    "vad": [
+      [
+        0.066,
+        7.678
+      ],
+      [
+        9.25,
+        10.078
+      ],
+      [
+        10.306,
+        11.582
+      ],
+      [
+        11.842,
+        19.774
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 1.572,
+    "coverage": 0.7828,
+    "scan": {
+      "open_brightness": 163.89,
+      "open_contrast": 62.07,
+      "edge_detail": 7.23,
+      "sample_change": 35.97
+    }
+  },
+  "1wl-2wjVchTGAMBcR85amgMf9szs2VRuM": {
+    "duration": 14.35,
+    "vad": [
+      [
+        0.962,
+        1.79
+      ],
+      [
+        2.114,
+        2.558
+      ],
+      [
+        2.978,
+        4.99
+      ],
+      [
+        5.506,
+        6.686
+      ],
+      [
+        7.106,
+        8.318
+      ],
+      [
+        9.986,
+        11.582
+      ]
+    ],
+    "onset": 0.962,
+    "gap": 1.668,
+    "coverage": 0.5068,
+    "scan": {
+      "open_brightness": 85.03,
+      "open_contrast": 65.34,
+      "edge_detail": 14.53,
+      "sample_change": 29.05
+    }
+  },
+  "1ZrLxMxEeXAg7niAKnvteAB5XV5ZvnJmJ": {
+    "duration": 14.744,
+    "vad": [
+      [
+        0.066,
+        2.654
+      ],
+      [
+        3.17,
+        5.502
+      ],
+      [
+        5.73,
+        7.39
+      ],
+      [
+        7.778,
+        11.838
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0.516,
+    "coverage": 0.7216,
+    "scan": {
+      "open_brightness": 159.5,
+      "open_contrast": 75.35,
+      "edge_detail": 7.77,
+      "sample_change": 37.82
+    }
+  },
+  "1LsarYld1cx1EvsA017e5gnMefywz1r2A": {
+    "duration": 13.625,
+    "vad": [
+      [
+        0.642,
+        2.206
+      ],
+      [
+        3.266,
+        3.774
+      ],
+      [
+        4.322,
+        5.15
+      ],
+      [
+        7.074,
+        8.958
+      ],
+      [
+        11.778,
+        13.342
+      ]
+    ],
+    "onset": 0.642,
+    "gap": 2.82,
+    "coverage": 0.4659,
+    "scan": {
+      "open_brightness": 81.95,
+      "open_contrast": 40.68,
+      "edge_detail": 5.24,
+      "sample_change": 18.88
+    }
+  },
+  "1lKKdaaCoaEGQIOhp3fZZ9HBl4MSW8h2Z": {
+    "duration": 12.083,
+    "vad": [
+      [
+        1.186,
+        2.27
+      ],
+      [
+        2.914,
+        3.518
+      ],
+      [
+        3.97,
+        4.574
+      ],
+      [
+        7.618,
+        7.902
+      ],
+      [
+        8.546,
+        8.894
+      ],
+      [
+        9.154,
+        10.43
+      ]
+    ],
+    "onset": 1.186,
+    "gap": 3.044,
+    "coverage": 0.3476,
+    "scan": {
+      "open_brightness": 79.06,
+      "open_contrast": 48.47,
+      "edge_detail": 5.24,
+      "sample_change": 45.74
+    }
+  },
+  "1Zh89-aEqFC8Fb3mDYw06N5qTW4qAvvai": {
+    "duration": 8.188,
+    "vad": [
+      [
+        0.066,
+        8.188
+      ]
+    ],
+    "onset": 0.066,
+    "gap": 0,
+    "coverage": 0.9919,
+    "scan": {
+      "open_brightness": 118.49,
+      "open_contrast": 58.57,
+      "edge_detail": 11.99,
+      "sample_change": 53.08
+    }
+  }
+}

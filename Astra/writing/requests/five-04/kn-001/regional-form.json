@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-04/kn-001",
+      "id": "KN01",
+      "version": "eea0a3799c2227ece9f377e9a2fcf369defa425b77b8d606487731a634246e2b",
+      "lang": "kn",
+      "parts": [
+        "ಮೆಸೇಜ್ ಕೊನೆಯಲ್ಲಿ ಒಂದು ಚುಕ್ಕೆ ಹಾಕಿದ್ರೆ ಸಾಕು, ಕೋಪ ಬಂದಿದ್ಯಾ ಅಂತ ಕೇಳ್ತಾರೆ.",
+        "ಅದೇ ಮಾತನ್ನ ನಗ್ತಾ ಹೇಳಿದ್ರೆ ಎಷ್ಟು ವ್ಯತ್ಯಾಸ ಅಲ್ವಾ?",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+      ],
+      "roman": "Message koneyalli ondu chukke haakidre saaku, kopa bandiddyaa antha kelthaare. Ade maathanna nagthaa helidre eshtu vyathyaasa alvaa? Haimaadalli maathaadonaa?",
+      "invitation": "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?",
+      "limit": 8,
+      "check": "Check the address and verb ending together. Preserve natural Kannada contractions. Read every borrowed word in context.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

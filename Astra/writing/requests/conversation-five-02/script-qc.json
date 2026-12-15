@@ -1,0 +1,42 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "6b5cbc6e213bed4e357f355a5aff000f790a75f409edee6c02bbe5fbe63f6829",
+      "decision": "pass",
+      "note": "The familiar after-work question turns into genuine interest in his day. The invitation asks for his answer. Carry the turn straight into the personal question."
+    },
+    {
+      "id": "TE01",
+      "version": "b706c70b3bc367ff50e760d0ef86b9a3996de33795f7a2588b58f8583cd983ed",
+      "decision": "pass",
+      "note": "The playful restriction gives him a specific compliment to try. The repeated root అందం is intentional. Check articulation of the long opening verb."
+    },
+    {
+      "id": "KN01",
+      "version": "6c818ac3fd8f4850ffda22298d3eade677903d3d6d87472dbbfe33f2087aeea0",
+      "decision": "pass",
+      "note": "An awkward interruption becomes proof she is caught up in his story. Keep ಮುಂದೇನಾಯ್ತು expressive and connected."
+    },
+    {
+      "id": "HI01",
+      "version": "892fcf13bcae6433ac2e079df4e3189889c5e189c0fdc40196eaacb283633ae5",
+      "decision": "pass",
+      "note": "Two remaining stops give the guessing game a clear time limit. The voice challenge earns the call. Keep the two questions connected without waiting for an answer."
+    },
+    {
+      "id": "ML01",
+      "version": "c7772ffef68362ccef23038ace9ec24add4e83abb319680590869e69fe07a97c",
+      "decision": "pass",
+      "note": "The forgotten song now leads directly to a shared guessing game. Carry നമുക്കൊന്ന് നോക്കാം into the invitation without pausing to hum. Verify the relaxed close on playback."
+    }
+  ],
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "eccc9ca578868fc9b09b4df4657774970a08824ad0a14cd1f598956f91553ea7"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

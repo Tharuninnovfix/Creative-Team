@@ -1,0 +1,10 @@
+{
+  "name": "ta-night-08",
+  "app": "Haima",
+  "audience": "Adult Tamil-speaking men awake at night",
+  "objective": "An original, playful invitation to talk with her on Haima that follows directly from a relatable opening",
+  "limit": 8,
+  "split": {
+    "ta": 1
+  }
+}

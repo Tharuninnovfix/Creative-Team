@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-04/ta-001",
+      "id": "TA01",
+      "version": "15241135e234c3d43fbf987eebbf705a1a62406dca0f3b266ac485eaebf7ae7b",
+      "lang": "ta",
+      "parts": [
+        "உங்களை நீங்கன்னு கூப்பிடவா, இல்ல நீன்னு கூப்பிடவா?",
+        "நீங்கன்னு சொன்னா கொஞ்சம் தூரமா இருக்கு. நீன்னு சொன்னா உங்க முகத்துல ஒரு சிரிப்பு வருமே!",
+        "ஹைமால பேசலாமா?"
+      ],
+      "roman": "Ungala neengannu koopidavaa, illa neennu koopidavaa? Neengannu sonnaa konjam dhooramaa irukku. Neennu sonnaa unga mugathula oru sirippu varume! Haimaala pesalaamaa?",
+      "invitation": "ஹைமால பேசலாமா?",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

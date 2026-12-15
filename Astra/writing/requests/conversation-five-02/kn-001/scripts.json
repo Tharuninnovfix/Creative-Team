@@ -1,0 +1,34 @@
+[
+  {
+    "round": "conversation-five-02/kn-001",
+    "context": "606454b5f1935ff7b436ead1ae2d4212ffde30e1a243ef47ea776a041e344ce6",
+    "id": "KN01",
+    "lang": "kn",
+    "title": "Why I interrupt",
+    "parts": [
+      "ನೀವು ಕಥೆ ಹೇಳೋ ಮಧ್ಯೆ ನಾನು ಬಾಯಿ ಹಾಕಿದ್ರೆ ಬೇಜಾರಾಗುತ್ತಾ?",
+      "ನಿಮ್ಮ ಕಥೆ ಚೆನ್ನಾಗಿದ್ರೆ ಮುಂದೇನಾಯ್ತು ಅಂತ ಕೇಳದೆ ಇರೋಕೆ ನನ್ನ ಕೈಲಿ ಆಗಲ್ಲ.",
+      "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣ್ವಾ?"
+    ],
+    "callpart": 2,
+    "roman": "Neevu kathe helo madhye naanu baayi haakidre bejaaraaguttaa? Nimma kathe chennaagidre mundenaythu antha kelade iroke nanna kaili aagalla. Haimaadalli maathaadonvaa?",
+    "source": [
+      "KAN-05",
+      "KAN-08"
+    ],
+    "version": "6c818ac3fd8f4850ffda22298d3eade677903d3d6d87472dbbfe33f2087aeea0",
+    "flags": [],
+    "words": 20,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "KN-E0004",
+      "similarity": 0.075,
+      "coverage": 0.156,
+      "exact": false
+    },
+    "variant_coverage": 0.08
+  }
+]

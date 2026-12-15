@@ -1,0 +1,95 @@
+{
+  "seed": "night-ta-01-review",
+  "brief": "shy first hello இரவு ஹைமா பேச",
+  "coverage": {
+    "pdf_pages_indexed": 300,
+    "pdf_numbered_entries": 1703,
+    "pdf_tamil_candidates": 228,
+    "pdf_tamil_with_hima_mention": 22,
+    "dashboard_clip_transcripts": 301,
+    "dashboard_tamil_with_dialogue": 69,
+    "drive_tamil_ad_candidates": 110
+  },
+  "pdf": [
+    {
+      "id": "PDF:p273",
+      "entry": 1540,
+      "title": "Script 1: Hey, ஒரு விஷயம் /கைக்கைட்டுமா? புதுசா ஒருத்தர்கைிட்ட ...",
+      "original": "studio/tamil-script-desk/reference/Krishnan 28.pdf#page=273",
+      "hima_mentioned": true,
+      "search_excerpt": "Script 1: Hey, ஒரு விஷயம் /கக்கட்டுமோ? புதுசெோ ஒருத்தர்கிட்ட /பசெணும்னு /தோணுதோ? Hi Ma-க்கு வோ, \nஉனக்கு பிடிச்செ vibe-ல ஒருத்த0ரக் கண்டுபிடிக்கலோம்! இப்ப/வ Hi Ma-0வ try பண்ணு!"
+    },
+    {
+      "id": "PDF:p25",
+      "entry": 139,
+      "title": "2. 34.mp4",
+      "original": "studio/tamil-script-desk/reference/Krishnan 28.pdf#page=25",
+      "hima_mentioned": true,
+      "search_excerpt": "2. 34.mp4\nஅப்/போ Hima-ல ஒரு profile-ஐ click பண்ணி, அவங்க/ளோட /பசெிப் போருங்க. Hima download \nபண்ணுங்க. எனக்கும் .கோஞ்செம் rest /வணும்!"
+    },
+    {
+      "id": "PDF:p26",
+      "entry": 141,
+      "title": "4. 39.mp4",
+      "original": "studio/tamil-script-desk/reference/Krishnan 28.pdf#page=26",
+      "hima_mentioned": true,
+      "search_excerpt": "4. 39.mp4\nபூமியில் friends ஆக என்ன form fill பண்ணணும்?\nForm-ஆ?! அதுக்குதோன் Hima இருக்/க!\nஎன் planet-ல friends ஆக மூணு நோள் interview இருக்கும்.\nHima download பண்ணி, audio call இல்ல video call .செஞ்சு, இப்ப/வ friends ஆயிக்கலோம்!"
+    }
+  ],
+  "dashboard": [
+    {
+      "id": "HIMA:51885f131ecc9926734cf7e395513a2cc784862b",
+      "title": "TA A002",
+      "seconds": 10.913,
+      "original": "research/script-study/hima-working-ads-30d-2026-11-29/media/51885f131ecc9926734cf7e395513a2cc784862b.mp4",
+      "search_excerpt": "பொண்ணு கிட்ட பேசணும்னு தோணுதான் ஆனா ஷீ ஆா இருக்கா டோண்ட் வெரி ஹைமாத நீங்க உங்களுக்கு பிடிச்ச கேர்ல்ஸ் கிட்ட புல் ப்ரீவஸி யஓட பேசலாம் இப்பவே ஹைமா அப்ப அ டவன்லோட் பண்ணி பேச ஸ்டார்ட் பண்ணுங்க"
+    },
+    {
+      "id": "HIMA:9af74ce9ad10d2ea91c7a212d46f65605ed24d60",
+      "title": "HL_TA_002_W40_KI_V.mp4",
+      "seconds": 7.189,
+      "original": "research/script-study/hima-working-ads-30d-2026-11-29/media/9af74ce9ad10d2ea91c7a212d46f65605ed24d60.mp4",
+      "search_excerpt": "உங்க பக்கத்திலேயே உங்களுக்கு பிடிச்ச ஒரு பெர்சன் இருக்கலாம் ஆனா உங்களுக்கு தெரியாம இருக்கலாம் ஹைமா ல கண்டுபிடிச்சு பாருங்க இப்பவே ஹைமாயை ட்ரி பண்ணுங்க"
+    },
+    {
+      "id": "HIMA:0d063eb0ccd228b32aaa9a8a09e44a1acf6bee53",
+      "title": "HL_TA_005_W35_KI_S.mp4",
+      "seconds": 8.021,
+      "original": "research/script-study/hima-working-ads-30d-2026-11-29/media/0d063eb0ccd228b32aaa9a8a09e44a1acf6bee53.mp4",
+      "search_excerpt": "ஒருத்தவங்கள பார்த்த உடனே இவங்ககிட்ட எப்படியாவது பேசணும்னு தோணிருக்கா அந்த பெலிங் அ இக்னோர் பண்ணாது ஹி மார்க வா பிடிச்ச பெர்சன் கிட்ட பேச ஸ்டார்ட் பண்ணு"
+    }
+  ],
+  "drive": [
+    {
+      "id": "DRIVE:1GxK1XQIcvyiEuRH_DUxn3yAhJ6AD-8Ec",
+      "title": "HL_TA_002_W41_KI_V.mp4",
+      "family": "Festival videos(extra)/hlta002w41ki",
+      "seconds": 7.97,
+      "original": "research/haimaf-drive-review/originals/1GxK1XQIcvyiEuRH_DUxn3yAhJ6AD-8Ec.mp4",
+      "frames": "research/haimaf-drive-review/evidence/1GxK1XQIcvyiEuRH_DUxn3yAhJ6AD-8Ec.jpg",
+      "source_url": "https://drive.google.com/file/d/1GxK1XQIcvyiEuRH_DUxn3yAhJ6AD-8Ec/view?usp=drivesdk",
+      "search_excerpt": "விஜயதசமி கொண்டாட இங்க வந்தேன் ஆனா இவ்வளவு கூட்டத்துல எனக்கு தெரிஞ்சவங்க யாருமே இல்லை சரி ஹைமா ஓபன் பண்ணி யாரிட்டயாவது பேசுறேன் நீங்களும் வாங்க"
+    },
+    {
+      "id": "DRIVE:1qBnOKDDZzYxItlv8t-yw9XxyuiQBH_K6",
+      "title": "HL_TA_002_W39_KI_V.mp4",
+      "family": "FESTIVAL CREATIVES(2026)/hlta002w39ki",
+      "seconds": 7.97,
+      "original": "research/haimaf-drive-review/originals/1qBnOKDDZzYxItlv8t-yw9XxyuiQBH_K6.mp4",
+      "frames": "research/haimaf-drive-review/evidence/1qBnOKDDZzYxItlv8t-yw9XxyuiQBH_K6.jpg",
+      "source_url": "https://drive.google.com/file/d/1qBnOKDDZzYxItlv8t-yw9XxyuiQBH_K6/view?usp=drivesdk",
+      "search_excerpt": "நவராத்திரிக்கு கொலு ரெடி ட்ரெஸ் ரெடி ஆனா செலிப்ரேட் பண்ணக்கூட ஆள் இல்லையா ஹைமா்க் வாங்க நம்ம சேர்ந்து செலிப்ரேட் பண்ணலாம்"
+    },
+    {
+      "id": "DRIVE:17j_ont-ynUXAg9HFYVwbgP0D81lnFb8d",
+      "title": "HL_TA_007_W39_KI_V.mp4",
+      "family": "FESTIVAL CREATIVES(2026)/hlta007w39ki",
+      "seconds": 9.31,
+      "original": "research/haimaf-drive-review/originals/17j_ont-ynUXAg9HFYVwbgP0D81lnFb8d.mp4",
+      "frames": "research/haimaf-drive-review/evidence/17j_ont-ynUXAg9HFYVwbgP0D81lnFb8d.jpg",
+      "source_url": "https://drive.google.com/file/d/17j_ont-ynUXAg9HFYVwbgP0D81lnFb8d/view?usp=drivesdk",
+      "search_excerpt": "இந்த கிறிஸ்மஸ்க்கு சாண்டா கிட்ட ஒரு கிஃப்ட் கேட்டேன் என்ன கிஃப்ட்ட்ன்னு கேட்கறீங்களா ஒரு நல்ல கான்வெசேஷன் கிடைச்சா போதும்ன்னு கேட்டேன் அது எனக்கு ஹைமாவில் கிடைச்சிருச்சு நீங்களும் ஹைமாவை ட்ரை பண்ணி பாருங்கள்"
+    }
+  ],
+  "source_note": "Excerpts are for finding references. Verify important words on the PDF page or in the source recording. Hima mentions are a search signal. Review each selected example for spoken Tamil and app context."
+}

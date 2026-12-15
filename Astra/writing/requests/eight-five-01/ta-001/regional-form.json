@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "eight-five-01/ta-001",
+      "id": "TA01",
+      "version": "407783c29d4e6555e4720a96fed38c585a1dcb0efbf1ad72547c969d4e9a4fa1",
+      "lang": "ta",
+      "parts": [
+        "தினமும் சாப்பிட்டியான்னு கேக்குறியே!",
+        "இன்னிக்கு என் தோசை எந்த ஊர் மேப் மாதிரி இருக்குன்னு சொல்லு.",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "roman": "Dhinamum saappittiyaannu kekkuriye! Innikku en dosai endha oor map maadhiri irukkunnu sollu. Haima-la video call pannalaamaa?",
+      "invitation": "ஹைமால வீடியோ கால் பண்ணலாமா?",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

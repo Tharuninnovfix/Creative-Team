@@ -1,0 +1,30 @@
+TA1|TAM-10 TAM-13|After good night|எல்லாருக்கும் குட் நைட் சொல்லிட்டேன்.|இப்பதான் பேசணும் போல இருக்கு. உனக்கும் அப்படியா?|ஹைமால வீடியோ கால்ல பேசலாமா?
+Ellaarukkum good night sollitten. Ippathaan pesanum pola irukku. Unakkum appadiyaa? Haima-la video call-la pesalaamaa?
+TA2|TAM-01 TAM-12|Caught looking|நான் ஒண்ணும் உங்களை சைட் அடிக்கலங்க.|நீங்க என்னைப் பாக்குறீங்களான்னு பாத்தேன்.|ஹைமால ஒரு வீடியோ கால் பண்ணலாமா?
+Naan onnum ungala sight adikkalanga. Neenga ennaip paakkureengalaannu paathen. Haima-la oru video call pannalaamaa?
+TA3|TAM-06 TAM-09|The missing message|குரூப்ல நூறு மெசேஜ்.|உனக்குன்னு ஒரு “எப்படி இருக்க?” கூட வரலையா?|ஹைமால வீடியோ கால்ல மனசு விட்டுப் பேசு.
+Group-la nooru message. Unakkunnu oru “eppadi irukka?” kooda varalaiyaa? Haima-la video call-la manasu vittup pesu.
+TE1|TEL-02 TEL-14|A little longer|“సరే, పెట్టేస్తా” అన్నప్పుడు…|“అప్పుడేనా?” అని ఒక్క మాటంటే చాలు కదా!|హైమాలో వీడియో కాల్‌లో మాట్లాడదామా?
+“Sare, pettestaa” annappudu… “Appudenaa?” ani okka maatante chaalu kadaa! Haima-lo video call-lo maatlaadadaamaa?
+TE2|TEL-05 TEL-11|Borrowed confidence|చాట్‌లో భలే అల్లరి చేస్తావే!|హైమాలో వీడియో కాల్ చేద్దామా?|సిగ్గుపడేది ఎవరో చూద్దాం.
+Chat-lo bhale allari chestaave! Haima-lo video call cheddaamaa? Siggupadedi evaro chooddaam.
+TE3|TEL-01 TEL-10|A long way home|ఇంటికొచ్చేశావా?|రోజంతా ఎలా గడిచిందో అడిగే వాళ్లుంటే బాగుండు కదా.|హైమాలో వీడియో కాల్ చేసి మనసారా మాట్లాడు.
+Intikochchesaavaa? Rojanthaa elaa gadichindo adige vaallunte baagundu kadaa. Haima-lo video call chesi manasaaraa maatlaadu.
+KN1|KAN-06 KAN-11|The first hello|ಮೊದಲು ಹಾಯ್ ಹೇಳೋಕೆ ಅಷ್ಟು ಸಂಕೋಚನಾ?|ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ.|ಸರಿ, ನಾನೇ ಶುರು ಮಾಡ್ತೀನಿ… ಹಾಯ್!
+Modalu hi heloke ashtu sankochanaa? Haima-dalli video call maadona. Sari, naane shuru maadteeni… hi!
+KN2|KAN-04 KAN-15|After the group call|ಗ್ರೂಪ್ ಕಾಲಲ್ಲಿ ಎಲ್ಲರೂ ಮಾತಾಡಿದ್ರು.|ನಿಮ್ಮ ಮಾತು ಕೇಳಿಸಲೇ ಇಲ್ಲ.|ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡಿ, ಈ ಸಲ ನೀವೇ ಮಾತಾಡಿ.
+Group call-alli ellaroo maataadidru. Nimma maatu kelisale illa. Haima-dalli video call maadi, ee sala neeve maataadi.
+KN3|KAN-01 KAN-13|Bengaluru traffic|ಬೆಂಗಳೂರಲ್ಲಿ ಟ್ರಾಫಿಕ್ ಕಮ್ಮಿ ಆದ್ರೂ ಆಗುತ್ತೆ.|ನನ್ನ ಮಾತು ಕಮ್ಮಿ ಆಗಲ್ಲ!|ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡಿ ನೋಡಿ.
+Bengalooralli traffic kammi aadroo aagutte. Nanna maatu kammi aagalla! Haima-dalli video call maadi nodi.
+ML1|MAL-09 MAL-13|One last thing|“എന്നാ ശരി, വെക്കട്ടെ?”|അത് പറഞ്ഞിട്ട് പിന്നേം അരമണിക്കൂർ സംസാരിക്കണം. അതാ രസം!|ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?
+“Ennaa shari, vekkatte?” Athu paranjittu pinneyum aramanikkoor samsaarikkanam. Athaa rasam! Haima-yil video call cheythaalo?
+ML2|MAL-05 MAL-10|No big news|ഹൈമയിൽ ഒരു വീഡിയോ കോൾ ചെയ്താലോ?|എന്തിനാന്നോ? ചുമ്മാ!|നിന്നോട് കുറച്ച് കത്തി വെക്കാൻ.
+Haima-yil oru video call cheythaalo? Enthinaanno? Chummaa! Ninnodu kurachu kaththi vekkaan.
+ML3|MAL-11 MAL-12|That look|വോയിസ് അയച്ചാൽ നിന്റെ ചിരി കേൾക്കാം.|എനിക്ക് കാണാനാ ഇഷ്ടം.|ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്യാലോ?
+Voice ayachaal ninte chiri kelkkaam. Enikku kaanaanaa ishtam. Haima-yil video call cheyyaalo?
+HI1|HIN-07 HIN-11|The question nobody asks|“खाना खाया?” सब पूछते हैं।|“आज इतने चुप क्यों हो?” कोई पूछता है?|हायमा पे वीडियो कॉल करके देखो।
+“Khaana khaaya?” sab poochhte hain. “Aaj itne chup kyun ho?” koi poochhta hai? Haima pe video call karke dekho.
+HI2|HIN-12 HIN-15|Whose turn|मुझे लगा पहले तुम हाय बोलोगे।|अच्छा, तुम भी मेरे भरोसे बैठे थे?|चलो, हायमा पे वीडियो कॉल करते हैं।
+Mujhe laga pehle tum hi bologe. Achchha, tum bhi mere bharose baithe the? Chalo, Haima pe video call karte hain.
+HI3|HIN-04 HIN-08|Off the clock|दिन भर “जी सर, ओके सर।”|हायमा पे वीडियो कॉल करें?|यहाँ “अरे यार” से शुरू करते हैं।
+Din bhar “ji sir, okay sir.” Haima pe video call karein? Yahaan “arey yaar” se shuru karte hain.

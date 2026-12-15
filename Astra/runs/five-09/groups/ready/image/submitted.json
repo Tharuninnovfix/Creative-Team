@@ -1,0 +1,23 @@
+[
+  {
+    "index": 0,
+    "job_id": "ed0b368b-1ac4-4f5c-9157-85e3caf8796c",
+    "status": "pending",
+    "model": "nano_banana_pro",
+    "source_index": 0
+  },
+  {
+    "index": 1,
+    "job_id": "fb51b25f-8b54-4312-a431-b0274eb28e61",
+    "status": "pending",
+    "model": "nano_banana_pro",
+    "source_index": 1
+  },
+  {
+    "index": 2,
+    "job_id": "49a499f7-abb3-48ab-93d6-409139223dd2",
+    "status": "pending",
+    "model": "nano_banana_pro",
+    "source_index": 4
+  }
+]

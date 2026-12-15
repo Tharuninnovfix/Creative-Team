@@ -1,0 +1,36 @@
+{
+  "request": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Put a small social discomfort into plain local speech. Resolve it with an example the listener can picture.",
+        "revision": "Avoid the second speaker, sports insert and wait for the outcome in a short solo take.",
+        "source_id": "1gWBhTXZtPjyVm71ml4taGkkpahYRF8xy",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "after being interrupted",
+        "imagined_reply": "he asks the same thing back",
+        "possible_turn": "she lets him choose how to start"
+      },
+      "id": "KN01",
+      "batch": 1,
+      "source": [
+        "KAN-01",
+        "KAN-04"
+      ],
+      "hook": "confession",
+      "need": "attention",
+      "opening_lesson": "Start with something the speaker wants to say herself.",
+      "body_lesson": "Relieve pressure to have the perfect opening topic.",
+      "watch": [
+        "An invitation cannot promise contact with the presenter.",
+        "Demonstrate a first line instead of predicting a result."
+      ],
+      "owner_direction": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery.",
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "Split-Screen"
+    }
+  ]
+}

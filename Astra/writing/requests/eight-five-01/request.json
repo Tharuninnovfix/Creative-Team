@@ -1,0 +1,14 @@
+{
+  "name": "eight-five-01",
+  "app": "Haima",
+  "audience": "Adult regional listeners, one friend at a time",
+  "objective": "Packed eight-second Haima video preview. Hook on frame one. One natural invitation motivated by the situation.",
+  "limit": 8,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

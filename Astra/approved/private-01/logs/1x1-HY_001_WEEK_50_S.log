@@ -1,0 +1,52 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/private-01/9x16/HY_001_WEEK_50_V.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.100
+  Duration: 00:00:06.46, start: 0.000000, bitrate: 14781 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, smpte170m/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 14577 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.100 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 196 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 (h264) -> split:default
+  format:default -> Stream #0:0 (libx264)
+  Stream #0:1 -> #0:1 (copy)
+[libx264 @ 0x1426259c0] using SAR=1/1
+[libx264 @ 0x1426259c0] using cpu capabilities: ARMv8 NEON
+[libx264 @ 0x1426259c0] profile High, level 3.2, 4:2:0, 8-bit
+[libx264 @ 0x1426259c0] 264 - core 164 r3190 7ed753b - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=2 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=24 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/private-01/1x1/HY_001_WEEK_50_S.part.mp4':
+  Metadata:
+    encoder         : Lavf63.1.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, smpte170m/bt709/iec61966-2-1, progressive), 1080x1080 [SAR 1:1 DAR 1:1], q=2-31, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc63.1.100 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 196 kb/s (default)
+frame=   13 fps=0.0 q=23.0 size=     256KiB time=00:00:03.00 bitrate= 697.3kbits/s speed=5.96x elapsed=0:00:00.50    frame=   41 fps= 41 q=23.0 size=     768KiB time=00:00:04.18 bitrate=1504.7kbits/s speed=4.16x elapsed=0:00:01.00    frame=   72 fps= 48 q=23.0 size=    1536KiB time=00:00:05.46 bitrate=2304.1kbits/s speed=3.61x elapsed=0:00:01.51    frame=  101 fps= 50 q=23.0 size=    2048KiB time=00:00:04.12 bitrate=4067.3kbits/s speed=2.05x elapsed=0:00:02.01    frame=  130 fps= 52 q=23.0 size=    2816KiB time=00:00:05.33 bitrate=4325.4kbits/s speed=2.12x elapsed=0:00:02.51    [mp4 @ 0x1426247c0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x142624700] video:3181KiB audio:156KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.174957%
+frame=  155 fps= 54 q=-1.0 Lsize=    3342KiB time=00:00:06.45 bitrate=4239.2kbits/s speed=2.26x elapsed=0:00:02.86    
+[libx264 @ 0x1426259c0] frame I:2     Avg QP:16.31  size:100206
+[libx264 @ 0x1426259c0] frame P:39    Avg QP:17.55  size: 43291
+[libx264 @ 0x1426259c0] frame B:114   Avg QP:20.01  size: 11996
+[libx264 @ 0x1426259c0] consecutive B-frames:  1.9%  0.0%  0.0% 98.1%
+[libx264 @ 0x1426259c0] mb I  I16..4: 27.6% 51.0% 21.3%
+[libx264 @ 0x1426259c0] mb P  I16..4:  6.7%  7.1%  2.2%  P16..4: 34.8% 22.8% 10.6%  0.0%  0.0%    skip:15.7%
+[libx264 @ 0x1426259c0] mb B  I16..4:  3.3%  1.6%  0.3%  B16..8: 31.2% 13.7%  1.1%  direct:13.9%  skip:34.8%  L0:42.0% L1:42.9% BI:15.2%
+[libx264 @ 0x1426259c0] 8x8 transform intra:39.6% inter:51.3%
+[libx264 @ 0x1426259c0] coded y,uvDC,uvAC intra: 32.2% 59.7% 22.4% inter: 15.6% 26.1% 0.9%
+[libx264 @ 0x1426259c0] i16 v,h,dc,p: 23% 23%  3% 50%
+[libx264 @ 0x1426259c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 22% 18%  4%  7%  6%  6%  6%  5%
+[libx264 @ 0x1426259c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 19% 16%  5% 11%  9%  7%  6%  6%
+[libx264 @ 0x1426259c0] i8c dc,h,v,p: 52% 16% 25%  7%
+[libx264 @ 0x1426259c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x1426259c0] ref P L0: 64.7% 35.3%
+[libx264 @ 0x1426259c0] ref B L0: 81.3% 18.7%
+[libx264 @ 0x1426259c0] ref B L1: 95.4%  4.6%
+[libx264 @ 0x1426259c0] kb/s:4033.55

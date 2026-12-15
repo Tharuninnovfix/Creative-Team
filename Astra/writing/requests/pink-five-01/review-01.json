@@ -1,0 +1,200 @@
+{
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  },
+  "drafts": [
+    {
+      "round": "pink-five-01/ta-001",
+      "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+      "id": "TA01",
+      "lang": "ta",
+      "title": "What I meant by nothing",
+      "parts": [
+        "ஏன் சும்மான்னு சொன்னேன் தெரியுமா?",
+        "உன் ஞாபகம் வந்துச்சுன்னு சொல்ல வெக்கமா இருந்துச்சு.",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "callpart": 2,
+      "roman": "Yen summaannu sonnen theriyumaa? Un nyaabagam vandhuchchunnu solla vekkamaa irundhuchchu. Haima-la video call pannalaamaa?",
+      "source": [
+        "TAM-02",
+        "TAM-01"
+      ],
+      "version": "5a44b678c4936fe9a2331501aed99868279ea028a734d2f6578f8b08bf347e0f",
+      "flags": [],
+      "words": 14,
+      "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+      "ugc_median": 16.0,
+      "status": "pending",
+      "closest": {
+        "pool": "prior-draft",
+        "id": "TA-B0458",
+        "similarity": 0.168,
+        "coverage": 0.314,
+        "exact": false
+      },
+      "variant_coverage": 0.091
+    },
+    {
+      "round": "pink-five-01/te-001",
+      "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+      "id": "TE01",
+      "lang": "te",
+      "title": "The better question",
+      "parts": [
+        "ఇంటికొచ్చాక అందరూ ఎలా గడిచిందని అడుగుతారు కదా?",
+        "నేనైతే ఇవాళ నిన్నెవరు నవ్వించారని అడుగుతా.",
+        "హైమాలో వీడియో కాల్ చేద్దామా?"
+      ],
+      "callpart": 2,
+      "roman": "Intikochchaaka andaroo elaa gadichindani adugutaaru kadaa? Nenaithe ivaala ninnevaru navvinchaarani adugutaa. Haimaalo video call cheddaamaa?",
+      "source": [
+        "TEL-13",
+        "TEL-07"
+      ],
+      "version": "c1f12caa171481c67c52cc08a13446a993418e7facb792e0e6b539421ad8b756",
+      "flags": [],
+      "words": 15,
+      "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+      "ugc_median": 18.0,
+      "status": "pending",
+      "closest": {
+        "pool": "prior-draft",
+        "id": "TE-B0302",
+        "similarity": 0.118,
+        "coverage": 0.255,
+        "exact": false
+      },
+      "variant_coverage": 0.065
+    },
+    {
+      "round": "pink-five-01/kn-001",
+      "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+      "id": "KN01",
+      "lang": "kn",
+      "title": "The first laugh",
+      "parts": [
+        "ನಂಗೊಂದು ಕೆಟ್ಟ ಅಭ್ಯಾಸ ಇದೆ.",
+        "ಜೋಕ್ ಹೇಳೋ ಮೊದಲೇ ನಾನೇ ನಕ್ಕುಬಿಡ್ತೀನಿ!",
+        "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ? ಈ ಸಲ ನೀವೇ ಶುರು ಮಾಡಿ."
+      ],
+      "callpart": 2,
+      "roman": "Nangondu ketta abhyaasa ide. Joke helo modale naane nakkubidteeni! Haimaadalli video call maadonvaa? Ee sala neeve shuru maadi.",
+      "source": [
+        "KAN-01",
+        "KAN-04"
+      ],
+      "version": "08dcaac93229cac7d762716d0d5d2969543b5c0e65e1c03dddcd7b11744eec4a",
+      "flags": [],
+      "words": 18,
+      "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+      "ugc_median": 22.0,
+      "status": "pending",
+      "closest": {
+        "pool": "prior-draft",
+        "id": "KN-E0296",
+        "similarity": 0.084,
+        "coverage": 0.176,
+        "exact": false
+      },
+      "variant_coverage": 0.114
+    },
+    {
+      "round": "pink-five-01/ml-001",
+      "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+      "id": "ML01",
+      "lang": "ml",
+      "title": "My pet name",
+      "parts": [
+        "എന്നെ വീട്ടിൽ മിന്നൂന്നാ വിളിക്കണേ.",
+        "നീ വിളിച്ചാൽ ഞാൻ നാണിക്കുമോന്നൊരു സംശയം.",
+        "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്ത് നോക്കിയാലോ?"
+      ],
+      "callpart": 2,
+      "roman": "Enne veettil Minnoonnaa vilikkane. Nee vilichaal njaan naanikkumonnoru samshayam. Haimayil video call cheythu nokkiyaalo?",
+      "source": [
+        "MAL-02",
+        "MAL-09"
+      ],
+      "version": "35b13964ebde274f19be7ac07f92cee94ca277290980027983106418b91e0aba",
+      "flags": [],
+      "words": 14,
+      "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+      "ugc_median": 14.0,
+      "status": "pending",
+      "closest": {
+        "pool": "weekly",
+        "id": "MAL-15",
+        "similarity": 0.101,
+        "coverage": 0.09,
+        "exact": false
+      },
+      "variant_coverage": 0.12
+    },
+    {
+      "round": "pink-five-01/hi-001",
+      "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+      "id": "HI01",
+      "lang": "hi",
+      "title": "The part you have to see",
+      "parts": [
+        "पाँच मिनट हैं तुम्हारे पास?",
+        "एक किस्सा है, टाइप करूँगी तो मेरे एक्सप्रेशन कैसे देखोगे?",
+        "हायमा पे वीडियो कॉल करें?"
+      ],
+      "callpart": 2,
+      "roman": "Paanch minute hain tumhaare paas? Ek kissa hai, type karoongi toh mere expression kaise dekhoge? Haima pe video call karein?",
+      "source": [
+        "HIN-09",
+        "HIN-11"
+      ],
+      "version": "84eb9bf8caf12e34f828c0bfb50370b56e399221af27349ab094e543141b6758",
+      "flags": [],
+      "words": 20,
+      "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+      "ugc_median": 19.0,
+      "status": "pending",
+      "closest": {
+        "pool": "bank",
+        "id": "HM-HIN-085",
+        "similarity": 0.094,
+        "coverage": 0.274,
+        "exact": false
+      },
+      "variant_coverage": 0.083
+    }
+  ],
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "5a44b678c4936fe9a2331501aed99868279ea028a734d2f6578f8b08bf347e0f",
+      "decision": "pass",
+      "note": "The explanation of சும்மா immediately answers the hook. The shy admission leads naturally to one invitation. Carry it through without waiting."
+    },
+    {
+      "id": "TE01",
+      "version": "c1f12caa171481c67c52cc08a13446a993418e7facb792e0e6b539421ad8b756",
+      "decision": "revise",
+      "note": "The two long reported questions crowd the invitation. Use direct conversational phrasing and make the missing subject explicit. Suggested opening and turn are “రోజెలా గడిచిందని అందరూ అడుగుతారు కదా?” and “నాకైతే నిన్నెవరు నవ్వించారో తెలుసుకోవాలి.” Keep the invitation and update the Roman reading."
+    },
+    {
+      "id": "KN01",
+      "version": "08dcaac93229cac7d762716d0d5d2969543b5c0e65e1c03dddcd7b11744eec4a",
+      "decision": "revise",
+      "note": "ಈ ಸಲ ನೀವೇ ಶುರು ಮಾಡಿ adds a second instruction and shifts the pressure back to the listener. End on ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ? alone. Remove the matching Roman sentence."
+    },
+    {
+      "id": "ML01",
+      "version": "35b13964ebde274f19be7ac07f92cee94ca277290980027983106418b91e0aba",
+      "decision": "pass",
+      "note": "The nickname gives the listener a personal way in. The possibility of blushing earns the video invitation. Keep the familiar register and pronounce the full ending നോക്കിയാലോ."
+    },
+    {
+      "id": "HI01",
+      "version": "84eb9bf8caf12e34f828c0bfb50370b56e399221af27349ab094e543141b6758",
+      "decision": "pass",
+      "note": "Her expressions explain why the story works better on video. The invitation is singular, with no prop or availability claim. देखोगे addresses a familiar male listener. Text review only. Actual timing and pronunciation remain unverified."
+    }
+  ]
+}

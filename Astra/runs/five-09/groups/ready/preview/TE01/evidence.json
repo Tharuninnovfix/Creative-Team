@@ -1,0 +1,141 @@
+{
+  "zoom": {
+    "frame": 41,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 60,
+    "longest_low_ms": 160,
+    "tail_ms": 80
+  },
+  "kept_frames": [
+    [
+      9,
+      50
+    ],
+    [
+      63,
+      110
+    ],
+    [
+      121,
+      153
+    ],
+    [
+      163,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.20833,
+  "cut_seconds": 1.70833,
+  "times": [
+    [
+      0,
+      0.82
+    ],
+    [
+      0.82,
+      1.71
+    ],
+    [
+      1.71,
+      2.54
+    ],
+    [
+      2.54,
+      3.67
+    ],
+    [
+      3.67,
+      4.29
+    ],
+    [
+      4.29,
+      5.0
+    ],
+    [
+      5.0,
+      6.21
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 544,
+      "dark": 1337,
+      "pink": 552
+    },
+    {
+      "frame": 9,
+      "bright": 586,
+      "dark": 1329,
+      "pink": 556
+    },
+    {
+      "frame": 30,
+      "bright": 407,
+      "dark": 1265,
+      "pink": 517
+    },
+    {
+      "frame": 51,
+      "bright": 243,
+      "dark": 965,
+      "pink": 310
+    },
+    {
+      "frame": 74,
+      "bright": 522,
+      "dark": 1455,
+      "pink": 452
+    },
+    {
+      "frame": 95,
+      "bright": 404,
+      "dark": 955,
+      "pink": 274
+    },
+    {
+      "frame": 111,
+      "bright": 465,
+      "dark": 1374,
+      "pink": 524
+    },
+    {
+      "frame": 134,
+      "bright": 950,
+      "dark": 1642,
+      "pink": 533
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "cool": 0.55
+  },
+  "source": "2a7859ba8b42240725d38dabd297d1f44583f4f1203ffd0735b9d5bd94e24ba0",
+  "job": "5d86cda0-8556-4182-bb52-28b8f4926b21",
+  "image_job": "fb51b25f-8b54-4312-a431-b0274eb28e61",
+  "version": "95264041f40f82da91bffa893445a012eeef6928a1044c8885bc68340073f45e",
+  "audio": "SHA256=b71cdce68f739877ebdc1bd6de187eb00a60282aaf451c07636004e9ca702809",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.70833,
+  "phrases": [
+    "నువ్వు నవ్వకుండా",
+    "జోక్ చెప్పగలవా?",
+    "నేనైతే సగం",
+    "చెప్పగానే నవ్వేస్తా.",
+    "ఎవరు ముందు",
+    "నవ్వుతారో చూద్దాం.",
+    "హైమాలో మాట్లాడదామా?"
+  ],
+  "output": "Telugu.mp4",
+  "sha256": "72f69e9ea3730ff7af79f5c600fca7ac8528f6a2df49245a6d8f5be6baa9e014",
+  "state": "Private QC edit only. Speech holds retained."
+}

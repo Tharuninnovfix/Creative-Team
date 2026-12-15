@@ -1,0 +1,4 @@
+TE01|TEL-15 TEL-11|What does tomorrow mean|రేపు మాట్లాడదాం అంటే ఏ రేపో ఎప్పుడైనా ఆలోచించావా?|మా ఫ్రెండ్స్‌కి ఆ రేపు ఎప్పటికీ రాదు. నాకైతే నీతో ఇప్పుడే మాట్లాడాలని ఉంది.|హైమాలో మాట్లాడదామా?
+Repu maatlaadadaam ante e repo eppudainaa aalochinchaavaa? Maa friends ki aa repu eppatikee raadu. Naakaithe neetho ippude maatlaadaalani undi. Haimālo maatlaadadaamaa?
+TE02|TEL-04 TEL-15|Choose who begins|మొదటి ప్రశ్న నీదా నాదా? సరే నాదే అనుకుందాం.|నీకు నాలా గలగలా మాట్లాడే అమ్మాయి ఇష్టమా లేక సిగ్గుపడే అమ్మాయి ఇష్టమా?|హైమాలో చెప్తావా?
+Modati prashna needaa naadaa? Sare naade anukundaam. Neeku naalaa galagalaa maatlaade ammaayi ishtamaa leka siggupade ammaayi ishtamaa? Haimālo chepthaavaa?

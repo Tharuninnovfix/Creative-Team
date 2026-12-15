@@ -1,0 +1,131 @@
+{
+  "zoom": {
+    "frame": 68,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 80,
+    "longest_low_ms": 160,
+    "tail_ms": 170
+  },
+  "kept_frames": [
+    [
+      1,
+      42
+    ],
+    [
+      50,
+      76
+    ],
+    [
+      80,
+      108
+    ],
+    [
+      114,
+      169
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.25,
+  "cut_seconds": 2.81833,
+  "times": [
+    [
+      0,
+      1.07
+    ],
+    [
+      1.07,
+      1.74
+    ],
+    [
+      1.74,
+      2.83
+    ],
+    [
+      2.83,
+      4.01
+    ],
+    [
+      4.01,
+      5.19
+    ],
+    [
+      5.19,
+      6.25
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 920,
+      "dark": 327,
+      "pink": 369
+    },
+    {
+      "frame": 12,
+      "bright": 919,
+      "dark": 354,
+      "pink": 370
+    },
+    {
+      "frame": 33,
+      "bright": 435,
+      "dark": 272,
+      "pink": 208
+    },
+    {
+      "frame": 54,
+      "bright": 778,
+      "dark": 840,
+      "pink": 337
+    },
+    {
+      "frame": 82,
+      "bright": 988,
+      "dark": 1167,
+      "pink": 282
+    },
+    {
+      "frame": 110,
+      "bright": 1042,
+      "dark": 1305,
+      "pink": 264
+    },
+    {
+      "frame": 137,
+      "bright": 955,
+      "dark": 1386,
+      "pink": 371
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "cool": 0.16
+  },
+  "source": "3b8b6a4ad7888993434b8c3871d92f9ab9f0aad44fcd856f46f80866b718db11",
+  "job": "40344947-7311-4b0f-b0d4-79c8308f9b1d",
+  "image_job": "41d3b547-053d-4e13-91a4-876188168ca2",
+  "version": "34444b55cfd04281b372abf2c6bb562844536ebdbfd4bc5d7153ae099842c0af",
+  "audio": "SHA256=3692c9de42b41e6696acc6c4bb09d8de8e42c154e1bb681736dd131eef0260fe",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.81833,
+  "phrases": [
+    "अभी जो रील देखकर",
+    "हँसे हो ना,",
+    "वो मुझे मत भेजना।",
+    "तुम बताना क्या हुआ था।",
+    "मुझे तो कहानी से ज़्यादा",
+    "तुम्हारी हँसी सुननी है।"
+  ],
+  "output": "Hindi.mp4",
+  "sha256": "c69f4958e76aa4b04f04fd22bd1afa67f797b4aa6c3ae531758b1034848ee896",
+  "state": "Hold. Diagnostic review only. Missing spoken invitation. Final pink banner is a visual invitation only.",
+  "missing_speech": "हायमा पे बात करें?"
+}

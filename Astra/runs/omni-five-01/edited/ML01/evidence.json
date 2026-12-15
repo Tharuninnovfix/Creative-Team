@@ -1,0 +1,39 @@
+{
+  "source": "cd1c9f26c77f8ec837d9bbb9b192dd173dacc33d14e3bc69045a9b9dff7ac3ed",
+  "job": "7a452737-fe82-4748-8689-10fa6a3eed89",
+  "image_job": "14122c8a-648f-4bba-8dc2-f7672f4e7241",
+  "version": "f2cfd5863149329980c30f7345b8a13e03f1665199ad59b2c2329f5d4e6d9a4e",
+  "audio": "SHA256=1f5ace076c972b878ea8ed92648b9e2fc59abce81674ca3eab3a64585113fee8",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 5.12,
+  "times": [
+    [
+      0.59,
+      2.32
+    ],
+    [
+      2.78,
+      4.59
+    ],
+    [
+      5.21,
+      6.35
+    ],
+    [
+      8.23,
+      9.43
+    ]
+  ],
+  "phrases": [
+    "എന്നെ നോക്കി പാടാൻ നാണമാണോ?",
+    "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?",
+    "ഞാൻ കണ്ണടച്ചോളാം…",
+    "ഒരെണ്ണം!"
+  ],
+  "output": "Malayalam.mp4",
+  "sha256": "618d3b24274926798fd7322fd008b0dfc04f1ad3c6c541ca7b03b75ce35582ec",
+  "state": "Private QC edit only"
+}

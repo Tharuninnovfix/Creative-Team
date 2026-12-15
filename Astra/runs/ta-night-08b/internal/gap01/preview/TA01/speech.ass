@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Tamil Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.79,Spoken,,0,0,0,,{\fs98}என்னைப் {\1c&HAD66FF&}பார்த்ததும்{\1c&HFFFFFF&}
+Dialogue: 0,0:00:00.79,0:00:01.35,Spoken,,0,0,0,,{\fs98}உனக்கு {\1c&HAD66FF&}முதல்ல{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.35,0:00:02.26,Spoken,,0,0,0,,{\fs98}என்ன {\1c&HAD66FF&}தோணுச்சு?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.26,0:00:02.92,Spoken,,0,0,0,,{\fs98}யோசிச்சு {\1c&HAD66FF&}அழகா{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.92,0:00:03.60,Spoken,,0,0,0,,{\fs98}சொல்ல {\1c&HAD66FF&}வேண்டாம்.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.60,0:00:04.39,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}சட்டுன்னு{\1c&HFFFFFF&} மனசுல
+Dialogue: 0,0:00:04.39,0:00:05.06,Spoken,,0,0,0,,{\fs98}வந்த அந்த {\1c&HAD66FF&}ஒரு{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.06,0:00:05.90,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}வார்த்தை{\1c&HFFFFFF&} போதும்.
+Dialogue: 0,0:00:05.90,0:00:07.00,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}ஹைமால{\1c&HFFFFFF&} பேசலாமா?

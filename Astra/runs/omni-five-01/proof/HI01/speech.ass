@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Devanagari Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.04,0:00:02.93,Spoken,,0,0,0,,{\fad(55,55)\fs74}उफ़, फिर से {\1c&H69E3FF&}सेल्फ़ी?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.27,0:00:04.80,Spoken,,0,0,0,,{\fad(55,55)\fs74}{\1c&H69E3FF&}हायमा{\1c&HFFFFFF&} पे वीडियो\Nकॉल करें?
+Dialogue: 0,0:00:06.08,0:00:07.49,Spoken,,0,0,0,,{\fad(55,55)\fs72}मुझे पोज़ से {\1c&H69E3FF&}पहले{\1c&HFFFFFF&} वाली
+Dialogue: 0,0:00:07.49,0:00:08.81,Spoken,,0,0,0,,{\fad(55,55)\fs74}{\1c&H69E3FF&}मुस्कान{\1c&HFFFFFF&} देखनी है।

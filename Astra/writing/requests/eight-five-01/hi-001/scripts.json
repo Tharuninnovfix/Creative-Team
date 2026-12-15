@@ -1,0 +1,34 @@
+[
+  {
+    "round": "eight-five-01/hi-001",
+    "context": "557a60bb83a77125f4fd4a174f61b91655b2c753a1324b219699594623dd1518",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "First to yawn",
+    "parts": [
+      "दो बज गए, तीन बार तकिया पलट चुकी हूँ!",
+      "हायमा पे वीडियो कॉल करें?",
+      "जिसने पहले जम्हाई ली, वो हारा!"
+    ],
+    "callpart": 1,
+    "roman": "Do baj gaye, teen baar takiya palat chuki hoon! Haima pe video call karein? Jisne pehle jamhaai li, woh haara!",
+    "source": [
+      "HIN-08",
+      "HIN-01"
+    ],
+    "version": "6ea9810c9656a5cc0119e020cd7553f4d71aed8a8093e1e94f5b1608c68c28ac",
+    "flags": [],
+    "words": 20,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "weekly",
+      "id": "HIN-09",
+      "similarity": 0.078,
+      "coverage": 0.074,
+      "exact": false
+    },
+    "variant_coverage": 0.092
+  }
+]

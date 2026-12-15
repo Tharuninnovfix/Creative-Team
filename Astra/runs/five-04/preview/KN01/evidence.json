@@ -1,0 +1,135 @@
+{
+  "zoom": {
+    "frame": 83,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "target",
+  "energy": {
+    "first_ms": 60,
+    "longest_low_ms": 180,
+    "tail_ms": 80
+  },
+  "kept_frames": [
+    [
+      4,
+      52
+    ],
+    [
+      55,
+      89
+    ],
+    [
+      99,
+      158
+    ],
+    [
+      164,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 7.04167,
+  "cut_seconds": 3.45167,
+  "times": [
+    [
+      0,
+      0.83
+    ],
+    [
+      0.83,
+      2.08
+    ],
+    [
+      2.08,
+      3.47
+    ],
+    [
+      3.47,
+      4.97
+    ],
+    [
+      4.97,
+      5.94
+    ],
+    [
+      5.94,
+      7.04
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 399,
+      "dark": 1388,
+      "pink": 673
+    },
+    {
+      "frame": 9,
+      "bright": 394,
+      "dark": 1411,
+      "pink": 674
+    },
+    {
+      "frame": 34,
+      "bright": 460,
+      "dark": 1356,
+      "pink": 357
+    },
+    {
+      "frame": 66,
+      "bright": 596,
+      "dark": 1954,
+      "pink": 479
+    },
+    {
+      "frame": 101,
+      "bright": 665,
+      "dark": 1897,
+      "pink": 466
+    },
+    {
+      "frame": 130,
+      "bright": 336,
+      "dark": 1471,
+      "pink": 464
+    },
+    {
+      "frame": 155,
+      "bright": 844,
+      "dark": 1589,
+      "pink": 776
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      1008,
+      1792,
+      68,
+      52
+    ]
+  },
+  "source": "70145f5f404e34e570bd8c8e55c714b91fba22e430caa3ecb3eb134ad92c74f9",
+  "job": "e9327969-c736-4c72-b04d-9cc4d46fe581",
+  "image_job": "bdab8661-b24d-4a69-9097-1634efcca067",
+  "version": "eea0a3799c2227ece9f377e9a2fcf369defa425b77b8d606487731a634246e2b",
+  "audio": "SHA256=097b6eb12ea05524c3d29b8ac433426bf7b3eb9bef2eb33d66404d4458967484",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 3.45167,
+  "phrases": [
+    "ಮೆಸೇಜ್ ಕೊನೆಯಲ್ಲಿ",
+    "ಒಂದು ಚುಕ್ಕೆ ಹಾಕಿದ್ರೆ ಸಾಕು,",
+    "ಕೋಪ ಬಂದಿದ್ಯಾ ಅಂತ ಕೇಳ್ತಾರೆ.",
+    "ಅದೇ ಮಾತನ್ನ ನಗ್ತಾ ಹೇಳಿದ್ರೆ",
+    "ಎಷ್ಟು ವ್ಯತ್ಯಾಸ ಅಲ್ವಾ?",
+    "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+  ],
+  "output": "Kannada.mp4",
+  "sha256": "599013920738b82db3b1a7093e5f6aeac9ad5c8a06f58251578e78b4eea09699",
+  "state": "Private QC edit only. Speech holds retained."
+}

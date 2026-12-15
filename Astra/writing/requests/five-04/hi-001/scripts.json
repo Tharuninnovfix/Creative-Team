@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-04/hi-001",
+    "context": "c360d689f8c6f4b53b412cc22dacb0ba470f7b485c9b420c90b9425b4b13ae20",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "Tell me what made you laugh",
+    "parts": [
+      "अभी जो रील देखकर हँसे हो ना, वो मुझे मत भेजना।",
+      "तुम बताना क्या हुआ था। मुझे तो कहानी से ज़्यादा तुम्हारी हँसी सुननी है।",
+      "हायमा पे बात करें?"
+    ],
+    "callpart": 2,
+    "roman": "Abhi jo reel dekhkar hanse ho na, woh mujhe mat bhejna. Tum bataana kya hua tha. Mujhe toh kahaani se zyaada tumhaari hansi sunni hai. Haayma pe baat karein?",
+    "source": [
+      "HIN-15",
+      "HIN-03"
+    ],
+    "version": "34444b55cfd04281b372abf2c6bb562844536ebdbfd4bc5d7153ae099842c0af",
+    "flags": [],
+    "words": 29,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-141",
+      "similarity": 0.101,
+      "coverage": 0.091,
+      "exact": false
+    },
+    "variant_coverage": 0.141
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "repair",
+    "ids": [
+      "KN01",
+      "ML01"
+    ],
+    "cap": 56,
+    "per_item": 28,
+    "permission": "Owner explicitly requested rework and internal repairs for failures. Two additional portraits and two takes, 56 credits within 168.",
+    "video_resolution": "1080p",
+    "writing_request": "five-09",
+    "batch_cap": 168,
+    "prior_cost": 92
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "KN01",
+      "version": "5bddea6459c9cabe7bd51df6f5eac131b96a486b94f7bc47980fcd3c0adf8ab6",
+      "kind": "image",
+      "cues": [
+        "ದಿನವಿಡೀ ಫೋನಲ್ಲಿ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ.",
+        "ಆದ್ರೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ನನ್ನ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸುತ್ತೆ. ನಿಂಗೂ ಹಾಗೇನಾ?",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Fictional adult Kannada speaker. Face: soft square face, a smooth transition from cheek to jaw, long eyes with softly lifted outer corners, a slight convex bend at the bridge, a gentle asymmetry at the left lip corner, a soft point to the chin. Hair and styling: long curls with a loose centre part, soft kohl, a muted berry lip and one fine chain. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Cast a fresh fictional adult Indian woman with a naturally fair complexion, expressive eyes and softly defined brows. Use subtle eye definition, a natural lip tint and visible skin texture. Let the eyes carry the warmth. Vary facial proportions and smile shape. No skin whitening, overexposure or smoothing. Age 31. A fuller, softly rounded frame with a natural bust, soft waist and fuller hips. Keep the tailoring shaped and comfortable. Soft cool-neutral daylight reflected from an open window or shaded veranda. True-to-life skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash. Stand naturally upright in the Bengaluru doorway, head balanced over the shoulders, shoulders over hips, weight comfortably settled. Face the lens with relaxed arms clear of the waist. Keep the full waist and both hip contours visible through upper thigh. The ballet-pink fit-and-flare dress has a wide, low neckline dipping at the centre into a soft sweetheart shape. Enclose the functional drawstring entirely inside the neckline facing, with concealed fastening and a clean uninterrupted edge. No visible bow, knot, ribbon, tails or lace across the opening. Retain the floral lace sleeves, secure opaque fitted bodice, visible natural cleavage and diagonal waist panel. Long curls behind both shoulders. Begin speaking with a gently weary, knowing expression. No forward bend, arched back or posed hip shift. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Keep both eyes clear and connected to the lens, brows soft, cheeks textured and jaw relaxed. Favour a calm, attentive gaze or a hint of an uneven smile while the first sound forms. A slight head angle is optional. Keep the mouth free to speak. The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face. One person in vertical phone framing. No lettering or props."
+      }
+    },
+    {
+      "index": 1,
+      "id": "ML01",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "kind": "image",
+      "cues": [
+        "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി.",
+        "തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ?",
+        "ഹൈമയിൽ സംസാരിക്കാമോ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Fictional adult Malayalam speaker. Face: short heart-shaped face, broad, softly defined cheekbones, large dark eyes and a slight lift in the left brow, a softly curved profile, a distinct central dip in the upper lip, a softly rounded chin. Hair and styling: long low braid with a loose crown, a terracotta tint and slim geometric studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Cast a fresh fictional adult Indian woman with a naturally fair complexion, expressive eyes and softly defined brows. Use subtle eye definition, a natural lip tint and visible skin texture. Let the eyes carry the warmth. Vary facial proportions and smile shape. No skin whitening, overexposure or smoothing. Age 23. A curvy, defined-waist silhouette with a full supported bust and rounded hips on a medium frame. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Stand upright and at ease in the Kerala upstairs hall, with the camera at eye level and enough distance to include hair through upper thighs. Head directly over the shoulders, chest above the waist, pelvis neutral, shoulders level and arms hanging freely beside the hips. Keep the waist seam and both hip contours fully visible. Preserve the sleeveless wine satin nightdress, thin straps, broad low V, narrow flat scalloped lace edging, secure opaque support, visible natural cleavage and diagonal waist panel. Keep the long braid outside the shoulder. Let recognition show in the eyes as the first vowel forms. No leaning toward the camera, bending at the waist, shoulder hunch, exaggerated arch or staged pose. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Keep both eyes clear and connected to the lens, brows soft, cheeks textured and jaw relaxed. Favour a calm, attentive gaze or a hint of an uneven smile while the first sound forms. A slight head angle is optional. Keep the mouth free to speak. The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face. One person in vertical phone framing. No lettering or props."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "digest": "f947921e5ba91f5045cf2a732074f7675e652cf3be11612d12fb8b157bc46fb0",
+      "model": "nano_banana_pro",
+      "credits_exact": 2,
+      "quote_ref": "quote:UzzSOfX-9qdcRC5iQN6cGQ",
+      "provider_quote": {
+        "cost": {
+          "credits": 2,
+          "credits_exact": 2
+        },
+        "quote_ref": "quote:UzzSOfX-9qdcRC5iQN6cGQ"
+      }
+    },
+    {
+      "index": 1,
+      "digest": "160b62805c1552bd36427958b03e18534a9f68e19e1b5649b91fb158eb0f9630",
+      "model": "nano_banana_pro",
+      "credits_exact": 2,
+      "quote_ref": "quote:PGhOXCpltxcv0xFK67hjXg",
+      "provider_quote": {
+        "cost": {
+          "credits": 2,
+          "credits_exact": 2
+        },
+        "quote_ref": "quote:PGhOXCpltxcv0xFK67hjXg"
+      }
+    }
+  ],
+  "total": "4"
+}

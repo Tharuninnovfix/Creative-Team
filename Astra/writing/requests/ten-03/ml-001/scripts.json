@@ -1,0 +1,66 @@
+[
+  {
+    "round": "ten-03/ml-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "ML01",
+    "lang": "ml",
+    "title": "The answer everyone gives",
+    "parts": [
+      "എന്തുണ്ട് വിശേഷം എന്ന് ചോദിച്ചാൽ ഒന്നുമില്ലെന്ന് പറയല്ലേ.",
+      "ഇന്ന് എനിക്ക് പറ്റിയ ഒരു അബദ്ധം ആദ്യം ഞാൻ പറയാം. കേട്ടാൽ ചിരിച്ചു പോകും.",
+      "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+    ],
+    "callpart": 2,
+    "roman": "Enthundu vishesham ennu chodichaal onnumillennu parayalle. Innu enikku pattiya oru abaddham aadyam njaan parayaam. Kettaal chirichu pokum. Haimayil samsaarichaalo?",
+    "source": [
+      "MAL-13",
+      "MAL-02"
+    ],
+    "version": "1c1d52f5a5e721e3dbb90df4956a810c047770615e4d3f24bbf9ed3d78fc153a",
+    "flags": [],
+    "words": 19,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "ML-B0335",
+      "similarity": 0.085,
+      "coverage": 0.176,
+      "exact": false
+    },
+    "variant_coverage": 0.098
+  },
+  {
+    "round": "ten-03/ml-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "ML02",
+    "lang": "ml",
+    "title": "Where is that accent from",
+    "parts": [
+      "എന്നെ കണ്ടിട്ട് ഏത് നാട്ടുകാരിയാണെന്ന് മനസ്സിലായോ?",
+      "വൈകിട്ട് വീട്ടിൽ അമ്മയെ വിളിക്കുമ്പോഴാ എന്റെ നാട്ടുഭാഷ പുറത്തു വരുന്നത്.",
+      "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+    ],
+    "callpart": 2,
+    "roman": "Enne kandittu ethu naattukaariyaanennu manassilaayo? Vaikittu veettil ammaye vilikkumbozhaa ente naattubhaasha purathu varunnathu. Haimayil samsaarichaalo?",
+    "source": [
+      "MAL-11",
+      "MAL-07"
+    ],
+    "version": "b23a66404e61f3152e352547274f9e3bf331fc761b84fb228db622934137674d",
+    "flags": [],
+    "words": 15,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "weekly",
+      "id": "MAL-11",
+      "similarity": 0.154,
+      "coverage": 0.213,
+      "exact": false
+    },
+    "variant_coverage": 0.106
+  }
+]

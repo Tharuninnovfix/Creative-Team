@@ -1,0 +1,11 @@
+
+
+
+{
+ "resultCount":1,
+ "results": [
+{"wrapperType":"track", "kind":"song", "artistId":1321811865, "collectionId":1820177952, "trackId":1820177956, "artistName":"Lucky Navi", "collectionName":"Sonu Nigam's Soft Instrumental, Vol. 3", "trackName":"Anisuthide", "collectionCensoredName":"Sonu Nigam's Soft Instrumental, Vol. 3", "trackCensoredName":"Anisuthide", "artistViewUrl":"https://music.apple.com/in/artist/lucky-navi/1321811865?uo=4", "collectionViewUrl":"https://music.apple.com/in/album/anisuthide/1820177952?i=1820177956&uo=4", "trackViewUrl":"https://music.apple.com/in/album/anisuthide/1820177952?i=1820177956&uo=4", 
+"previewUrl":"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/bc/72/dabc72cb-d7fa-676e-acf3-707846841546/mzaf_17582912989942437155.plus.aac.p.m4a", "artworkUrl30":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/81/ac7a8171-dab3-faba-7b53-7270efbee96d/195009010379.jpg/30x30bb.jpg", "artworkUrl60":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/81/ac7a8171-dab3-faba-7b53-7270efbee96d/195009010379.jpg/60x60bb.jpg", "artworkUrl100":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/81/ac7a8171-dab3-faba-7b53-7270efbee96d/195009010379.jpg/100x100bb.jpg", "collectionPrice":120.00, "trackPrice":18.00, "releaseDate":"2012-01-01T12:00:00Z", "collectionExplicitness":"notExplicit", "trackExplicitness":"notExplicit", "discCount":1, "discNumber":1, "trackCount":15, "trackNumber":2, "trackTimeMillis":276192, "country":"IND", "currency":"INR", "primaryGenreName":"Indian Pop", "isStreamable":true}]
+}
+
+

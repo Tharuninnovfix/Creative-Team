@@ -1,0 +1,34 @@
+[
+  {
+    "round": "demo-five-01/te-001",
+    "context": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+    "id": "TE01",
+    "lang": "te",
+    "title": "Just say oy",
+    "parts": [
+      "ఒక్కసారి మేడమ్ అనకుండా పిలవవా?",
+      "“ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి!",
+      "హైమాలో వీడియో కాల్ చేద్దామా?"
+    ],
+    "callpart": 2,
+    "roman": "Okkasaari madam anakundaa pilavavaa? “Oy” ante chaalu… naa buggallo sottalu padathaayi! Haima-lo video call cheddaamaa?",
+    "source": [
+      "TEL-10",
+      "TEL-02"
+    ],
+    "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+    "flags": [],
+    "words": 15,
+    "pacing": "Check pauses",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1081",
+      "similarity": 0.133,
+      "coverage": 0.141,
+      "exact": false
+    },
+    "variant_coverage": 0.075
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "407783c29d4e6555e4720a96fed38c585a1dcb0efbf1ad72547c969d4e9a4fa1",
+      "decision": "pass",
+      "note": "The familiar meal question turns into a visual guessing game. The dosa shape earns the invitation. Reveal it during the turn and carry straight into the question. No unresolved wording flags."
+    },
+    {
+      "id": "TE01",
+      "version": "d97c7d5eb029c67347a7af4dfc2b190b71aa7f9a0eb04aabcb22b5df8e679913",
+      "decision": "pass",
+      "note": "The deleted message gives the speaker a reason to admit her own shyness and ask first. The register stays familiar. Preserve the final vowel in చేద్దామా."
+    },
+    {
+      "id": "KN01",
+      "version": "dd9dd94b4f2e17bd7f1a1e5e27ed384b8c5239c942b3ee52c0461d277ba2b011",
+      "decision": "pass",
+      "note": "ಮೌನ sets up the talkative speaker’s joke immediately. Repeating ಹೆಸ್ರು completes the wordplay. Keep both occurrences and connect the evening invitation without a waiting beat."
+    },
+    {
+      "id": "ML01",
+      "version": "77fcda525e2c8277d9a1fb06030ca0ec23df789b77a338f2d6c48ac0d7b5e33d",
+      "decision": "pass",
+      "note": "The cooling tea creates a small window to share the rain. The personal admission motivates video naturally. Preserve the complete suffix in ഹൈമയിൽ and the verb ചെയ്താലോ."
+    },
+    {
+      "id": "HI01",
+      "version": "6ea9810c9656a5cc0119e020cd7553f4d71aed8a8093e1e94f5b1608c68c28ac",
+      "decision": "pass",
+      "note": "The specific hour and repeated pillow turns lead to a playful contest that depends on seeing each other. Deliver the challenge directly after the invitation without acting out a yawn. All five reviews cover text only. Recorded timing and pronunciation remain unverified."
+    }
+  ],
+  "writer": {
+    "role": "astra_regional_writer",
+    "instructions": "52d33799660e12e2a2080b1da5b291ce232a4ff066457bc6fb4254ef2bfd97ab"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "kept_frames": [
+    [
+      9,
+      46
+    ],
+    [
+      60,
+      110
+    ],
+    [
+      132,
+      180
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 5.625,
+  "cut_seconds": 1.54167,
+  "times": [
+    [
+      0,
+      1.54
+    ],
+    [
+      1.54,
+      3.64
+    ],
+    [
+      3.64,
+      5.62
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 529,
+      "dark": 1250
+    },
+    {
+      "frame": 18,
+      "bright": 505,
+      "dark": 1484
+    },
+    {
+      "frame": 62,
+      "bright": 579,
+      "dark": 2452
+    },
+    {
+      "frame": 111,
+      "bright": 793,
+      "dark": 2975
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "source": "1a758bf6fce194344ac2eedc033c94ecf26a766712c52bfb9e4425eaa5055f4c",
+  "job": "eb371c1b-4181-4788-8eb1-ec0b34c6ae5d",
+  "image_job": "7ec64304-8ceb-4a1f-a94c-7c22e7d5d0b6",
+  "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+  "audio": "SHA256=e7b6e4e65e0107f76f1c12463171b9e51df114cb6feba0c8f3811cd86b142134",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.54167,
+  "phrases": [
+    "ಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ!",
+    "ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ!",
+    "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+  ],
+  "output": "Kannada.mp4",
+  "sha256": "f8b94531eb4089e4769ae2079170f6e81040fae2cf116cf03b1da6724f2cde29",
+  "state": "Private QC edit only. Speech holds retained."
+}

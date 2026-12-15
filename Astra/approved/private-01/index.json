@@ -1,0 +1,407 @@
+[
+  {
+    "original": {
+      "id": "TA01",
+      "language": "Tamil",
+      "file": "runs/eight-five-01/preview/TA01/Tamil.mp4",
+      "sha256": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+      "run": "eight-five-01",
+      "seconds": 6.45833,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Transcribed with conventional spelling. At 0.04–1.16s தினமும் சாப்பிட்டியான்னு sounds like தெனமும் சாப்டியான்னு, a familiar conversational reduction. All words intelligible. Haima and the invitation are clear at 4.76–6.32s.",
+      "caption_style": "original yellow highlights",
+      "serial": 1
+    },
+    "mix": {
+      "source": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+      "track": {
+        "title": "Mohini (Karaoke Version)",
+        "artist": "G.V. Prakash Kumar",
+        "album": "Meendum Oru Kadhal Kadhai (Original Motion Picture Soundtrack)",
+        "source": "https://music.apple.com/in/album/mohini-karaoke-version/1072680430?i=1072680566&uo=4",
+        "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-night-sample.m4a",
+        "sha256": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+        "offset": 2,
+        "rights": "Uncleared. Private audition only.",
+        "language": "ta"
+      },
+      "level_adjust_db": -3.77,
+      "peak_db": -7.0,
+      "mix_hash": "5dbab59599dbb44671d602373f92c776189999027898c8365b57c22573a760f3",
+      "audio": "SHA256=6a718a248fc3ce290394ea96194ddb5ae6884fcb292e7c4e8b55264178533dee",
+      "publication": false
+    },
+    "music_key": "ta-night",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_001_WEEK_50_V.mp4",
+        "sha256": "5dbab59599dbb44671d602373f92c776189999027898c8365b57c22573a760f3",
+        "frames": 155,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_001_WEEK_50_S.mp4",
+        "sha256": "7fa218caef4ed9ef18c867cd2a2a91cb484e2abdd38db491dfec809fa1b985b7",
+        "frames": 155,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_001_WEEK_50_H.mp4",
+        "sha256": "b1afe5f55b8dad59ba1c863c1bca434d78d91b22f867ab8740b35f8e451dcecc",
+        "frames": 155,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "original": {
+      "id": "TE01",
+      "language": "Telugu",
+      "file": "runs/eight-five-01/preview/TE01/Telugu.mp4",
+      "sha256": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+      "run": "eight-five-01",
+      "seconds": 5.66667,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "0.63–1.26s చెరిపేశావ్ sounds like చెరిపేసావ్. The consonant sounds closer to స than శ on slowed replay. Brand and invitation clear at 4.14–5.53s.",
+      "caption_style": "original yellow highlights",
+      "serial": 2
+    },
+    "mix": {
+      "source": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+      "track": {
+        "title": "Inkem Inkem Inkem Kavale (Instrumental - Violin)",
+        "artist": "King AJ - Ajanthan J",
+        "album": "Inkem Inkem Inkem Kavale (Instrumental - Violin) - Single",
+        "source": "https://music.apple.com/in/album/inkem-inkem-inkem-kavale-instrumental-violin/1736675404?i=1736675405&uo=4",
+        "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/te-sample.m4a",
+        "sha256": "d4b808246271999315ec2139df4feaf22cf8a84994bde718192364bce1921939",
+        "offset": 2,
+        "rights": "Uncleared. Private audition only.",
+        "language": "te"
+      },
+      "level_adjust_db": -21.3,
+      "peak_db": -8.27,
+      "mix_hash": "357dd0c26f29b2047097873e2618ad8bcc75d353bd7da70af7ac2b14ffe1dbd4",
+      "audio": "SHA256=52a6c5d71a7cec625c043d68ac1ad545db05d8a41e601021f56ca5a211ddee7d",
+      "publication": false
+    },
+    "music_key": "te",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_002_WEEK_50_V.mp4",
+        "sha256": "357dd0c26f29b2047097873e2618ad8bcc75d353bd7da70af7ac2b14ffe1dbd4",
+        "frames": 136,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_002_WEEK_50_S.mp4",
+        "sha256": "203406a9d6fbd2cd64946179edb3c8cd0bc6c9c79ea55d312606144877ceff0a",
+        "frames": 136,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_002_WEEK_50_H.mp4",
+        "sha256": "7039b4c7dbe6c2f1a6521c905aa177caa4dbfe402f00e17608c24869c3610991",
+        "frames": 136,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "original": {
+      "id": "KN01",
+      "language": "Kannada",
+      "file": "runs/eight-five-01/preview/KN01/Kannada.mp4",
+      "sha256": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+      "run": "eight-five-01",
+      "seconds": 6.25,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Transcribed with conventional spelling. 0–1.7s ನನ್, ನಾನ್ and ಮಾತಾಡಕ್ and 3.8–4.2s ಇವತ್ are familiar spoken reductions. Meaning and words remain clear. Haima and complete closing invitation audible at 4.56–6.1s.",
+      "caption_style": "original yellow highlights",
+      "serial": 3
+    },
+    "mix": {
+      "source": "b0ad996aebc95714af791c4e10c270aca24041100f0c127cfdadc3fc1ba4ad20",
+      "track": {
+        "title": "Manase Maya (Karaoke)",
+        "artist": "Masala Coffee",
+        "album": "Mundina Nildana (Original Motion Picture Soundtrack)",
+        "source": "https://music.apple.com/in/album/manase-maya-karaoke/1705193287?i=1705193589&uo=4",
+        "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn2-sample.m4a",
+        "sha256": "c7439a5592ada0d5c304caef0a9ee90bdbffd5f57bf9563cf66ee5d6eaa1c926",
+        "offset": 1,
+        "rights": "Uncleared. Private audition only.",
+        "language": "kn"
+      },
+      "level_adjust_db": -21.63,
+      "peak_db": -7.12,
+      "mix_hash": "6808d0d18c2ae21340839d4e5ac531d50455bf0af8996e972c509fd1900d1ce2",
+      "audio": "SHA256=bf635bf3118c07fdf8f3088addba8cc18210ab045de481889d54e5517a95c866",
+      "publication": false
+    },
+    "music_key": "kn2",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_003_WEEK_50_V.mp4",
+        "sha256": "6808d0d18c2ae21340839d4e5ac531d50455bf0af8996e972c509fd1900d1ce2",
+        "frames": 150,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_003_WEEK_50_S.mp4",
+        "sha256": "5e9f10c289940d5e414fe4d363659d902a7b50d2217f529bd54d3a8d6e908df2",
+        "frames": 150,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_003_WEEK_50_H.mp4",
+        "sha256": "52953f5b1a2939eaa875c4d34d2fdb96f8e1fa8b75d8f6cbec98aa5668627aea",
+        "frames": 150,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "original": {
+      "id": "TA01",
+      "language": "Tamil",
+      "file": "runs/pink-five-01/preview/TA01/Tamil.mp4",
+      "sha256": "54961486e932c78c740df35069897a4abd98456c982d6f643b94cd9c389a3274",
+      "run": "pink-five-01",
+      "seconds": 5.70833,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Conversational Tamil throughout. The invitation is clear at 4.14–5.58s.",
+      "caption_style": "pink",
+      "serial": 4
+    },
+    "mix": {
+      "source": "54961486e932c78c740df35069897a4abd98456c982d6f643b94cd9c389a3274",
+      "track": {
+        "title": "Mohini (Karaoke Version)",
+        "artist": "G.V. Prakash Kumar",
+        "album": "Meendum Oru Kadhal Kadhai (Original Motion Picture Soundtrack)",
+        "source": "https://music.apple.com/in/album/mohini-karaoke-version/1072680430?i=1072680566&uo=4",
+        "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-night-sample.m4a",
+        "sha256": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+        "offset": 2,
+        "rights": "Uncleared. Private audition only.",
+        "language": "ta"
+      },
+      "level_adjust_db": -4.71,
+      "peak_db": -5.65,
+      "mix_hash": "3ab14a65bf34e00e8c172a5296a1621ec4e7f7ae77e6fd351e408dda5d6e124d",
+      "audio": "SHA256=fbffa97e410fdd323bd6ecabc8270601792a22813c3e687edb67817196d7be22",
+      "publication": false
+    },
+    "music_key": "ta-night",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_004_WEEK_50_V.mp4",
+        "sha256": "3ab14a65bf34e00e8c172a5296a1621ec4e7f7ae77e6fd351e408dda5d6e124d",
+        "frames": 137,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_004_WEEK_50_S.mp4",
+        "sha256": "7b916738e31ccbb8b4e30651d079bcfb2a761b133ca4ad3690d520a637985e02",
+        "frames": 137,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_004_WEEK_50_H.mp4",
+        "sha256": "0aee7a6ef849e982026e7f557607acbad87bf169b0bd2d40472676a0e90e694f",
+        "frames": 137,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "original": {
+      "id": "KN01",
+      "language": "Kannada",
+      "file": "runs/pink-five-01/preview/KN01/Kannada.mp4",
+      "sha256": "fcea1a0fbba0cbe9d9e3cfa5ba791fc70424550dd604d17b8043ed94accbe932",
+      "run": "pink-five-01",
+      "seconds": 5.41667,
+      "owner_decision": "approved",
+      "qc": "pass",
+      "note": "Conversational reductions ನಂಗೊಂದ್ and ನಕ್ಬಿಡ್ತೀನಿ are intelligible. Haima and invitation clear at 3.70–5.29s.",
+      "caption_style": "pink",
+      "serial": 5
+    },
+    "mix": {
+      "source": "fcea1a0fbba0cbe9d9e3cfa5ba791fc70424550dd604d17b8043ed94accbe932",
+      "track": {
+        "title": "Saaluthillave Karaoke",
+        "artist": "D. Imaan & V.Nagendra Prasad",
+        "album": "Kotigobba 2 (Original Motion Picture Soundtrack)",
+        "source": "https://music.apple.com/in/album/saaluthillave-karaoke/1811998892?i=1811999251&uo=4",
+        "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn-sample.m4a",
+        "sha256": "f3d00c663284c44605595824d414362eaa177a6d9db9089f86e0d9fa31166412",
+        "offset": 2,
+        "rights": "Uncleared. Private audition only.",
+        "language": "kn"
+      },
+      "level_adjust_db": -20.34,
+      "peak_db": -8.56,
+      "mix_hash": "aec25bd06ae9d5b4f2a578b09698cc9f6a528cabb07246326470d2c314673463",
+      "audio": "SHA256=346c6bc8ea2b91aade9493e84866438a1eaea34fd6a381452d4c6f9bbb98373e",
+      "publication": false
+    },
+    "music_key": "kn",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_005_WEEK_50_V.mp4",
+        "sha256": "aec25bd06ae9d5b4f2a578b09698cc9f6a528cabb07246326470d2c314673463",
+        "frames": 130,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_005_WEEK_50_S.mp4",
+        "sha256": "8b61ebd16fcabe0a8e654321e56f23c29a67f998302e6f587153d411aa5e4baf",
+        "frames": 130,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_005_WEEK_50_H.mp4",
+        "sha256": "005c9d7a2ee6cfcee87991dc745b072da3b9bb5f2712cfa679a8c210b9fc69d8",
+        "frames": 130,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "original": {
+      "id": "ML01",
+      "language": "Malayalam",
+      "file": "runs/pink-five-01/preview/ML01/Malayalam.mp4",
+      "sha256": "15d7da14851934fab906afcef1ba73afc42178c9e1c79b58b5d48839f9b31fa1",
+      "run": "pink-five-01",
+      "seconds": 5.83333,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "2.48–3.25s നാണിക്കുമോ sounds closer to നാണിക്കുവോ. 3.92–4.35s ഹൈമയിൽ sounds like ഹൈമേയിൽ. 4.82–5.18s ചെയ്ത് sounds like ഇതു without a clear initial ച. Native review required.",
+      "caption_style": "pink",
+      "serial": 6
+    },
+    "mix": {
+      "source": "15d7da14851934fab906afcef1ba73afc42178c9e1c79b58b5d48839f9b31fa1",
+      "track": {
+        "title": "Pavizha Mazha  Karaoke (from \"Evergreen Malayalam Movie Songs Karaoke\")",
+        "source": "https://music.apple.com/in/album/pavizha-mazha-karaoke-from-evergreen-malayalam-movie/1846126251?i=1846126550&uo=4",
+        "artist": "P. S. Jayhari",
+        "file": "/Users/apple/Documents/CREATIVE AUTOMATION/work/hridhayam-smooth-music-v4-20261209/instrumentals/music-3.m4a",
+        "sha256": "9899e9d187395dd5ae63530b2d5135af33f0033d52a185e49232f7bbd5e7e3ba",
+        "offset": 4,
+        "rights": "Uncleared. Private audition only.",
+        "language": "ml"
+      },
+      "level_adjust_db": -11.54,
+      "peak_db": -8.96,
+      "mix_hash": "4924d8c99de602593286e842fe473ea9458239d45e4245ba76ac92f3db2d84f2",
+      "audio": "SHA256=4f45c9ceb6cf9c1b5a1ea9cc7a28d96c0997c9da3c40e2c53d8e0aef43ceb60f",
+      "publication": false
+    },
+    "music_key": "ml",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_006_WEEK_50_V.mp4",
+        "sha256": "4924d8c99de602593286e842fe473ea9458239d45e4245ba76ac92f3db2d84f2",
+        "frames": 140,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_006_WEEK_50_S.mp4",
+        "sha256": "f5509d1c626d2199018d0cbbae0504444f741af70cded5ace92a03682de54c00",
+        "frames": 140,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_006_WEEK_50_H.mp4",
+        "sha256": "6e3ad2303b1f4c42c3e4498b1a314c7b97df40fbff8c564d6457fbaaab4c7354",
+        "frames": 140,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "original": {
+      "id": "HI01",
+      "language": "Hindi",
+      "file": "runs/pink-five-01/transcribed/HI01/Hindi.mp4",
+      "sha256": "87ced322def4bb96b835bef6d86e82da8d46db15d26efd957d6d26d195d90732",
+      "run": "pink-five-01",
+      "seconds": 5.58333,
+      "owner_decision": "approved",
+      "qc": "hold",
+      "note": "Blind transcription and slowed replay confirm plural एक्सप्रेशन्स at approximately 3.0–3.6s. The script says एक्सप्रेशन. Pronunciation is otherwise clear, including the brand and closing question.",
+      "caption_style": "pink",
+      "serial": 7
+    },
+    "mix": {
+      "source": "87ced322def4bb96b835bef6d86e82da8d46db15d26efd957d6d26d195d90732",
+      "track": {
+        "title": "Tum Hi Ho (Instrumental)",
+        "artist": "Mithoon",
+        "album": "Bollywood Unplugged",
+        "source": "https://music.apple.com/in/album/tum-hi-ho-instrumental/1168269706?i=1168269721&uo=4",
+        "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/hi-sample.m4a",
+        "sha256": "698d3622ec0d108231dacc5337ab6724ece71278b4c687d9fefcf3336e59aca1",
+        "offset": 4,
+        "rights": "Uncleared. Private audition only.",
+        "language": "hi"
+      },
+      "level_adjust_db": -18.49,
+      "peak_db": -6.15,
+      "mix_hash": "fc62bccd71acafdf108d160ae179c90a373b5e53467addc54783c9743ab2260e",
+      "audio": "SHA256=b211f07a3f21f3e9c9de3731438b954891c515783a6d8343c22093fb732f73a0",
+      "publication": false
+    },
+    "music_key": "hi",
+    "exports": [
+      {
+        "file": "private-01/9x16/HY_007_WEEK_50_V.mp4",
+        "sha256": "fc62bccd71acafdf108d160ae179c90a373b5e53467addc54783c9743ab2260e",
+        "frames": 134,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "private-01/1x1/HY_007_WEEK_50_S.mp4",
+        "sha256": "1b811cc1af2b851626ea44a901070783e5c0ef4698e30b2cdc89ad687197fea4",
+        "frames": 134,
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "file": "private-01/16x9/HY_007_WEEK_50_H.mp4",
+        "sha256": "e124ee7f2133390da95a7b120a2dcad45875c1781ef9f94eb339bfec93a8f61d",
+        "frames": 134,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  }
+]

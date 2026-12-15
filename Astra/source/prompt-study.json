@@ -1,0 +1,575 @@
+{
+  "archive_job_count": 1000,
+  "old_image_jobs": 12236,
+  "old_excerpt_count": 6726,
+  "full_count": 26,
+  "excerpt_count": 39,
+  "unique_full": 17,
+  "median_length": 3396.0,
+  "repeated_groups": [
+    [
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R032",
+      "R033",
+      "R034",
+      "R035",
+      "R036"
+    ],
+    [
+      "R014",
+      "R015"
+    ]
+  ],
+  "mentions": {
+    "camera": 24,
+    "match_language": 19,
+    "skin_detail": 19,
+    "fabric": 20,
+    "framing": 21,
+    "environment": 20,
+    "light": 26,
+    "explicit_face_shape": 13,
+    "expression": 10
+  },
+  "rows": [
+    {
+      "id": "R002",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R003",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R004",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R005",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R010",
+      "scope": "full",
+      "characters": 5757,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R014",
+      "scope": "full",
+      "characters": 5260,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R015",
+      "scope": "full",
+      "characters": 5260,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R018",
+      "scope": "full",
+      "characters": 766,
+      "first_mentions": [
+        "skin_detail",
+        "camera",
+        "match_language",
+        "light",
+        "explicit_face_shape",
+        "framing"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R023",
+      "scope": "full",
+      "characters": 1352,
+      "first_mentions": [
+        "camera",
+        "explicit_face_shape",
+        "framing",
+        "environment",
+        "light",
+        "expression",
+        "fabric",
+        "skin_detail"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R026",
+      "scope": "full",
+      "characters": 758,
+      "first_mentions": [
+        "explicit_face_shape",
+        "expression",
+        "fabric",
+        "framing",
+        "camera",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R027",
+      "scope": "full",
+      "characters": 739,
+      "first_mentions": [
+        "explicit_face_shape",
+        "environment",
+        "expression",
+        "fabric",
+        "framing",
+        "camera",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R032",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R033",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R034",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R035",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R036",
+      "scope": "full",
+      "characters": 5220,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "fabric",
+        "framing",
+        "environment",
+        "light"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R043",
+      "scope": "full",
+      "characters": 545,
+      "first_mentions": [
+        "expression",
+        "camera",
+        "match_language",
+        "skin_detail",
+        "light",
+        "explicit_face_shape"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R044",
+      "scope": "full",
+      "characters": 654,
+      "first_mentions": [
+        "explicit_face_shape",
+        "match_language",
+        "light",
+        "environment"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R056",
+      "scope": "full",
+      "characters": 1180,
+      "first_mentions": [
+        "explicit_face_shape",
+        "expression",
+        "fabric",
+        "environment",
+        "camera",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R067",
+      "scope": "full",
+      "characters": 1415,
+      "first_mentions": [
+        "camera",
+        "fabric",
+        "expression",
+        "framing",
+        "light",
+        "explicit_face_shape"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R068",
+      "scope": "full",
+      "characters": 680,
+      "first_mentions": [
+        "explicit_face_shape",
+        "camera",
+        "light",
+        "match_language"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R082",
+      "scope": "full",
+      "characters": 4725,
+      "first_mentions": [
+        "camera",
+        "match_language",
+        "skin_detail",
+        "expression",
+        "fabric",
+        "framing",
+        "environment",
+        "explicit_face_shape",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R083",
+      "scope": "full",
+      "characters": 2067,
+      "first_mentions": [
+        "camera",
+        "environment",
+        "match_language",
+        "framing",
+        "expression",
+        "fabric",
+        "light",
+        "skin_detail"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R084",
+      "scope": "full",
+      "characters": 724,
+      "first_mentions": [
+        "camera",
+        "explicit_face_shape",
+        "match_language",
+        "expression",
+        "light",
+        "skin_detail",
+        "environment",
+        "framing"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R085",
+      "scope": "full",
+      "characters": 603,
+      "first_mentions": [
+        "explicit_face_shape",
+        "expression",
+        "light"
+      ],
+      "image_inputs": 0
+    },
+    {
+      "id": "R098",
+      "scope": "full",
+      "characters": 1101,
+      "first_mentions": [
+        "camera",
+        "explicit_face_shape",
+        "light",
+        "environment",
+        "framing",
+        "skin_detail",
+        "fabric"
+      ],
+      "image_inputs": 1
+    },
+    {
+      "id": "R148",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R160",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R167",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R169",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R170",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R179",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R193",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R195",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R196",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R204",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R206",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R216",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R218",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R220",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R236",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R253",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R270",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R280",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R283",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R290",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R291",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R292",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R293",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R295",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R300",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R314",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R316",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R327",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R336",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R337",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R339",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R352",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R355",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R360",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R384",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R388",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R434",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R440",
+      "scope": "excerpt"
+    },
+    {
+      "id": "R459",
+      "scope": "excerpt"
+    }
+  ]
+}

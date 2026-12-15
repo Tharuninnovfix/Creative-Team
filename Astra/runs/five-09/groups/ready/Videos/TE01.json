@@ -1,0 +1,19 @@
+{
+  "source": "72f69e9ea3730ff7af79f5c600fca7ac8528f6a2df49245a6d8f5be6baa9e014",
+  "track": {
+    "title": "Inkem Inkem Inkem Kavale (Instrumental - Violin)",
+    "artist": "King AJ - Ajanthan J",
+    "album": "Inkem Inkem Inkem Kavale (Instrumental - Violin) - Single",
+    "source": "https://music.apple.com/in/album/inkem-inkem-inkem-kavale-instrumental-violin/1736675404?i=1736675405&uo=4",
+    "file": "/private/tmp/astra-look-xt6r0dby/Astra/cache09/te-sample.m4a",
+    "sha256": "d4b808246271999315ec2139df4feaf22cf8a84994bde718192364bce1921939",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "te"
+  },
+  "level_adjust_db": -25.66,
+  "peak_db": -10.08,
+  "mix_hash": "1d43aafbb11e9b922e477c83d355c000d8d454a75b7b207d7f245d923bf4bbf0",
+  "audio": "SHA256=5efb6e38d000fc68668192cbafccf1cc494bc7c5a5368385bfa00b07da61a32a",
+  "publication": false
+}

@@ -1,0 +1,43 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "demo-five-01/hi-001",
+      "id": "HI01",
+      "version": "e027b1571fceafe37b47bc4cf342a85d29253e5ead6aeec1ef63162f00426e14",
+      "lang": "hi",
+      "parts": [
+        "उफ़, फिर से सेल्फ़ी?",
+        "हायमा पे वीडियो कॉल करें?",
+        "मुझे पोज़ से पहले वाली मुस्कान देखनी है।"
+      ],
+      "roman": "Uff, phir se selfie? Haima pe video call karein? Mujhe pose se pehle waali muskaan dekhni hai.",
+      "invitation": "हायमा पे वीडियो कॉल करें?",
+      "limit": 10,
+      "check": "Keep tum or aap consistent. Check agreement with the actual speaker, especially when quoting another voice.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false
+    }
+  ]
+}

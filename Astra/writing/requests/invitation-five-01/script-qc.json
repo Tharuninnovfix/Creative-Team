@@ -1,0 +1,42 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "39d78c3bf55d831a89fe026d3b7ac0aae8f131c46234a97e37b5c4b8a673ce6f",
+      "decision": "pass",
+      "note": "The bedtime urge to chat leads naturally to her suddenly remembering all the gossip. The short invitation gives those stories a listener. Check for an early finish on playback."
+    },
+    {
+      "id": "TE01",
+      "version": "6fb50b494e2ed201dc0f0ae42f85c2feb6ff5547498d4f95d29abf372f896134",
+      "decision": "pass",
+      "note": "A text leaves her tone ambiguous. Her second సరే deliberately demonstrates how hearing her smile resolves it. Keep that smile audible."
+    },
+    {
+      "id": "KN01",
+      "version": "80058bcad8466a39d49d1e4fc2a563c977249b6f0b3e52b609d961a090002ebd",
+      "decision": "pass",
+      "note": "She turns his possible shyness into a playful admission about asking his name. The invitation lets him take the first step."
+    },
+    {
+      "id": "ML01",
+      "version": "5b96ce8f9824a64972885d5a0733f317d86b2e9d59ce50835eaaf639c81ac1d3",
+      "decision": "pass",
+      "note": "Five minutes becomes a teasing confession about losing track of time. Carry the rhetorical question straight into her answer and check the longer middle phrase for rushing."
+    },
+    {
+      "id": "HI01",
+      "version": "1ef12fa432dbe3703b4c44fd4559bd13767cabb18fa22dd02a4e0c78058de4f1",
+      "decision": "pass",
+      "note": "The boss impression makes a specific, playful exception to her refusal of office talk. Connect the conditional clause to her reaction without waiting for a reply. Check that the close retains room."
+    }
+  ],
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "fc8e68d653903cbf07f093006d467c4c69f04c0c39cfb07744140268e70e7b0a"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

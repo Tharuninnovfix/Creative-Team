@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "eight-five-01/kn-001",
+      "id": "KN01",
+      "version": "dd9dd94b4f2e17bd7f1a1e5e27ed384b8c5239c942b3ee52c0461d277ba2b011",
+      "lang": "kn",
+      "parts": [
+        "ನನ್ನ ಹೆಸ್ರು ಮೌನ.",
+        "ನಾನು ಮಾತಾಡೋಕೆ ಶುರು ಮಾಡಿದ್ರೆ ಹೆಸ್ರು ತಪ್ಪಿಟ್ಟಿದ್ದಾರೆ ಅಂತೀರಾ!",
+        "ಇವತ್ತು ಸಂಜೆ ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+      ],
+      "roman": "Nanna hesru Mouna. Naanu maataadoke shuru maadidre hesru tappittiddaare anteeraa! Ivattu sanje Haimaadalli video call maadonvaa?",
+      "invitation": "ಇವತ್ತು ಸಂಜೆ ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+      "limit": 8,
+      "check": "Check the address and verb ending together. Preserve natural Kannada contractions. Read every borrowed word in context.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

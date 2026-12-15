@@ -1,0 +1,72 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "90ff5b735fa1cf1037e02e41ef391c4fbb6319257dc97346fe516e89af9df97c",
+      "note": "The slow final hour of a night shift makes her invitation feel timely. Keep the long opening fluid.",
+      "decision": "pass"
+    },
+    {
+      "id": "TE01",
+      "version": "e08177416d9407901f53d8d01b2f39781cbd2ee55902c6a12614e07ac91376c1",
+      "note": "The repeated రేపు is the joke. Her preference for talking now resolves it. Preserve the closing syllables.",
+      "decision": "pass"
+    },
+    {
+      "id": "KN02",
+      "version": "cd8374ec3978ce69ebfaa728135a4173ce647e0a5054aee10dd522c30b9e6b68",
+      "note": "The final-ball reaction exposes her hidden enthusiasm. Asking his team gives him a clear answer to bring to Haima.",
+      "decision": "pass"
+    },
+    {
+      "id": "HI01",
+      "version": "ea9e9ca1e27b1655d7d39036cb383b2a1e53477525f34afe5438831e2be8aaba",
+      "note": "Hearing her own name in a familiar dialect makes the homesickness specific. The invitation follows naturally.",
+      "decision": "pass"
+    },
+    {
+      "id": "HI02",
+      "version": "38c07ee932acea90a7b390e009e139afde2e0490c52fa6b8187969a91b82c846",
+      "note": "Her offer to listen answers the unwanted lecture directly. Keep the opening moving without waiting for a reply.",
+      "decision": "pass"
+    },
+    {
+      "id": "TA02",
+      "version": "dadd2f7f74664062d061bc6911790e8da7758f69407cbc5950142770207350a6",
+      "decision": "pass",
+      "note": "The straight-face challenge now earns one invitation. Keep the teasing delivery connected."
+    },
+    {
+      "id": "TE02",
+      "version": "3dce224cfc8343765cc50f26804de098565e935ca66cc5a50de68559236b7df9",
+      "decision": "pass",
+      "note": "The two personality choices are clear. The repeated అమ్మాయి ఇష్టమా is deliberate. Check that the second choice stays intelligible."
+    },
+    {
+      "id": "KN01",
+      "version": "2ff23dcaccf261b79ef6e8dd6edd6b2ae87f7431457b23aa2156a297b5e35767",
+      "decision": "pass",
+      "note": "The difficult ending of ಮಳೆ explains her playful offer to switch words. Preserve the retroflex ಳ in both ಮಳೆ and ಳೆ on playback."
+    },
+    {
+      "id": "ML01",
+      "version": "1c1d52f5a5e721e3dbb90df4956a810c047770615e4d3f24bbf9ed3d78fc153a",
+      "decision": "pass",
+      "note": "She volunteers her own mishap before asking him to talk. Keep the laugh cue spoken without adding an actual laughter break."
+    },
+    {
+      "id": "ML02",
+      "version": "b23a66404e61f3152e352547274f9e3bf331fc761b84fb228db622934137674d",
+      "decision": "pass",
+      "note": "The evening call to her mother grounds the accent reveal. Only one invitation remains."
+    }
+  ],
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "eccc9ca578868fc9b09b4df4657774970a08824ad0a14cd1f598956f91553ea7"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "ta-night-08/ta-001",
+      "id": "TA01",
+      "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+      "lang": "ta",
+      "parts": [
+        "என்னைப் பார்த்ததும் உனக்கு முதல்ல என்ன தோணுச்சு?",
+        "யோசிச்சு அழகா சொல்ல வேண்டாம். சட்டுன்னு மனசுல வந்த அந்த ஒரு வார்த்தை போதும்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "roman": "Ennaip paarthadhum unakku modhalla enna thonuchu? Yosichu azhagaa solla vendaam. Sattunnu manasula vandha andha oru vaarthai podhum. Haimaala pesalaamaa?",
+      "invitation": "ஹைமால பேசலாமா?",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

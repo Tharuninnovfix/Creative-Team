@@ -1,0 +1,107 @@
+{
+  "energy": {
+    "first_ms": 40,
+    "longest_low_ms": 180,
+    "tail_ms": 130
+  },
+  "kept_frames": [
+    [
+      11,
+      43
+    ],
+    [
+      62,
+      85
+    ],
+    [
+      93,
+      136
+    ],
+    [
+      147,
+      185
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 5.66667,
+  "cut_seconds": 1.33333,
+  "times": [
+    [
+      0,
+      1.39
+    ],
+    [
+      1.39,
+      2.37
+    ],
+    [
+      2.37,
+      3.14
+    ],
+    [
+      3.14,
+      4.16
+    ],
+    [
+      4.16,
+      5.67
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 1033,
+      "dark": 1300
+    },
+    {
+      "frame": 16,
+      "bright": 1044,
+      "dark": 1306
+    },
+    {
+      "frame": 45,
+      "bright": 537,
+      "dark": 506
+    },
+    {
+      "frame": 66,
+      "bright": 804,
+      "dark": 711
+    },
+    {
+      "frame": 87,
+      "bright": 922,
+      "dark": 953
+    },
+    {
+      "frame": 117,
+      "bright": 1446,
+      "dark": 1694
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "cool": 0.12
+  },
+  "source": "2c33be7c279efb508a50fa0f9aaff75a9ff43b9264f0dc4d33c9aa29d9b1bd6e",
+  "job": "90411733-0d63-4426-b904-1d339e952bea",
+  "image_job": "9a0a28d3-a675-4877-b765-32fcee203ed1",
+  "version": "d97c7d5eb029c67347a7af4dfc2b190b71aa7f9a0eb04aabcb22b5df8e679913",
+  "audio": "SHA256=6405c8a555952fa7dbc5d6d4093618a81a6e337a214575c20a9e4530733e43db",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.33333,
+  "phrases": [
+    "మెసేజ్ ఎందుకు చెరిపేశావ్?",
+    "నాకూ సిగ్గే,",
+    "అందుకే ఈసారి",
+    "నేనే అడిగేస్తున్నా.",
+    "హైమాలో వీడియో కాల్ చేద్దామా?"
+  ],
+  "output": "Telugu.mp4",
+  "sha256": "1a629b54f3da49981b4464e5ed84c41fafdd340e5396ab07397e3c16db7d29cd",
+  "state": "Private QC edit only. Speech holds retained."
+}

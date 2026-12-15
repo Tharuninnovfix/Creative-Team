@@ -1,0 +1,19 @@
+{
+  "source": "bf777905ff95e994dc7b66d253522ddbab6c9095f9a578e7b93f23d6276e413c",
+  "track": {
+    "title": "Pothavillaye Karaoke",
+    "artist": "N/A, Madhan Karky & D. Imaan",
+    "album": "Mudinja Ivana Pudi (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/pothavillaye-karaoke/1816941403?i=1816942276&uo=4",
+    "file": "/private/tmp/astra-look-xt6r0dby/Astra/cache09/ta-extra-sample.m4a",
+    "sha256": "606ef3a94a61102e98b095358f74792f54d6e96db75e88196b384397e868a1ff",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "ta"
+  },
+  "level_adjust_db": -17.25,
+  "peak_db": -7.64,
+  "mix_hash": "b9a28c52fdf582ef61a08d2ac6cdf438db4beabd78d227c67a7f7e9c4150e229",
+  "audio": "SHA256=2f0877c447052110ea15b22ef65ed137cb7db7a724b27b69b3e36680a5560f4d",
+  "publication": false
+}

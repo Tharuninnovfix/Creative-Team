@@ -1,0 +1,10 @@
+{
+  "name": "conversation-te-02b",
+  "app": "Haima",
+  "audience": "Adult male Telugu listener",
+  "objective": "Fresh Haima preview. A simple direct Telugu conversation with one unhurried invitation in eight seconds.",
+  "limit": 8,
+  "split": {
+    "te": 1
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-04/ta-001",
+    "context": "c360d689f8c6f4b53b412cc22dacb0ba470f7b485c9b420c90b9425b4b13ae20",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "A little less formal",
+    "parts": [
+      "உங்களை நீங்கன்னு கூப்பிடவா, இல்ல நீன்னு கூப்பிடவா?",
+      "நீங்கன்னு சொன்னா கொஞ்சம் தூரமா இருக்கு. நீன்னு சொன்னா உங்க முகத்துல ஒரு சிரிப்பு வருமே!",
+      "ஹைமால பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Ungala neengannu koopidavaa, illa neennu koopidavaa? Neengannu sonnaa konjam dhooramaa irukku. Neennu sonnaa unga mugathula oru sirippu varume! Haimaala pesalaamaa?",
+    "source": [
+      "TAM-09",
+      "TAM-08"
+    ],
+    "version": "15241135e234c3d43fbf987eebbf705a1a62406dca0f3b266ac485eaebf7ae7b",
+    "flags": [],
+    "words": 20,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-B0458",
+      "similarity": 0.087,
+      "coverage": 0.117,
+      "exact": false
+    },
+    "variant_coverage": 0.052
+  }
+]

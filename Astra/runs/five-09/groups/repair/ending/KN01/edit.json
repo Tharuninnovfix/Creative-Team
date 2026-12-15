@@ -1,0 +1,20 @@
+{
+  "source": "d481bf5f1929fbf0a1cb73ebf7e7134059b1826caf1e54fbe371b2aaa7adbab7",
+  "kept_samples_48k": [
+    [
+      2000,
+      104000
+    ],
+    [
+      112000,
+      290000
+    ],
+    [
+      300960,
+      384960
+    ]
+  ],
+  "video_stream": "SHA256=516b9fbbfad6f2faf35c1e25a8d2acecb26bef7c7ca4764e9d03c073367128f2",
+  "audio_advance_for_final_phrase_ms": 20,
+  "reason": "Keep the release of the recorded last vowel. Start the last segment 20 ms later inside the existing silence and retain 20 ms more original sound without extending the picture or changing speed."
+}

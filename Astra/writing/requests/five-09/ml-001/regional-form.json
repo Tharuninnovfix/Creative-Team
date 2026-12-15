@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "five-09/ml-001",
+      "id": "ML01",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "lang": "ml",
+      "parts": [
+        "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി.",
+        "തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ?",
+        "ഹൈമയിൽ സംസാരിക്കാമോ?"
+      ],
+      "roman": "Enikkaanennu karuthi njaanum kai veeshi. Thirinju nokkiyappozhaa manassilaaye, ente purakilulla aalkkaa! Ninakkum ingane pattiyittundo? Haimayil samsaarikkaamo?",
+      "invitation": "ഹൈമയിൽ സംസാരിക്കാമോ?",
+      "limit": 8,
+      "check": "Pick the listener relationship first. Read the connected sounds between words and leave room for the last syllable.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

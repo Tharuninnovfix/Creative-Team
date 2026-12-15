@@ -1,0 +1,34 @@
+[
+  {
+    "round": "ta-night-08/ta-001",
+    "context": "2f6b00f41ea9938d8c220726f67ce16fe23d52188557a75329cc770fc2f53a2e",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "முதல் வார்த்தை",
+    "parts": [
+      "என்னைப் பார்த்ததும் உனக்கு முதல்ல என்ன தோணுச்சு?",
+      "யோசிச்சு அழகா சொல்ல வேண்டாம். சட்டுன்னு மனசுல வந்த அந்த ஒரு வார்த்தை போதும்.",
+      "ஹைமால பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Ennaip paarthadhum unakku modhalla enna thonuchu? Yosichu azhagaa solla vendaam. Sattunnu manasula vandha andha oru vaarthai podhum. Haimaala pesalaamaa?",
+    "source": [
+      "TAM-01",
+      "TAM-16"
+    ],
+    "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+    "flags": [],
+    "words": 19,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-B0463",
+      "similarity": 0.108,
+      "coverage": 0.318,
+      "exact": false
+    },
+    "variant_coverage": 0.048
+  }
+]

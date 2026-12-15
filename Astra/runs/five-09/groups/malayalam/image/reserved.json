@@ -1,0 +1,54 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "malayalam",
+    "ids": [
+      "ML01"
+    ],
+    "cap": 28,
+    "per_item": 28,
+    "permission": "Owner requests redo following blocked job with no payment entered. One complete replacement using the confirmed payment entries. No ledger refund assumed as observed.",
+    "video_resolution": "1080p",
+    "writing_request": "five-09",
+    "batch_cap": 168,
+    "prior_cost": 124
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "ML01",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "kind": "image",
+      "cues": [
+        "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി.",
+        "തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ?",
+        "ഹൈമയിൽ സംസാരിക്കാമോ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Adult woman, 23, in the approved berry short-sleeved day dress. Broad square neckline with distinct corners and a straight, moderately lowered edge showing natural cleavage. Secure opaque fitted bodice, no plunge or inset. Long braid behind the shoulder. Stand comfortably upright in the cool-lit Kerala family room at night. Center her expressive face at eye level, with minimal headroom and both hips visible. Capture an amused, conversational expression as the first word begins. A curvy, defined-waist silhouette with a full supported bust and rounded hips on a medium frame. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Keep both eyes clear and connected to the lens, brows soft, cheeks textured and jaw relaxed. Favour a calm, attentive gaze or a hint of an uneven smile while the first sound forms. A slight head angle is optional. Keep the mouth free to speak. The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face. Fictional adult Malayalam speaker. Face: short heart-shaped face, broad, softly defined cheekbones, large dark eyes and a slight lift in the left brow, a softly curved profile, a distinct central dip in the upper lip, a softly rounded chin. Hair and styling: long low braid with a loose crown, a terracotta tint and slim geometric studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Cast a fresh fictional adult Indian woman with a naturally fair complexion, expressive eyes and softly defined brows. Use subtle eye definition, a natural lip tint and visible skin texture. Let the eyes carry the warmth. Vary facial proportions and smile shape. No skin whitening, overexposure or smoothing. Relaxed, real Indian family room, dark timber window. No text or props."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "digest": "6f51f4964ce6547b0d1f22509c0d89bc077df4f9becb0597ef587438a4585ef4",
+      "model": "nano_banana_pro",
+      "credits_exact": 2,
+      "quote_ref": "quote:J4g6okD8lwCJOnlp20CyfA",
+      "provider_quote": {
+        "cost": {
+          "credits": 2,
+          "credits_exact": 2
+        },
+        "quote_ref": "quote:J4g6okD8lwCJOnlp20CyfA"
+      }
+    }
+  ],
+  "total": "2"
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "round": "ten-03/te-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "TE01",
+    "lang": "te",
+    "title": "What does tomorrow mean",
+    "parts": [
+      "రేపు మాట్లాడదాం అంటే ఏ రేపో ఎప్పుడైనా ఆలోచించావా?",
+      "మా ఫ్రెండ్స్‌కి ఆ రేపు ఎప్పటికీ రాదు. నాకైతే నీతో ఇప్పుడే మాట్లాడాలని ఉంది.",
+      "హైమాలో మాట్లాడదామా?"
+    ],
+    "callpart": 2,
+    "roman": "Repu maatlaadadaam ante e repo eppudainaa aalochinchaavaa? Maa friends ki aa repu eppatikee raadu. Naakaithe neetho ippude maatlaadaalani undi. Haimālo maatlaadadaamaa?",
+    "source": [
+      "TEL-15",
+      "TEL-11"
+    ],
+    "version": "e08177416d9407901f53d8d01b2f39781cbd2ee55902c6a12614e07ac91376c1",
+    "flags": [],
+    "words": 20,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TE-B0134",
+      "similarity": 0.152,
+      "coverage": 0.316,
+      "exact": false
+    },
+    "variant_coverage": 0.111
+  },
+  {
+    "round": "ten-03/te-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "TE02",
+    "lang": "te",
+    "title": "Choose who begins",
+    "parts": [
+      "మొదటి ప్రశ్న నీదా నాదా? సరే నాదే అనుకుందాం.",
+      "నీకు నాలా గలగలా మాట్లాడే అమ్మాయి ఇష్టమా లేక సిగ్గుపడే అమ్మాయి ఇష్టమా?",
+      "హైమాలో చెప్తావా?"
+    ],
+    "callpart": 2,
+    "roman": "Modati prashna needaa naadaa? Sare naade anukundaam. Neeku naalaa galagalaa maatlaade ammaayi ishtamaa leka siggupade ammaayi ishtamaa? Haimālo chepthaavaa?",
+    "source": [
+      "TEL-04",
+      "TEL-15"
+    ],
+    "version": "3dce224cfc8343765cc50f26804de098565e935ca66cc5a50de68559236b7df9",
+    "flags": [],
+    "words": 19,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "external-ASR",
+      "id": "COMP-34dc1c35e998814d2abbff1c",
+      "similarity": 0.053,
+      "coverage": 0.106,
+      "exact": false
+    },
+    "variant_coverage": 0.076
+  }
+]

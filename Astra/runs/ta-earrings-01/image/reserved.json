@@ -1,0 +1,44 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ta-earrings-01",
+    "ids": [
+      "TA01"
+    ],
+    "permission": "Approve 34.5 credits for 1080p",
+    "cap": 34.5,
+    "per_item": 32.5,
+    "video_resolution": "1080p",
+    "no_retries": true
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+      "kind": "image",
+      "cues": [
+        "தோடா, ஜிமிக்கியா?",
+        "ரெண்டும்னு சொன்னா இப்படியே கிளம்பிடுவேன்!",
+        "ஹைமால வீடியோ கால் பண்ணி நீயே சொல்லேன்."
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Capture an unposed instant already in motion. Real phone optics, eyes and lashes in focus, defined lip edges and fabric weave, ordinary pores and fine flyaways. Show a specific everyday activity, a practical light source with consistent shadows and a readable lived-in background. No beauty smoothing, plastic highlights, synthetic blur or posed catalogue smile. Vertical 9:16 eye-level phone photograph, medium, head through waist. An original 23-year-old adult Tamil woman in her Chennai apartment getting ready at night, looking straight into the lens as she begins to ask a question. The visual joke must read instantly. On the viewer’s LEFT ear a single flat round gold stud flush to the lobe. On the viewer’s RIGHT ear a single conspicuous 4 cm antique-gold jhumka with a flared filigree bell and tiny gold bead fringe. Exactly these two mismatched earrings, no hoops. Both ears fully visible against clear space. High curly ponytail swept back behind both ears, loose edges at the forehead. Medium-deep warm brown complexion, compact round face, subtle hollows below soft cheeks, close-set expressive dark eyes with light mascara, delicate nose bridge and fuller tip, broad lower lip and softly pointed chin. A slight questioning head tilt, lips parted in speech, relaxed posture, naturally full curves and softly defined waist. Opaque lined onyx satin cowl cami with matching relaxed shorts and fine contrast waist stitching. A shaded lamp beside the phone on viewer left lights her eyes and gives soft gold glints, with pale wall bounce on the opposite cheek. Dim teak dresser behind her with a folded dupatta and open jewellery box. Keep the satin edges distinct. No mirror, text or logos."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:Xlo00vH9NkBOu_Ru8I99Mg",
+      "credits_exact": 2,
+      "digest": "74d41bcd477fac32b4ce3dcdb00c58771f89f1fd91832375672c71b641091957"
+    }
+  ],
+  "total": "2"
+}

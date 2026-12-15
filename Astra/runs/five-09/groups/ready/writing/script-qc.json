@@ -1,0 +1,30 @@
+{
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "9220455a4f9f806b59763eb403541889a663030d1aa2f10c9ec3397cca7195b0"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "d49ea4905d1aa3e56032c56cab953339ba35803e58afef595efbae53718d7643"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "8f146588aed14e6aa78a0976bb479cf3299070fb8a457aefb11d7264a18d208c",
+      "decision": "pass",
+      "note": "The familiar அப்புறம் when reluctant to hang up earns her admission that she just wants to hear the voice. The echo is intentional, the invitation personal and the Roman reading consistent. Keep the short sentences connected. Text only, timing unverified."
+    },
+    {
+      "id": "TE01",
+      "version": "95264041f40f82da91bffa893445a012eeef6928a1044c8885bc68340073f45e",
+      "decision": "pass",
+      "note": "Her admission answers the challenge and gives them a reason to find out who laughs first. The extra command is gone. Roman reading matches. Text only, timing unverified."
+    },
+    {
+      "id": "HI01",
+      "version": "2a6c97c9293953f0121899de99fbab9359e553bd109d0fce40978027a5af5008",
+      "decision": "pass",
+      "note": "The late-night question now flows directly into the reciprocal naming game. असली नाम बाद में lands the joke and hearing his voice gives her a reason to invite him. Roman reading matches. Text only, timing unverified."
+    }
+  ]
+}

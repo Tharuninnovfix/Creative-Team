@@ -1,0 +1,19 @@
+{
+  "image": {
+    "credits": 2,
+    "quoted_model": "nano_banana_pro",
+    "job": "0a67dd39-c427-460e-bf86-09635427878d",
+    "verified_model": "nano_banana_pro",
+    "ref": "quote:XRKdSeqrEcB3QxuAEZTsJA"
+  },
+  "video": {
+    "credits": 26,
+    "quoted_model": "gemini_omni_flash_1_2",
+    "job": "0e8cff52-2cc4-4ba4-8239-29934bbadb74",
+    "verified_model": "gemini_omni_flash_1_2",
+    "ref": "quote:0s_JtCzpuGFSuJvuqNx13g"
+  },
+  "total": 28,
+  "retries": 0,
+  "scope": "One Tamil private preview. No publication."
+}

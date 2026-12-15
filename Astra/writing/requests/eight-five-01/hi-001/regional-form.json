@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "eight-five-01/hi-001",
+      "id": "HI01",
+      "version": "6ea9810c9656a5cc0119e020cd7553f4d71aed8a8093e1e94f5b1608c68c28ac",
+      "lang": "hi",
+      "parts": [
+        "दो बज गए, तीन बार तकिया पलट चुकी हूँ!",
+        "हायमा पे वीडियो कॉल करें?",
+        "जिसने पहले जम्हाई ली, वो हारा!"
+      ],
+      "roman": "Do baj gaye, teen baar takiya palat chuki hoon! Haima pe video call karein? Jisne pehle jamhaai li, woh haara!",
+      "invitation": "हायमा पे वीडियो कॉल करें?",
+      "limit": 8,
+      "check": "Keep tum or aap consistent. Check agreement with the actual speaker, especially when quoting another voice.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

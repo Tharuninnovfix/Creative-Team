@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Tamil Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.68,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}என்னைக்{\1c&HFFFFFF&} கிண்டல்
+Dialogue: 0,0:00:00.68,0:00:01.56,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}பண்ணணும்னு{\1c&HFFFFFF&} தோணுதா?
+Dialogue: 0,0:00:01.56,0:00:02.44,Spoken,,0,0,0,,{\fs98}நான் {\1c&HAD66FF&}சீரியஸா{\1c&HFFFFFF&} முகத்தை
+Dialogue: 0,0:00:02.44,0:00:03.58,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}வச்சுக்க{\1c&HFFFFFF&}\Nமுயற்சி பண்றேன்.
+Dialogue: 0,0:00:03.58,0:00:04.20,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}எவ்வளவு{\1c&HFFFFFF&} நேரம்
+Dialogue: 0,0:00:04.20,0:00:05.05,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}தாங்குறேன்னு{\1c&HFFFFFF&} பாப்போம்.
+Dialogue: 0,0:00:05.05,0:00:06.21,Spoken,,0,0,0,,{\fs98}{\1c&HAD66FF&}ஹைமால{\1c&HFFFFFF&} பேசலாமா?

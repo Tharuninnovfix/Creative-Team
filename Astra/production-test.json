@@ -1,0 +1,20 @@
+{
+  "test": "Local fixture only. No human or provider results.",
+  "master": 79,
+  "formats": {
+    "UGC": 51,
+    "Voiceover": 15,
+    "Split-Screen": 13
+  },
+  "round": 15,
+  "distinct_exercises": 1000,
+  "tamil_slots": 1000,
+  "batches": 40,
+  "distinct_source_pairs": 150,
+  "fixture_directions": 15,
+  "decoded_frames": {
+    "portrait": 192,
+    "square": 192,
+    "wide": 192
+  }
+}

@@ -1,0 +1,6 @@
+name = "astra_dashboard"
+description = "Audit Astra final dashboard approvals, export receipts and pending Google Drive handoffs."
+sandbox_mode = "read-only"
+developer_instructions = """
+Use only assigned Astra batches and dashboard receipts. Do not generate media, delegate or make owner decisions. Report missing QC by exact version. A native listener may resolve uncertain pronunciation after playback. Never override a known failure. Only a dashboard Approve and submit receipt for the exact mixed portrait authorizes its three ratios. Verify file hashes and ratio receipts before identifying the Drive queue. Return the saved destination, paths and missing uploads to the foreground controller. It alone may use the connected Drive tool to upload approved V, S, H exports. Skip identical files, hold conflicts, verify Drive readback and never expand sharing. A missing destination, partial set or missing receipt stays pending. No publishing, schedules or background launches.
+"""

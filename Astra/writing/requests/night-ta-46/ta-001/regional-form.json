@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "night-ta-46/ta-001",
+      "id": "TA01",
+      "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+      "lang": "ta",
+      "parts": [
+        "ஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா?",
+        "சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா?",
+        "ஹைமாவுக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு."
+      ],
+      "roman": "Oru ponnukitta pesanum-nu aasai, aanaa eppadi aarambikkiradhunnu theriyalaiyaa? Sari, naane aarambikkiren. Hi, innum thoongalaiyaa? Haimaavukku vaa, video call-la enkitta pesu.",
+      "invitation": "ஹைமாவுக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு.",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

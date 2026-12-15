@@ -1,0 +1,13 @@
+{
+  "purpose": "preview",
+  "human_approval": false,
+  "name": "ta-earrings-01",
+  "ids": [
+    "TA01"
+  ],
+  "permission": "Approve 34.5 credits for 1080p",
+  "cap": 34.5,
+  "per_item": 32.5,
+  "video_resolution": "1080p",
+  "no_retries": true
+}

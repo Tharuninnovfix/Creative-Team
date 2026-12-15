@@ -1,0 +1,58 @@
+{
+  "original": {
+    "id": "TA01",
+    "language": "Tamil",
+    "file": "runs/eight-five-01/preview/TA01/Tamil.mp4",
+    "sha256": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+    "run": "eight-five-01",
+    "seconds": 6.45833,
+    "owner_decision": "approved",
+    "qc": "pass",
+    "note": "Transcribed with conventional spelling. At 0.04–1.16s தினமும் சாப்பிட்டியான்னு sounds like தெனமும் சாப்டியான்னு, a familiar conversational reduction. All words intelligible. Haima and the invitation are clear at 4.76–6.32s.",
+    "caption_style": "original yellow highlights",
+    "serial": 1
+  },
+  "mix": {
+    "source": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+    "track": {
+      "title": "Mohini (Karaoke Version)",
+      "artist": "G.V. Prakash Kumar",
+      "album": "Meendum Oru Kadhal Kadhai (Original Motion Picture Soundtrack)",
+      "source": "https://music.apple.com/in/album/mohini-karaoke-version/1072680430?i=1072680566&uo=4",
+      "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-night-sample.m4a",
+      "sha256": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+      "offset": 2,
+      "rights": "Uncleared. Private audition only.",
+      "language": "ta"
+    },
+    "level_adjust_db": -3.77,
+    "peak_db": -7.0,
+    "mix_hash": "5dbab59599dbb44671d602373f92c776189999027898c8365b57c22573a760f3",
+    "audio": "SHA256=6a718a248fc3ce290394ea96194ddb5ae6884fcb292e7c4e8b55264178533dee",
+    "publication": false
+  },
+  "music_key": "ta-night",
+  "exports": [
+    {
+      "file": "private-01/9x16/HY_001_WEEK_50_V.mp4",
+      "sha256": "5dbab59599dbb44671d602373f92c776189999027898c8365b57c22573a760f3",
+      "frames": 155,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "private-01/1x1/HY_001_WEEK_50_S.mp4",
+      "sha256": "7fa218caef4ed9ef18c867cd2a2a91cb484e2abdd38db491dfec809fa1b985b7",
+      "frames": 155,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "private-01/16x9/HY_001_WEEK_50_H.mp4",
+      "sha256": "b1afe5f55b8dad59ba1c863c1bca434d78d91b22f867ab8740b35f8e451dcecc",
+      "frames": 155,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

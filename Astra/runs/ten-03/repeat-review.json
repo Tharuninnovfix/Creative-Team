@@ -1,0 +1,9 @@
+{
+  "id": "HI01",
+  "phrase": "रात को",
+  "raw_interval": [
+    1.0416666666666667,
+    1.375
+  ],
+  "decision": "Remove one cycle of adjacent duplicate in sync at 24 fps. Single occurrence on mixed replay."
+}

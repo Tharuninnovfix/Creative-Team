@@ -1,0 +1,19 @@
+[
+  {
+    "job": "850a4106-e226-40cb-a17d-75ba51667b59",
+    "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+    "still_digest": "1569efb755e65a82e665dfaf6a27ac0abda683f0b267fd6fc16c32abbd65b51c",
+    "sha256": "34398c980a7ed7e77fe3c742183a94a4caf272919a55502b9095ae8713048878",
+    "comparison": "Single subject in this batch. New allocation P0843. Real textured cheeks, individual lashes, distinct teeth, crisp bell filigree, side-lit satin and soft dresser shadows. Hands outside crop. The far ear is hidden at the initial angle. Opening movement must reveal a single flat stud. Verify on playback.",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  }
+]

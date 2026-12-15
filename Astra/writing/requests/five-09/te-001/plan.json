@@ -1,0 +1,40 @@
+{
+  "request": "27e2b0e99b5f76e36a9aec48f64788e8e6626db0452d3e874dd4bd9b0cc62250",
+  "cards": [
+    {
+      "flow": {
+        "first": "Start on the first frame. Give a complete recognizable reason he would want to talk, even with no previous exchange.",
+        "technique": "Catch the listener doing one precise thing. Let the next phrase answer what they are waiting for.",
+        "revision": "Avoid stacking benefits and using multiple scene changes to sell one idea.",
+        "source_id": "1tR7a7CTo_9QvPIPDjW5fEPhtTcFfALQn",
+        "rhythm": "Quick opening, natural close. Aim for 7.3 to 7.9 seconds with roughly the last two for a single invitation. If short, develop the initial idea. If rushed, trim the setup. No time stretching or filler.",
+        "target_words": [
+          17,
+          21
+        ]
+      },
+      "exercise": {
+        "moment": "just before changing the subject",
+        "imagined_reply": "he guesses the wrong reason",
+        "possible_turn": "she explains what she left unsaid"
+      },
+      "id": "TE01",
+      "batch": 1,
+      "source": [
+        "TEL-05",
+        "TEL-13"
+      ],
+      "hook": "challenge",
+      "need": "confidence",
+      "opening_lesson": "Invite a voluntary, playful test of confidence.",
+      "body_lesson": "A small ritual makes a short conversation plausible.",
+      "watch": [
+        "No pressure to impress or obtain a response.",
+        "Let the listener choose."
+      ],
+      "owner_direction": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery. Start with a complete, relatable need now. Let her answer the opening concern directly. A smile can carry the turn. No fictional earlier chat, unexplained quotes or unrelated CTA. Avoid the dosa premise and the prior Tamil nothing opener. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+      "closing_task": "End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+      "structure_only": "UGC"
+    }
+  ]
+}

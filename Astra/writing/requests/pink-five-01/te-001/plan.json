@@ -1,0 +1,36 @@
+{
+  "request": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Catch the listener doing one precise thing. Let the next phrase answer what they are waiting for.",
+        "revision": "Avoid stacking benefits and using multiple scene changes to sell one idea.",
+        "source_id": "1tR7a7CTo_9QvPIPDjW5fEPhtTcFfALQn",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "on returning to an empty room",
+        "imagined_reply": "he quietly agrees",
+        "possible_turn": "she goes first to make it easier"
+      },
+      "id": "TE01",
+      "batch": 1,
+      "source": [
+        "TEL-13",
+        "TEL-07"
+      ],
+      "hook": "habit",
+      "need": "company",
+      "opening_lesson": "A small ritual makes a short conversation plausible.",
+      "body_lesson": "Shift the listener from passive observation into someone else’s perspective.",
+      "watch": [
+        "Let the listener choose.",
+        "No live waiting claim."
+      ],
+      "owner_direction": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery.",
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

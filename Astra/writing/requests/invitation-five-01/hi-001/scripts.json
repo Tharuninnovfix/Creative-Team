@@ -1,0 +1,34 @@
+[
+  {
+    "round": "invitation-five-01/hi-001",
+    "context": "87c04909c0468670ae63cc17099ba7948648d1a203580197c2a0fb63d1fcc61d",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "Office gossip exception",
+    "parts": [
+      "ऑफिस की बातें तो मैं बिल्कुल नहीं सुनूँगी।",
+      "हाँ, अगर तुम्हें अपने बॉस की नकल उतारनी आती है, तो मैं सुन रही हूँ।",
+      "हायमा पे मुझसे बात करोगे?"
+    ],
+    "callpart": 2,
+    "roman": "Office ki baatein toh main bilkul nahin sunoongi. Haan, agar tumhein apne boss ki nakal utaarni aati hai, toh main sun rahi hoon. Haayma pe mujhse baat karoge?",
+    "source": [
+      "HIN-10",
+      "HIN-02"
+    ],
+    "version": "1ef12fa432dbe3703b4c44fd4559bd13767cabb18fa22dd02a4e0c78058de4f1",
+    "flags": [],
+    "words": 28,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-027",
+      "similarity": 0.138,
+      "coverage": 0.113,
+      "exact": false
+    },
+    "variant_coverage": 0.092
+  }
+]

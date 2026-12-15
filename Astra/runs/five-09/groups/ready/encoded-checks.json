@@ -1,0 +1,24 @@
+{
+  "picture": "1080x1920 24fps, H.264, stereo AAC 48kHz",
+  "caption_check": "Pink highlight area checked in the decoded subtitle band on every mixed frame at 360x640, along with rendered vs clean per phrase.",
+  "items": [
+    {
+      "id": "TA01",
+      "frames": 169,
+      "min_pink_pixels": 263,
+      "hash": "b9a28c52fdf582ef61a08d2ac6cdf438db4beabd78d227c67a7f7e9c4150e229"
+    },
+    {
+      "id": "TE01",
+      "frames": 149,
+      "min_pink_pixels": 343,
+      "hash": "1d43aafbb11e9b922e477c83d355c000d8d454a75b7b207d7f245d923bf4bbf0"
+    },
+    {
+      "id": "HI01",
+      "frames": 147,
+      "min_pink_pixels": 237,
+      "hash": "7253bd699a7e7fa342a75950928b576f4acd83b927cb396d271a1820e272714c"
+    }
+  ]
+}

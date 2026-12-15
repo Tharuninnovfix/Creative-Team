@@ -1,0 +1,95 @@
+{
+  "language": "Hindi",
+  "style": {
+    "count": 15,
+    "formats": {
+      "UGC": 10,
+      "Split-Screen": 2,
+      "Voiceover": 3
+    },
+    "ugc_words_quartiles": [
+      18.0,
+      19.0,
+      21.8
+    ],
+    "hook_words_quartiles": [
+      8.5,
+      11.0,
+      13.5
+    ],
+    "question_hooks": 4,
+    "moves": {
+      "trial": 1,
+      "reframe": 2,
+      "friend": 1,
+      "time": 2,
+      "late": 2,
+      "outside": 1,
+      "contrast": 1,
+      "withhold": 1,
+      "waiting": 2,
+      "observation": 1,
+      "small-step": 1
+    },
+    "voice": "Put the quotation in a real person’s mouth. A short reply can do the work of an explanation. Keep the address familiar and the invitation clear.",
+    "hooks": {
+      "frustration": 2,
+      "reaction": 1,
+      "quiet hour": 2,
+      "compliment": 1,
+      "spare time": 1,
+      "tease": 1,
+      "open plan": 1,
+      "habit": 1
+    },
+    "needs": {
+      "relief": 1,
+      "ease": 1,
+      "company": 3,
+      "recognition": 1,
+      "curiosity": 1,
+      "attention": 2,
+      "play": 1
+    },
+    "transitions": {
+      "frustration → trial": 1,
+      "reaction → reframe": 1,
+      "quiet hour → late": 2,
+      "compliment → contrast": 1,
+      "spare time → time": 1,
+      "tease → withhold": 1,
+      "frustration → waiting": 1,
+      "open plan → reframe": 1,
+      "habit → small-step": 1
+    },
+    "source_endings": {
+      "trial": 2,
+      "personal discovery": 1,
+      "wish": 1,
+      "call": 1,
+      "download": 4,
+      "discovery": 1
+    }
+  },
+  "exercise_rule": "Explore one fresh situation. Change the exercise when it clashes with the brief. Keep the imagined listener silent.",
+  "prior_feedback": [],
+  "regional_notes": [],
+  "preference_weights": {
+    "HIN-01": 0.5,
+    "HIN-02": 0.5,
+    "HIN-03": 0.5,
+    "HIN-04": 0.5,
+    "HIN-05": 0.5,
+    "HIN-06": 0.5,
+    "HIN-07": 0.5,
+    "HIN-08": 0.5,
+    "HIN-09": 0.5,
+    "HIN-10": 0.5,
+    "HIN-11": 0.5,
+    "HIN-12": 0.5,
+    "HIN-13": 0.5,
+    "HIN-14": 0.5,
+    "HIN-15": 0.5
+  },
+  "owner_notes": []
+}

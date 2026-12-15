@@ -1,0 +1,151 @@
+{
+  "zoom": {
+    "frame": 42,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 70,
+    "longest_low_ms": 200,
+    "tail_ms": 180
+  },
+  "kept_frames": [
+    [
+      7,
+      47
+    ],
+    [
+      54,
+      80
+    ],
+    [
+      83,
+      97
+    ],
+    [
+      103,
+      145
+    ],
+    [
+      151,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.79167,
+  "cut_seconds": 1.74667,
+  "times": [
+    [
+      0,
+      0.84
+    ],
+    [
+      0.84,
+      1.76
+    ],
+    [
+      1.76,
+      2.84
+    ],
+    [
+      2.84,
+      3.4
+    ],
+    [
+      3.4,
+      4.27
+    ],
+    [
+      4.27,
+      5.14
+    ],
+    [
+      5.14,
+      6.79
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 1027,
+      "dark": 880,
+      "pink": 508
+    },
+    {
+      "frame": 10,
+      "bright": 1010,
+      "dark": 950,
+      "pink": 516
+    },
+    {
+      "frame": 31,
+      "bright": 716,
+      "dark": 1047,
+      "pink": 516
+    },
+    {
+      "frame": 55,
+      "bright": 1188,
+      "dark": 1109,
+      "pink": 416
+    },
+    {
+      "frame": 74,
+      "bright": 491,
+      "dark": 834,
+      "pink": 481
+    },
+    {
+      "frame": 92,
+      "bright": 1173,
+      "dark": 1252,
+      "pink": 354
+    },
+    {
+      "frame": 112,
+      "bright": 651,
+      "dark": 973,
+      "pink": 439
+    },
+    {
+      "frame": 143,
+      "bright": 1939,
+      "dark": 2250,
+      "pink": 769
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      864,
+      1536,
+      110,
+      200
+    ],
+    "cool": 0.22
+  },
+  "source": "6fb17f07f15a88414f434e418f29d3b39d3871d02547cb5e87b26d80d70c0542",
+  "job": "cdac1d35-02fc-44c0-b7cf-3f69e688a21e",
+  "image_job": "5b4a3cb8-de7a-471e-8675-730868bbee41",
+  "version": "80058bcad8466a39d49d1e4fc2a563c977249b6f0b3e52b609d961a090002ebd",
+  "audio": "SHA256=64e1d2c92a58a465f0b07bf1098873f3313a276c76936cbb60bcaf94cd6ceae1",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.74667,
+  "phrases": [
+    "ಹುಡುಗಿ ಇಷ್ಟ ಆದ್ರೆ",
+    "ಮಾತೇ ಬರಲ್ವಾ?",
+    "ನನಗೂ ಅಷ್ಟೇ ಕಣ್ರೀ.",
+    "ಈಗ ನೋಡಿ,",
+    "ನಿಮ್ಮ ಹೆಸ್ರು ಕೇಳೋಕೂ",
+    "ನಾಚಿಕೆ ಆಗ್ತಿದೆ.",
+    "ಹೈಮಾದಲ್ಲಿ ನನ್ನ ಜೊತೆ ಮಾತಾಡ್ತೀರಾ?"
+  ],
+  "output": "Kannada.mp4",
+  "sha256": "2b3c0049554e5deed180899f3e658e4589716ae6b51e5367c119439613ae41f4",
+  "state": "Private QC edit only. Speech holds retained."
+}

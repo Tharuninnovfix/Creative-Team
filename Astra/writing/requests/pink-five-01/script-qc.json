@@ -1,0 +1,42 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "5a44b678c4936fe9a2331501aed99868279ea028a734d2f6578f8b08bf347e0f",
+      "decision": "pass",
+      "note": "The explanation of சும்மா immediately answers the hook. The shy admission leads naturally to one invitation. Carry it through without waiting."
+    },
+    {
+      "id": "TE01",
+      "version": "5c1c461b1cd9483da5eb4790561551cf01be5632087cc4e28cf177b155f93f6b",
+      "decision": "pass",
+      "note": "The shorter opening establishes the day clearly. Her interest in who made the listener laugh leads naturally to one invitation. Roman reading matches. Check the full spoken ending చేద్దామా."
+    },
+    {
+      "id": "KN01",
+      "version": "beb56c9187d165066ad67e0d8f0a052803ce39096b0995224901aa48f76501ed",
+      "decision": "pass",
+      "note": "The playful confession now leads directly to one invitation. The extra command is gone in both readings. Carry the smile through the words without a separate laugh. Text review only. Recorded timing remains unverified."
+    },
+    {
+      "id": "ML01",
+      "version": "35b13964ebde274f19be7ac07f92cee94ca277290980027983106418b91e0aba",
+      "decision": "pass",
+      "note": "The nickname gives the listener a personal way in. The possibility of blushing earns the video invitation. Keep the familiar register and pronounce the full ending നോക്കിയാലോ."
+    },
+    {
+      "id": "HI01",
+      "version": "84eb9bf8caf12e34f828c0bfb50370b56e399221af27349ab094e543141b6758",
+      "decision": "pass",
+      "note": "Her expressions explain why the story works better on video. The invitation is singular, with no prop or availability claim. देखोगे addresses a familiar male listener. Text review only. Actual timing and pronunciation remain unverified."
+    }
+  ],
+  "writer": {
+    "role": "astra_regional_writer",
+    "instructions": "52d33799660e12e2a2080b1da5b291ce232a4ff066457bc6fb4254ef2bfd97ab"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

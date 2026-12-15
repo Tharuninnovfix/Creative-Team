@@ -1,0 +1,34 @@
+[
+  {
+    "round": "night-ta-46/ta-001",
+    "context": "a73c87ca604fe6250405e959e32ed261efa3c31b222314e4bcc4ab96fe54ca72",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "Still awake? I'll go first",
+    "parts": [
+      "ஒரு பொண்ணுகிட்ட பேசணும்னு ஆசை, ஆனா எப்படி ஆரம்பிக்கிறதுன்னு தெரியலையா?",
+      "சரி, நானே ஆரம்பிக்கிறேன். ஹாய், இன்னும் தூங்கலையா?",
+      "ஹைமாவுக்கு வா, வீடியோ கால்ல என்கிட்ட பேசு."
+    ],
+    "callpart": 2,
+    "roman": "Oru ponnukitta pesanum-nu aasai, aanaa eppadi aarambikkiradhunnu theriyalaiyaa? Sari, naane aarambikkiren. Hi, innum thoongalaiyaa? Haimaavukku vaa, video call-la enkitta pesu.",
+    "source": [
+      "TAM-10",
+      "TAM-01"
+    ],
+    "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+    "flags": [],
+    "words": 20,
+    "pacing": "Read for breath · Opening above the regional upper quartile · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-2040",
+      "similarity": 0.146,
+      "coverage": 0.106,
+      "exact": false
+    },
+    "variant_coverage": 0.179
+  }
+]

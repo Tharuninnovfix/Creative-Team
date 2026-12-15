@@ -1,0 +1,34 @@
+[
+  {
+    "round": "eight-five-01/ml-001",
+    "context": "557a60bb83a77125f4fd4a174f61b91655b2c753a1324b219699594623dd1518",
+    "id": "ML01",
+    "lang": "ml",
+    "title": "Rain before tea",
+    "parts": [
+      "ചായ തണുക്കാൻ നേരമുണ്ട്.",
+      "ഇവിടെ മഴ തുടങ്ങി, നിനക്കീ മഴയൊന്ന് കാണിച്ചു തരാൻ തോന്നി.",
+      "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?"
+    ],
+    "callpart": 2,
+    "roman": "Chaaya thanukkaan neramundu. Ivide mazha thudangi, ninakkee mazhayonnu kaanichu tharaan thonni. Haimayil video call cheythaalo?",
+    "source": [
+      "MAL-10",
+      "MAL-05"
+    ],
+    "version": "77fcda525e2c8277d9a1fb06030ca0ec23df789b77a338f2d6c48ac0d7b5e33d",
+    "flags": [],
+    "words": 15,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "ML-E0048",
+      "similarity": 0.078,
+      "coverage": 0.111,
+      "exact": false
+    },
+    "variant_coverage": 0.097
+  }
+]

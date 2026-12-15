@@ -1,0 +1,22 @@
+[
+  {
+    "index": 0,
+    "job_id": "4c1c28ef-fa0a-40a3-af7d-fda55ecdc95e",
+    "model": "nano_banana_pro",
+    "raw_model": "nano_banana_2",
+    "lookup_job_id": "4c1c28ef-fa0a-40a3-af7d-fda55ecdc95e",
+    "status": "completed",
+    "file_name": "hf_20261215_070538_4c1c28ef-fa0a-40a3-af7d-fda55ecdc95e.png",
+    "sha256": "a770292478140888279c856898d0e9f70173ff4f817071cb17533d8b5895a64b"
+  },
+  {
+    "index": 1,
+    "job_id": "376c9156-adf6-4e33-aa65-85074c1df076",
+    "model": "nano_banana_pro",
+    "raw_model": "nano_banana_2",
+    "lookup_job_id": "376c9156-adf6-4e33-aa65-85074c1df076",
+    "status": "completed",
+    "file_name": "hf_20261215_070537_376c9156-adf6-4e33-aa65-85074c1df076.png",
+    "sha256": "766b3d628e64263de6eca8b2880d64941b53a45e8be2b527a47b263c1f23bac8"
+  }
+]

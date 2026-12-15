@@ -1,0 +1,35 @@
+{
+  "request": "557a60bb83a77125f4fd4a174f61b91655b2c753a1324b219699594623dd1518",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Catch the listener doing one precise thing. Let the next phrase answer what they are waiting for.",
+        "revision": "Avoid stacking benefits and using multiple scene changes to sell one idea.",
+        "source_id": "1tR7a7CTo_9QvPIPDjW5fEPhtTcFfALQn",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "before admitting a small mistake",
+        "imagined_reply": "he pretends to misunderstand",
+        "possible_turn": "she explains what she left unsaid"
+      },
+      "id": "TE01",
+      "batch": 1,
+      "source": [
+        "TEL-15",
+        "TEL-01"
+      ],
+      "hook": "delay",
+      "need": "reciprocity",
+      "opening_lesson": "Let the communication channel solve a specific delay or ambiguity.",
+      "body_lesson": "Let the speaker share the listener’s state before offering company.",
+      "watch": [
+        "Do not promise faster responses.",
+        "Avoid an assertion that someone is waiting."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "UGC"
+    }
+  ]
+}

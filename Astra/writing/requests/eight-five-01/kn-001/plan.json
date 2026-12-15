@@ -1,0 +1,35 @@
+{
+  "request": "557a60bb83a77125f4fd4a174f61b91655b2c753a1324b219699594623dd1518",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Put a small social discomfort into plain local speech. Resolve it with an example the listener can picture.",
+        "revision": "Avoid the second speaker, sports insert and wait for the outcome in a short solo take.",
+        "source_id": "1gWBhTXZtPjyVm71ml4taGkkpahYRF8xy",
+        "rhythm": "Fit eight seconds. Write enough for roughly seven fluent seconds. One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "after sending the wrong reaction",
+        "imagined_reply": "he asks the same thing back",
+        "possible_turn": "she gives the ordinary phrase a second meaning"
+      },
+      "id": "KN01",
+      "batch": 1,
+      "source": [
+        "KAN-12",
+        "KAN-15"
+      ],
+      "hook": "introduction",
+      "need": "recognition",
+      "opening_lesson": "A small introduction can move the speaker beyond a label.",
+      "body_lesson": "Make an evening invitation sound mutual.",
+      "watch": [
+        "No promised closeness.",
+        "Check the register and keep one action."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "Split-Screen"
+    }
+  ]
+}

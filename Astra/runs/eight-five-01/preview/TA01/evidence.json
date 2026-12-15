@@ -1,0 +1,109 @@
+{
+  "energy": {
+    "first_ms": 40,
+    "longest_low_ms": 180,
+    "tail_ms": 140
+  },
+  "kept_frames": [
+    [
+      11,
+      51
+    ],
+    [
+      61,
+      134
+    ],
+    [
+      144,
+      186
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.45833,
+  "cut_seconds": 4.70833,
+  "times": [
+    [
+      0,
+      1.73
+    ],
+    [
+      1.73,
+      2.69
+    ],
+    [
+      2.69,
+      3.79
+    ],
+    [
+      3.79,
+      4.77
+    ],
+    [
+      4.77,
+      6.46
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 916,
+      "dark": 1645
+    },
+    {
+      "frame": 20,
+      "bright": 969,
+      "dark": 1759
+    },
+    {
+      "frame": 53,
+      "bright": 652,
+      "dark": 892
+    },
+    {
+      "frame": 77,
+      "bright": 526,
+      "dark": 874
+    },
+    {
+      "frame": 102,
+      "bright": 647,
+      "dark": 905
+    },
+    {
+      "frame": 134,
+      "bright": 1050,
+      "dark": 1371
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      702,
+      1248,
+      308,
+      108
+    ],
+    "cool": 0.92
+  },
+  "source": "a15bfd638f6f2c9f9f41cbb045f4c55b366d46ccfce94dca6392820f718afa63",
+  "job": "e35b5f0d-66c4-4074-b3ed-4a1bf860c748",
+  "image_job": "f782f281-75de-41fa-8827-4392dc185893",
+  "version": "407783c29d4e6555e4720a96fed38c585a1dcb0efbf1ad72547c969d4e9a4fa1",
+  "audio": "SHA256=a1b4a1c7df90e5d7b72c2540d9aa2e46ca91f6dc083e06c50374ba4f70222a97",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 4.70833,
+  "phrases": [
+    "தினமும் சாப்பிட்டியான்னு கேக்குறியே!",
+    "இன்னிக்கு என் தோசை",
+    "எந்த ஊர் மேப் மாதிரி",
+    "இருக்குன்னு சொல்லு.",
+    "ஹைமால வீடியோ கால் பண்ணலாமா?"
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "2640809c4dccb06196e8c350b28bc1da842b415502469344627aeb2a9cdfab34",
+  "state": "Private QC edit only. Speech holds retained."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "round": "invitation-five-01/te-001",
+    "context": "87c04909c0468670ae63cc17099ba7948648d1a203580197c2a0fb63d1fcc61d",
+    "id": "TE01",
+    "lang": "te",
+    "title": "Hear the tease",
+    "parts": [
+      "సరే అని మెసేజ్ పెడితే కోపమో కాదో ఎలా తెలుస్తుంది?",
+      "నేను సరే అన్నప్పుడు నా గొంతులో నవ్వు వినిపిస్తుంది.",
+      "హైమాలో నాతో మాట్లాడతావా?"
+    ],
+    "callpart": 2,
+    "roman": "Sare ani message pedithe kopamo kaado elaa telustundi? Nenu sare annappudu naa gonthulo navvu vinipistundi. Haimālo naatho maatlaadathaavaa?",
+    "source": [
+      "TEL-15",
+      "TEL-13"
+    ],
+    "version": "6fb50b494e2ed201dc0f0ae42f85c2feb6ff5547498d4f95d29abf372f896134",
+    "flags": [],
+    "words": 18,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1344",
+      "similarity": 0.115,
+      "coverage": 0.26,
+      "exact": false
+    },
+    "variant_coverage": 0.15
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ten-03",
+    "ids": [
+      "TA01",
+      "TA02",
+      "TE01",
+      "TE02",
+      "KN01",
+      "KN02",
+      "ML01",
+      "ML02",
+      "HI01",
+      "HI02"
+    ],
+    "permission": "Up to 336 credits, including two fresh replacements if blocked",
+    "cap": 280,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true,
+    "blocked_replacement_only": 56,
+    "total_cap": 336
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "90ff5b735fa1cf1037e02e41ef391c4fbb6319257dc97346fe516e89af9df97c",
+      "kind": "image",
+      "cues": [
+        "நைட் ஷிப்ட்ல கடைசி ஒரு மணி நேரம் மட்டும் நகரவே மாட்டேங்குதுல்ல?",
+        "எனக்கும் அப்படித்தான். யாராவது பேச ஆரம்பிச்சா மட்டும் மணி பறக்கும்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 22. Fictional adult Tamil speaker. Face: compact round face, short, softly rounded cheek planes, narrow almond eyes and high arched brows, a high bridge with a soft tip, a gentle asymmetry at the left lip corner, a full chin with a soft lower edge. Hair and styling: loose side braid with a small flyaway at the temple, soft lashes, a natural lip and pale stone studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Golden brown skin. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 22. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Royal blue sari with a wide metallic woven border and fitted blouse. Adapt the garment with a subtle tonal embroidered border. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Chennai flat at night, pale green plaster and a dark grilled window. Seated upright, side braid opposite the sari border, alert sympathetic eyes. Chin lifts with the first word. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 1,
+      "id": "TA02",
+      "version": "dadd2f7f74664062d061bc6911790e8da7758f69407cbc5950142770207350a6",
+      "kind": "image",
+      "cues": [
+        "என்னைக் கிண்டல் பண்ணணும்னு தோணுதா?",
+        "நான் சீரியஸா முகத்தை வச்சுக்க முயற்சி பண்றேன். எவ்வளவு நேரம் தாங்குறேன்னு பாப்போம்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 32. Fictional adult Tamil speaker. Face: long oval face, a natural crease high on the right cheek, almond eyes with strong low brows, a softly sloping profile, a short upper lip and rounded lower lip, a short squared chin. Hair and styling: low loose ponytail parted off-centre, a fresh bare-face look with a narrow watch. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Neutral light brown skin. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 32. A little width through the shoulders, with a shaped waist and balanced lower half. Vermilion patterned dress with a structured seamed bodice. Adapt the garment with a clean self-fabric waist seam. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Madurai home passage at night, whitewashed arch and dark courtyard. Standing comfortably, ponytail over one shoulder, deliberately solemn eyes with a hint of mischief. One lip corner threatens a smile. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 2,
+      "id": "TE01",
+      "version": "e08177416d9407901f53d8d01b2f39781cbd2ee55902c6a12614e07ac91376c1",
+      "kind": "image",
+      "cues": [
+        "రేపు మాట్లాడదాం అంటే ఏ రేపో ఎప్పుడైనా ఆలోచించావా?",
+        "మా ఫ్రెండ్స్‌కి ఆ రేపు ఎప్పటికీ రాదు. నాకైతే నీతో ఇప్పుడే మాట్లాడాలని ఉంది.",
+        "హైమాలో మాట్లాడదామా?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 23. Fictional adult Telugu speaker. Face: wide heart-shaped face, a pair of small dimples that appear in motion, large dark eyes and a slight lift in the left brow, a small nose with a gentle upturn, a distinct central dip in the upper lip, a flat chin with curved corners. Hair and styling: thick plait gathered at the nape, highlight at the inner eye and a small ear cuff. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Fair golden undertone. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 23. Rounded silhouette with a subtle waist transition and relaxed posture. Scarlet sleeveless long kurti with side vents over indigo jeans. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Hyderabad apartment at night, grey sliding window and dark balcony beyond. Thick plait forward, neat scarlet cotton, clear cheek contours and a questioning gaze. Head angled slightly in disbelief. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 3,
+      "id": "TE02",
+      "version": "3dce224cfc8343765cc50f26804de098565e935ca66cc5a50de68559236b7df9",
+      "kind": "image",
+      "cues": [
+        "మొదటి ప్రశ్న నీదా నాదా? సరే నాదే అనుకుందాం.",
+        "నీకు నాలా గలగలా మాట్లాడే అమ్మాయి ఇష్టమా లేక సిగ్గుపడే అమ్మాయి ఇష్టమా?",
+        "హైమాలో చెప్తావా?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 24. Fictional adult Telugu speaker. Face: diamond-shaped face, a gentle curve at the temples and full mid-cheeks, dark expressive eyes set close together, a delicate bridge with a fuller nose tip, a relaxed mouth with naturally upturned corners, a softly rounded chin. Hair and styling: soft waves swept over one shoulder, natural lips, a small bindi and brushed silver studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Medium brown complexion. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 24. Tall frame with a longer torso and a gentle curve into the hips. Berry square-neck sheath with short sleeves and a tailored waist. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Vijayawada living room at night, pale blue wall and recessed dark ventilator. Soft waves behind one silver stud, tiny bindi, bright direct expression. Eyes widen as she starts the game. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 4,
+      "id": "KN01",
+      "version": "2ff23dcaccf261b79ef6e8dd6edd6b2ae87f7431457b23aa2156a297b5e35767",
+      "kind": "image",
+      "cues": [
+        "ಪದಗಳ ಆಟ ಆಡೋಣ್ವಾ? ಮೊದಲ ಪದ ನನ್ನದು, ಮಳೆ.",
+        "ಈಗ ಳೆ ಅಂತ ಶುರು ಮಾಡೋ ಪದ ಹುಡುಕ್ತಿದ್ದೀರಾ? ಸರಿ, ಬೇರೆ ಪದ ಕೊಡ್ತೀನಿ.",
+        "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 29. Fictional adult Kannada speaker. Face: long rectangular face, softly sculpted cheeks with a subtle hollow, long eyes with softly lifted outer corners, a softly curved profile, a straight mouth that widens into a grin, a rounded chin with a fine crease above it. Hair and styling: half-up twist secured with a small barrette, a cinnamon tint and no visible jewellery. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Fair skin with a neutral undertone. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 29. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Lilac short-sleeve blouse with a pale printed floral sari. Adapt the garment with a fine woven edge. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash. Shaded Mysuru veranda by day, soft grille shadow on limewash. Barrette clear of her face, pale floral drape, lively concentrated gaze. Chin tucked with a conspiratorial smile. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 5,
+      "id": "KN02",
+      "version": "cd8374ec3978ce69ebfaa728135a4173ce647e0a5054aee10dd522c30b9e6b68",
+      "kind": "image",
+      "cues": [
+        "ಕ್ರಿಕೆಟ್ ಅಂದ್ರೆ ನನಗೆ ಇಷ್ಟ ಇಲ್ಲ ಅಂತ ಹೇಳ್ತೀನಿ.",
+        "ಆದ್ರೆ ಕೊನೆ ಬಾಲಿಗೆ ಆರು ರನ್ ಬೇಕಾದ್ರೆ ನನಗಿಂತ ಜೋರಾಗಿ ಯಾರೂ ಕೂಗಲ್ಲ. ನಿಮ್ಮ ಟೀಮ್ ಯಾವುದು?",
+        "ಹೈಮಾದಲ್ಲಿ ಹೇಳ್ತೀರಾ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 34. Fictional adult Kannada speaker. Face: short heart-shaped face, a smooth transition from cheek to jaw, deep-set eyes and straight full brows, a broad bridge with a defined tip, a wide mouth with a softly curved upper lip, a tapered chin. Hair and styling: high curly ponytail with loose edges, brushed brows, rose lip tint and tiny gold hoops. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Light brown skin. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 34. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Cream floral sundress with a gathered twist and centre tie. Adapt the garment with a clean self-fabric waist seam. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash. Bengaluru daylight landing, plain stone parapet and distant neighbouring wall. Curly ponytail trailing past one shoulder, understated gold hoops, mock indifference. A small dismissive head turn is underway. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 6,
+      "id": "ML01",
+      "version": "1c1d52f5a5e721e3dbb90df4956a810c047770615e4d3f24bbf9ed3d78fc153a",
+      "kind": "image",
+      "cues": [
+        "എന്തുണ്ട് വിശേഷം എന്ന് ചോദിച്ചാൽ ഒന്നുമില്ലെന്ന് പറയല്ലേ.",
+        "ഇന്ന് എനിക്ക് പറ്റിയ ഒരു അബദ്ധം ആദ്യം ഞാൻ പറയാം. കേട്ടാൽ ചിരിച്ചു പോകും.",
+        "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 25. Fictional adult Malayalam speaker. Face: compact round face, high cheekbones with a soft hollow beneath, gently downturned eyes and fine curved brows, a slight convex bend at the bridge, a distinct central dip in the upper lip, a short rounded chin. Hair and styling: two small front twists meeting at the back, clean lids, a coral tint and a small nose stud. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Deep warm brown complexion. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 25. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Forest wrap dress with wide straps and a gathered asymmetric waist. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Kochi flat at night, timber casement with dark panes and ivory plaster. Loose lengths behind the front twists, nose stud visible, an amused half-smile. Eyes crinkle in a gentle objection. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 7,
+      "id": "ML02",
+      "version": "b23a66404e61f3152e352547274f9e3bf331fc761b84fb228db622934137674d",
+      "kind": "image",
+      "cues": [
+        "എന്നെ കണ്ടിട്ട് ഏത് നാട്ടുകാരിയാണെന്ന് മനസ്സിലായോ?",
+        "വൈകിട്ട് വീട്ടിൽ അമ്മയെ വിളിക്കുമ്പോഴാ എന്റെ നാട്ടുഭാഷ പുറത്തു വരുന്നത്.",
+        "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 35. Fictional adult Malayalam speaker. Face: tapered heart-shaped face, broad, softly defined cheekbones, large dark eyes and a slight lift in the left brow, a high bridge with a soft tip, a short upper lip and rounded lower lip, a full chin with a soft lower edge. Hair and styling: side ponytail with a narrow fabric tie, a short flick of liner and a fine pendant. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Fair olive complexion. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 35. A little width through the shoulders, with a shaped waist and balanced lower half. Ruby embroidered flared dress with scalloped neckline and mirrorwork waist. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash. Kerala home in late daylight, pale wooden balcony door and shaded exterior. Side ponytail resting clear of the embroidered edge, fine pendant and a bright smile. Curious glance straight into the lens. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 8,
+      "id": "HI01",
+      "version": "ea9e9ca1e27b1655d7d39036cb383b2a1e53477525f34afe5438831e2be8aaba",
+      "kind": "image",
+      "cues": [
+        "नए शहर में रात को अपने घर की याद आती है ना?",
+        "मुझे अपनी बोली में कोई नाम से बुला ले, बस वही काफ़ी है।",
+        "हायमा पे बात करें?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 20. Fictional adult Hindi speaker. Face: soft square face, a pair of small dimples that appear in motion, softly rounded lids and naturally uneven brows, a delicate bridge with a fuller nose tip, a broad smile with a subtle gap between the front teeth, a chin that curves back slightly in profile. Hair and styling: long layered hair held back by a narrow clip, warm neutral lips and small brass jhumkas. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Light beige complexion. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 20. Rounded silhouette with a subtle waist transition and relaxed posture. Peacock blue fitted dress with a notched sweetheart and shoulder bands. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Rented city room at night, dark window with distant residential lights. Clipped-back layers, brass jhumkas and a warm, attentive expression. Soft direct gaze as she begins. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    },
+    {
+      "index": 9,
+      "id": "HI02",
+      "version": "38c07ee932acea90a7b390e009e139afde2e0490c52fa6b8187969a91b82c846",
+      "kind": "image",
+      "cues": [
+        "कभी किसी को अपनी परेशानी बताई और बदले में पूरा लेक्चर मिल गया?",
+        "मुझे भी बड़ा गुस्सा आता है। आज तुम बोलो, मैं बस सुनूँगी।",
+        "हायमा पे बात करें?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "9:16 vertical candid phone photo. One original fictional adult woman aged 21. Fictional adult Hindi speaker. Face: narrow oval face, short, softly rounded cheek planes, deep brown eyes and a long flat brow arch, a short nose with a broad base, a straight mouth that widens into a grin, a rounded chin with a fine crease above it. Hair and styling: long low braid with a loose crown, soft pink lips and a single black thread bracelet. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Medium golden complexion. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 21. Slightly narrower shoulders, natural waist and a fuller line through the hip. Sand fitted knit dress with asymmetric crossover neck straps. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Delhi flat at night, narrow balcony railing against a dark exterior. Low braid over one shoulder, soft matte knit, animated eyes and relaxed posture. A knowing squint accompanies the first words. Full bleed camera photograph. No phone interface, icons or borders. Hair past shoulders, polished natural styling. Eye-level vertical medium framing, both shoulders visible. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No text, watermark or logos."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:CuwZsMZUp89W0hkpLtdgYA",
+      "credits_exact": 2,
+      "digest": "9d80d09d4bc53f51da2f191029c359d8549280c4a0893b10b5515eb85af07113"
+    },
+    {
+      "index": 1,
+      "quote_ref": "quote:LmvLrFkv1TtegwyP85ezrw",
+      "credits_exact": 2,
+      "digest": "9a3653fd135e9a7e2cb32dc349044ff58844cbb918bde498bcb01b566034cbe8"
+    },
+    {
+      "index": 2,
+      "quote_ref": "quote:0PQpLFHfZ8HvbFamUit9gQ",
+      "credits_exact": 2,
+      "digest": "bfdd447d024c792d100cba76f168125c3af3717aaa10e5485c6c04011d8a2374"
+    },
+    {
+      "index": 3,
+      "quote_ref": "quote:xaOBo7xizlpX2m6X25eVng",
+      "credits_exact": 2,
+      "digest": "c0f27488d9ad2f440cabd5db01acaa36cb071c5650c9f65e0541a0c7c6850f98"
+    },
+    {
+      "index": 4,
+      "quote_ref": "quote:ziXnN527c6qeYrnnRzTZhA",
+      "credits_exact": 2,
+      "digest": "ab6637e4320754c322bb316e85ab9bdebb7e54b6b2ee6bf0a6be067dea295514"
+    },
+    {
+      "index": 5,
+      "quote_ref": "quote:rvvG-JxD1SVEiPzR7K5uaw",
+      "credits_exact": 2,
+      "digest": "6e354cff03c3e62e9ecdb859b558879ffd1c9eb195dc1810fe95a74d641d2c30"
+    },
+    {
+      "index": 6,
+      "quote_ref": "quote:HNvlWmabWFev5nyr364Qrg",
+      "credits_exact": 2,
+      "digest": "da9cfec838889c31ea10a122eb34811c05068f7e717665d4bfdf16ab7ab8c2ec"
+    },
+    {
+      "index": 7,
+      "quote_ref": "quote:q8u53OuDuYWEpPRNxYdjkg",
+      "credits_exact": 2,
+      "digest": "e397a288b37b72142020d029e9b55bc4f3226797ba76f1139ee542b65d6adce8"
+    },
+    {
+      "index": 8,
+      "quote_ref": "quote:BFmw_Pt1caiY4Ov7uSlKrw",
+      "credits_exact": 2,
+      "digest": "bbff0f8173e70a573a999659b4b0c23ed0bdcc03c6e61d8b5b90a8d731501983"
+    },
+    {
+      "index": 9,
+      "quote_ref": "quote:nh9_Gw-VLyWO1uFb10_zuA",
+      "credits_exact": 2,
+      "digest": "1da6744f80d83d753c94de12282c6437c7e6ef7ac5ba416bb3f7756fa5b5cdd8"
+    }
+  ],
+  "total": "20"
+}

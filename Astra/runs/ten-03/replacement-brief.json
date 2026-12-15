@@ -1,0 +1,233 @@
+{
+  "id": "ten-03",
+  "app": "Haima",
+  "stage": "preview-only",
+  "limit": 8,
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "90ff5b735fa1cf1037e02e41ef391c4fbb6319257dc97346fe516e89af9df97c",
+      "words": "நைட் ஷிப்ட்ல கடைசி ஒரு மணி நேரம் மட்டும் நகரவே மாட்டேங்குதுல்ல? எனக்கும் அப்படித்தான். யாராவது பேச ஆரம்பிச்சா மட்டும் மணி பறக்கும். ஹைமால பேசலாமா?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 1115,
+        "hair": 0,
+        "finish": 14,
+        "tailoring": 1,
+        "guide": "C0702"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: compact round face, short, softly rounded cheek planes, narrow almond eyes and high arched brows, a high bridge with a soft tip, a gentle asymmetry at the left lip corner, a full chin with a soft lower edge. Hair and styling: loose side braid with a small flyaway at the temple, soft lashes, a natural lip and pale stone studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Golden brown skin.",
+      "outfit": "R440",
+      "age": 22,
+      "shape": "Balanced",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 22. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Royal blue sari with a wide metallic woven border and fitted blouse. Adapt the garment with a subtle tonal embroidered border. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "TA02",
+      "lang": "ta",
+      "version": "dadd2f7f74664062d061bc6911790e8da7758f69407cbc5950142770207350a6",
+      "words": "என்னைக் கிண்டல் பண்ணணும்னு தோணுதா? நான் சீரியஸா முகத்தை வச்சுக்க முயற்சி பண்றேன். எவ்வளவு நேரம் தாங்குறேன்னு பாப்போம். ஹைமால பேசலாமா?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 72,
+        "hair": 9,
+        "finish": 16,
+        "tailoring": 0,
+        "guide": "C0818"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: long oval face, a natural crease high on the right cheek, almond eyes with strong low brows, a softly sloping profile, a short upper lip and rounded lower lip, a short squared chin. Hair and styling: low loose ponytail parted off-centre, a fresh bare-face look with a narrow watch. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Neutral light brown skin.",
+      "outfit": "R036",
+      "age": 32,
+      "shape": "Strong shoulder",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 32. A little width through the shoulders, with a shaped waist and balanced lower half. Vermilion patterned dress with a structured seamed bodice. Adapt the garment with a clean self-fabric waist seam. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "TE01",
+      "lang": "te",
+      "version": "e08177416d9407901f53d8d01b2f39781cbd2ee55902c6a12614e07ac91376c1",
+      "words": "రేపు మాట్లాడదాం అంటే ఏ రేపో ఎప్పుడైనా ఆలోచించావా? మా ఫ్రెండ్స్‌కి ఆ రేపు ఎప్పటికీ రాదు. నాకైతే నీతో ఇప్పుడే మాట్లాడాలని ఉంది. హైమాలో మాట్లాడదామా?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 603,
+        "hair": 10,
+        "finish": 15,
+        "tailoring": 1,
+        "guide": "C0680"
+      },
+      "cast": "Fictional adult Telugu speaker. Face: wide heart-shaped face, a pair of small dimples that appear in motion, large dark eyes and a slight lift in the left brow, a small nose with a gentle upturn, a distinct central dip in the upper lip, a flat chin with curved corners. Hair and styling: thick plait gathered at the nape, highlight at the inner eye and a small ear cuff. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Fair golden undertone.",
+      "outfit": "R084",
+      "age": 23,
+      "shape": "Soft waist",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 23. Rounded silhouette with a subtle waist transition and relaxed posture. Scarlet sleeveless long kurti with side vents over indigo jeans. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "TE02",
+      "lang": "te",
+      "version": "3dce224cfc8343765cc50f26804de098565e935ca66cc5a50de68559236b7df9",
+      "words": "మొదటి ప్రశ్న నీదా నాదా? సరే నాదే అనుకుందాం. నీకు నాలా గలగలా మాట్లాడే అమ్మాయి ఇష్టమా లేక సిగ్గుపడే అమ్మాయి ఇష్టమా? హైమాలో చెప్తావా?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 1898,
+        "hair": 4,
+        "finish": 2,
+        "tailoring": 1,
+        "guide": "C0043"
+      },
+      "cast": "Fictional adult Telugu speaker. Face: diamond-shaped face, a gentle curve at the temples and full mid-cheeks, dark expressive eyes set close together, a delicate bridge with a fuller nose tip, a relaxed mouth with naturally upturned corners, a softly rounded chin. Hair and styling: soft waves swept over one shoulder, natural lips, a small bindi and brushed silver studs. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Medium brown complexion.",
+      "outfit": "R026",
+      "age": 24,
+      "shape": "Long line",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 24. Tall frame with a longer torso and a gentle curve into the hips. Berry square-neck sheath with short sleeves and a tailored waist. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "KN01",
+      "lang": "kn",
+      "version": "2ff23dcaccf261b79ef6e8dd6edd6b2ae87f7431457b23aa2156a297b5e35767",
+      "words": "ಪದಗಳ ಆಟ ಆಡೋಣ್ವಾ? ಮೊದಲ ಪದ ನನ್ನದು, ಮಳೆ. ಈಗ ಳೆ ಅಂತ ಶುರು ಮಾಡೋ ಪದ ಹುಡುಕ್ತಿದ್ದೀರಾ? ಸರಿ, ಬೇರೆ ಪದ ಕೊಡ್ತೀನಿ. ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 2162,
+        "hair": 13,
+        "finish": 19,
+        "tailoring": 0,
+        "guide": "C0301"
+      },
+      "cast": "Fictional adult Kannada speaker. Face: long rectangular face, softly sculpted cheeks with a subtle hollow, long eyes with softly lifted outer corners, a softly curved profile, a straight mouth that widens into a grin, a rounded chin with a fine crease above it. Hair and styling: half-up twist secured with a small barrette, a cinnamon tint and no visible jewellery. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Fair skin with a neutral undertone.",
+      "outfit": "R355",
+      "age": 29,
+      "shape": "Balanced",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 29. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Lilac short-sleeve blouse with a pale printed floral sari. Adapt the garment with a fine woven edge. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "KN02",
+      "lang": "kn",
+      "version": "cd8374ec3978ce69ebfaa728135a4173ce647e0a5054aee10dd522c30b9e6b68",
+      "words": "ಕ್ರಿಕೆಟ್ ಅಂದ್ರೆ ನನಗೆ ಇಷ್ಟ ಇಲ್ಲ ಅಂತ ಹೇಳ್ತೀನಿ. ಆದ್ರೆ ಕೊನೆ ಬಾಲಿಗೆ ಆರು ರನ್ ಬೇಕಾದ್ರೆ ನನಗಿಂತ ಜೋರಾಗಿ ಯಾರೂ ಕೂಗಲ್ಲ. ನಿಮ್ಮ ಟೀಮ್ ಯಾವುದು? ಹೈಮಾದಲ್ಲಿ ಹೇಳ್ತೀರಾ?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 1724,
+        "hair": 5,
+        "finish": 0,
+        "tailoring": 0,
+        "guide": "C0745"
+      },
+      "cast": "Fictional adult Kannada speaker. Face: short heart-shaped face, a smooth transition from cheek to jaw, deep-set eyes and straight full brows, a broad bridge with a defined tip, a wide mouth with a softly curved upper lip, a tapered chin. Hair and styling: high curly ponytail with loose edges, brushed brows, rose lip tint and tiny gold hoops. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Light brown skin.",
+      "outfit": "R193",
+      "age": 34,
+      "shape": "Petite",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 34. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Cream floral sundress with a gathered twist and centre tie. Adapt the garment with a clean self-fabric waist seam. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "ML01",
+      "lang": "ml",
+      "version": "1c1d52f5a5e721e3dbb90df4956a810c047770615e4d3f24bbf9ed3d78fc153a",
+      "words": "എന്തുണ്ട് വിശേഷം എന്ന് ചോദിച്ചാൽ ഒന്നുമില്ലെന്ന് പറയല്ലേ. ഇന്ന് എനിക്ക് പറ്റിയ ഒരു അബദ്ധം ആദ്യം ഞാൻ പറയാം. കേട്ടാൽ ചിരിച്ചു പോകും. ഹൈമയിൽ സംസാരിച്ചാലോ?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 868,
+        "hair": 16,
+        "finish": 5,
+        "tailoring": 1,
+        "guide": "C0014"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: compact round face, high cheekbones with a soft hollow beneath, gently downturned eyes and fine curved brows, a slight convex bend at the bridge, a distinct central dip in the upper lip, a short rounded chin. Hair and styling: two small front twists meeting at the back, clean lids, a coral tint and a small nose stud. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Deep warm brown complexion.",
+      "outfit": "R027",
+      "age": 25,
+      "shape": "Balanced",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 25. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Forest wrap dress with wide straps and a gathered asymmetric waist. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "ML02",
+      "lang": "ml",
+      "version": "b23a66404e61f3152e352547274f9e3bf331fc761b84fb228db622934137674d",
+      "words": "എന്നെ കണ്ടിട്ട് ഏത് നാട്ടുകാരിയാണെന്ന് മനസ്സിലായോ? വൈകിട്ട് വീട്ടിൽ അമ്മയെ വിളിക്കുമ്പോഴാ എന്റെ നാട്ടുഭാഷ പുറത്തു വരുന്നത്. ഹൈമയിൽ സംസാരിച്ചാലോ?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 504,
+        "hair": 20,
+        "finish": 2,
+        "tailoring": 0,
+        "guide": "C0458"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: compact round face, lightly defined upper cheeks, softly hooded lids and a long brow line, a softly curved profile, full lips with a shallow bow, a rounded chin with a fine crease above it. Long dark curls past the shoulders, silver earrings and small bindi.",
+      "outfit": "R085",
+      "age": 32,
+      "shape": "Balanced",
+      "light": "day",
+      "wardrobe": "Adult woman, age 32. Lilac blouse and ivory drape with a violet border. Traditional high-neck cotton blouse with elbow-length sleeves, sari neatly pleated across the chest. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "HI01",
+      "lang": "hi",
+      "version": "ea9e9ca1e27b1655d7d39036cb383b2a1e53477525f34afe5438831e2be8aaba",
+      "words": "नए शहर में रात को अपने घर की याद आती है ना? मुझे अपनी बोली में कोई नाम से बुला ले, बस वही काफ़ी है। हायमा पे बात करें?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 1059,
+        "hair": 6,
+        "finish": 11,
+        "tailoring": 1,
+        "guide": "C0049"
+      },
+      "cast": "Fictional adult Hindi speaker. Face: soft square face, a pair of small dimples that appear in motion, softly rounded lids and naturally uneven brows, a delicate bridge with a fuller nose tip, a broad smile with a subtle gap between the front teeth, a chin that curves back slightly in profile. Hair and styling: long layered hair held back by a narrow clip, warm neutral lips and small brass jhumkas. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Light beige complexion.",
+      "outfit": "R004",
+      "age": 20,
+      "shape": "Soft waist",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 20. Rounded silhouette with a subtle waist transition and relaxed posture. Peacock blue fitted dress with a notched sweetheart and shoulder bands. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    {
+      "id": "HI02",
+      "lang": "hi",
+      "version": "38c07ee932acea90a7b390e009e139afde2e0490c52fa6b8187969a91b82c846",
+      "words": "कभी किसी को अपनी परेशानी बताई और बदले में पूरा लेक्चर मिल गया? मुझे भी बड़ा गुस्सा आता है। आज तुम बोलो, मैं बस सुनूँगी। हायमा पे बात करें?",
+      "casting": {
+        "origin": "ten-03",
+        "code": 467,
+        "hair": 25,
+        "finish": 10,
+        "tailoring": 1,
+        "guide": "C0086"
+      },
+      "cast": "Fictional adult Hindi speaker. Face: narrow oval face, short, softly rounded cheek planes, deep brown eyes and a long flat brow arch, a short nose with a broad base, a straight mouth that widens into a grin, a rounded chin with a fine crease above it. Hair and styling: long low braid with a loose crown, soft pink lips and a single black thread bracelet. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Polished everyday glamour, bright alert eyes with expressive brows, a light touch of kohl, flattering lip colour and healthy real skin with fine detail. Tailored Indian styling with clean edges. Medium golden complexion.",
+      "outfit": "R270",
+      "age": 21,
+      "shape": "Hip led",
+      "light": "night",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 21. Slightly narrower shoulders, natural waist and a fuller line through the hip. Sand fitted knit dress with asymmetric crossover neck straps. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Check the actual start frame for a visible, naturally framed neckline. Rest a sari drape to the side so the blouse neckline stays visible. Keep face and expression primary. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    }
+  ],
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ten-03",
+    "ids": [
+      "TA01",
+      "TA02",
+      "TE01",
+      "TE02",
+      "KN01",
+      "KN02",
+      "ML01",
+      "ML02",
+      "HI01",
+      "HI02"
+    ],
+    "permission": "Up to 336 credits, including two fresh replacements if blocked",
+    "cap": 280,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true,
+    "blocked_replacement_only": 56,
+    "total_cap": 336
+  },
+  "rule_version": "d6b69d9eb80a4b337fbb6f7ef0d31f6df429c11f69f269cea6bd5b4cca065033"
+}

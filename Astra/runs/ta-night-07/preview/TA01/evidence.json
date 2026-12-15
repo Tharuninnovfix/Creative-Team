@@ -1,0 +1,186 @@
+{
+  "zoom": {
+    "frame": 78,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 80,
+    "longest_low_ms": 180,
+    "tail_ms": 180
+  },
+  "kept_frames": [
+    [
+      0,
+      144
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.0,
+  "cut_seconds": 3.25,
+  "times": [
+    [
+      0,
+      0.58
+    ],
+    [
+      0.58,
+      1.63
+    ],
+    [
+      1.63,
+      2.48
+    ],
+    [
+      2.48,
+      3.25
+    ],
+    [
+      3.25,
+      3.96
+    ],
+    [
+      3.96,
+      4.76
+    ],
+    [
+      4.76,
+      6.0
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 721,
+      "dark": 36,
+      "pink": 466
+    },
+    {
+      "frame": 6,
+      "bright": 711,
+      "dark": 33,
+      "pink": 458
+    },
+    {
+      "frame": 26,
+      "bright": 775,
+      "dark": 28,
+      "pink": 241
+    },
+    {
+      "frame": 49,
+      "bright": 656,
+      "dark": 41,
+      "pink": 164
+    },
+    {
+      "frame": 68,
+      "bright": 618,
+      "dark": 23,
+      "pink": 224
+    },
+    {
+      "frame": 86,
+      "bright": 683,
+      "dark": 77,
+      "pink": 397
+    },
+    {
+      "frame": 104,
+      "bright": 549,
+      "dark": 57,
+      "pink": 406
+    },
+    {
+      "frame": 129,
+      "bright": 680,
+      "dark": 79,
+      "pink": 342
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      864,
+      1536,
+      102,
+      384
+    ]
+  },
+  "dialogue_edit": {
+    "source": "538051ef5ee9fb0f1203a754f38ca066af9077b559d6ed60bff00f4ec83b0e55",
+    "picture": {
+      "crop": [
+        864,
+        1536,
+        102,
+        384
+      ]
+    },
+    "audio_frames": [
+      [
+        15,
+        54
+      ],
+      [
+        65,
+        104
+      ],
+      [
+        110,
+        146
+      ],
+      [
+        158,
+        188
+      ]
+    ],
+    "video_frames": [
+      [
+        13,
+        52
+      ],
+      [
+        63,
+        102
+      ],
+      [
+        108,
+        144
+      ],
+      [
+        156,
+        186
+      ]
+    ],
+    "source_fps": 24,
+    "atempo": 1.0,
+    "intermediate": "4bc4b0771aada680a897fe86275ffcc765e528959ab62827387f6ed33572d74a",
+    "target_frames": 144
+  },
+  "source": "538051ef5ee9fb0f1203a754f38ca066af9077b559d6ed60bff00f4ec83b0e55",
+  "job": "0e8cff52-2cc4-4ba4-8239-29934bbadb74",
+  "image_job": "0a67dd39-c427-460e-bf86-09635427878d",
+  "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+  "audio": "SHA256=ca7ac0aa408996fb23ec5c16b66b6d840e7511b96ede8037755f5c3f3cda1f58",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 3.25,
+  "phrases": [
+    "உனக்கு ஒருத்தரைப்",
+    "பிடிச்சா என்ன பண்ணுவ?",
+    "நான் பேச ஏதாவது",
+    "சாக்கு தேடுவேன்.",
+    "இந்தக் கேள்வியே",
+    "ஒரு சாக்குதான்.",
+    "ஹைமால பேசலாமா?"
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "08f6d803fa5069be66697134a9d4f7c5675f6fe4fe48e906904e973df66ae8f5",
+  "state": "Hold for short duration. Original speech speed, no added material.",
+  "hold": "Return short delivery to writing review. Do not pad the take."
+}

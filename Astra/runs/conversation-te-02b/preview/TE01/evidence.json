@@ -1,0 +1,146 @@
+{
+  "zoom": {
+    "frame": 81,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "target",
+  "energy": {
+    "first_ms": 70,
+    "longest_low_ms": 190,
+    "tail_ms": 10
+  },
+  "kept_frames": [
+    [
+      5,
+      84
+    ],
+    [
+      88,
+      118
+    ],
+    [
+      120,
+      162
+    ],
+    [
+      165,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 7.41667,
+  "cut_seconds": 3.355,
+  "times": [
+    [
+      0,
+      0.9
+    ],
+    [
+      0.9,
+      1.87
+    ],
+    [
+      1.87,
+      3.35
+    ],
+    [
+      3.35,
+      4.6
+    ],
+    [
+      4.6,
+      5.46
+    ],
+    [
+      5.46,
+      6.36
+    ],
+    [
+      6.36,
+      7.42
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 988,
+      "dark": 294,
+      "pink": 548
+    },
+    {
+      "frame": 10,
+      "bright": 989,
+      "dark": 345,
+      "pink": 548
+    },
+    {
+      "frame": 33,
+      "bright": 1302,
+      "dark": 563,
+      "pink": 350
+    },
+    {
+      "frame": 62,
+      "bright": 1527,
+      "dark": 1101,
+      "pink": 888
+    },
+    {
+      "frame": 95,
+      "bright": 1130,
+      "dark": 869,
+      "pink": 546
+    },
+    {
+      "frame": 120,
+      "bright": 977,
+      "dark": 730,
+      "pink": 312
+    },
+    {
+      "frame": 141,
+      "bright": 660,
+      "dark": 678,
+      "pink": 535
+    },
+    {
+      "frame": 165,
+      "bright": 1333,
+      "dark": 842,
+      "pink": 563
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      864,
+      1536,
+      132,
+      180
+    ]
+  },
+  "source": "74cd6d122b4a82ede02751d8ab83825587ef9f55b5035c3c06efaab743b06ca9",
+  "job": "b21cc1fc-4566-4a57-8007-805cb9997324",
+  "image_job": "448754f7-6469-4550-9be2-098e0f4394ed",
+  "version": "729dfbd1bf776c390b0d3ea56a3eaa240ddd6d193d25afbfce3896ee78a1b651",
+  "audio": "SHA256=193506c0a9120d46240a591640ce8a5529fb8468a7a59455ecfcb17d3ea4dc9c",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 3.355,
+  "phrases": [
+    "పడుకునే ముందు",
+    "ఇవాళ జరిగిన మంచి విషయం",
+    "ఒక్కటి గుర్తు తెచ్చుకుంటాను.",
+    "నాకైతే ఒకటి దొరికింది.",
+    "నీకు ఇవాళ ఏ క్షణం",
+    "బాగా నచ్చింది?",
+    "హైమాలో నాకు చెప్తావా?"
+  ],
+  "output": "Telugu.mp4",
+  "sha256": "a5687921a4c9e03579a1fdf41cf0815038ad116c71a15f09338f9d81ede5dda3",
+  "state": "Private QC edit only. Speech holds retained."
+}

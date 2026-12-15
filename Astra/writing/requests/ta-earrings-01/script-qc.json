@@ -1,0 +1,19 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+      "decision": "pass",
+      "note": "The choice opens immediately. ரெண்டும்னு சொன்னா anticipates the listener’s answer and makes the mismatched earrings the joke. Seeing both earrings gives the single Haima video call invitation a clear purpose. The colloquial Tamil and Roman reading agree. No overlap flags, accidental repeats or unsupported claims. Keep both earrings visible and carry the question straight into the joke. Text review only. Timing and pronunciation remain unverified.",
+      "correction": null
+    }
+  ],
+  "writer": {
+    "role": "astra_regional_writer",
+    "instructions": "52d33799660e12e2a2080b1da5b291ce232a4ff066457bc6fb4254ef2bfd97ab"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

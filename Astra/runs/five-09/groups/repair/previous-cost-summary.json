@@ -1,0 +1,56 @@
+{
+  "cap": 168,
+  "scope": "Up to 168 credits, including one full replacement if blocked",
+  "line_items": [
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "ed0b368b-1ac4-4f5c-9157-85e3caf8796c",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "fb51b25f-8b54-4312-a431-b0274eb28e61",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "2febb3ed-e9e2-4684-b43d-08a012e78d15",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "2e8d5b79-9c27-48c1-8d05-a7ad3f90c4be",
+      "price": 2
+    },
+    {
+      "kind": "image",
+      "model": "nano_banana_pro",
+      "job_id": "49a499f7-abb3-48ab-93d6-409139223dd2",
+      "price": 2
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "4af2abc7-3048-44ca-9e12-52d86751aeec",
+      "price": 26
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "5d86cda0-8556-4182-bb52-28b8f4926b21",
+      "price": 26
+    },
+    {
+      "kind": "video",
+      "model": "gemini_omni_flash_1_2",
+      "job_id": "e8b46dd8-170d-47eb-a304-a0e3ede29840",
+      "price": 26
+    }
+  ],
+  "total_quoted_submitted": 88,
+  "no_retries": true
+}

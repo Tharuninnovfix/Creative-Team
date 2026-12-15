@@ -1,0 +1,12 @@
+[
+  {
+    "index": 0,
+    "model": "nano_banana_pro",
+    "raw_model": "nano_banana_2",
+    "status": "completed",
+    "job_id": "51a914c6-b8ab-4133-b0c1-e33f5b1ab441",
+    "lookup_job_id": "51a914c6-b8ab-4133-b0c1-e33f5b1ab441",
+    "file_name": "hf_20261214_200505_51a914c6-b8ab-4133-b0c1-e33f5b1ab441.png",
+    "sha256": "0d3e73d8c582fd0e6c74a86c35fdf497d919fc043adcf586371945fd41c4a5c9"
+  }
+]

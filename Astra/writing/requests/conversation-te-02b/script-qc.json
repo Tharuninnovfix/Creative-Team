@@ -1,0 +1,18 @@
+{
+  "reviews": [
+    {
+      "id": "TE01",
+      "version": "729dfbd1bf776c390b0d3ea56a3eaa240ddd6d193d25afbfce3896ee78a1b651",
+      "decision": "pass",
+      "note": "Her bedtime ritual gives him a specific moment to share. Carry his question directly into the invitation. Check the longer opening for clear pronunciation and leave the close unhurried."
+    }
+  ],
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "eccc9ca578868fc9b09b4df4657774970a08824ad0a14cd1f598956f91553ea7"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

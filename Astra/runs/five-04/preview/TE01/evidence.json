@@ -1,0 +1,136 @@
+{
+  "zoom": {
+    "frame": 44,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 70,
+    "longest_low_ms": 160,
+    "tail_ms": 130
+  },
+  "kept_frames": [
+    [
+      7,
+      54
+    ],
+    [
+      63,
+      98
+    ],
+    [
+      102,
+      145
+    ],
+    [
+      148,
+      180
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.54167,
+  "cut_seconds": 1.83833,
+  "times": [
+    [
+      0,
+      0.76
+    ],
+    [
+      0.76,
+      2.02
+    ],
+    [
+      2.02,
+      3.45
+    ],
+    [
+      3.45,
+      4.27
+    ],
+    [
+      4.27,
+      5.24
+    ],
+    [
+      5.24,
+      6.54
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 828,
+      "dark": 539,
+      "pink": 474
+    },
+    {
+      "frame": 9,
+      "bright": 820,
+      "dark": 547,
+      "pink": 472
+    },
+    {
+      "frame": 33,
+      "bright": 1358,
+      "dark": 951,
+      "pink": 763
+    },
+    {
+      "frame": 65,
+      "bright": 661,
+      "dark": 15594,
+      "pink": 334
+    },
+    {
+      "frame": 92,
+      "bright": 538,
+      "dark": 15871,
+      "pink": 396
+    },
+    {
+      "frame": 114,
+      "bright": 309,
+      "dark": 16079,
+      "pink": 587
+    },
+    {
+      "frame": 141,
+      "bright": 550,
+      "dark": 15581,
+      "pink": 461
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      864,
+      1536,
+      90,
+      238
+    ]
+  },
+  "source": "2e22b8f8e2134f0143078cb5446a261f73195917819b0bc62fc3187a789ab6c1",
+  "job": "6306ea03-a5c7-401c-be70-4c7d9cec3f34",
+  "image_job": "21b454ee-3927-4074-b9dd-d27a8c061787",
+  "version": "b7fd658a34d8b08ebdb981a3d50489dc40a4c3dc62d6ab50cb9e6417c3b3b249",
+  "audio": "SHA256=4f5ef3b605384fc09a1f7fcd5fa34c7684991723646b4a6f093000232abc17a1",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.83833,
+  "phrases": [
+    "నువ్వు అలిగితే",
+    "ముందు నేనే పలకరించాలా?",
+    "అందరూ సారీ చెప్తారు కదా,",
+    "నేను మాత్రం నీకు",
+    "కోపం పోయేదాకా",
+    "సరదాగా ఆట పట్టిస్తా."
+  ],
+  "output": "Telugu.mp4",
+  "sha256": "662bd8e6e73d9646a9674075c583b7471e4324aa2911e34a8d3cdea593173325",
+  "state": "Hold. Diagnostic review only. Missing spoken invitation. Final pink banner is a visual invitation only.",
+  "missing_speech": "హైమాలో మాట్లాడదామా?"
+}

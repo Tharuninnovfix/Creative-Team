@@ -1,0 +1,36 @@
+{
+ "writing": {
+  "Weekly": 79,
+  "City": 10,
+  "Bank": 1000,
+  "Team": 2153,
+  "July": 493,
+  "Book": 1703,
+  "Drive": 417,
+  "Drafts": 100,
+  "Desk": 19
+ },
+ "distinct_normalized": 5169,
+ "media": {
+  "Vertical": 2049,
+  "Dashboard": 301,
+  "Compare": 644,
+  "Shorts": 191,
+  "Wardrobe": 65,
+  "Camera": 30
+ },
+ "file_checks": {
+  "present": 3185,
+  "verified": 95
+ },
+ "cast_rows": 260,
+ "cast_without_photos": 30,
+ "performance_rows": 329,
+ "matched": {
+  "review_match": 10,
+  "request_match": 10,
+  "cue_match": 10,
+  "master_match": 10,
+  "export_hashes": 30
+ }
+}

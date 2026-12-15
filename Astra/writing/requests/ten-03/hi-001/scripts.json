@@ -1,0 +1,66 @@
+[
+  {
+    "round": "ten-03/hi-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "HI01",
+    "lang": "hi",
+    "title": "The sound of home",
+    "parts": [
+      "नए शहर में रात को अपने घर की याद आती है ना?",
+      "मुझे अपनी बोली में कोई नाम से बुला ले, बस वही काफ़ी है।",
+      "हायमा पे बात करें?"
+    ],
+    "callpart": 2,
+    "roman": "Naye shehar mein raat ko apne ghar ki yaad aati hai na? Mujhe apni boli mein koi naam se bula le, bas wahi kaafi hai. Haayma pe baat karein?",
+    "source": [
+      "HIN-08",
+      "HIN-06"
+    ],
+    "version": "ea9e9ca1e27b1655d7d39036cb383b2a1e53477525f34afe5438831e2be8aaba",
+    "flags": [],
+    "words": 29,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-141",
+      "similarity": 0.099,
+      "coverage": 0.097,
+      "exact": false
+    },
+    "variant_coverage": 0.062
+  },
+  {
+    "round": "ten-03/hi-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "HI02",
+    "lang": "hi",
+    "title": "Let me finish",
+    "parts": [
+      "कभी किसी को अपनी परेशानी बताई और बदले में पूरा लेक्चर मिल गया?",
+      "मुझे भी बड़ा गुस्सा आता है। आज तुम बोलो, मैं बस सुनूँगी।",
+      "हायमा पे बात करें?"
+    ],
+    "callpart": 2,
+    "roman": "Kabhi kisi ko apni pareshaani bataayi aur badle mein poora lecture mil gaya? Mujhe bhi bada gussa aata hai. Aaj tum bolo, main bas sunoongi. Haayma pe baat karein?",
+    "source": [
+      "HIN-13",
+      "HIN-03"
+    ],
+    "version": "38c07ee932acea90a7b390e009e139afde2e0490c52fa6b8187969a91b82c846",
+    "flags": [],
+    "words": 29,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-168",
+      "similarity": 0.089,
+      "coverage": 0.08,
+      "exact": false
+    },
+    "variant_coverage": 0.07
+  }
+]

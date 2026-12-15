@@ -1,0 +1,18 @@
+{
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "7a3a090868b6e7cda3ca146adffe2e7a674d8578be5146efe89c802b805a3ba9"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+      "decision": "pass",
+      "note": "Natural spoken Tamil. Revealing that the opening question is itself her excuse to talk earns the short invitation. The repeated சாக்கு is intentional. No copied wording or unsupported claim flagged. Deliver her answer without waiting, then check the actual duration and closing pace by ear."
+    }
+  ]
+}

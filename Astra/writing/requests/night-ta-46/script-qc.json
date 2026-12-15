@@ -1,0 +1,18 @@
+{
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+      "decision": "pass",
+      "note": "The listener’s hesitation is clear without prior context. She immediately demonstrates the first exchange with ஹாய், இன்னும் தூங்கலையா? and என்கிட்ட பேசு makes the invitation personal. The 20 words fit the planned range, but the long opening and two forms of ஆரம்பி make eight seconds a tight read. Natural pace and full pronunciation remain unverified without audio."
+    }
+  ],
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "7353ca26c3732f2d000d1ec6de9f8a9a7436b8506fe8b309afc64ae5e8b9d176"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "5ba9b384fd4bdefd6ee0442422220202a0d02fada8fed6bd5e970186c38a2262"
+  }
+}

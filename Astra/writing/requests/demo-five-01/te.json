@@ -1,0 +1,101 @@
+{
+  "language": "Telugu",
+  "style": {
+    "count": 16,
+    "formats": {
+      "UGC": 10,
+      "Voiceover": 3,
+      "Split-Screen": 3
+    },
+    "ugc_words_quartiles": [
+      14.5,
+      18.0,
+      21.0
+    ],
+    "hook_words_quartiles": [
+      6.0,
+      7.5,
+      9.0
+    ],
+    "question_hooks": 6,
+    "moves": {
+      "late": 2,
+      "listen": 1,
+      "choice": 1,
+      "reverse": 1,
+      "tease": 1,
+      "curiosity": 1,
+      "one-way": 2,
+      "hesitation": 1,
+      "small-step": 1,
+      "callback": 1,
+      "waiting": 2,
+      "activity": 1,
+      "contrast": 1
+    },
+    "voice": "Make the emotional point with one response. Let అప్పుడేనా carry the warmth. The speaker should sound curious, never like she is testing a stranger’s nerve.",
+    "hooks": {
+      "confession": 1,
+      "choice": 1,
+      "challenge": 1,
+      "role reversal": 1,
+      "habit": 2,
+      "small request": 1,
+      "recognition": 1,
+      "delay": 1,
+      "quiet hour": 1
+    },
+    "needs": {
+      "company": 2,
+      "play": 1,
+      "confidence": 1,
+      "empathy": 1,
+      "reciprocity": 2,
+      "ease": 1,
+      "curiosity": 1,
+      "relief": 1
+    },
+    "transitions": {
+      "confession → late": 1,
+      "choice → reverse": 1,
+      "challenge → tease": 1,
+      "role reversal → one-way": 1,
+      "habit → one-way": 1,
+      "small request → small-step": 1,
+      "recognition → waiting": 1,
+      "habit → activity": 1,
+      "delay → waiting": 1,
+      "quiet hour → late": 1
+    },
+    "source_endings": {
+      "availability": 2,
+      "challenge": 1,
+      "download": 3,
+      "call": 2,
+      "shared suggestion": 1,
+      "trial": 1
+    }
+  },
+  "exercise_rule": "Explore one fresh situation. Change the exercise when it clashes with the brief. Keep the imagined listener silent.",
+  "prior_feedback": [],
+  "regional_notes": [],
+  "preference_weights": {
+    "TEL-01": 0.5,
+    "TEL-02": 0.5,
+    "TEL-03": 0.5,
+    "TEL-04": 0.5,
+    "TEL-05": 0.5,
+    "TEL-06": 0.5,
+    "TEL-07": 0.5,
+    "TEL-08": 0.5,
+    "TEL-09": 0.5,
+    "TEL-10": 0.5,
+    "TEL-11": 0.5,
+    "TEL-12": 0.5,
+    "TEL-13": 0.5,
+    "TEL-14": 0.5,
+    "TEL-15": 0.5,
+    "TEL-16": 0.5
+  },
+  "owner_notes": []
+}

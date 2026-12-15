@@ -1,0 +1,126 @@
+{
+  "id": "pink-five-01",
+  "app": "Haima",
+  "stage": "preview-only",
+  "limit": 8,
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "ta",
+      "version": "5a44b678c4936fe9a2331501aed99868279ea028a734d2f6578f8b08bf347e0f",
+      "words": "ஏன் சும்மான்னு சொன்னேன் தெரியுமா? உன் ஞாபகம் வந்துச்சுன்னு சொல்ல வெக்கமா இருந்துச்சு. ஹைமால வீடியோ கால் பண்ணலாமா?",
+      "casting": {
+        "origin": "pink-five-01",
+        "code": 1582,
+        "hair": 2,
+        "finish": 4,
+        "tailoring": 17,
+        "guide": "C0023"
+      },
+      "cast": "Fictional adult Tamil speaker. Face: broad oval face, a shallow left dimple when amused, wide-set eyes under soft arches, a straight, fine bridge, a narrow upper lip and a long smile line, a long curved chin. Hair and styling: centre-parted low knot with a few loose strands, a satin-finish lip and a narrow gold cuff.",
+      "outfit": "R167",
+      "age": 33,
+      "shape": "Hip led",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 33. Slightly narrower shoulders, natural waist and a fuller line through the hip. White off-shoulder blouson crop with tie front and linen shorts. Adapt the garment with a short row of covered buttons at one side. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "TE01",
+      "lang": "te",
+      "version": "5c1c461b1cd9483da5eb4790561551cf01be5632087cc4e28cf177b155f93f6b",
+      "words": "రోజెలా గడిచిందని అందరూ అడుగుతారు కదా? నాకైతే నిన్నెవరు నవ్వించారో తెలుసుకోవాలి. హైమాలో వీడియో కాల్ చేద్దామా?",
+      "casting": {
+        "origin": "pink-five-01",
+        "code": 1207,
+        "hair": 8,
+        "finish": 8,
+        "tailoring": 14,
+        "guide": "C0317"
+      },
+      "cast": "Fictional adult Telugu speaker. Face: gently triangular face, rounded cheeks that rise when she smiles, round eyes with short tapered brows, a softly curved profile, a broad smile with a subtle gap between the front teeth, a gently projecting chin. Hair and styling: short curls with an open forehead, a terracotta tint and slim geometric studs.",
+      "outfit": "R290",
+      "age": 23,
+      "shape": "Petite",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 23. Shorter frame, compact torso and a naturally high waist. Keep the proportions adult. Citron lace dress with a sweetheart seam and opaque lining. Adapt the garment with a small asymmetric pleat away from the neckline. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "KN01",
+      "lang": "kn",
+      "version": "beb56c9187d165066ad67e0d8f0a052803ce39096b0995224901aa48f76501ed",
+      "words": "ನಂಗೊಂದು ಕೆಟ್ಟ ಅಭ್ಯಾಸ ಇದೆ. ಜೋಕ್ ಹೇಳೋ ಮೊದಲೇ ನಾನೇ ನಕ್ಕುಬಿಡ್ತೀನಿ! ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?",
+      "casting": {
+        "origin": "pink-five-01",
+        "code": 1172,
+        "hair": 0,
+        "finish": 15,
+        "tailoring": 8,
+        "guide": "C0060"
+      },
+      "cast": "Fictional adult Kannada speaker. Face: full round face, a smooth transition from cheek to jaw, dark expressive eyes set close together, a small nose with a gentle upturn, a distinct central dip in the upper lip, a softly rounded chin. Hair and styling: loose side braid with a small flyaway at the temple, highlight at the inner eye and a small ear cuff.",
+      "outfit": "R015",
+      "age": 24,
+      "shape": "Long line",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 24. Tall frame with a longer torso and a gentle curve into the hips. Ink floral halter sundress with a narrow ivory scarf. Adapt the garment with a softly curved front panel. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "ML01",
+      "lang": "ml",
+      "version": "35b13964ebde274f19be7ac07f92cee94ca277290980027983106418b91e0aba",
+      "words": "എന്നെ വീട്ടിൽ മിന്നൂന്നാ വിളിക്കണേ. നീ വിളിച്ചാൽ ഞാൻ നാണിക്കുമോന്നൊരു സംശയം. ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്ത് നോക്കിയാലോ?",
+      "casting": {
+        "origin": "pink-five-01",
+        "code": 660,
+        "hair": 23,
+        "finish": 3,
+        "tailoring": 1,
+        "guide": "C1171"
+      },
+      "cast": "Fictional adult Malayalam speaker. Face: compact round face, lightly defined upper cheeks, large dark eyes and a slight lift in the left brow, a short nose with a broad base, a resting mouth that lifts slightly on one side, a short rounded chin. Hair and styling: high looped bun with natural wisps, soft brown liner and miniature pearl drops.",
+      "outfit": "R043",
+      "age": 34,
+      "shape": "Soft waist",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 34. Rounded silhouette with a subtle waist transition and relaxed posture. Slate pinched-front strappy top with a cream flowing skirt. Adapt the garment with a short run of side gathers. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    },
+    {
+      "id": "HI01",
+      "lang": "hi",
+      "version": "84eb9bf8caf12e34f828c0bfb50370b56e399221af27349ab094e543141b6758",
+      "words": "पाँच मिनट हैं तुम्हारे पास? एक किस्सा है, टाइप करूँगी तो मेरे एक्सप्रेशन कैसे देखोगे? हायमा पे वीडियो कॉल करें?",
+      "casting": {
+        "origin": "pink-five-01",
+        "code": 155,
+        "hair": 14,
+        "finish": 10,
+        "tailoring": 14,
+        "guide": "C0102"
+      },
+      "cast": "Fictional adult Hindi speaker. Face: narrow oval face, short, softly rounded cheek planes, open eyes with a visible upper lid crease, a slight convex bend at the bridge, a gentle asymmetry at the left lip corner, a chin that curves back slightly in profile. Hair and styling: short textured crop with soft edges, soft pink lips and a single black thread bracelet.",
+      "outfit": "R440",
+      "age": 25,
+      "shape": "Balanced",
+      "light": "day",
+      "wardrobe": "Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 25. Balanced shoulders and hips, naturally defined waist and softly rounded outline. Royal blue sari with a wide metallic woven border and fitted blouse. Adapt the garment with a layered border with a fine outer stripe. Use the approved garment and a flattering fitted cut with a secure low square, V, sweetheart or draped neckline showing natural cleavage. Opaque, well-fitted fabric. Preserve realistic anatomy, a clear expressive face and eye-level conversational framing. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash."
+    }
+  ],
+  "scope": {
+    "light": "day",
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "pink-five-01",
+    "ids": [
+      "TA01",
+      "TE01",
+      "KN01",
+      "ML01",
+      "HI01"
+    ],
+    "permission": "Approve five videos up to 140 credits",
+    "cap": 140,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true
+  }
+}

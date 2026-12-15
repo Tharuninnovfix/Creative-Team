@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-09/ta-001",
+    "context": "27e2b0e99b5f76e36a9aec48f64788e8e6626db0452d3e874dd4bd9b0cc62250",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "அப்புறம்",
+    "parts": [
+      "போனை வைக்க மனசில்லாம நீயும் அப்புறம்னு கேப்பியா?",
+      "நானும் கேப்பேன். பேச விஷயம் இருக்காது. அந்தக் குரலை இன்னும் கொஞ்சம் கேக்கணும்.",
+      "ஹைமால பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Phonai vaikka manasillaama neeyum appuramnu keppiya? Naanum keppen. Pesa vishayam irukkaadhu. Andhak kuralai innum konjam kekkanum. Haimaala pesalaamaa?",
+    "source": [
+      "TAM-07",
+      "TAM-05"
+    ],
+    "version": "8f146588aed14e6aa78a0976bb479cf3299070fb8a457aefb11d7264a18d208c",
+    "flags": [],
+    "words": 18,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-E0255",
+      "similarity": 0.084,
+      "coverage": 0.113,
+      "exact": false
+    },
+    "variant_coverage": 0.078
+  }
+]

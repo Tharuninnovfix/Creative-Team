@@ -1,0 +1,46 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "five-04",
+    "ids": [
+      "TA01"
+    ],
+    "permission": "Up to 150 credits, including up to five extra 2-credit portraits if a still fails review, no video retries",
+    "cap": 2,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true,
+    "extra_stills_only": 10,
+    "total_cap": 150
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "15241135e234c3d43fbf987eebbf705a1a62406dca0f3b266ac485eaebf7ae7b",
+      "kind": "image",
+      "cues": [
+        "உங்களை நீங்கன்னு கூப்பிடவா, இல்ல நீன்னு கூப்பிடவா?",
+        "நீங்கன்னு சொன்னா கொஞ்சம் தூரமா இருக்கு. நீன்னு சொன்னா உங்க முகத்துல ஒரு சிரிப்பு வருமே!",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Vertical 9:16 candid photo of one fictional adult woman in Chennai. Fictional adult Tamil speaker. Face: broad oval face, a pair of small dimples that appear in motion, long eyes with softly lifted outer corners, a straight, fine bridge, a short upper lip and rounded lower lip, a rounded chin with a fine crease above it. Hair and styling: long low braid with a loose crown, soft brown liner and miniature pearl drops. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Cast a fresh fictional adult Indian woman with a naturally fair complexion. Give her an engaging first-frame expression, lively eyes, polished brows, subtle kohl and flattering lip colour. Retain real pores and natural undertones in daylight and at night. No skin whitening, overexposure or smoothing. Original clearly adult Indian woman with a glamorous, naturally full-busted curvy figure and balanced proportions. Design age 30. Rounded silhouette with a subtle waist transition and relaxed posture. Butter yellow gathered sundress with a patterned waist panel. Adapt the garment with a clean self-fabric waist seam. Use a tailored opaque garment from the approved collection. Choose a secure low square, V, sweetheart or draped neckline with visible natural cleavage. Keep the neckline in view in the medium framing and the closer crop. Keep hair and sari pleats clear of the neckline. Preserve the reference proportions, realistic anatomy and relaxed posture. Keep her face and expression primary at eye level. Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash. Chennai sitting room at night, dark timber shutters and cool white reflected light. Opaque butter-yellow gathered sundress with a patterned waist panel and a secure low sweetheart neckline. Keep the 30-year-old Tamil woman seated frontally in the Chennai room at night, long braid behind her shoulder, pearl drops visible. Center her bright, questioning eyes and frame to the waist so the full neckline remains clear after the closer crop. Preserve natural skin texture under cool white room light. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Clean frame edges, hands outside frame, no lettering, no screen or phone interface."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:Uq17nAosSbheAV6WCYwtYw",
+      "credits_exact": 2,
+      "digest": "cfe6d44796713fb91753ac00050e123c96c5bf94aed4ab0c2dbc1a159f9f4164"
+    }
+  ],
+  "total": "2"
+}

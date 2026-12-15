@@ -1,0 +1,106 @@
+{
+  "energy": {
+    "first_ms": 60,
+    "longest_low_ms": 190,
+    "tail_ms": 210
+  },
+  "kept_frames": [
+    [
+      9,
+      23
+    ],
+    [
+      33,
+      54
+    ],
+    [
+      73,
+      116
+    ],
+    [
+      129,
+      183
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 5.5,
+  "cut_seconds": 1.45833,
+  "times": [
+    [
+      0,
+      1.47
+    ],
+    [
+      1.47,
+      2.21
+    ],
+    [
+      2.21,
+      3.25
+    ],
+    [
+      3.25,
+      4.43
+    ],
+    [
+      4.43,
+      5.5
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 573,
+      "dark": 235
+    },
+    {
+      "frame": 17,
+      "bright": 572,
+      "dark": 223
+    },
+    {
+      "frame": 44,
+      "bright": 683,
+      "dark": 308
+    },
+    {
+      "frame": 65,
+      "bright": 660,
+      "dark": 314
+    },
+    {
+      "frame": 92,
+      "bright": 769,
+      "dark": 359
+    },
+    {
+      "frame": 119,
+      "bright": 534,
+      "dark": 150
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "source": "ccfd72ab8f164ee3b1b2e3126eb5a0771f3ff0769c2c47ffda046a1f867f8b87",
+  "composite": "6ec16b845ecce0de72c31af5cf7b6f1aefa2269f2b6ee2597c1abc3ca01d5f1d",
+  "job": "c4690233-536a-4072-a459-f3349b224189",
+  "image_job": "850a4106-e226-40cb-a17d-75ba51667b59",
+  "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+  "audio": "SHA256=4bbd93c11624dbd1cd198cac247b360dc5b376049bf897d1a385d3c73ae9bb5d",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 1.45833,
+  "phrases": [
+    "தோடா, ஜிமிக்கியா?",
+    "ரெண்டும்னு சொன்னா",
+    "இப்படியே கிளம்பிடுவேன்!",
+    "ஹைமால வீடியோ கால் பண்ணி",
+    "நீயே சொல்லேன்."
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "897c7940227ed4d054fbb62e577a22b40e3cf469c53535f385e12041c4510a11",
+  "state": "Private Tamil preview",
+  "repair": "Remove extra pendant with hair from same take, compress head turn, retain source audio in kept intervals."
+}

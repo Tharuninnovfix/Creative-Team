@@ -1,0 +1,43 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "demo-five-01/te-001",
+      "id": "TE01",
+      "version": "1c87236e54fc4f6e51b79f899707e0f6dcc6effb5a870296af93621efc216c77",
+      "lang": "te",
+      "parts": [
+        "ఒక్కసారి మేడమ్ అనకుండా పిలవవా?",
+        "“ఓయ్” అంటే చాలు… నా బుగ్గల్లో సొట్టలు పడతాయి!",
+        "హైమాలో వీడియో కాల్ చేద్దామా?"
+      ],
+      "roman": "Okkasaari madam anakundaa pilavavaa? “Oy” ante chaalu… naa buggallo sottalu padathaayi! Haima-lo video call cheddaamaa?",
+      "invitation": "హైమాలో వీడియో కాల్ చేద్దామా?",
+      "limit": 10,
+      "check": "Pick nuvvu or meeru and keep the related verb endings. Check the length of the last question.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false
+    }
+  ]
+}

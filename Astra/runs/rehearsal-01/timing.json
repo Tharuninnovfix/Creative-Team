@@ -1,0 +1,60 @@
+[
+  {
+    "id": "TA01",
+    "version": "ba45dfb84070ee617e73cb9123a03758a44692c2d7f0443ec8758d53dea12e3f",
+    "source": "Mac Vani",
+    "duration": 5.5,
+    "review": "pending",
+    "text_sha": "a0680aeb35c761c30202f7e09aadff83c17f27287a9028015a70427b40530f42",
+    "issues": [],
+    "closest": 0.172,
+    "file": "TA01.wav",
+    "sha256": "37158ac2c75e0328392a904201882ec836ac37ed65089795cab2a058e5f4b2e0"
+  },
+  {
+    "id": "TE01",
+    "version": "ab1dd61fc62e26f803ae0236ae35b1128367e5f2740db9bcf55c2169fd7f1b46",
+    "source": "Mac Geeta",
+    "duration": 6.428,
+    "review": "pending",
+    "text_sha": "afb1d29127e417a3f5e0d348fa811d24cfb4b9cfa1ffc3e0788fe1011f6a943c",
+    "issues": [],
+    "closest": 0.15,
+    "file": "TE01.wav",
+    "sha256": "362d70a0d20d9cdae6ebdea48d70914ec51893c0ee631c7becb4291bd4392d82"
+  },
+  {
+    "id": "KN01",
+    "version": "afc660328b387e1abfdfc92b0bd315a6e2d2251d1b571f357a640a0c49bd3edf",
+    "source": "Mac Soumya",
+    "duration": 6.155,
+    "review": "pending",
+    "text_sha": "fd3c9fd0b777ae5e72927d56b88c217d4cfc8ecfdabe9bf1e80b377238012e40",
+    "issues": [],
+    "closest": 0.077,
+    "file": "KN01.wav",
+    "sha256": "4a0e3fa468fe76479d0a502bdffc8be8bd631e4b7b7d164bf10f9d0c2d4be422"
+  },
+  {
+    "id": "ML01",
+    "version": "9d7a154476dac4a9cf99689908663cebea25a8203a01a3bec6420cf172d00875",
+    "source": "unmeasured",
+    "duration": null,
+    "review": "pending",
+    "text_sha": "e5dd77cd093d091ec321441c096ddae7c006cc587f44c725566f15faa124c5e8",
+    "issues": [],
+    "closest": 0.052
+  },
+  {
+    "id": "HI01",
+    "version": "da3aa5f610b8210afcfdcbe1011067983ec7c3a3a89d90aca5a27754b7cf1409",
+    "source": "Mac Lekha",
+    "duration": 6.071,
+    "review": "pending",
+    "text_sha": "1854c258e0dc42cce4a1405a0c60c4a079ec3decb7f5b088ec68415baaa4e5fd",
+    "issues": [],
+    "closest": 0.064,
+    "file": "HI01.wav",
+    "sha256": "d364e67ff7d61312d58cd9b22225addfdc243da8eea0b097ea9c5db1334fee78"
+  }
+]

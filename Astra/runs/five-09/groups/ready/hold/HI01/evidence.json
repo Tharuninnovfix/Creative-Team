@@ -1,0 +1,120 @@
+{
+  "zoom": {
+    "frame": 23,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 40,
+    "longest_low_ms": 140,
+    "tail_ms": 130
+  },
+  "kept_frames": [
+    [
+      12,
+      35
+    ],
+    [
+      52,
+      128
+    ],
+    [
+      133,
+      156
+    ],
+    [
+      165,
+      190
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.125,
+  "cut_seconds": 0.95833,
+  "times": [
+    [
+      0,
+      0.96
+    ],
+    [
+      0.96,
+      1.97
+    ],
+    [
+      1.97,
+      2.78
+    ],
+    [
+      2.78,
+      4.12
+    ],
+    [
+      4.12,
+      5.08
+    ],
+    [
+      5.08,
+      6.12
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 469,
+      "dark": 1466,
+      "pink": 173
+    },
+    {
+      "frame": 11,
+      "bright": 544,
+      "dark": 1432,
+      "pink": 194
+    },
+    {
+      "frame": 35,
+      "bright": 643,
+      "dark": 1499,
+      "pink": 318
+    },
+    {
+      "frame": 57,
+      "bright": 350,
+      "dark": 1000,
+      "pink": 209
+    },
+    {
+      "frame": 82,
+      "bright": 731,
+      "dark": 1945,
+      "pink": 309
+    },
+    {
+      "frame": 110,
+      "bright": 311,
+      "dark": 1312,
+      "pink": 256
+    },
+    {
+      "frame": 134,
+      "bright": 305,
+      "dark": 1289,
+      "pink": 210
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "output": "Hindi.mp4",
+  "job": "e8b46dd8-170d-47eb-a304-a0e3ede29840",
+  "version": "2a6c97c9293953f0121899de99fbab9359e553bd109d0fce40978027a5af5008",
+  "phrases": [
+    "अभी भी जाग रहे हो?",
+    "तुम मेरी आवाज़ सुनकर",
+    "मेरा नाम रखो,",
+    "मैं तुम्हारी सुनकर तुम्हारा।",
+    "असली नाम बाद में।",
+    "हायमा पे बात करें?"
+  ],
+  "source": "756d775aaae508d038692f3266bb969689b90a36a14a04c7682dd8448f30fba6",
+  "sha256": "46e2326257d6168fc14e654132a87c3d48d4645e119d9444db863fc8b8910e11",
+  "state": "Speech hold. Haima pe instead of par. Internal transcript only."
+}

@@ -1,0 +1,32 @@
+{
+  "round": "demo-five-01/te-001",
+  "context": "a931b7402bdc48f8f5ab151236d50bf7d27a5c9398bf743ed45d91435ee4d6e0",
+  "id": "TE01",
+  "lang": "te",
+  "title": "Just say oy",
+  "parts": [
+    "ఒక్కసారి మేడమ్ అనకుండా పిలవవా?",
+    "“ఓయ్” చాలు… నాకు సొట్టలెక్కడ పడతాయో తెలుస్తుంది!",
+    "హైమాలో వీడియో కాల్ చేద్దామా?"
+  ],
+  "callpart": 2,
+  "roman": "Okkasaari madam anakundaa pilavavaa? “Oy” chaalu… naaku sottalekkada padathaayo thelusthundi! Haima-lo video call cheddaamaa?",
+  "source": [
+    "TEL-10",
+    "TEL-02"
+  ],
+  "version": "9f60dc3b236a7e3b357b17c2355bed57a408fd67ca48c56cf4c486689fcf4b36",
+  "flags": [],
+  "words": 14,
+  "pacing": "Check that the thought lands",
+  "ugc_median": 18.0,
+  "status": "pending",
+  "closest": {
+    "pool": "team",
+    "id": "TESSA26-1081",
+    "similarity": 0.132,
+    "coverage": 0.139,
+    "exact": false
+  },
+  "variant_coverage": 0.1
+}

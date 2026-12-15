@@ -1,0 +1,14 @@
+{
+  "name": "demo-five-01",
+  "app": "Haima",
+  "audience": "Adult men in each of the five regional audiences",
+  "objective": "One original ten-second Haima video in each language. A playful connection and a clear reason to see a face.",
+  "limit": 10,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

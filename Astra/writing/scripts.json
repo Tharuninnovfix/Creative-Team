@@ -1,0 +1,482 @@
+[
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "TA1",
+    "lang": "ta",
+    "title": "After good night",
+    "parts": [
+      "எல்லாருக்கும் குட் நைட் சொல்லிட்டேன்.",
+      "இப்பதான் பேசணும் போல இருக்கு. உனக்கும் அப்படியா?",
+      "ஹைமால வீடியோ கால்ல பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Ellaarukkum good night sollitten. Ippathaan pesanum pola irukku. Unakkum appadiyaa? Haima-la video call-la pesalaamaa?",
+    "source": [
+      "TAM-10",
+      "TAM-13"
+    ],
+    "version": "bb1a44f68d9bf436f782a284e34ecb62418d5b91b9537c1c1354197e65cef341",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check pauses",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1835",
+      "similarity": 0.156,
+      "coverage": 0.191,
+      "exact": false
+    },
+    "variant_coverage": 0.164
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "TA2",
+    "lang": "ta",
+    "title": "Caught looking",
+    "parts": [
+      "நான் ஒண்ணும் உங்களை சைட் அடிக்கலங்க.",
+      "நீங்க என்னைப் பாக்குறீங்களான்னு பாத்தேன்.",
+      "ஹைமால ஒரு வீடியோ கால் பண்ணலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Naan onnum ungala sight adikkalanga. Neenga ennaip paakkureengalaannu paathen. Haima-la oru video call pannalaamaa?",
+    "source": [
+      "TAM-01",
+      "TAM-12"
+    ],
+    "version": "55bbedd61a8424ba23ceefc2ca57501161c7a6b700635a5e9c956017309c9a91",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check pauses",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "external-ASR",
+      "id": "COMP-3fb605f5d2dfab2b8110ef65",
+      "similarity": 0.087,
+      "coverage": 0.112,
+      "exact": false
+    },
+    "variant_coverage": 0.127
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "TA3",
+    "lang": "ta",
+    "title": "The missing message",
+    "parts": [
+      "குரூப்ல நூறு மெசேஜ்.",
+      "உனக்குன்னு ஒரு “எப்படி இருக்க?” கூட வரலையா?",
+      "ஹைமால வீடியோ கால்ல மனசு விட்டுப் பேசு."
+    ],
+    "callpart": 2,
+    "roman": "Group-la nooru message. Unakkunnu oru “eppadi irukka?” kooda varalaiyaa? Haima-la video call-la manasu vittup pesu.",
+    "source": [
+      "TAM-06",
+      "TAM-09"
+    ],
+    "version": "409c47763ed855edbc95bf69031f29bc1427d5d51433a3b2c2b044fc7cc22cc5",
+    "flags": [],
+    "words": 15,
+    "pacing": "Check pauses",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-0590",
+      "similarity": 0.102,
+      "coverage": 0.122,
+      "exact": false
+    },
+    "variant_coverage": 0.115
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "TE1",
+    "lang": "te",
+    "title": "A little longer",
+    "parts": [
+      "“సరే, పెట్టేస్తా” అన్నప్పుడు…",
+      "“అప్పుడేనా?” అని ఒక్క మాటంటే చాలు కదా!",
+      "హైమాలో వీడియో కాల్‌లో మాట్లాడదామా?"
+    ],
+    "callpart": 2,
+    "roman": "“Sare, pettestaa” annappudu… “Appudenaa?” ani okka maatante chaalu kadaa! Haima-lo video call-lo maatlaadadaamaa?",
+    "source": [
+      "TEL-02",
+      "TEL-14"
+    ],
+    "version": "a3b7cee9fd088c00ef7bcb1a211d1e19f89a8c0d3a683355c209819b2c092251",
+    "flags": [],
+    "words": 13,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1082",
+      "similarity": 0.184,
+      "coverage": 0.205,
+      "exact": false
+    },
+    "variant_coverage": 0.184
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "TE2",
+    "lang": "te",
+    "title": "Borrowed confidence",
+    "parts": [
+      "చాట్‌లో భలే అల్లరి చేస్తావే!",
+      "హైమాలో వీడియో కాల్ చేద్దామా?",
+      "సిగ్గుపడేది ఎవరో చూద్దాం."
+    ],
+    "callpart": 1,
+    "roman": "Chat-lo bhale allari chestaave! Haima-lo video call cheddaamaa? Siggupadedi evaro chooddaam.",
+    "source": [
+      "TEL-05",
+      "TEL-11"
+    ],
+    "version": "8a90183093811d0676a6c78d842f79a75830c659338193c0816872dc08dd9e15",
+    "flags": [],
+    "words": 11,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1081",
+      "similarity": 0.125,
+      "coverage": 0.154,
+      "exact": false
+    },
+    "variant_coverage": 0.097
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "TE3",
+    "lang": "te",
+    "title": "A long way home",
+    "parts": [
+      "ఇంటికొచ్చేశావా?",
+      "రోజంతా ఎలా గడిచిందో అడిగే వాళ్లుంటే బాగుండు కదా.",
+      "హైమాలో వీడియో కాల్ చేసి మనసారా మాట్లాడు."
+    ],
+    "callpart": 2,
+    "roman": "Intikochchesaavaa? Rojanthaa elaa gadichindo adige vaallunte baagundu kadaa. Haima-lo video call chesi manasaaraa maatlaadu.",
+    "source": [
+      "TEL-01",
+      "TEL-10"
+    ],
+    "version": "2223f57857a6dde8c6d6b9f8f519ebbb34577afa3c20bd6fecfb4050da980ab7",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-0941",
+      "similarity": 0.136,
+      "coverage": 0.128,
+      "exact": false
+    },
+    "variant_coverage": 0.143
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "KN1",
+    "lang": "kn",
+    "title": "The first hello",
+    "parts": [
+      "ಮೊದಲು ಹಾಯ್ ಹೇಳೋಕೆ ಅಷ್ಟು ಸಂಕೋಚನಾ?",
+      "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ.",
+      "ಸರಿ, ನಾನೇ ಶುರು ಮಾಡ್ತೀನಿ… ಹಾಯ್!"
+    ],
+    "callpart": 1,
+    "roman": "Modalu hi heloke ashtu sankochanaa? Haima-dalli video call maadona. Sari, naane shuru maadteeni… hi!",
+    "source": [
+      "KAN-06",
+      "KAN-11"
+    ],
+    "version": "293e2c660cd3911adc6129e4cff6df5c84e76a5d4ec729d0d930d0c3e14a229e",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "external-ASR",
+      "id": "COMP-116e40412dd6b15a8b819de2",
+      "similarity": 0.075,
+      "coverage": 0.1,
+      "exact": false
+    },
+    "variant_coverage": 0.145
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "KN2",
+    "lang": "kn",
+    "title": "After the group call",
+    "parts": [
+      "ಗ್ರೂಪ್ ಕಾಲಲ್ಲಿ ಎಲ್ಲರೂ ಮಾತಾಡಿದ್ರು.",
+      "ನಿಮ್ಮ ಮಾತು ಕೇಳಿಸಲೇ ಇಲ್ಲ.",
+      "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡಿ, ಈ ಸಲ ನೀವೇ ಮಾತಾಡಿ."
+    ],
+    "callpart": 2,
+    "roman": "Group call-alli ellaroo maataadidru. Nimma maatu kelisale illa. Haima-dalli video call maadi, ee sala neeve maataadi.",
+    "source": [
+      "KAN-04",
+      "KAN-15"
+    ],
+    "version": "ecfc7dcd66373dde7ee9fa689a947ad1fb950e85e2c447824c697eedc4ebcb79",
+    "flags": [],
+    "words": 16,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "KN-B0109",
+      "similarity": 0.09,
+      "coverage": 0.175,
+      "exact": false
+    },
+    "variant_coverage": 0.182
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "KN3",
+    "lang": "kn",
+    "title": "Bengaluru traffic",
+    "parts": [
+      "ಬೆಂಗಳೂರಲ್ಲಿ ಟ್ರಾಫಿಕ್ ಕಮ್ಮಿ ಆದ್ರೂ ಆಗುತ್ತೆ.",
+      "ನನ್ನ ಮಾತು ಕಮ್ಮಿ ಆಗಲ್ಲ!",
+      "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡಿ ನೋಡಿ."
+    ],
+    "callpart": 2,
+    "roman": "Bengalooralli traffic kammi aadroo aagutte. Nanna maatu kammi aagalla! Haima-dalli video call maadi nodi.",
+    "source": [
+      "KAN-01",
+      "KAN-13"
+    ],
+    "version": "5f0ae190b148dfaff38f8a3cf9386f41b3ffe14b050267725eef671de667e126",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-2058",
+      "similarity": 0.084,
+      "coverage": 0.167,
+      "exact": false
+    },
+    "variant_coverage": 0.16
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "ML1",
+    "lang": "ml",
+    "title": "One last thing",
+    "parts": [
+      "“എന്നാ ശരി, വെക്കട്ടെ?”",
+      "അത് പറഞ്ഞിട്ട് പിന്നേം അരമണിക്കൂർ സംസാരിക്കണം. അതാ രസം!",
+      "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്താലോ?"
+    ],
+    "callpart": 2,
+    "roman": "“Ennaa shari, vekkatte?” Athu paranjittu pinneyum aramanikkoor samsaarikkanam. Athaa rasam! Haima-yil video call cheythaalo?",
+    "source": [
+      "MAL-09",
+      "MAL-13"
+    ],
+    "version": "b34dcb2cf7367db0c1585a5988a6ae1d10aaaeaca7a722061f6183457d95714e",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check pauses",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-MAL-190",
+      "similarity": 0.107,
+      "coverage": 0.172,
+      "exact": false
+    },
+    "variant_coverage": 0.163
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "ML2",
+    "lang": "ml",
+    "title": "No big news",
+    "parts": [
+      "ഹൈമയിൽ ഒരു വീഡിയോ കോൾ ചെയ്താലോ?",
+      "എന്തിനാന്നോ? ചുമ്മാ!",
+      "നിന്നോട് കുറച്ച് കത്തി വെക്കാൻ."
+    ],
+    "callpart": 0,
+    "roman": "Haima-yil oru video call cheythaalo? Enthinaanno? Chummaa! Ninnodu kurachu kaththi vekkaan.",
+    "source": [
+      "MAL-05",
+      "MAL-10"
+    ],
+    "version": "a9357d84d8f78499a4fda43c38dbfa63441d5aa9be791ed74a32e96409369a8b",
+    "flags": [],
+    "words": 11,
+    "pacing": "Check that the thought lands",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1824",
+      "similarity": 0.118,
+      "coverage": 0.179,
+      "exact": false
+    },
+    "variant_coverage": 0.179
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "ML3",
+    "lang": "ml",
+    "title": "That look",
+    "parts": [
+      "വോയിസ് അയച്ചാൽ നിന്റെ ചിരി കേൾക്കാം.",
+      "എനിക്ക് കാണാനാ ഇഷ്ടം.",
+      "ഹൈമയിൽ വീഡിയോ കോൾ ചെയ്യാലോ?"
+    ],
+    "callpart": 2,
+    "roman": "Voice ayachaal ninte chiri kelkkaam. Enikku kaanaanaa ishtam. Haima-yil video call cheyyaalo?",
+    "source": [
+      "MAL-11",
+      "MAL-12"
+    ],
+    "version": "c4b2f247f570e1efb669f602cd7a28f13cb6aa4d44e8dec3dc0904f04f1b6fde",
+    "flags": [],
+    "words": 12,
+    "pacing": "Check pauses",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "ML-E0193",
+      "similarity": 0.1,
+      "coverage": 0.336,
+      "exact": false
+    },
+    "variant_coverage": 0.136
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "HI1",
+    "lang": "hi",
+    "title": "The question nobody asks",
+    "parts": [
+      "“खाना खाया?” सब पूछते हैं।",
+      "“आज इतने चुप क्यों हो?” कोई पूछता है?",
+      "हायमा पे वीडियो कॉल करके देखो।"
+    ],
+    "callpart": 2,
+    "roman": "“Khaana khaaya?” sab poochhte hain. “Aaj itne chup kyun ho?” koi poochhta hai? Haima pe video call karke dekho.",
+    "source": [
+      "HIN-07",
+      "HIN-11"
+    ],
+    "version": "b427ab906361f69148462fba5dd6b3d1f6b0dd199c68829bcaa105d5f892a805",
+    "flags": [],
+    "words": 19,
+    "pacing": "Check pauses",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-090",
+      "similarity": 0.083,
+      "coverage": 0.227,
+      "exact": false
+    },
+    "variant_coverage": 0.13
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "HI2",
+    "lang": "hi",
+    "title": "Whose turn",
+    "parts": [
+      "मुझे लगा पहले तुम हाय बोलोगे।",
+      "अच्छा, तुम भी मेरे भरोसे बैठे थे?",
+      "चलो, हायमा पे वीडियो कॉल करते हैं।"
+    ],
+    "callpart": 2,
+    "roman": "Mujhe laga pehle tum hi bologe. Achchha, tum bhi mere bharose baithe the? Chalo, Haima pe video call karte hain.",
+    "source": [
+      "HIN-12",
+      "HIN-15"
+    ],
+    "version": "40d5252352d1673ff173679c03606291e1b6c438b268bd25461d19685e1d7da7",
+    "flags": [],
+    "words": 20,
+    "pacing": "Check pauses",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "bank",
+      "id": "HM-HIN-189",
+      "similarity": 0.113,
+      "coverage": 0.325,
+      "exact": false
+    },
+    "variant_coverage": 0.133
+  },
+  {
+    "round": "round-01",
+    "context": null,
+    "id": "HI3",
+    "lang": "hi",
+    "title": "Off the clock",
+    "parts": [
+      "दिन भर “जी सर, ओके सर।”",
+      "हायमा पे वीडियो कॉल करें?",
+      "यहाँ “अरे यार” से शुरू करते हैं।"
+    ],
+    "callpart": 1,
+    "roman": "Din bhar “ji sir, okay sir.” Haima pe video call karein? Yahaan “arey yaar” se shuru karte hain.",
+    "source": [
+      "HIN-04",
+      "HIN-08"
+    ],
+    "version": "bd9103974278f84c03406b167e3963f2c3118e1c34733551139918c14cd03960",
+    "flags": [],
+    "words": 18,
+    "pacing": "Check pauses",
+    "ugc_median": 19.0,
+    "status": "pending",
+    "closest": {
+      "pool": "book",
+      "id": "1495",
+      "similarity": 0.06,
+      "coverage": 0.164,
+      "exact": false
+    },
+    "variant_coverage": 0.167
+  }
+]

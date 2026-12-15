@@ -1,0 +1,66 @@
+[
+  {
+    "round": "ten-03/kn-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "KN01",
+    "lang": "kn",
+    "title": "The word chain",
+    "parts": [
+      "ಪದಗಳ ಆಟ ಆಡೋಣ್ವಾ? ಮೊದಲ ಪದ ನನ್ನದು, ಮಳೆ.",
+      "ಈಗ ಳೆ ಅಂತ ಶುರು ಮಾಡೋ ಪದ ಹುಡುಕ್ತಿದ್ದೀರಾ? ಸರಿ, ಬೇರೆ ಪದ ಕೊಡ್ತೀನಿ.",
+      "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+    ],
+    "callpart": 2,
+    "roman": "Padagala aata aadonvaa? Modala pada nannadu, male. Eega le antha shuru maado pada hudukthiddeeraa? Sari, bere pada kodtheeni. Haimaadalli maathaadonaa?",
+    "source": [
+      "KAN-08",
+      "KAN-16"
+    ],
+    "version": "2ff23dcaccf261b79ef6e8dd6edd6b2ae87f7431457b23aa2156a297b5e35767",
+    "flags": [],
+    "words": 20,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "KN-E0059",
+      "similarity": 0.081,
+      "coverage": 0.121,
+      "exact": false
+    },
+    "variant_coverage": 0.125
+  },
+  {
+    "round": "ten-03/kn-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "KN02",
+    "lang": "kn",
+    "title": "The last ball",
+    "parts": [
+      "ಕ್ರಿಕೆಟ್ ಅಂದ್ರೆ ನನಗೆ ಇಷ್ಟ ಇಲ್ಲ ಅಂತ ಹೇಳ್ತೀನಿ.",
+      "ಆದ್ರೆ ಕೊನೆ ಬಾಲಿಗೆ ಆರು ರನ್ ಬೇಕಾದ್ರೆ ನನಗಿಂತ ಜೋರಾಗಿ ಯಾರೂ ಕೂಗಲ್ಲ. ನಿಮ್ಮ ಟೀಮ್ ಯಾವುದು?",
+      "ಹೈಮಾದಲ್ಲಿ ಹೇಳ್ತೀರಾ?"
+    ],
+    "callpart": 2,
+    "roman": "Cricket andre nanage ishta illa antha heltheeni. Aadre kone baalige aaru run bekaadre nanagintha joraagi yaaroo koogalla. Nimma team yaavudu? Haimaadalli heltheeraa?",
+    "source": [
+      "KAN-14",
+      "KAN-12"
+    ],
+    "version": "cd8374ec3978ce69ebfaa728135a4173ce647e0a5054aee10dd522c30b9e6b68",
+    "flags": [],
+    "words": 22,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "KN-E0188",
+      "similarity": 0.103,
+      "coverage": 0.304,
+      "exact": false
+    },
+    "variant_coverage": 0.08
+  }
+]

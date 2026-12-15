@@ -1,0 +1,14 @@
+{
+  "light": "night",
+  "purpose": "preview",
+  "human_approval": false,
+  "name": "night-ta-46",
+  "ids": [
+    "TA01"
+  ],
+  "permission": "Approve up to 28 credits for one Tamil video",
+  "cap": 28,
+  "per_item": 26,
+  "video_resolution": "1080p",
+  "no_retries": true
+}

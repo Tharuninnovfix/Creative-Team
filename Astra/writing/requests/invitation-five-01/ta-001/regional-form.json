@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "invitation-five-01/ta-001",
+      "id": "TA01",
+      "version": "39d78c3bf55d831a89fe026d3b7ac0aae8f131c46234a97e37b5c4b8a673ce6f",
+      "lang": "ta",
+      "parts": [
+        "தூங்கப் போறப்பதான் உங்களுக்கும் பேசத் தோணுமா?",
+        "எனக்கு அந்த நேரத்துலதான் ஊர்க்கதையெல்லாம் ஞாபகம் வரும்.",
+        "ஹைமால என்கிட்ட பேசலாமா?"
+      ],
+      "roman": "Thoongap porappadhaan ungalukkum pesath thonumaa? Enakku andha nerathuladhaan oorkkadhaiyellaam nyaabagam varum. Haimaala enkitta pesalaamaa?",
+      "invitation": "ஹைமால என்கிட்ட பேசலாமா?",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

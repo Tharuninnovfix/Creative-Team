@@ -1,0 +1,46 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ten-03",
+    "ids": [
+      "ML02"
+    ],
+    "permission": "Up to 336 credits, including two fresh replacements if blocked",
+    "cap": 28,
+    "per_item": 26,
+    "video_resolution": "1080p",
+    "no_retries": true,
+    "blocked_replacement_only": 56,
+    "total_cap": 336
+  },
+  "requests": [
+    {
+      "index": 7,
+      "id": "ML02",
+      "version": "b23a66404e61f3152e352547274f9e3bf331fc761b84fb228db622934137674d",
+      "kind": "image",
+      "cues": [
+        "എന്നെ കണ്ടിട്ട് ഏത് നാട്ടുകാരിയാണെന്ന് മനസ്സിലായോ?",
+        "വൈകിട്ട് വീട്ടിൽ അമ്മയെ വിളിക്കുമ്പോഴാ എന്റെ നാട്ടുഭാഷ പുറത്തു വരുന്നത്.",
+        "ഹൈമയിൽ സംസാരിച്ചാലോ?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "Vertical 9:16 photograph of one adult. Fictional adult Malayalam speaker. Face: compact round face, lightly defined upper cheeks, softly hooded lids and a long brow line, a softly curved profile, full lips with a shallow bow, a rounded chin with a fine crease above it. Long dark curls past the shoulders, silver earrings and small bindi. Adult woman, age 32. Lilac blouse and ivory drape with a violet border. Traditional high-neck cotton blouse with elbow-length sleeves, sari neatly pleated across the chest. Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash. Kerala sitting room by day, reflected window light and a plain wooden doorframe. Seated upright, chin tipping slightly toward the lens. Long curls behind silver earrings, small bindi, ivory sari neatly pleated over a high-neck lilac cotton blouse. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. No interface or text."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 7,
+      "quote_ref": "quote:YzvKpol4v2vf871nwoM10g",
+      "credits_exact": 2,
+      "digest": "021e001156eb41ead65a334598a8f6141f26c57c376c99e96907e5cf58e41cd1"
+    }
+  ],
+  "total": "2"
+}

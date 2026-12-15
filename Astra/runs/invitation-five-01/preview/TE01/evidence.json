@@ -1,0 +1,131 @@
+{
+  "zoom": {
+    "frame": 69,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "short",
+  "energy": {
+    "first_ms": 70,
+    "longest_low_ms": 170,
+    "tail_ms": 140
+  },
+  "kept_frames": [
+    [
+      9,
+      77
+    ],
+    [
+      91,
+      151
+    ],
+    [
+      157,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.79167,
+  "cut_seconds": 2.87167,
+  "times": [
+    [
+      0,
+      1.21
+    ],
+    [
+      1.21,
+      1.96
+    ],
+    [
+      1.96,
+      2.88
+    ],
+    [
+      2.88,
+      3.9
+    ],
+    [
+      3.9,
+      5.33
+    ],
+    [
+      5.33,
+      6.79
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 1074,
+      "dark": 561,
+      "pink": 402
+    },
+    {
+      "frame": 14,
+      "bright": 1101,
+      "dark": 560,
+      "pink": 403
+    },
+    {
+      "frame": 38,
+      "bright": 639,
+      "dark": 270,
+      "pink": 446
+    },
+    {
+      "frame": 58,
+      "bright": 774,
+      "dark": 372,
+      "pink": 693
+    },
+    {
+      "frame": 81,
+      "bright": 840,
+      "dark": 816,
+      "pink": 671
+    },
+    {
+      "frame": 110,
+      "bright": 1043,
+      "dark": 1560,
+      "pink": 699
+    },
+    {
+      "frame": 145,
+      "bright": 1125,
+      "dark": 1102,
+      "pink": 448
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      792,
+      1408,
+      134,
+      298
+    ]
+  },
+  "source": "dfaf551da8c5fd451c6748cda44c0923128992f4d13561310d184277305dbbfa",
+  "job": "15ed08e4-034c-45b8-8b72-622269984b9f",
+  "image_job": "8a49efed-ac98-43fc-8a1d-09fcc4a29ba2",
+  "version": "6fb50b494e2ed201dc0f0ae42f85c2feb6ff5547498d4f95d29abf372f896134",
+  "audio": "SHA256=e45dc0373766c23d74b3d644c15fa24b132db8e3c3038e6d4ad9fd0fcd314123",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.87167,
+  "phrases": [
+    "సరే అని మెసేజ్ పెడితే",
+    "కోపమో కాదో",
+    "ఎలా తెలుస్తుంది?",
+    "నేను సరే అన్నప్పుడు",
+    "నా గొంతులో నవ్వు వినిపిస్తుంది.",
+    "హైమాలో నాతో మాట్లాడతావా?"
+  ],
+  "output": "Telugu.mp4",
+  "sha256": "8b7e629f53083417235676184d7474368e7e023e539b744f6557f0bbf4adb3cc",
+  "state": "Private QC edit only. Speech holds retained."
+}

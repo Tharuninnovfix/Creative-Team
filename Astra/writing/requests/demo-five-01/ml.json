@@ -1,0 +1,101 @@
+{
+  "language": "Malayalam",
+  "style": {
+    "count": 16,
+    "formats": {
+      "UGC": 11,
+      "Voiceover": 3,
+      "Split-Screen": 2
+    },
+    "ugc_words_quartiles": [
+      12.0,
+      14.0,
+      15.5
+    ],
+    "hook_words_quartiles": [
+      4.5,
+      6.0,
+      7.0
+    ],
+    "question_hooks": 6,
+    "moves": {
+      "outside": 2,
+      "trial": 2,
+      "physical": 1,
+      "reciprocal": 1,
+      "one-way": 1,
+      "callback": 1,
+      "small-step": 1,
+      "time": 2,
+      "curiosity": 1,
+      "hesitation": 1,
+      "tease": 1,
+      "commute": 1,
+      "activity": 1
+    },
+    "voice": "Use a phrase a friend would say without preparing it. Give the speaker room to answer her own question. Watch for damaged brand spellings in the source text.",
+    "hooks": {
+      "social contrast": 2,
+      "experiment": 1,
+      "confession": 1,
+      "direct question": 1,
+      "object": 1,
+      "spare time": 1,
+      "sensory contrast": 1,
+      "tease": 1,
+      "time limit": 1,
+      "activity": 1
+    },
+    "needs": {
+      "belonging": 2,
+      "curiosity": 2,
+      "company": 5,
+      "play": 1,
+      "attention": 1
+    },
+    "transitions": {
+      "social contrast → outside": 2,
+      "experiment → trial": 1,
+      "confession → reciprocal": 1,
+      "direct question → trial": 1,
+      "object → callback": 1,
+      "spare time → time": 1,
+      "sensory contrast → curiosity": 1,
+      "tease → tease": 1,
+      "time limit → time": 1,
+      "activity → activity": 1
+    },
+    "source_endings": {
+      "promised company": 2,
+      "shared suggestion": 2,
+      "personal trial": 1,
+      "discovery": 1,
+      "callback": 1,
+      "brief chat": 1,
+      "call": 2,
+      "download": 1
+    }
+  },
+  "exercise_rule": "Explore one fresh situation. Change the exercise when it clashes with the brief. Keep the imagined listener silent.",
+  "prior_feedback": [],
+  "regional_notes": [],
+  "preference_weights": {
+    "MAL-01": 0.5,
+    "MAL-02": 0.5,
+    "MAL-03": 0.5,
+    "MAL-04": 0.5,
+    "MAL-05": 0.5,
+    "MAL-06": 0.5,
+    "MAL-07": 0.5,
+    "MAL-08": 0.5,
+    "MAL-09": 0.5,
+    "MAL-10": 0.5,
+    "MAL-11": 0.5,
+    "MAL-12": 0.5,
+    "MAL-13": 0.5,
+    "MAL-14": 0.5,
+    "MAL-15": 0.5,
+    "MAL-16": 0.5
+  },
+  "owner_notes": []
+}

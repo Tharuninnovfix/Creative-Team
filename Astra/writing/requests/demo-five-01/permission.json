@@ -1,0 +1,15 @@
+{
+  "name": "demo-five-01",
+  "purpose": "preview",
+  "ids": [
+    "TA01",
+    "TE01",
+    "KN01",
+    "ML01",
+    "HI01"
+  ],
+  "human_approval": false,
+  "permission": "User chose five AI-reviewed 480p drafts, up to 150 credits total",
+  "cap": 150,
+  "per_item": 30
+}

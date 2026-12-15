@@ -1,0 +1,17 @@
+{
+  "purpose": "preview",
+  "human_approval": false,
+  "name": "invitation-five-01",
+  "ids": [
+    "TA01",
+    "TE01",
+    "KN01",
+    "ML01",
+    "HI01"
+  ],
+  "permission": "Five total, one per language, up to 140 credits",
+  "cap": 140,
+  "per_item": 26,
+  "video_resolution": "1080p",
+  "no_retries": true
+}

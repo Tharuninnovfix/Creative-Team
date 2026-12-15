@@ -1,0 +1,19 @@
+[
+  {
+    "job": "a4fea4c9-9bf0-43bb-b022-8e3fad575843",
+    "version": "faa64db3b414d398925c319a06679a0ff2d516d82e1bcdcf877c11e265c4c1f2",
+    "still_digest": "fa9513d5aab8412ae6e69395a3e80d854399eb8b2a12090457274a6bf3a8858a",
+    "sha256": "b2b5d85b408410052e9b514673aa6e441c757f5706cee935ab7b3f3833491ef8",
+    "comparison": "One clearly adult woman with long visible braid, natural cheek texture, crisp eyes, centered bindi, teeth and mouth clear. Green blouse edge and lime sari weave consistent, hands outside, practical neutral light against a dark grille window. Use a slight right-biased crop to put the eye midpoint on center in both framings.",
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  }
+]

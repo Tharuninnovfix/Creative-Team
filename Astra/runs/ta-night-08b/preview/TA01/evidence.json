@@ -1,0 +1,227 @@
+{
+  "zoom": {
+    "frame": 54,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "target",
+  "energy": {
+    "first_ms": 80,
+    "longest_low_ms": 190,
+    "tail_ms": 50
+  },
+  "kept_frames": [
+    [
+      0,
+      168
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 7.0,
+  "cut_seconds": 2.27,
+  "times": [
+    [
+      0,
+      0.77
+    ],
+    [
+      0.77,
+      1.33
+    ],
+    [
+      1.33,
+      2.27
+    ],
+    [
+      2.27,
+      2.92
+    ],
+    [
+      2.92,
+      3.62
+    ],
+    [
+      3.62,
+      4.41
+    ],
+    [
+      4.41,
+      5.08
+    ],
+    [
+      5.08,
+      5.9
+    ],
+    [
+      5.9,
+      7.0
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 501,
+      "dark": 1117,
+      "pink": 350
+    },
+    {
+      "frame": 9,
+      "bright": 524,
+      "dark": 1117,
+      "pink": 373
+    },
+    {
+      "frame": 25,
+      "bright": 475,
+      "dark": 717,
+      "pink": 279
+    },
+    {
+      "frame": 43,
+      "bright": 475,
+      "dark": 962,
+      "pink": 417
+    },
+    {
+      "frame": 62,
+      "bright": 442,
+      "dark": 864,
+      "pink": 224
+    },
+    {
+      "frame": 78,
+      "bright": 405,
+      "dark": 1000,
+      "pink": 324
+    },
+    {
+      "frame": 96,
+      "bright": 379,
+      "dark": 900,
+      "pink": 336
+    },
+    {
+      "frame": 113,
+      "bright": 463,
+      "dark": 796,
+      "pink": 158
+    },
+    {
+      "frame": 131,
+      "bright": 428,
+      "dark": 1031,
+      "pink": 328
+    },
+    {
+      "frame": 154,
+      "bright": 458,
+      "dark": 1068,
+      "pink": 305
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      972,
+      1728,
+      74,
+      190
+    ],
+    "cool": 0.68
+  },
+  "dialogue_edit": {
+    "source": "7a29664473dd74594de33e5fd676e4526d1422d7d16ea93f921e6de41bae9ab2",
+    "picture": {
+      "crop": [
+        972,
+        1728,
+        74,
+        190
+      ],
+      "cool": 0.68
+    },
+    "audio_ms": [
+      [
+        350,
+        2530
+      ],
+      [
+        2885,
+        4250
+      ],
+      [
+        4315,
+        6620
+      ],
+      [
+        6850,
+        8000
+      ]
+    ],
+    "nominal_frame_ranges": [
+      [
+        8,
+        61
+      ],
+      [
+        70,
+        102
+      ],
+      [
+        104,
+        159
+      ],
+      [
+        164,
+        192
+      ]
+    ],
+    "video_frames": [
+      [
+        7,
+        60
+      ],
+      [
+        69,
+        101
+      ],
+      [
+        103,
+        158
+      ],
+      [
+        163,
+        191
+      ]
+    ],
+    "source_fps": 24,
+    "atempo": 1.0,
+    "intermediate": "f8263b4711a1c171bdcec4fe9c86cb129849f63e02f069826e811778685ecbbf",
+    "target_frames": 168
+  },
+  "source": "7a29664473dd74594de33e5fd676e4526d1422d7d16ea93f921e6de41bae9ab2",
+  "job": "7de1ab5a-1741-4d57-9417-7636e84f07e5",
+  "image_job": "9daad107-6256-47d7-8bb9-04a7c0299378",
+  "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+  "audio": "SHA256=2f9876f4fe52ee38cbd58bc390a9094221527dfedc959fc543885fc9ab73e50b",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.27,
+  "phrases": [
+    "என்னைப் பார்த்ததும்",
+    "உனக்கு முதல்ல",
+    "என்ன தோணுச்சு?",
+    "யோசிச்சு அழகா",
+    "சொல்ல வேண்டாம்.",
+    "சட்டுன்னு மனசுல",
+    "வந்த அந்த ஒரு",
+    "வார்த்தை போதும்.",
+    "ஹைமால பேசலாமா?"
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "3b9a3f26b2d2fe84de9f4690997a31686d4e6206e9ce7acf1a353943f1f7a2c8",
+  "state": "Private preview for independent playback review."
+}

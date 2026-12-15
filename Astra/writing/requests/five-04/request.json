@@ -1,0 +1,14 @@
+{
+  "name": "five-04",
+  "app": "Haima",
+  "audience": "One adult male listener per language",
+  "objective": "Haima 8-second continuous native speech. Single personal invitation at an easy pace, full final syllable. Fresh topic in each language and a reason to reply.",
+  "limit": 8,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

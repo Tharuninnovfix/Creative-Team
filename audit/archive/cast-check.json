@@ -1,0 +1,2614 @@
+[
+ {
+  "project": "A",
+  "record": 1,
+  "batch": "haima-five-newcast-20261201",
+  "identity": "HAIMA-NC-20261201-A",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-NC-20261201-A.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 2,
+  "batch": "haima-five-newcast-20261201",
+  "identity": "HAIMA-NC-20261201-B",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-NC-20261201-B.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 3,
+  "batch": "haima-five-newcast-20261201",
+  "identity": "HAIMA-NC-20261201-C",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-NC-20261201-C.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 4,
+  "batch": "haima-five-newcast-20261201",
+  "identity": "HAIMA-NC-20261201-D",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-NC-20261201-D.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 5,
+  "batch": "haima-five-newcast-20261201",
+  "identity": "HAIMA-NC-20261201-E",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-NC-20261201-E.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 6,
+  "batch": "five-language-creatives-20261130",
+  "identity": "PRIOR-TA01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-TA01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 7,
+  "batch": "five-language-creatives-20261130",
+  "identity": "PRIOR-TE01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-TE01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 8,
+  "batch": "five-language-creatives-20261130",
+  "identity": "PRIOR-KN01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-KN01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 9,
+  "batch": "five-language-creatives-20261130",
+  "identity": "PRIOR-ML01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-ML01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 10,
+  "batch": "five-language-creatives-20261130",
+  "identity": "PRIOR-HI01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-HI01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 11,
+  "batch": "haima-subtle-ugc-20261201",
+  "identity": "PRIOR-TA-SUB01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-TA-SUB01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 12,
+  "batch": "haima-subtle-ugc-20261201",
+  "identity": "PRIOR-TA-SUB02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/PRIOR-TA-SUB02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 13,
+  "batch": "haima-reels-merge-five-20261201",
+  "identity": "HAIMA-RM-A",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 14,
+  "batch": "haima-reels-merge-five-20261201",
+  "identity": "HAIMA-RM-B",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 15,
+  "batch": "haima-reels-merge-five-20261201",
+  "identity": "HAIMA-RM-C",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 16,
+  "batch": "haima-reels-merge-five-20261201",
+  "identity": "HAIMA-RM-D",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 17,
+  "batch": "haima-reels-merge-five-20261201",
+  "identity": "HAIMA-RM-E",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 18,
+  "batch": "haima-five-language-hooks-20261202",
+  "identity": "HAIMA-FH-20261202-TA",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 19,
+  "batch": "haima-five-language-hooks-20261202",
+  "identity": "HAIMA-FH-20261202-TE",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 20,
+  "batch": "haima-five-language-hooks-20261202",
+  "identity": "HAIMA-FH-20261202-KN",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 21,
+  "batch": "haima-five-language-hooks-20261202",
+  "identity": "HAIMA-FH-20261202-ML",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 22,
+  "batch": "haima-five-language-hooks-20261202",
+  "identity": "HAIMA-FH-20261202-HI",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 23,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-01",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 24,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-02",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 25,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-03",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 26,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-04",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 27,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-05",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 28,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-06",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 29,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-07",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 30,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-08",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 31,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-09",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 32,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-10",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 33,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-11",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 34,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-12",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 35,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-13",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 36,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-14",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 37,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-15",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 38,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-16",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 39,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-17",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 40,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-18",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 41,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-19",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 42,
+  "batch": "haima-twenty-five-languages-20261202",
+  "identity": "HAIMA-TW-20261202-20",
+  "photos": [],
+  "available": 0
+ },
+ {
+  "project": "A",
+  "record": 43,
+  "batch": "haima-hook-aligned-test-20261202",
+  "identity": "HAIMA-HAT-20261202-A",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-HAT-20261202-A.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 44,
+  "batch": "haima-hook-aligned-test-20261202",
+  "identity": "HAIMA-HAT-20261202-B",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-HAT-20261202-B.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 45,
+  "batch": "haima-best-five-20261203",
+  "identity": "HAIMA-BEST-20261203-TA",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-BEST-20261203-TA.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 46,
+  "batch": "haima-best-five-20261203",
+  "identity": "HAIMA-BEST-20261203-TE",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-BEST-20261203-TE.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 47,
+  "batch": "haima-best-five-20261203",
+  "identity": "HAIMA-BEST-20261203-KN",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-BEST-20261203-KN.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 48,
+  "batch": "haima-best-five-20261203",
+  "identity": "HAIMA-BEST-20261203-ML",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-BEST-20261203-ML.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 49,
+  "batch": "haima-best-five-20261203",
+  "identity": "HAIMA-BEST-20261203-HI",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-BEST-20261203-HI.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 50,
+  "batch": "haima-glam-five-20261204",
+  "identity": "HAIMA-GLAM-20261204-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-GLAM-20261204-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 51,
+  "batch": "haima-glam-five-20261204",
+  "identity": "HAIMA-GLAM-20261204-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-GLAM-20261204-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 52,
+  "batch": "haima-glam-five-20261204",
+  "identity": "HAIMA-GLAM-20261204-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-GLAM-20261204-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 53,
+  "batch": "haima-glam-five-20261204",
+  "identity": "HAIMA-GLAM-20261204-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-GLAM-20261204-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 54,
+  "batch": "haima-glam-five-20261204",
+  "identity": "HAIMA-GLAM-20261204-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-GLAM-20261204-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 55,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 56,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 57,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 58,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 59,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 60,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 61,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 62,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 63,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 64,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-10",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-10.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 65,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-02-R2",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-02-R2.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 66,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-03-R2",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-03-R2.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 67,
+  "batch": "haima-ten-glamour-20261207",
+  "identity": "HAIMA-TEN-20261207-05-R2",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TEN-20261207-05-R2.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 68,
+  "batch": "haima-tamil-winner-proof-20261207",
+  "identity": "HAIMA-TA-WINNER-20261207-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-TA-WINNER-20261207-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 69,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 70,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 71,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 72,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 73,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 74,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 75,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 76,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 77,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 78,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-10",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-10.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 79,
+  "batch": "haima-ten-weekly-winners-20261207",
+  "identity": "HAIMA-WEEKLY10-20261207-07-ALT",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-WEEKLY10-20261207-07-ALT.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 80,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 81,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 82,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 83,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 84,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 85,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 86,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 87,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 88,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 89,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-10",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-10.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 90,
+  "batch": "haima-ten-energy-20261207",
+  "identity": "HAIMA-ENERGY-20261207-06-ALT",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-ENERGY-20261207-06-ALT.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 91,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 92,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 93,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 94,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 95,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 96,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 97,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 98,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 99,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 100,
+  "batch": "haima-ten-regional-night-20261207",
+  "identity": "HAIMA-REGIONAL-NIGHT-20261207-10",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-REGIONAL-NIGHT-20261207-10.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 101,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 102,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 103,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 104,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 105,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-05-ALT",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-05-ALT.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 106,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 107,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 108,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 109,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 110,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-10-WARDROBE",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-10-WARDROBE.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 111,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 112,
+  "batch": "haima-ten-videocall-20261208",
+  "identity": "HAIMA-VC-20261208-10",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-VC-20261208-10.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 113,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 114,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 115,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 116,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 117,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 118,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-06-NEW",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-06-NEW.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 119,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 120,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 121,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 122,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-10-NEW",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-10-NEW.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 123,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-06-UNUSED",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-06-UNUSED.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 124,
+  "batch": "haima-ten-approval-20261208",
+  "identity": "HAIMA-APPROVAL-20261208-10-UNUSED",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-APPROVAL-20261208-10-UNUSED.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 125,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-00",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-00.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 126,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 127,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 128,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 129,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 130,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 131,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 132,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 133,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 134,
+  "batch": "haima-ten-city-20261208",
+  "identity": "HAIMA-CITY-20261208-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HAIMA-CITY-20261208-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 135,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-00",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-00.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 136,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-01",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-01.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 137,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-02.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 138,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-03",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-03.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 139,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-04",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-04.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 140,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-05",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-05.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 141,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-06",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-06.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 142,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-07",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-07.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 143,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-08",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-08.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 144,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-09",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-09.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 145,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-10",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-10.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 146,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-11",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-11.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 147,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-12",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-12.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 148,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-13",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-13.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 149,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-14",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-14.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 150,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-15",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-15.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 151,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-16",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-16.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 152,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-17",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-17.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 153,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-18",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-18.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 154,
+  "batch": "hridhayam-kerala-twenty-20261209",
+  "identity": "HRIDHAYAM-ML-20261209-19",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-20261209-19.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 155,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-00-33e6c42a",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-00-33e6c42a.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 156,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-01-41b10d0e",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-01-41b10d0e.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 157,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-02-c46d13ec",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-02-c46d13ec.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 158,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-03-0b90906d",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-03-0b90906d.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 159,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-04-a25f69ec",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-04-a25f69ec.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 160,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-05-f4bb890a",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-05-f4bb890a.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 161,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-06-6a9d912f",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-06-6a9d912f.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 162,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-07-40c1a7f5",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-07-40c1a7f5.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 163,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-08-fbaaa106",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-08-fbaaa106.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 164,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-09-ace2ed94",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-09-ace2ed94.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 165,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-00-18d927cd",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-00-18d927cd.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 166,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-01-24989aa7",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-01-24989aa7.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 167,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-03-f9fa6f5c",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-03-f9fa6f5c.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 168,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-03-2d120ee7",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-03-2d120ee7.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 169,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-07-2dc6e4ab",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-07-2dc6e4ab.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 170,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-08-ab28ac8d",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-08-ab28ac8d.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 171,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-09-5de35720",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-09-5de35720.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 172,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-00-4a0086f5",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/research/wardrobe/cast-roster/portraits/HRIDHAYAM-ML-REV-20261209-00-4a0086f5.jpg"
+  ],
+  "available": 1
+ },
+ {
+  "project": "A",
+  "record": 173,
+  "batch": "hridhayam-kerala-revisions-20261209",
+  "identity": "HRIDHAYAM-ML-REV-20261209-00-9d5b91c3",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/hridhayam-kerala-revisions-20261209/images/0-9d5b91c3-ef0c-4ae7-8760-fc8788c14cae.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "B",
+  "record": 1,
+  "batch": "hima-five-language-sprint",
+  "identity": "runs/hima-five-language-sprint/final/Innovfix-Hima-Hindi.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/5e6497e1284fec-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/5e6497e1284fec-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 2,
+  "batch": "hima-five-language-sprint",
+  "identity": "runs/hima-five-language-sprint/final/Innovfix-Hima-Kannada.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/c66d7f6bb79e78-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/c66d7f6bb79e78-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 3,
+  "batch": "hima-five-language-sprint",
+  "identity": "runs/hima-five-language-sprint/final/Innovfix-Hima-Malayalam.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/7e8b0e07310eb3-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/7e8b0e07310eb3-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 4,
+  "batch": "hima-five-language-sprint",
+  "identity": "runs/hima-five-language-sprint/final/Innovfix-Hima-Tamil.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/ef8750a945e3f0-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/ef8750a945e3f0-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 5,
+  "batch": "hima-five-language-sprint",
+  "identity": "runs/hima-five-language-sprint/final/Innovfix-Hima-Telugu.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/71dd5a055a7c00-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/71dd5a055a7c00-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 6,
+  "batch": "hima-omni-captions",
+  "identity": "runs/hima-omni-captions/final/Innovfix-Hima-Hindi-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/35fd8c91168be9-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/35fd8c91168be9-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 7,
+  "batch": "hima-omni-captions",
+  "identity": "runs/hima-omni-captions/final/Innovfix-Hima-Kannada-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/3ecf64363a5a50-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/3ecf64363a5a50-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 8,
+  "batch": "hima-omni-captions",
+  "identity": "runs/hima-omni-captions/final/Innovfix-Hima-Malayalam-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/c5384ac07da245-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/c5384ac07da245-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 9,
+  "batch": "hima-omni-captions",
+  "identity": "runs/hima-omni-captions/final/Innovfix-Hima-Tamil-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/4e122ef9925bb9-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/4e122ef9925bb9-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 10,
+  "batch": "hima-omni-captions",
+  "identity": "runs/hima-omni-captions/final/Innovfix-Hima-Telugu-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/6e2a047a1cc90a-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/6e2a047a1cc90a-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 11,
+  "batch": "hima-shorts-studio-five",
+  "identity": "runs/hima-shorts-studio-five/final/Innovfix-Hima-Hindi.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/34c5beb5c36917-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/34c5beb5c36917-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 12,
+  "batch": "hima-shorts-studio-five",
+  "identity": "runs/hima-shorts-studio-five/final/Innovfix-Hima-Kannada.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/1a385f15fd738b-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/1a385f15fd738b-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 13,
+  "batch": "hima-shorts-studio-five",
+  "identity": "runs/hima-shorts-studio-five/final/Innovfix-Hima-Malayalam.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/076f4f1367e94e-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/076f4f1367e94e-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 14,
+  "batch": "hima-shorts-studio-five",
+  "identity": "runs/hima-shorts-studio-five/final/Innovfix-Hima-Tamil.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/723ae559cc3fe3-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/723ae559cc3fe3-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 15,
+  "batch": "hima-shorts-studio-five",
+  "identity": "runs/hima-shorts-studio-five/final/Innovfix-Hima-Telugu.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/e40e3bef38dee3-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/e40e3bef38dee3-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 16,
+  "batch": "hima-sometimes-just-talk",
+  "identity": "runs/hima-sometimes-just-talk/final/Innovfix-Hima-Tamil-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/a640a119ac388f-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/a640a119ac388f-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 17,
+  "batch": "hima-story-payoffs",
+  "identity": "runs/hima-story-payoffs/final/Innovfix-Hima-Hindi-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/b5a7a400dd4bea-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/b5a7a400dd4bea-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 18,
+  "batch": "hima-story-payoffs",
+  "identity": "runs/hima-story-payoffs/final/Innovfix-Hima-Kannada-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/0ae587a9e39022-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/0ae587a9e39022-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 19,
+  "batch": "hima-story-payoffs",
+  "identity": "runs/hima-story-payoffs/final/Innovfix-Hima-Malayalam-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/850d32534b2e3e-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/850d32534b2e3e-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 20,
+  "batch": "hima-story-payoffs",
+  "identity": "runs/hima-story-payoffs/final/Innovfix-Hima-Tamil-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/19a463db4cd038-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/19a463db4cd038-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 21,
+  "batch": "hima-story-payoffs",
+  "identity": "runs/hima-story-payoffs/final/Innovfix-Hima-Telugu-Omni-Captions.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/834ae57a3065d0-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/834ae57a3065d0-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 22,
+  "batch": "hima-tamil-after-the-credits",
+  "identity": "runs/hima-tamil-after-the-credits/Innovfix-Hima-Tamil-After-the-Credits.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/213006ad286527-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/213006ad286527-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 23,
+  "batch": "hima-tamil-bus-late",
+  "identity": "runs/hima-tamil-bus-late/Innovfix-Hima-Tamil-Bus-Late.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/0d7aaa71041a97-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/0d7aaa71041a97-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 24,
+  "batch": "hima-tamil-car-seat-riff",
+  "identity": "runs/hima-tamil-car-seat-riff/Innovfix-Hima-Tamil-Typing.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/625483d408deb4-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/625483d408deb4-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 25,
+  "batch": "hima-tamil-chip-crunch",
+  "identity": "runs/hima-tamil-chip-crunch/Innovfix-Hima-Tamil-Chip-Crunch.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/8242c36c59fcee-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/8242c36c59fcee-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 26,
+  "batch": "hima-tamil-omni-flash",
+  "identity": "runs/hima-tamil-omni-flash/Innovfix-Hima-Tamil-Omni-Flash.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/dcaa0ff7937585-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/dcaa0ff7937585-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 27,
+  "batch": "hima-just-talk-five",
+  "identity": "runs/hima-just-talk-five/final/Innovfix-Hima-Tamil-bookshop.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/287314b9742fad-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/287314b9742fad-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 28,
+  "batch": "hima-just-talk-five",
+  "identity": "runs/hima-just-talk-five/final/Innovfix-Hima-Tamil-verandah.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/49a2382903aaee-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/49a2382903aaee-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 29,
+  "batch": "hima-just-talk-five",
+  "identity": "runs/hima-just-talk-five/final/Innovfix-Hima-Tamil-car.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/8609350ea12558-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/8609350ea12558-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 30,
+  "batch": "hima-just-talk-five",
+  "identity": "runs/hima-just-talk-five/final/Innovfix-Hima-Tamil-cafe.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/ffbe2e6bbb360c-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/ffbe2e6bbb360c-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 31,
+  "batch": "hima-just-talk-five",
+  "identity": "runs/hima-just-talk-five/final/Innovfix-Hima-Tamil-walkway.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/88c330cb817c0a-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/88c330cb817c0a-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 32,
+  "batch": "hima-approved-five",
+  "identity": "runs/hima-approved-five/final/Innovfix-Hima-Tamil-hometown.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/3adb22221d5585-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/3adb22221d5585-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 33,
+  "batch": "hima-approved-five",
+  "identity": "runs/hima-approved-five/final/Innovfix-Hima-Tamil-open-up.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/803217be3f3196-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/803217be3f3196-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 34,
+  "batch": "hima-approved-five",
+  "identity": "runs/hima-approved-five/final/Innovfix-Hima-Tamil-voice-first.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/3a6c9031231e5f-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/3a6c9031231e5f-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 35,
+  "batch": "hima-approved-five",
+  "identity": "runs/hima-approved-five/final/Innovfix-Hima-Tamil-group-call.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/c5ab6e163c3756-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/c5ab6e163c3756-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 36,
+  "batch": "hima-approved-five",
+  "identity": "runs/hima-approved-five/final/Innovfix-Hima-Tamil-kitchen.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/18e40e59429c46-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/18e40e59429c46-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 37,
+  "batch": "hima-image-first-pilot",
+  "identity": "runs/hima-image-first-pilot/Hima-Doorstep-Tamil.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-if02-ef824-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-if02-ef824-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 38,
+  "batch": "hima-image-first-five-nano-2026-12-02",
+  "identity": "runs/hima-image-first-five/final/Hima-Tamil-01-Mustard-at-the-Door.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-7722e239-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-7722e239-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 39,
+  "batch": "hima-image-first-five-nano-2026-12-02",
+  "identity": "runs/hima-image-first-five/final/Hima-Tamil-02-Lilac-by-the-Window.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-300526b1-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-300526b1-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 40,
+  "batch": "hima-image-first-five-nano-2026-12-02",
+  "identity": "runs/hima-image-first-five/final/Hima-Tamil-03-Chambray-on-the-Verandah.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-2d3a3588-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-2d3a3588-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 41,
+  "batch": "hima-image-first-five-nano-2026-12-02",
+  "identity": "runs/hima-image-first-five/final/Hima-Tamil-04-Floral-in-the-Lobby.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-8e5cf2aa-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-8e5cf2aa-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 42,
+  "batch": "hima-image-first-five-nano-2026-12-02",
+  "identity": "runs/hima-image-first-five/final/Hima-Tamil-05-Gingham-at-the-Cafe.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-f3c91b9d-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-nano-f3c91b9d-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 43,
+  "batch": "hima-problem-hooks-2026-12-02",
+  "identity": "runs/hima-problem-hooks-2026-12-02/final/Hima-01-Tamil-Only-for-a-Favor.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-0049c486-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-0049c486-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 44,
+  "batch": "hima-problem-hooks-2026-12-02",
+  "identity": "runs/hima-problem-hooks-2026-12-02/final/Hima-02-Telugu-The-Real-Answer.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-8aae1ef7-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-8aae1ef7-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 45,
+  "batch": "hima-problem-hooks-2026-12-02",
+  "identity": "runs/hima-problem-hooks-2026-12-02/final/Hima-03-Kannada-New-in-Town.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-c8e22f1c-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-c8e22f1c-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 46,
+  "batch": "hima-problem-hooks-2026-12-02",
+  "identity": "runs/hima-problem-hooks-2026-12-02/final/Hima-04-Malayalam-Plans-Cancelled.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-4cda5899-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-4cda5899-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 47,
+  "batch": "hima-problem-hooks-2026-12-02",
+  "identity": "runs/hima-problem-hooks-2026-12-02/final/Hima-05-Hindi-Good-News.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-6127d24b-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/hima-ph-6127d24b-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 48,
+  "batch": "haima-workflow-merge-2026-12-02",
+  "identity": "runs/haima-workflow-merge-2026-12-02/final/Haima-01-Tamil-The-Same-Song.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-e0be6569-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-e0be6569-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 49,
+  "batch": "haima-workflow-merge-2026-12-02",
+  "identity": "runs/haima-workflow-merge-2026-12-02/final/Haima-03-Kannada-Camera-Shy.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-362b4276-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-362b4276-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 50,
+  "batch": "haima-workflow-merge-2026-12-02",
+  "identity": "runs/haima-workflow-merge-2026-12-02/final/Haima-04-Malayalam-Still-Waiting.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-b699e723-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-b699e723-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 51,
+  "batch": "haima-workflow-merge-2026-12-02",
+  "identity": "runs/haima-workflow-merge-2026-12-02/final/Haima-05-Hindi-Someone-to-Talk-To.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-c5865367-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-c5865367-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 52,
+  "batch": "haima-workflow-merge-2026-12-02",
+  "identity": "runs/haima-workflow-merge-2026-12-02/final/Haima-02-Telugu-Let-Him-Finish.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-96d35cbd-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-wm-96d35cbd-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 53,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-01-TA20-02.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-5378b4eb-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-5378b4eb-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 54,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-02-TE20-03.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-f3908669-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-f3908669-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 55,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-03-HI20-01.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-aa70a7e6-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-aa70a7e6-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 56,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-04-KN20-01.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-98edfbc7-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-98edfbc7-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 57,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-05-ML20-03.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-81d6aaac-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-81d6aaac-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 58,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-06-TA20-01.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-e563c36f-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-e563c36f-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 59,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-07-KN20-02.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-f9cdb1b3-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-f9cdb1b3-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 60,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-08-ML20-04.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-d0f45479-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-d0f45479-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 61,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-09-HI20-03.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-e6496491-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-e6496491-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 62,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-10-TE20-02.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-572b006a-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-572b006a-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 63,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-11-TA20-03.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-170bbd22-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-170bbd22-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 64,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-12-ML20-01.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-4da93209-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-4da93209-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 65,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-13-KN20-03.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-b7ebb26c-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-b7ebb26c-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 66,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-14-TE20-04.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-31e9ef37-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-31e9ef37-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 67,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-15-HI20-04.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-0ddbfd96-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-0ddbfd96-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 68,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-16-KN20-04.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-9207aad8-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-9207aad8-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 69,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-17-ML20-02.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-913f76d9-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-913f76d9-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 70,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-18-HI20-02.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-d61fcbe5-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-d61fcbe5-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 71,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-19-TA20-04.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-ece7e28f-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-ece7e28f-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "B",
+  "record": 72,
+  "batch": "haima-twenty-regional-2026-12-02",
+  "identity": "runs/haima-twenty-regional-2026-12-02/final/Haima-20-TE20-01.mp4",
+  "photos": [
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-ed9a31b1-1.jpg",
+   "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/cast-roster/portraits/haima-20-ed9a31b1-2.jpg"
+  ],
+  "available": 2
+ },
+ {
+  "project": "Supplement",
+  "record": 1,
+  "batch": "haima-five-bank-v1-20261211",
+  "identity": "6e93218f-b992-422e-adee-c910390293d6",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261211/images/BANK-TA-01-6e93218f-b992-422e-adee-c910390293d6.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 2,
+  "batch": "haima-five-bank-v1-20261211",
+  "identity": "31923e96-1445-4443-bcf7-b7874d4111dc",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261211/images/BANK-TE-01-31923e96-1445-4443-bcf7-b7874d4111dc.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 3,
+  "batch": "haima-five-bank-v1-20261211",
+  "identity": "b88a8565-e694-4b2a-87b6-c61c8ea84392",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261211/images/BANK-KN-01-b88a8565-e694-4b2a-87b6-c61c8ea84392.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 4,
+  "batch": "haima-five-bank-v1-20261211",
+  "identity": "a0272d27-5ff4-4c74-876b-fc554736d91a",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261211/images/BANK-ML-01-a0272d27-5ff4-4c74-876b-fc554736d91a.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 5,
+  "batch": "haima-five-bank-v1-20261211",
+  "identity": "50daccc3-c40e-43ac-84e0-379ac804a4e0",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261211/images/BANK-HI-01-50daccc3-c40e-43ac-84e0-379ac804a4e0.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 1,
+  "batch": "haima-five-bank-v1-20261212",
+  "identity": "8b7576d3-4cb5-452b-b6dd-18f341a01891",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261212/images/BANK-TA-12-8b7576d3-4cb5-452b-b6dd-18f341a01891.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 2,
+  "batch": "haima-five-bank-v1-20261212",
+  "identity": "f5fba30e-7721-462d-8f25-02ab3453bc5b",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261212/images/BANK-TE-12-f5fba30e-7721-462d-8f25-02ab3453bc5b.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 3,
+  "batch": "haima-five-bank-v1-20261212",
+  "identity": "f52261e3-1dbd-40f8-8da8-4e7e7fe282b5",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261212/images/BANK-KN-12-f52261e3-1dbd-40f8-8da8-4e7e7fe282b5.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 4,
+  "batch": "haima-five-bank-v1-20261212",
+  "identity": "62314807-8509-43d6-97b7-3ef13deb0d71",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261212/images/BANK-ML-12-62314807-8509-43d6-97b7-3ef13deb0d71.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 5,
+  "batch": "haima-five-bank-v1-20261212",
+  "identity": "73473432-59d8-42f4-9b25-d5709ec22c9c",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-bank-v1-20261212/images/BANK-HI-12-73473432-59d8-42f4-9b25-d5709ec22c9c.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 1,
+  "batch": "haima-five-restored-v1-20261211",
+  "identity": "ab830710-19ad-46fd-8fa8-4d1f5573b118",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-restored-v1-20261211/images/CAL-TA-01-ab830710-19ad-46fd-8fa8-4d1f5573b118.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 2,
+  "batch": "haima-five-restored-v1-20261211",
+  "identity": "109ca45a-5aac-4a05-8b23-c11f0d85ef02",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-restored-v1-20261211/images/CAL-TE-01-109ca45a-5aac-4a05-8b23-c11f0d85ef02.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 3,
+  "batch": "haima-five-restored-v1-20261211",
+  "identity": "92496b91-bdf2-4d83-b635-49323651c6ff",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-restored-v1-20261211/images/CAL-KN-01-92496b91-bdf2-4d83-b635-49323651c6ff.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 4,
+  "batch": "haima-five-restored-v1-20261211",
+  "identity": "7d5e5766-bc15-473b-b111-45ed0c8bfd21",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-restored-v1-20261211/images/CAL-ML-01-7d5e5766-bc15-473b-b111-45ed0c8bfd21.png"
+  ],
+  "available": 1
+ },
+ {
+  "project": "Supplement",
+  "record": 5,
+  "batch": "haima-five-restored-v1-20261211",
+  "identity": "cf5e0f67-5c96-4b5c-bb82-b5cc6a53b13b",
+  "photos": [
+   "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-five-restored-v1-20261211/images/CAL-HI-01-cf5e0f67-5c96-4b5c-bb82-b5cc6a53b13b.png"
+  ],
+  "available": 1
+ }
+]

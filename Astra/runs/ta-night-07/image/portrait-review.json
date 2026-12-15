@@ -1,0 +1,23 @@
+{
+  "job": "0a67dd39-c427-460e-bf86-09635427878d",
+  "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+  "still_digest": "d1f9357bf87f42102bc55abbd4f0c31155ba30732c0157cf65b8681226cf09c0",
+  "comparison": "Fresh adult face, open mouth, clear eyes, natural skin and flyaways. Neutral room light and believable grille and furniture. Coherent shoulders, teeth, fabric and arms. The blue drape covers part of the scoop neckline in both crops. The requested visible cleavage and fuller silhouette are absent. Hold pending explicit owner decision.",
+  "distinct": true,
+  "adult": true,
+  "fit": true,
+  "mouth_clear": true,
+  "light": true,
+  "continuity": true,
+  "optical_detail": true,
+  "hands_and_teeth": true,
+  "fabric_edges": true,
+  "light_consistent": true,
+  "casting_matches_brief": false,
+  "reference_proportions": false,
+  "neckline_visible_both_crops": false,
+  "natural_cleavage_and_secure_opaque_fit_both_crops": false,
+  "eyes_and_expression_read_in_both_crops": true,
+  "skin_texture_and_hair_edges_natural": true,
+  "expression_fits_opening_words": true
+}

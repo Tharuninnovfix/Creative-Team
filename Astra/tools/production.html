@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · Production desk</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ee;color:#1d362e;font:16px/1.5 system-ui;margin:0}main{width:min(1180px,92%);margin:auto;padding:28px 0}header,nav,.bar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}header{margin-bottom:28px}a{color:inherit;text-underline-offset:4px}header b,small{font-size:12px;letter-spacing:.13em;font-weight:700;text-transform:uppercase}section{padding:24px 0}h1{font:normal clamp(34px,5vw,62px)/1.1 Georgia;margin:12px 0}h2{font:normal 32px Georgia;margin:10px 0 18px}h3,p{margin:8px 0}aside,article,details{background:white;border:1px solid #d5ded5;border-radius:14px;padding:21px;min-width:0}aside{background:#143f35;color:#faf7e9;padding:clamp(22px,4vw,44px)}aside p{max-width:680px;color:#e1ebe2}aside a,button{display:inline-block;background:#cdea98;color:#183529;text-decoration:none;border:0;padding:12px 18px;border-radius:9px;cursor:pointer;font-weight:650;margin-top:10px}.flow,.two,.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}.two{grid-template-columns:1fr 1fr;align-items:start}.flow article{border-top:4px solid #adc7b2}.flow p,details p{font-size:14px}details{margin-top:12px}summary{cursor:pointer;font-weight:650}input,textarea,select,button{font:inherit}select,input:not([type=checkbox]),textarea{border:1px solid #afc2b7;border-radius:8px;padding:9px;max-width:100%;background:#fcfbf7;color:inherit}label{display:block;font-size:14px;margin:8px 0}textarea{display:block;width:100%;min-height:66px}#text{font-size:22px;line-height:1.65;margin:18px 0}#timer{font:36px ui-monospace,monospace}#error{color:#942e14}#roman{color:#49685b}button{font-weight:600}button:disabled{opacity:.6;cursor:default}footer{margin:16px 0;font-size:14px}small{color:#407355}aside small{color:#ceee97}#items{width:100%}#notes{max-height:450px;overflow:auto}#notes article{margin-top:8px}#checks{columns:2}#checks label{break-inside:avoid}#go{background:#134438;color:white}#progress{font-weight:600}
+@media(max-width:720px){.two{grid-template-columns:1fr}#checks{columns:1}nav{font-size:14px}article{padding:16px}}
+</style>
+<main><header><b>ASTRA &nbsp; / &nbsp; Haima</b><nav><a href="Writing.html">Writing</a><a href="#read">Regional read</a><a href="#study">79 winners</a><a href="README.md">Runbook</a></nav></header>
+<aside><small id="round"></small><h1>From a line to a finished take</h1><p id="progress"></p><p>Review the writing first. A timed native read unlocks direction. Each export needs a separate playback check and a recorded owner decision.</p><a href="Writing.html">Review scripts →</a></aside>
+<section><div class="bar"><h2>Production sequence</h2><small>One active session</small></div>
+<div class="flow" id="flow"></div>
+<details><summary>What the offline test covered</summary><p id="test"></p><p>Actual voices, visual continuity, audience response and provider delivery still need a live pilot.</p></details></section>
+<section id="read"><h2>Regional read</h2>
+<div class="two"><article><select id="items" aria-label="Select draft"></select>
+<div id="text"></div><p id="roman"></p><p id="guide"></p><p id="gate"></p>
+<div class="bar"><button id="go">Start read</button><span id="timer">0.00 s</span></div>
+<p>Start as the reader begins speaking. Stop after the final syllable. This stopwatch does not record audio.</p>
+<div id="creative"></div></article>
+<article><h3>Native reviewer</h3><div id="review"></div><div id="checks"></div>
+<select id="decision" aria-label="Decision"><option value="pending">Pending</option><option value="pass">Pass</option><option value="revise">Revise</option><option value="reject">Reject</option></select>
+<button id="export">Export this read</button><p id="error" role="status"></p><p>Export before closing. Local decisions take effect after import.</p></article></div></section>
+<section id="study"><div class="bar"><h2>Inside the 79 winners</h2><select id="region" aria-label="Filter language"></select></div><p id="fit"></p><div id="notes"></div></section>
+<footer>Local review only · No upload, generation or publishing controls</footer></main>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id), add=(parent,tag,value)=>{let el=document.createElement(tag);el.textContent=value;parent.append(el);return el};
+const steps=[
+['Production manager','Record the audience, language, objective and count. Split large requests into groups of 25.'],
+['Master brain','Pair regional references. Study the hook, the emotional need and the turn. Check past corrections.'],
+['Creative director','Name the reason to talk. Keep a subtle handheld feel and end on one easy invitation.'],
+['Regional writer','Write three native beats and a Roman read. Check archive overlap and repeated premises.'],
+['Regional QC','Read aloud. Check register, brand, claim, pronunciation, timing and one action.'],
+['Prompt direction','After a pass, plan a medium shot and one closer reaction. Keep the camera direction in the motion prompt.'],
+['Still and motion','Nano Banana Pro stills and OmniFlash video only. Check the actual model and the still before motion.'],
+['Video editor','Check spoken words. Cut once, add free local native captions and check timing.'],
+['Final QC','Listen without subtitles first. Hold any missing word, wrong vowel, unclear brand or clipped ending. Then check both framings and captions.'],
+['Owner decision','Approve, revise or reject this exact cut. Changing a file invalidates its approval.']];
+steps.forEach(([a,b],i)=>{const el=add($('flow'),'article','');add(el,'small',String(i+1).padStart(2,'0'));add(el,'h3',a);add(el,'p',b)});
+$('round').textContent=data.rows[0].round+' / writing snapshot';
+$('progress').textContent=data.rows.length+' drafts · '+data.rows.filter(x=>x.status==='keep').length+' kept · '+data.rows.filter(x=>x.native==='pass'&&x.status==='keep').length+' regional passes';
+$('test').textContent=data.test?'1,000 Tamil planning slots in 40 batches used 150 source pairs. A synthetic two-second take kept 48 frames in portrait, square and wide layouts. Jobs and approvals were simulated in temporary storage.':'Offline test pending';
+const fields={event:'What just happened?',listener:'Who is she talking to?',reason:'Why does seeing him matter?',delivery:'How does her voice change?',pronunciation:'Which sound needs attention?',language_editor:'Reviewer name',meaning:'Meaning in your own words',note:'Reason for your decision',phrase:'Exact problem words, if any',replacement:'Suggested repair, if any'};
+const flags={register:'Consistent address',claims:'Claims checked',one_action:'One invitation',natural:'Natural speech',parity:'Roman reading matches',source_rights:'Source rights checked',brand_heard:'Brand audible',human_read:'Human read completed',fresh_premise:'Fresh situation',hook_pays_off:'Opening pays off',meaningful_first_word:'Immediate hook',continuous_delivery:'Continuous delivery',no_unplanned_repeat:'No accidental repeats',unhurried_invitation:'One relaxed invitation'};
+let q,idx,started,interval;
+Object.entries(fields).forEach(([k,v],i)=>{let t=add(add($(i<5?'creative':'review'),'label',v),'textarea','');t.oninput=()=>q[k]=t.value.trim();t.id=k});
+Object.entries(flags).forEach(([k,v])=>{let l=add($('checks'),'label',v),t=document.createElement('input');t.type='checkbox';l.prepend(t);t.onchange=()=>q[k]=t.checked;t.id=k});
+data.rows.forEach((x,i)=>$('items').add(new Option(x.id+' · '+x.title,i)));
+function show(){idx=Number($('items').value);q=data.form.reviews[idx];let x=data.rows[idx];$('text').innerText=q.parts.join('\n');$('text').lang=x.lang;$('roman').textContent=q.roman;$('guide').textContent=q.check+' '+x.pacing+'.';$('gate').textContent='Writing · '+x.status+' / Regional · '+x.native;$('timer').textContent=(q.seconds||0).toFixed(2)+' s';$('decision').value=q.decision;$('error').textContent='';
+for(let k in fields)$(k).value=q[k];for(let k in flags)$(k).checked=q[k]}
+$('items').onchange=show;$('decision').onchange=()=>q.decision=$('decision').value;show();
+$('go').onclick=()=>{if(started){clearInterval(interval);q.seconds=Math.ceil((performance.now()-started)/10)/100;q.timing_source='stopwatch';started=null;$('timer').textContent=q.seconds.toFixed(2)+' s';$('items').disabled=false;$('go').textContent='Read again';return}
+started=performance.now();$('items').disabled=true;$('go').textContent='Stop read';interval=setInterval(()=>$('timer').textContent=((performance.now()-started)/1000).toFixed(2)+' s',50)};
+$('export').onclick=()=>{let x=data.rows[idx],msg=$('error');
+if(started||q.decision==='pending'||!q.language_editor||!q.note){msg.textContent='Finish the read and enter a name, decision and reason.';return}
+if(q.decision==='pass'&&(x.status!=='keep'||x.flags.length||!q.seconds||q.seconds>q.limit||Object.keys(flags).some(k=>!q[k])||Object.keys(fields).slice(0,8).some(k=>!q[k])||q.replacement)){msg.textContent='A pass needs kept writing, all checks, a complete rationale and a timed read within eight seconds.';return}
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({reviews:[q]},null,2)],{type:'application/json'}));a.download='regional-'+q.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);msg.textContent='Exported '+q.id+'. Import the file to apply it.'};
+for(let [k,v] of Object.entries(data.langs))$('region').add(new Option(v,k));
+function study(){let lang=$('region').value,s=data.profile.language[lang];$('fit').textContent=s.count+' originals · '+s.formats.UGC+' UGC · '+s.question_hooks+' UGC question hooks · '+s.ugc_words_quartiles[1]+' words at the UGC median. '+s.voice;$('notes').replaceChildren();
+for(let [k,v] of Object.entries(data.profile.moves)){if(v.lang!==lang)continue;let a=add($('notes'),'article','');add(a,'small',k+' / '+v.format);add(a,'h3',v.hook+' → '+v.need);add(a,'p',v.move);add(a,'p','Original ending · '+v.ending);add(a,'p','Watch for this risk — '+v.risk)}}
+$('region').onchange=study;study()
+</script></html>

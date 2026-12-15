@@ -1,0 +1,40 @@
+{
+  "request": "a73c87ca604fe6250405e959e32ed261efa3c31b222314e4bcc4ab96fe54ca72",
+  "cards": [
+    {
+      "flow": {
+        "first": "Start on the first frame. Give a complete recognizable reason he would want to talk, even with no previous exchange.",
+        "technique": "Start inside a question the listener can answer. Replace the reassurance with a specific response.",
+        "revision": "Avoid the silent laugh before the explanation.",
+        "source_id": "10L-7voVAl2R0-thpTQ_8aUDNBNhTWLXV",
+        "rhythm": "Fast natural delivery. Aim for 7.3 to 7.9 seconds after removing gaps. Add a specific conversational payoff if too short. No time stretching or filler.",
+        "target_words": [
+          19,
+          23
+        ]
+      },
+      "exercise": {
+        "moment": "when a story needs a witness",
+        "imagined_reply": "he offers a practical solution",
+        "possible_turn": "she goes first to make it easier"
+      },
+      "id": "TA01",
+      "batch": 1,
+      "source": [
+        "TAM-10",
+        "TAM-01"
+      ],
+      "hook": "quiet hour",
+      "need": "company",
+      "opening_lesson": "A quiet hour establishes intimacy without a long introduction.",
+      "body_lesson": "Recognize a fleeting impulse before it disappears.",
+      "watch": [
+        "No claims about who is online.",
+        "No assurance of contact with a specific person."
+      ],
+      "owner_direction": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery. Start with a complete, relatable need now. Let her offer the actual first exchange, then explicitly invite him to come talk to her on Haima. No fictional earlier chat, unexplained quotes or unrelated CTA. Avoid the dosa premise and the prior Tamil nothing opener.",
+      "closing_task": "Invite him directly to come talk to the speaker on a Haima video call. Make this the answer to the opening. No unexplained earlier conversation.",
+      "structure_only": "UGC"
+    }
+  ]
+}

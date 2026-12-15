@@ -1,0 +1,14 @@
+{
+  "name": "five-09",
+  "app": "Haima",
+  "audience": "Adult men in Tamil, Telugu, Kannada, Malayalam and Hindi regions",
+  "objective": "Five personal, playful Haima invitations that earn the reply. Let Tamil build to a specific, surprising payoff and a relaxed final question.",
+  "limit": 8,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

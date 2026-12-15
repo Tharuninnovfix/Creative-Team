@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-09/te-001",
+    "context": "27e2b0e99b5f76e36a9aec48f64788e8e6626db0452d3e874dd4bd9b0cc62250",
+    "id": "TE01",
+    "lang": "te",
+    "title": "ముందు ఎవరు నవ్వుతారు",
+    "parts": [
+      "నువ్వు నవ్వకుండా జోక్ చెప్పగలవా?",
+      "నేనైతే సగం చెప్పగానే నవ్వేస్తా. ఎవరు ముందు నవ్వుతారో చూద్దాం.",
+      "హైమాలో మాట్లాడదామా?"
+    ],
+    "callpart": 2,
+    "roman": "Nuvvu navvakundaa joke cheppagalavaa? Nenaithe sagam cheppagaane navvesthaa. Evaru mundu navvuthaaro chooddaam. Haimaalo maatlaadadaamaa?",
+    "source": [
+      "TEL-05",
+      "TEL-13"
+    ],
+    "version": "95264041f40f82da91bffa893445a012eeef6928a1044c8885bc68340073f45e",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-0379",
+      "similarity": 0.091,
+      "coverage": 0.168,
+      "exact": false
+    },
+    "variant_coverage": 0.099
+  }
+]

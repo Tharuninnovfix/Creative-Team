@@ -1,0 +1,66 @@
+[
+  {
+    "round": "ten-03/ta-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "Night shift minutes",
+    "parts": [
+      "நைட் ஷிப்ட்ல கடைசி ஒரு மணி நேரம் மட்டும் நகரவே மாட்டேங்குதுல்ல?",
+      "எனக்கும் அப்படித்தான். யாராவது பேச ஆரம்பிச்சா மட்டும் மணி பறக்கும்.",
+      "ஹைமால பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Night shiftla kadaisi oru mani neram mattum nagarave maattengudhulla? Enakkum appadithaan. Yaaraavadhu pesa aarambichaa mattum mani parakkum. Haimaala pesalaamaa?",
+    "source": [
+      "TAM-15",
+      "TAM-14"
+    ],
+    "version": "90ff5b735fa1cf1037e02e41ef391c4fbb6319257dc97346fe516e89af9df97c",
+    "flags": [],
+    "words": 19,
+    "pacing": "Read for breath · Opening above the regional upper quartile · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-E0209",
+      "similarity": 0.103,
+      "coverage": 0.126,
+      "exact": false
+    },
+    "variant_coverage": 0.112
+  },
+  {
+    "round": "ten-03/ta-001",
+    "context": "c88bc49ee7eaf4170c461682940fcc3a7250c6a0509f711c5a3087da6dbb3188",
+    "id": "TA02",
+    "lang": "ta",
+    "title": "Before the joke escapes",
+    "parts": [
+      "என்னைக் கிண்டல் பண்ணணும்னு தோணுதா?",
+      "நான் சீரியஸா முகத்தை வச்சுக்க முயற்சி பண்றேன். எவ்வளவு நேரம் தாங்குறேன்னு பாப்போம்.",
+      "ஹைமால பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Ennaik kindal pannanumnu thonudhaa? Naan seriousaa mugathai vachukka muyarchi panren. Evvalavu neram thaangurennu paappom. Haimaala pesalaamaa?",
+    "source": [
+      "TAM-16",
+      "TAM-01"
+    ],
+    "version": "dadd2f7f74664062d061bc6911790e8da7758f69407cbc5950142770207350a6",
+    "flags": [],
+    "words": 16,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-E0065",
+      "similarity": 0.143,
+      "coverage": 0.518,
+      "exact": false
+    },
+    "variant_coverage": 0.118
+  }
+]

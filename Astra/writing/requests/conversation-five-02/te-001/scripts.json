@@ -1,0 +1,34 @@
+[
+  {
+    "round": "conversation-five-02/te-001",
+    "context": "606454b5f1935ff7b436ead1ae2d4212ffde30e1a243ef47ea776a041e344ce6",
+    "id": "TE01",
+    "lang": "te",
+    "title": "A compliment without the obvious word",
+    "parts": [
+      "నేను అందంగా ఉన్నానని చెప్పాలనుకుంటున్నావా?",
+      "అయితే అందం అనే మాట వాడకుండా చెప్పగలవా? నాలో నీకు ఏం నచ్చిందో వినాలని ఉంది.",
+      "హైమాలో నాతో మాట్లాడతావా?"
+    ],
+    "callpart": 2,
+    "roman": "Nenu andamgaa unnaanani cheppaalanukuntunnaavaa? Aithe andam ane maata vaadakundaa cheppagalavaa? Naalo neeku em nachchindo vinaalani undi. Haimālo naatho maatlaadathaavaa?",
+    "source": [
+      "TEL-05",
+      "TEL-03"
+    ],
+    "version": "b706c70b3bc367ff50e760d0ef86b9a3996de33795f7a2588b58f8583cd983ed",
+    "flags": [],
+    "words": 19,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1788",
+      "similarity": 0.199,
+      "coverage": 0.346,
+      "exact": false
+    },
+    "variant_coverage": 0.125
+  }
+]

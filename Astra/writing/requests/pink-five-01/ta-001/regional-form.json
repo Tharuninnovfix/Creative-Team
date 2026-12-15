@@ -1,0 +1,46 @@
+{
+  "instructions": "Explain the moment, the listener and why they want video. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "pink-five-01/ta-001",
+      "id": "TA01",
+      "version": "5a44b678c4936fe9a2331501aed99868279ea028a734d2f6578f8b08bf347e0f",
+      "lang": "ta",
+      "parts": [
+        "ஏன் சும்மான்னு சொன்னேன் தெரியுமா?",
+        "உன் ஞாபகம் வந்துச்சுன்னு சொல்ல வெக்கமா இருந்துச்சு.",
+        "ஹைமால வீடியோ கால் பண்ணலாமா?"
+      ],
+      "roman": "Yen summaannu sonnen theriyumaa? Un nyaabagam vandhuchchunnu solla vekkamaa irundhuchchu. Haima-la video call pannalaamaa?",
+      "invitation": "ஹைமால வீடியோ கால் பண்ணலாமா?",
+      "limit": 8,
+      "check": "Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false
+    }
+  ]
+}

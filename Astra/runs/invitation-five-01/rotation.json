@@ -1,0 +1,61 @@
+{
+  "seed": "invitation-five-01",
+  "languages": {
+    "hi": {
+      "originals": 1,
+      "required": 1,
+      "selected": [
+        "hi"
+      ],
+      "shortfall": 0
+    },
+    "kn": {
+      "originals": 1,
+      "required": 1,
+      "selected": [
+        "kn"
+      ],
+      "shortfall": 0
+    },
+    "ml": {
+      "originals": 1,
+      "required": 1,
+      "selected": [
+        "ml"
+      ],
+      "shortfall": 0
+    },
+    "ta": {
+      "originals": 1,
+      "required": 1,
+      "selected": [
+        "ta-night"
+      ],
+      "shortfall": 0
+    },
+    "te": {
+      "originals": 1,
+      "required": 1,
+      "selected": [
+        "te"
+      ],
+      "shortfall": 0
+    }
+  },
+  "picks": {
+    "HI01": "hi",
+    "KN01": "kn",
+    "ML01": "ml",
+    "TA01": "ta-night",
+    "TE01": "te"
+  },
+  "ready": true,
+  "recordings": {
+    "ml": "9899e9d187395dd5ae63530b2d5135af33f0033d52a185e49232f7bbd5e7e3ba",
+    "kn": "f3d00c663284c44605595824d414362eaa177a6d9db9089f86e0d9fa31166412",
+    "hi": "698d3622ec0d108231dacc5337ab6724ece71278b4c687d9fefcf3336e59aca1",
+    "ta-night": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+    "te": "d4b808246271999315ec2139df4feaf22cf8a84994bde718192364bce1921939"
+  },
+  "scope": "Private review. Check any missing recordings by language and mood before export."
+}

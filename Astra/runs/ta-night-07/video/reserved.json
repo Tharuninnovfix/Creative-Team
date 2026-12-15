@@ -1,0 +1,60 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ta-night-07",
+    "ids": [
+      "TA01"
+    ],
+    "cap": 28,
+    "per_item": 28,
+    "permission": "28 credits total, no retries",
+    "video_resolution": "1080p"
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+      "kind": "video",
+      "cues": [
+        "உனக்கு ஒருத்தரைப் பிடிச்சா என்ன பண்ணுவ?",
+        "நான் பேச ஏதாவது சாக்கு தேடுவேன். இந்தக் கேள்வியே ஒரு சாக்குதான்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Speak native conversational Chennai Tamil from frame one with gentle handheld wrist drift. Ask him directly, then answer without waiting. Let her cheeks rise as she admits her own habit. On the reveal that this very question is her excuse, let a broad smile briefly show the small gap between her front teeth while she keeps speaking. No separate laugh or staged head movement. Ease naturally into the invitation over the last two seconds, keeping the final vowel intact. Keep the blouse, drape and hair stable throughout. Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in. Maintain the original neckline width, opaque coverage and fit through natural movement. Keep the camera at eye level. Let warmth show in the eyes as speech begins. Let a small smile grow with the words if the line is playful. A quieter line can stay thoughtful. Never hold a grin or pause to pose. Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending. Native Tamil speech only, verbatim: உனக்கு ஒருத்தரைப் பிடிச்சா என்ன பண்ணுவ? நான் பேச ஏதாவது சாக்கு தேடுவேன். இந்தக் கேள்வியே ஒரு சாக்குதான். ஹைமால பேசலாமா?",
+        "mode": "image-to-video",
+        "duration": 8,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "0a67dd39-c427-460e-bf86-09635427878d"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "digest": "d1aa5db6de570ce25e6a32b641f1d0afddb780d6fb02d7e2ff1ce7461c5715ad",
+      "model": "gemini_omni_flash_1_2",
+      "credits_exact": 26,
+      "quote_ref": "quote:0s_JtCzpuGFSuJvuqNx13g",
+      "source": "estimate_video_cost with exact single-model parameters",
+      "provider_quote": {
+        "cost": {
+          "credits": 26,
+          "credits_exact": 26
+        },
+        "quote_ref": "quote:0s_JtCzpuGFSuJvuqNx13g"
+      }
+    }
+  ],
+  "total": "26"
+}

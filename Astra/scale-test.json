@@ -1,0 +1,17 @@
+{
+  "scope": "Isolated casting metadata test. No images generated or visually validated.",
+  "batches": 34,
+  "slots": 1000,
+  "languages": {
+    "ta": 200,
+    "te": 200,
+    "kn": 200,
+    "ml": 200,
+    "hi": 200
+  },
+  "face_designs": 1000,
+  "minimum_different_trait_groups": 4,
+  "base_garments": 60,
+  "garment_and_tailoring_pairs": 1000,
+  "distinct_wardrobe_hair_and_makeup": 1000
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "round": "eight-five-01/te-001",
+    "context": "557a60bb83a77125f4fd4a174f61b91655b2c753a1324b219699594623dd1518",
+    "id": "TE01",
+    "lang": "te",
+    "title": "The deleted message",
+    "parts": [
+      "మెసేజ్ ఎందుకు చెరిపేశావ్?",
+      "నాకూ సిగ్గే, అందుకే ఈసారి నేనే అడిగేస్తున్నా.",
+      "హైమాలో వీడియో కాల్ చేద్దామా?"
+    ],
+    "callpart": 2,
+    "roman": "Message enduku cheripeshaav? Naakoo sigge, anduke eesaari nene adigestunnaa. Haimaalo video call cheddaamaa?",
+    "source": [
+      "TEL-15",
+      "TEL-01"
+    ],
+    "version": "d97c7d5eb029c67347a7af4dfc2b190b71aa7f9a0eb04aabcb22b5df8e679913",
+    "flags": [],
+    "words": 13,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 18.0,
+    "status": "pending",
+    "closest": {
+      "pool": "book",
+      "id": "631",
+      "similarity": 0.126,
+      "coverage": 0.136,
+      "exact": false
+    },
+    "variant_coverage": 0.114
+  }
+]

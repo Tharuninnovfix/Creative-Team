@@ -1,0 +1,1143 @@
+{
+  "captured_at": "2026-12-07T06:29:32.589Z",
+  "owner_statement": "Owner supplied this as this week's winning scripts and requested full analysis and writing calibration.",
+  "evidence_status": "owner_reported_winners; independent metric verification not supplied; video/audio not reviewed",
+  "metadata": {
+    "created_time": "2026-12-07T04:07:15.196Z",
+    "modified_time": "2026-12-07T06:12:47.284Z",
+    "spreadsheetId": "1hDk8s1PCS-ZTKKhNZBvhkC8IYT1W4wU_0_HQUjFp6fk",
+    "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1hDk8s1PCS-ZTKKhNZBvhkC8IYT1W4wU_0_HQUjFp6fk/edit?ouid=115053095807604872934",
+    "properties": {
+      "title": "Hima Ad Scripts - New Master Sheet",
+      "locale": "en_GB",
+      "timeZone": "Etc/GMT"
+    },
+    "sheets": [
+      {
+        "properties": {
+          "sheetId": 0,
+          "title": "Overview",
+          "index": 0,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 1000,
+            "columnCount": 26,
+            "hideGridlines": true
+          }
+        }
+      },
+      {
+        "properties": {
+          "sheetId": 288440454,
+          "title": "Malayalam",
+          "index": 1,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 1000,
+            "columnCount": 26,
+            "frozenRowCount": 3
+          }
+        }
+      },
+      {
+        "properties": {
+          "sheetId": 1255012496,
+          "title": "Tamil",
+          "index": 2,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 1000,
+            "columnCount": 26,
+            "frozenRowCount": 3
+          }
+        }
+      },
+      {
+        "properties": {
+          "sheetId": 2050903742,
+          "title": "Kannada",
+          "index": 3,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 1000,
+            "columnCount": 26,
+            "frozenRowCount": 3
+          }
+        }
+      },
+      {
+        "properties": {
+          "sheetId": 310210299,
+          "title": "Hindi",
+          "index": 4,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 1000,
+            "columnCount": 26,
+            "frozenRowCount": 3
+          }
+        }
+      },
+      {
+        "properties": {
+          "sheetId": 862156476,
+          "title": "Telugu",
+          "index": 5,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 1000,
+            "columnCount": 26,
+            "frozenRowCount": 3
+          }
+        }
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "name": "Overview",
+      "head": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Overview!A1:L8",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIMA CREATIVE STUDIO • AD SCRIPT MASTER DASHBOARD"
+          ],
+          [
+            "Central production hub tracking 79 localized ad scripts across Malayalam, Tamil, Kannada, Hindi, and Telugu."
+          ],
+          [],
+          [
+            "TOTAL ACTIVE SCRIPTS",
+            "",
+            "LANGUAGES ACTIVE",
+            "READY TO SHOOT",
+            "IN REVIEW",
+            "FILMED / PRODUCED"
+          ],
+          [
+            "79",
+            "",
+            "5",
+            "58",
+            "10",
+            "11"
+          ],
+          [
+            "Across 5 Regional Hubs",
+            "",
+            "ML, TA, KN, HI, TE",
+            "Approved for shoot",
+            "Pending review",
+            "Passed to editing"
+          ],
+          [],
+          [
+            "LANGUAGE & CREATOR PRODUCTION SUMMARY"
+          ]
+        ]
+      },
+      "rest": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Overview!A9:Z30",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "Language",
+            "Lead Creator",
+            "Script Code",
+            "Total Scripts",
+            "Ready",
+            "In Review",
+            "Filmed",
+            "Filmed %"
+          ],
+          [
+            "Malayalam",
+            "Fathima",
+            "MAL",
+            "16",
+            "16",
+            "0",
+            "0",
+            "0.0%"
+          ],
+          [
+            "Tamil",
+            "Kishore",
+            "TAM",
+            "16",
+            "15",
+            "1",
+            "0",
+            "0.0%"
+          ],
+          [
+            "Kannada",
+            "Nehal",
+            "KAN",
+            "16",
+            "11",
+            "1",
+            "4",
+            "25.0%"
+          ],
+          [
+            "Hindi",
+            "Christeena",
+            "HIN",
+            "15",
+            "8",
+            "4",
+            "3",
+            "20.0%"
+          ],
+          [
+            "Telugu",
+            " Hari Priya",
+            "TEL",
+            "16",
+            "8",
+            "4",
+            "4",
+            "25.0%"
+          ],
+          [
+            "Total / Portfolio Average",
+            "5 Leads",
+            "5 Hubs",
+            "79",
+            "58",
+            "10",
+            "11",
+            "13.9%"
+          ],
+          [],
+          [
+            "CREATIVE PRODUCTION GUIDELINES & WORKFLOW"
+          ],
+          [
+            "⚡ 3-Second Hook Rule",
+            "Every script opens with a pattern-interrupt hook (curiosity, relatable pain point, or provocative statement) designed to stop scrolling."
+          ],
+          [
+            "🎯 Vibe-First Narrative",
+            "Focus on emotional drivers: Late-Night Loneliness, Boredom Killer, Voice Connection, and Vibe Match rather than generic dating claims."
+          ],
+          [
+            "🎬 Production Formats",
+            "UGC: Authentic handheld selfie video (direct to camera). Voiceover: Screen recording/aesthetic B-roll. Split-Screen: Simulated live call or chat reaction."
+          ],
+          [
+            "🏷️ Production Statuses",
+            "Ready: Script approved for production. In Review: Draft under creative/performance review. Filmed: Video recorded, in post-production."
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Malayalam",
+      "head": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Malayalam!A1:L8",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIMA AD SCRIPTS • MALAYALAM PRODUCTION",
+            "",
+            "Lead Creator: Fathima",
+            "",
+            "Language Code: MAL",
+            "",
+            "16 Scripts"
+          ],
+          [],
+          [
+            "Script ID",
+            "Hook / Opening Line (3-Sec Interrupt)",
+            "Full Script / Ad Copy",
+            "Target Vibe / Angle",
+            "Creator Assigned",
+            "Format",
+            "Production Status"
+          ],
+          [
+            "MAL-01",
+            "പാർക്കിൽ കപ്പിൾസിനെ ഒക്കെ കണ്ടിരിക്കാതെ,",
+            "പാർക്കിൽ കപ്പിൾസിനെ ഒക്കെ കണ്ടിരിക്കാതെ, ഹായ് മാ ഓപ്പൺ ചെയ്യ് നിനക്കും കൈ പിടിച്ചിരിക്കാൻ ഒരാളെ കിട്ടും.",
+            "Vibe Match / Dating",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-02",
+            "ഹായ് മയൂസേ ഇതിൽ ഉണ്ട്. ഇല്ലെങ്കിൽ ഒരു ട്രൈ ചെയ്ത് നോക്കൂ.",
+            "ഹായ് മയൂസേ ഇതിൽ ഉണ്ട്. ഇല്ലെങ്കിൽ ഒരു ട്രൈ ചെയ്ത് നോക്കൂ. ഇൻട്രസ്റ്റിംഗ് ആയിട്ടുള്ള ആളുകളെ മീറ്റ് ചെയ്യാം. കുറച്ച് സംസാരിക്കാം.",
+            "Curiosity / Discovery",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-03",
+            "ഇത്രയും നേരം സ്‌ക്രോൾ ചെയ്തിട്ട് കൈയൊക്കെ ടയർഡ് ആയില്ലേ?",
+            "ഇത്രയും നേരം സ്‌ക്രോൾ ചെയ്തിട്ട് കൈയൊക്കെ ടയർഡ് ആയില്ലേ? ഇനി സ്‌‌ക്രോൾ ചെയ്യുന്നത് നിർത്തി ഹൈ മലയ്ക്ക് വാ, എന്നോട് സംസാരിക്ക്. ഹൈ മല ആപ്പ് ഇപ്പോൾ തന്നെ ഡൗൺലോഡ് ചെയ്യൂ.",
+            "Bored of Scrolling",
+            "Fathima",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "MAL-04",
+            "കപ്പിൾസ് ഒക്കെ മൂവി എൻജോയ് ചെയ്യുന്നു, നീ മാത്രം ഒറ്റക്കിരിക്കണോ?",
+            "കപ്പിൾസ് ഒക്കെ മൂവി എൻജോയ് ചെയ്യുന്നു, നീ മാത്രം ഒറ്റക്കിരിക്കണോ? ഹായ് മൈൽവാ, നിനക്കും ഒരു കമ്പനി കിട്ടും.",
+            "Late Night Lonely",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-05",
+            "എന്തൊക്കെയാ ചെയ്യുന്നേ? ഞാനിവിടെ ചുമ്മാ ഇരിക്കുവാ.",
+            "എന്തൊക്കെയാ ചെയ്യുന്നേ? ഞാനിവിടെ ചുമ്മാ ഇരിക്കുവാ. സംസാരിക്കാൻ ഒരാൾ ഉണ്ടായിരുന്നെങ്കിൽ നന്നായേനെ എന്ന് തോന്നി. അപ്പോഴാ ഹൈമ ട്രൈ ചെയ്തു.",
+            "Casual Boredom",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      },
+      "rest": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Malayalam!A9:Z25",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "MAL-06",
+            "റീൽസ് ഒന്നും നമ്മളോട് തിരിച്ചു സംസാരിക്കില്ലല്ലോ, ഞാൻ സംസാരിക്കും!",
+            "റീൽസ് ഒന്നും നമ്മളോട് തിരിച്ചു സംസാരിക്കില്ലല്ലോ ഞാൻ സംസാരിക്കും എന്നെ ഹൈമയിൽ വന്ന് കണ്ടുപിടിക്ക് ഹൈമ ആപ്പ് ഇപ്പോൾ തന്നെ ഡൗൺലോഡ് ചെയ്യൂ.",
+            "Bored of Scrolling",
+            "Fathima",
+            "Split-Screen",
+            "Ready"
+          ],
+          [
+            "MAL-07",
+            "എന്താ ഇപ്പോഴും സിംഗിളായി ചുമ്മായിരിക്കാണോ?",
+            "എന്താ ഇപ്പോഴും സിംഗിളായി ചുമ്മായിരിക്കാണോ? ഹായ് മയിലുവ ഒരു ഇൻട്രസ്റ്റിംഗ് ആള കണ്ടുപിടിക്കാം.",
+            "Single Relatable",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-08",
+            "ഫോണിൽ ഫുൾ ചാർജ് ഉണ്ട്. പക്ഷേ സംസാരിക്കാൻ ആരുമില്ല.",
+            "ഫോണിൽ ഫുൾ ചാർജ് ഉണ്ട്. പക്ഷേ സംസാരിക്കാൻ ആരുമില്ല. ഹായ് മൈൽവ നമുക്ക് സംസാരിക്കാം. വൈഫ് മാച്ച് ആയാൽ പിന്നെ ഫോൺ ചാർജ് ചെയ്യേണ്ടി വരും.",
+            "Voice Connection",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-09",
+            "കുറച്ചുനേരം എന്നോട് സംസാരിക്കോ?",
+            "കുറച്ചുനേരം എന്നോട് സംസാരിക്കോ വൈബ് ഇഷ്ടമായ ഇനി അങ്ങോട്ട് എന്നും സംസാരിക്കാം. ഹായ് മയിൽ വന്നു തുടങ്ങി.",
+            "Vibe Match",
+            "Fathima",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "MAL-10",
+            "വീക്കെൻഡ് പ്ലാൻസ് ഒന്നുമില്ലേ? വെറുതെ ഫോൺ നോക്കി ഇരിക്കേണ്ട.",
+            "വീക്കെൻഡ് പ്ലാൻസ് ഒന്നുമില്ലേ? വെറുതെ ഫോൺ നോക്കി ഇരിക്കേണ്ട. ഹൈമയിൽ വന്ന് ആരോടെങ്കിലും കുറച്ചുനേരം സംസാരിക്ക്.",
+            "Weekend Chill",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-11",
+            "എന്നെ കണ്ടിട്ട് എന്റെ വോയിസ് ഒന്ന് കേൾക്കാൻ തോന്നുന്നുണ്ടോ?",
+            "എന്നെ കണ്ടിട്ട് എന്റെ വോയിസ് ഒന്ന് കേൾക്കാൻ തോന്നുന്നുണ്ടോ? ഹൈമയിൽ എന്നെ കോൾ ചെയ്തു നോക്ക്.",
+            "Voice Connection",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-12",
+            "എന്താ എന്നെ വിളിക്കാൻ ഇത്ര മടി?",
+            "എന്താ എന്നെ വിളിക്കാൻ ഇത്ര മടി? ഹായ് മയിൽ വാ, ഞാൻ വെയിറ്റ് ചെയ്യുന്നുണ്ട്.",
+            "Late Night Call",
+            "Fathima",
+            "Split-Screen",
+            "Ready"
+          ],
+          [
+            "MAL-13",
+            "എത്രനേരം എന്നെ ഇങ്ങനെ കാത്തിരിപ്പിക്കും?",
+            "എത്രനേരം എന്നെ ഇങ്ങനെ കാത്തിരിപ്പിക്കും? ഹൈമയിൽ വാ നമുക്കൊരു ഫൺ കോൾ ചെയ്യാം. ഇപ്പോൾ തന്നെ ഹൈമ ആപ്പ് ഡൗൺലോഡ് ചെയ്യൂ.",
+            "Playful Tease",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-14",
+            "ബസ്സിൽ സീറ്റ് കിട്ടിയില്ലേ? അതൊക്കെ വിട്.",
+            "ബസ്സിൽ സീറ്റ് കിട്ടിയില്ലേ? അതൊക്കെ വിട്. ഹൈമ ഓപ്പൺ ചെയ്ത് ഒരു കോൾ ചെയ്തിരുന്നാൽ മതി, ബോറടിക്കാതെ കുറച്ചുനേരം സംസാരിക്കാം.",
+            "Boredom Killer",
+            "Fathima",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "MAL-15",
+            "ഔട്ട് ആവാൻ ലേറ്റ് ആവും എന്ന് തോന്നുന്നു.",
+            "ഔട്ട് ആവാൻ ലേറ്റ് ആവും എന്ന് തോന്നുന്നു. അതുവരെ ഫോൺ എടുത്ത് ഹൈമയിൽ കേറി ഒരു കോൾ ചെയ്ത് നോക്ക്.",
+            "Spontaneous Call",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "MAL-16",
+            "സ്വിമ്മിങ്ങിന് പോകാൻ റെഡിയാണ്, പക്ഷേ കമ്പനിയില്ല.",
+            "സ്വിമ്മിങ്ങിന് പോകാൻ റെഡിയാണ്, പക്ഷേ കമ്പനിയില്ല. ഹൈമയിൽ നിന്ന് ഒരു കമ്പനി കണ്ടുപിടിച്ചാലോ?",
+            "Activity Partner",
+            "Fathima",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Tamil",
+      "head": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Tamil!A1:L8",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIMA AD SCRIPTS • TAMIL PRODUCTION",
+            "",
+            "Lead Creator: Kishore",
+            "",
+            "Language Code: TAM",
+            "",
+            "16 Scripts"
+          ],
+          [],
+          [
+            "Script ID",
+            "Hook / Opening Line (3-Sec Interrupt)",
+            "Full Script / Ad Copy",
+            "Target Vibe / Angle",
+            "Creator Assigned",
+            "Format",
+            "Production Status"
+          ],
+          [
+            "TAM-01",
+            "ஒருத்தர பார்த்த உடனே இவங்ககிட்ட எப்படியாவது பேசணும்னு தோணிருக்கா?",
+            "ஒருத்தர பார்த்த உடனே இவங்ககிட்ட எப்படியாவது பேசணும்னு தோணிருக்கா? அந்த ஃபீலிங்க ignore பண்ணாத. Hima-ல உனக்கு புடிச்ச person கிட்ட பேச start பண்ணு.",
+            "Instant Crush",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-02",
+            "உனக்கு ஒரு doubt இருக்குமே, Hima-ல அப்படி என்ன இருக்கு?",
+            "உனக்கு ஒரு doubt இருக்குமே, Hima-ல அப்படி என்ன இருக்கு? அத நான் சொல்ல மாட்டேன். நீ download பண்ணி open பண்ணு, Hima-ல இவ்வளவு special-னு உனக்கே புரியும்.",
+            "Curiosity / Mystery",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-03",
+            "நீ யாரையாவது impress பண்ணனும்னு தேடாத,",
+            "நீ யாரையாவது impress பண்ணனும்னு தேடாத, உன்ன நீயாவே இருக்க விடுற ஒருத்தர தேடு. அந்த vibe Hima-ல மட்டும் தான் கிடைக்கும். Download பண்ணி பாரு, அப்போ தான் புரியும்.",
+            "Vibe Match",
+            "Kishore",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "TAM-04",
+            "என்னடா பண்ற? உன்ன நெனச்சிட்டு Hima-ல உனக்காக wait பண்ணிட்டு இருந்தேன்;",
+            "என்னடா பண்ற? உன்ன நெனச்சிட்டு Hima-ல உனக்காக wait பண்ணிட்டு இருந்தேன்; என்ன உனக்கு அவ்வளவு பிடிக்குமா? அப்படியெல்லாம் இல்ல, உன்ன விட உன்னோட voice தான் ரொம்ப பிடிக்கும்.",
+            "Voice Connection",
+            "Kishore",
+            "Split-Screen",
+            "Ready"
+          ],
+          [
+            "TAM-05",
+            "உன்னோட voice கேட்காம என்னால இருக்கவே முடியல;",
+            "உன்னோட voice கேட்காம என்னால இருக்கவே முடியல; உண்மையாவா? நம்பவே முடியலயே; அட உண்மையாதான், தினமும் உன் voice கேட்கணும் போல இருக்கு; எனக்கு மட்டும் தான் இந்த ஃபீலிங்னு நெனச்சேன், Hima-வோட special இதுதான் போல.",
+            "Voice Connection",
+            "Kishore",
+            "Split-Screen",
+            "Ready"
+          ]
+        ]
+      },
+      "rest": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Tamil!A9:Z25",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "TAM-06",
+            "உன்னோட friends எல்லாரும் busy-ஆ, நீ மட்டும் free-ஆ?",
+            "உன்னோட friends எல்லாரும் busy-ஆ, நீ மட்டும் free-ஆ? Perfect! Hima-வ download பண்ணு, உனக்கு புடிச்ச பொண்ணுங்க கூட மனசு விட்டு பேசு.",
+            "Bored of Scrolling",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-07",
+            "உன் vibe-க்கு சரியான person யாருன்னு தெரியணுமா?",
+            "உன் vibe-க்கு சரியான person யாருன்னு தெரியணுமா? Hima-க்கு போய் கொஞ்சம் தேடிப் பாரு, கண்டிப்பா இன்னைக்கே உன்னோட vibe person கிடைப்பாங்க.",
+            "Vibe Match",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-08",
+            "சைலண்டா இருக்க  முடியாதா? எப்பவும் யாராவது கூட பேசணுமா?",
+            "சைலண்டா  சொன்னா முடியாதா? எப்பவும் யாராவது கூட பேசணுமா? அப்போ Hima app உனக்குத்தான், download பண்ணு, பேச ஆரம்பிச்சிடு.",
+            "Voice Connection",
+            "Kishore",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "TAM-09",
+            "Hey ஒரு விஷயம் கேக்கட்டுமா? புதுசா ஒருத்தர்கிட்ட பேசணும்னு தோணுதா?",
+            "Hey ஒரு விஷயம் கேக்கட்டுமா? புதுசா ஒருத்தர்கிட்ட பேசணும்னு தோணுதா? Hima-க்கு வா, உனக்கு புடிச்ச vibe-ல ஒருத்தர கண்டுபிடிக்கலாம், இப்பவே Hima-வ try பண்ணு.",
+            "Spontaneous Meet",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-10",
+            "இந்த midnight ரொம்ப lonely-ஆ இருக்குல?",
+            "இந்த midnight ரொம்ப lonely-ஆ இருக்குல? Hima-ல நான் உனக்காக wait பண்றேன்.",
+            "Late Night Lonely",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-11",
+            "மறுபடியும் single-ஆ இருந்து போர் அடிக்குதா?",
+            "மறுபடியும் single-ஆ இருந்து போர் அடிக்குதா? இன்னைக்கு நைட்டே Hima-க்கு வந்து புதுசா யாரையாவது try பண்ணி பாரு.",
+            "Single Relatable",
+            "Kishore",
+            "UGC",
+            "In Review"
+          ],
+          [
+            "TAM-12",
+            "உன்ன impress பண்றது கஷ்டம்னு நினைக்கிறியா?",
+            "உன்ன impress பண்றது கஷ்டம்னு நினைக்கிறியா? Hima-க்கு வா, நான் try பண்ணி பாக்குறேன்.",
+            "Playful Challenge",
+            "Kishore",
+            "Split-Screen",
+            "Ready"
+          ],
+          [
+            "TAM-13",
+            "எல்லாரும் தூங்கிட்டாங்க, ஆனா நான் இன்னும் இங்கதான் இருக்கேன்,",
+            "எல்லாரும் தூங்கிட்டாங்க, ஆனா நான் இன்னும் இங்கதான் இருக்கேன், Hima open பண்ணி எனக்கு call பண்ணு.",
+            "Late Night Lonely",
+            "Kishore",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "TAM-14",
+            "இன்னும் எவ்வளவு நேரம் வெயிட் பண்றது?",
+            "இன்னும் எவ்வளவு நேரம் வெயிட் பண்றது? ஹைமாக்கு வா, நான் இன்னும் ஆன்லைன்லதான் இருக்கேன்.",
+            "Impatience / Urgency",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-15",
+            "இந்த நைட்ட தனியா ஸ்பெண்ட் பண்ணாத,",
+            "இந்த நைட்ட தனியா ஸ்பெண்ட் பண்ணாத, ஹைமாக்கு வா நான் இன்னும் ஆன்லைன்ல இருக்கேன். இப்பவே டவுன்லோட் பண்ணுங்க.",
+            "Late Night Lonely",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TAM-16",
+            "நீ நினைக்கிறதை விட நாம ரொம்ப குளோஸா இருக்கோம்.",
+            "நீ நினைக்கிறதை விட நாம ரொம்ப குளோஸா இருக்கோம். ஒரு டேப் பண்ணு, ஹைமாக்கு வா. இப்பவே டவுன்லோட் பண்ணுங்க.",
+            "One Tap Away",
+            "Kishore",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Kannada",
+      "head": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Kannada!A1:L8",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIMA AD SCRIPTS • KANNADA PRODUCTION",
+            "",
+            "Lead Creator: Nehal",
+            "",
+            "Language Code: KAN",
+            "",
+            "16 Scripts"
+          ],
+          [],
+          [
+            "Script ID",
+            "Hook / Opening Line (3-Sec Interrupt)",
+            "Full Script / Ad Copy",
+            "Target Vibe / Angle",
+            "Creator Assigned",
+            "Format",
+            "Production Status"
+          ],
+          [
+            "KAN-01",
+            "ನಂಗೆ ಯಾಕೋ ಇವತ್ತು ನಿಮ್ ಜೊತೆ ಮಾತಾಡಬೇಕು ಅಂತ ಅನಿಸ್ತಿದೆ,",
+            "ನಂಗೆ ಯಾಕೋ ಇವತ್ತು ನಿಮ್ ಜೊತೆ ಮಾತಾಡಬೇಕು ಅಂತ ಅನಿಸ್ತಿದೆ, ರೀಲ್ಸ್ ನೋಡ್ತಾ time pass ಮಾಡದು ಬಿಟ್ಟು, Hi maa join ಆದ್ರೆ ನನ್ ಜೊತೆ connect ಆಗ್ಬೋದು.",
+            "Bored of Scrolling",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "KAN-02",
+            "ನಾನ್ serious ಆಗಿ ಹೇಳ್ತಾ ಇದೀನಿ, ನೀವೇನಾದರೂ single ಆಗಿದ್ರೆ,",
+            "ನಾನ್ serious ಆಗಿ ಹೇಳ್ತಾ ಇದೀನಿ, ನೀವೇನಾದರೂ single ಆಗಿದ್ರೆ, ಅಥವಾ ಒಂದ್ girl bestie ಇಲ್ವಲ್ಲ ಅಂತ ಯೋಚನೆ ಮಾಡ್ತಾ ಇದ್ರೆ ,Hi maa ಒಂದ್ genuine platform ಈಗ್ಲೇ install ಮಾಡಿ connect ಆಗಿ.",
+            "Girl Bestie",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "KAN-03",
+            "Wait wait wait, ಈಗಿನ fast moving world ಅಲ್ಲಿ ಒಬ್ಬರೇ ಇರೋದು ತುಂಬ ಕಷ್ಟ ,",
+            "Wait wait wait, ಈಗಿನ fast moving world ಅಲ್ಲಿ ಒಬ್ಬರೇ ಇರೋದು ತುಂಬ ಕಷ್ಟ , ನಿಮ್ vibe ಗೆ match ಆಗೋ connection ಖಂಡಿತ Hi maa ನಲ್ಲಿ ಸಿಗತ್ತೆ, Try ಮಾಡಿ.",
+            "Vibe Match",
+            "Nehal",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "KAN-04",
+            "ಮಾತಾಡೋಕೆ topic ಬೇಕಿಲ್ಲ, ಒಂದು call ನಿಮ್ಮ boring day ನೇ change ಮಾಡ್ಬಹುದು!",
+            "ಮಾತಾಡೋಕೆ topic ಬೇಕಿಲ್ಲ, ಒಂದು call ನಿಮ್ಮ boring day ನೇ change ಮಾಡ್ಬಹುದು! Hi Maa install ಮಾಡಿ… ಯಾರ ಜೊತೆ connect ಆಗ್ತೀರೋ ನೋಡೋಣ!",
+            "Voice Connection",
+            "Nehal",
+            "Split-Screen",
+            "Filmed"
+          ],
+          [
+            "KAN-05",
+            "Phone ಹೋದ್ರೆ ಹೋಗಲಿ, ನಾನ್ ಹೇಳೋದು ಕೇಳಿ,",
+            "Phone ಹೋದ್ರೆ ಹೋಗಲಿ, ನಾನ್ ಹೇಳೋದು ಕೇಳಿ, ನಮ್ಮಂತ crazy ಹುಡ್ಗೀರ್ ಜೊತೆ ಮಾತಾಡಬೇಕು ಅಂದ್ರೆ ಈಗ್ಲೇ Hi maa install ಮಾಡಿ, fun ಆಗಿ enjoy ಮಾಡ್ಕೊಂಡ್ ಮಾತಾಡೋಣ.",
+            "Crazy Fun",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      },
+      "rest": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Kannada!A9:Z25",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "KAN-06",
+            "New people ಜೊತೆ ಮಾತಾಡೋಕೆ ಸ್ವಲ್ಪ awkward ಅನ್ಸತ್ತೆ ಆದ್ರೆ...",
+            "New people ಜೊತೆ ಮಾತಾಡೋಕೆ ಸ್ವಲ್ಪ awkward ಅನ್ಸತ್ತೆ ಆದ್ರೆ Hi maa ನಲ್ಲಿ ಹುಡ್ಗೀರ್ ಜೊತೆ ಮಾತಾಡಕ್ start ಮಾಡಿ, ಎಷ್ಟು comfortable ಆಗ್ತೀರಾ ಅಂತ ನಿಮ್ಗೆ ಗೊತ್ತಾಗತ್ತೆ.",
+            "Comfort Zone",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "KAN-07",
+            "Sometimes ಒಂದ್ chance ಸಾಕು, Break up ಇಂದ ಹೊರಗೆ ಬರೋಕೆ,",
+            "Sometimes ಒಂದ್ chance ಸಾಕು, Break up ಇಂದ ಹೊರಗೆ ಬರೋಕೆ, ಆ chance ಯಾವ್ದು ಅಂತ ಕೇಳ್ತೀರಾ, Hi maa install ಮಾಡಿದ್ರೆ ನಿಮ್ಗೆ ಗೊತ್ತಾಗತ್ತೆ.",
+            "Fresh Start",
+            "Nehal",
+            "Voiceover",
+            "Filmed"
+          ],
+          [
+            "KAN-08",
+            "See ಇದೊಂಥರಾ different app, because Hi maa use ಮಾಡಿದ್ರೆ...",
+            "See ಇದೊಂಥರಾ different app, because Hi maa use ಮಾಡಿದ್ರೆ, ಖಂಡಿತ ನೀವ್ single ಆಗಿದ್ರಿ ಅನ್ನೋದನ್ನ ಮರೆತು ಹೋಗ್ತೀರಾ, Try ಮಾಡಿ work ಆಗತ್ತೆ.",
+            "Single Relatable",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "KAN-09",
+            "Gym ಮಾಡಿ fit ಆಗಿ ಇದೀರಾ okay, But ರಾತ್ರಿ ಒಬ್ಬನೇ ಇದೀನಿ ಅನ್ನೋ feeling ಗೆ...",
+            "Gym ಮಾಡಿ fit ಆಗಿ ಇದೀರಾ okay, But ರಾತ್ರಿ ಒಬ್ಬನೇ ಇದೀನಿ ಅನ್ನೋ feeling ಗೆ ನೀವ್ Hi maa join ಆದ್ರೆ ಖಂಡಿತ ನಿಮಿಗ್ ಇಷ್ಟ ಆಗೋರ್ ಸಿಗ್ತಾರೆ.",
+            "Late Night Lonely",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "KAN-10",
+            "Random ಆಗಿ ಹುಡ್ಗೀರ್ ಗೆ message ಮಾಡಿ reply ಗೋಸ್ಕರ wait ಮಾಡೋದಕ್ಕಿಂತ...",
+            "Random ಆಗಿ ಹುಡ್ಗೀರ್ ಗೆ message ಮಾಡಿ reply ಗೋಸ್ಕರ wait ಮಾಡೋದಕ್ಕಿಂತ, Hi maa join ಆದ್ರೆ message ಅಷ್ಟೇ ಅಲ್ಲ, call ಅಲ್ಲಿ ಕೂಡ ಮಾತಾಡ್ಬೋದು, ನಾನ್ joke ಮಾಡ್ತಿಲ್ಲ try ಮಾಡಿ.",
+            "Voice Connection",
+            "Nehal",
+            "Split-Screen",
+            "Ready"
+          ],
+          [
+            "KAN-11",
+            "ಏನ್ ನೋಡ್ತಾ ಇದೀರಾ, ಹುಡ್ಗೀರ್ ನಾ? ನೋಡಿದ್ರೆ ಯಾರು ಬந்து ಮಾತಾಡ್ಸಲ್ಲ!",
+            "ಏನ್ ನೋಡ್ತಾ ಇದೀರಾ, ಹುಡ್ಗೀರ್ ನಾ, ನೋಡಿದ್ರೆ ಯಾರು ಬந்து ಮಾತಾಡ್ಸಲ್ಲ , ನೀವು ಮಾತಾಡಬೇಕು, ಮಾತಾಡೋಕೆ ಭಯ ನಾ, Hi maa try ಮಾಡಿ, ಯಾಕಂದ್ರೆ ಇಲ್ಲಿ ಹುಡ್ಗೀರ್ ಮಾತಾಡೇ ಮಾತಾಡ್ತರೆ.",
+            "Confidence Boost",
+            "Nehal",
+            "UGC",
+            "Filmed"
+          ],
+          [
+            "KAN-12",
+            "Single single ಅಂತ ಹೇಳ್ತಾ ಇರ್ಬೇಡಿ, Hi ma ಗೆ ಬಂದು...",
+            "Single single ಅಂತ ಹೇಳ್ತಾ ಇರ್ಬೇಡಿ, Hi ma ಗೆ ಬಂದು ನನ್ ಜೊತೆ ಮಾತು start ಮಾಡಿ, ನೀವ್ ನಂಬಲ್ಲ ತುಂಬ close ಆಗ್ಬಿಡ್ತೀವಿ.",
+            "Vibe Match",
+            "Nehal",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "KAN-13",
+            "ನೀವ್ free ಆಗಿದ್ರೆ ಒಂದ್ ಸಲ Hi maa ಗೆ ಬಂದು ನೋಡಿ,",
+            "ನೀವ್ free ಆಗಿದ್ರೆ ಒಂದ್ ಸಲ Hi maa ಗೆ ಬಂದು ನೋಡಿ, ಮತ್ತೆ ನೀವು free ಆಗಿ ಇರೋಕೆ ಆಗಲ್ಲ, ಯಾಕಂದ್ರೆ ಇಲ್ಲಿ ಸಿಗೋ ಹುಡ್ಗೀರ್ connection strong ಆಗ್ಬಿಡುತ್ತೆ.",
+            "Strong Connection",
+            "Nehal",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "KAN-14",
+            "ಒಬ್ಬನೇ ಇರ್ತೀನಿ ಅಂತ ಹೇಳೋದು easy ಆದ್ರೆ ಇರೋದು ಕಷ್ಟ,",
+            "ಒಬ್ಬನೇ ಇರ್ತೀನಿ ಅಂತ ಹೇಳೋದು easy ಆದ್ರೆ ಇರೋದು ಕಷ್ಟ, ಯಾಕೆ tension Hi maa ಗೆ ಬಾ, ನನ್ನಂತ crazy ಹುಡ್ಗೀರ್ ಜೊತೆ ಮಾತು start ಮಾಡು.",
+            "Late Night Lonely",
+            "Nehal",
+            "UGC",
+            "In Review"
+          ],
+          [
+            "KAN-15",
+            "ರಾತ್ರಿ ಬೇಜಾರಾಗ್ತಿದ್ಯ? ಯಾರ್ ಜೊತೆಗಾದ್ರು ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡ್ಬೇಕು ಅಂತ ಅನಿಸ್ತಿದೆನಾ?",
+            "ರಾತ್ರಿ ಬೇಜಾರಾಗ್ತಿದ್ಯ? ಯಾರ್ ಜೊತೆಗಾದ್ರು ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡ್ಬೇಕು ಅಂತ ಅನಿಸ್ತಿದೆನಾ? ಹಾಗಾದ್ರೆ Hi maa ಗೆ ಬನ್ನಿ, ಇಬ್ಬರೂ ಸೇರಿ live ಆಗಿ ಮಾತಾಡೋಣ, ಈಗ್ಲೇ join ಆಗಿ.",
+            "Late Night Lonely",
+            "Nehal",
+            "Split-Screen",
+            "Ready"
+          ],
+          [
+            "KAN-16",
+            "ಇಷ್ಟೊಂದು ಕಾಯಿಸಬೇಡಿ Hi maa ಗೆ ಬನ್ನಿ,",
+            "ಇಷ್ಟೊಂದು ಕಾಯಿಸಬೇಡಿ Hi maa ಗೆ ಬನ್ನಿ, ಒಂದ್ ಮಜವಾದ call ಮಾಡಿ ಮಾತಾಡೋಣ,ನೀವ್ ನಂಬಲ್ಲ join ಆಗಿ video call ಅಲ್ಲಿ ಮಾತಾಡಿದ್ರೆ shock ಆಗ್ತೀರಾ.",
+            "Voice Connection",
+            "Nehal",
+            "UGC",
+            "Filmed"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Hindi",
+      "head": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Hindi!A1:L8",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIMA AD SCRIPTS • HINDI PRODUCTION",
+            "",
+            "Lead Creator: Christeena",
+            "",
+            "Language Code: HIN",
+            "",
+            "15 Scripts"
+          ],
+          [],
+          [
+            "Script ID",
+            "Hook / Opening Line (3-Sec Interrupt)",
+            "Full Script / Ad Copy",
+            "Target Vibe / Angle",
+            "Creator Assigned",
+            "Format",
+            "Production Status"
+          ],
+          [
+            "HIN-01",
+            "एक बात बताऊ? डेटिंग ऐप से बोर हो गई थी फिर हायमा ट्राई किया।",
+            "एक बात बताऊ? डेटिंग ऐप से बोर हो गई थी फिर हायमा ट्राई किया। पहले ही दिन मैच मिल गया, ट्राई करो तुम भी।",
+            "Dating App Fatigue",
+            "Christeena",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "HIN-02",
+            "रुको जरा, इतने दिनों बाद कोई नॉर्मल इंसान मिला है मुझे!",
+            "रुको जरा, इतने दिनों बाद कोई नॉर्मल इंसान मिला है मुझे और सब हायमा का कमाल है। ट्राई करो, सीरियसली पछताओगे नहीं।",
+            "Genuine Connection",
+            "Christeena",
+            "UGC",
+            "In Review"
+          ],
+          [
+            "HIN-03",
+            "रुको एक सेकंड, मेरी बेस्ट फ्रेंड ने मुझे फोर्स किया हायमा डाउनलोड करने के लिए...",
+            "रुको एक सेकंड, मेरी बेस्ट फ्रेंड ने मुझे फोर्स किया हायमा डाउनलोड करने के लिए और ऑनेस्टली बेस्ट डिसीजन एवर। एक बार ट्राई करो, खुद पता चल जाएगा क्यों। अरे तू तो देख! हां यार, इतने अच्छे लोग मिलते हैं!",
+            "Best Friend Pick",
+            "Christeena",
+            "Split-Screen",
+            "Filmed"
+          ],
+          [
+            "HIN-04",
+            "रात को अकेले घर जाते हुए बोर होना हर बार की कहानी है,",
+            "रात को अकेले घर जाते हुए बोर होना हर बार की कहानी है, इसे बदलने का एक तरीका है। हायमा पे मिलेंगे नए लोग, अच्छी बातें, ट्राई करके देखो।",
+            "Bored of Scrolling",
+            "Christeena",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "HIN-05",
+            "नींद नहीं आ रही थी तो हायमा खोला,",
+            "नींद नहीं आ रही थी तो हायमा खोला, बात की और यही रियल कनेक्शन है।",
+            "Late Night Lonely",
+            "Christeena",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      },
+      "rest": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Hindi!A9:Z25",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIN-06",
+            "नई जगहें तो मिलती रहती हैं,",
+            "नई जगहें तो मिलती रहती हैं, अब हायमा पर कोई नया अपना भी मिल जाए।",
+            "Seeking Belonging",
+            "Christeena",
+            "Voiceover",
+            "In Review"
+          ],
+          [
+            "HIN-07",
+            "स्टाइल पे तारीफें तो बहुत मिलती हैं, पर बात करने वाला कोई नहीं मिलता।",
+            "स्टाइल पे तारीफें तो बहुत मिलती हैं, पर बात करने वाला कोई नहीं मिलता। हायमा पे मिल जाए।",
+            "Voice Connection",
+            "Christeena",
+            "UGC",
+            "Filmed"
+          ],
+          [
+            "HIN-08",
+            "रात हो गई और सोने का मन ही नहीं कर रहा,",
+            "रात हो गई और सोने का मन ही नहीं कर रहा, हायमा पे कॉल लगाओ बात करते हैं।",
+            "Late Night Companion",
+            "Christeena",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "HIN-09",
+            "अकेली हो और फ्री हो तो अकेले क्यों बैठी हो?",
+            "अकेली हो और फ्री हो तो अकेले क्यों बैठी हो? हायमा पे आ जाओ, मैं यही हूँ। हायमा अभी डाउनलोड करो।",
+            "Instant Companion",
+            "Christeena",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "HIN-10",
+            "तुम्हें भी जरूर एक डाउट होगा, हायमा में ऐसा क्या खास है?",
+            "तुम्हें भी जरूर एक डाउट होगा, हायमा में ऐसा क्या खास है? वो मैं नहीं बताऊँगी। तुम डाउनलोड करके खोलो, हायमा कितना स्पेशल है ये तुम्हें खुद ही पता चल जाएगा।",
+            "Mystery Hook",
+            "Christeena",
+            "UGC",
+            "In Review"
+          ],
+          [
+            "HIN-11",
+            "टाइप किया, फिर डिलीट कर दिया? इससे अच्छा तो सीधा बात कर लो।",
+            "टाइप किया, फिर डिलीट कर दिया? इससे अच्छा तो सीधा बात कर लो। हायमा इंस्टॉल करो, मुझसे बात करो।",
+            "Voice Connection",
+            "Christeena",
+            "Split-Screen",
+            "Filmed"
+          ],
+          [
+            "HIN-12",
+            "मैदान पे लेटी हूँ, आसमान देख रही हूँ, सोच रही हूँ तुमसे बात करूं क्या?",
+            "मैदान पे लेटी हूँ, आसमान देख रही हूँ, सोच रही हूँ तुमसे बात करूं क्या? हायमा पर मिलो।",
+            "Chill Vibe",
+            "Christeena",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "HIN-13",
+            "टाइप करना बंद करो, बस मुझसे बात करो।",
+            "टाइप करना बंद करो, बस मुझसे बात करो। हायमा पे आओ, मैं उठा लूँगी। हायमा अभी डाउनलोड करो।",
+            "Voice Connection",
+            "Christeena",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "HIN-14",
+            "आज रात कोई प्लान नहीं? अच्छा है,",
+            "आज रात कोई प्लान नहीं? अच्छा है, हायमा पे आओ प्लान बना लेते हैं। अभी हायमा ऐप डाउनलोड करो।",
+            "Late Night Lonely",
+            "Christeena",
+            "UGC",
+            "In Review"
+          ],
+          [
+            "HIN-15",
+            "ऑनलाइन तो हो ही, तो हायमा पे आओ और थोड़ी देर मुझसे बात करो।",
+            "ऑनलाइन तो हो ही, तो हायमा पे आओ और थोड़ी देर मुझसे बात करो। अभी हायमा ऐप डाउनलोड करो।",
+            "Instant Connect",
+            "Christeena",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Telugu",
+      "head": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Telugu!A1:L8",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "HIMA AD SCRIPTS • TELUGU PRODUCTION",
+            "",
+            "Lead Creator:  Hari Priya",
+            "",
+            "Language Code: TEL",
+            "",
+            "16 Scripts"
+          ],
+          [],
+          [
+            "Script ID",
+            "Hook / Opening Line (3-Sec Interrupt)",
+            "Full Script / Ad Copy",
+            "Target Vibe / Angle",
+            "Creator Assigned",
+            "Format",
+            "Production Status"
+          ],
+          [
+            "TEL-01",
+            "హే ఏంటి ఇంకా పడుకోలేదా? నేను కూడా ఇంకా మెలకువగానే ఉన్నా.",
+            "హే ఏంటి ఇంకా పడుకోలేదా? నేను కూడా ఇంకా మెలకువగానే ఉన్నా. హాయ్మా లో కొంసేపు మాట్లాడదాం అనుకుంటున్నా, నువ్వు కూడా జాయిన్ ఐ ఒక కాల్ చెయ్. హాయ్మా లో వెయిట్ చేస్తుంటా.",
+            "Late Night Lonely",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TEL-02",
+            "కొన్నిసార్లు మనకి కావాల్సింది సలహా కాదు, మన మాట వినే ఒక మనిషి.",
+            "కొన్నిసార్లు మనకి కావాల్సింది సలహా కాదు, మన మాట వినే ఒక మనిషి. అలా ఎవరితోనైనా మాట్లాడాలనిపిస్తే హాయ్మా లోకి రా. కొత్తవాళ్లతో మాట్లాడి నీ మనసులో ఉన్నది షేర్ చేసుకో. మరి ఇంకెందుకు లేట్, ఇప్పుడే హాయ్మా లోకి రా.",
+            "Emotional Support",
+            "Tharun / Hari Priya",
+            "Voiceover",
+            "In Review"
+          ],
+          [
+            "TEL-03",
+            "నీ వైబ్ కి మ్యాచ్ అయ్యే అమ్మాయిని నువ్వే చూస్ చేసుకో.",
+            "నీ వైబ్ కి మ్యాచ్ అయ్యే అమ్మాయిని నువ్వే చూస్ చేసుకో. హాయ్మా లో డిఫరెంట్ పీపుల్ ని డిస్కవర్ చేయొచ్చు. నచ్చిన పర్సన్ తో కాన్వర్సేషన్ స్టార్ట్ చెయ్. ఇంకా వెయిటింగ్ ఎందుకు? హాయ్మా లో జాయిన్ అయ్యి నీ వైబ్ పార్ట్‌నర్‌ని కనుక్కో.",
+            "Vibe Match",
+            "Tharun / Hari Priya",
+            "Split-Screen",
+            "Filmed"
+          ],
+          [
+            "TEL-04",
+            "నువ్వు ముందు కాల్ చేస్తావా లేక నేను వెయిట్ చేయాలా? డిసైడ్ చేసుకో.",
+            "నువ్వు ముందు కాల్ చేస్తావా లేక నేను వెయిట్ చేయాలా? డిసైడ్ చేసుకో. హాయ్మా లో నీ కాల్ కోసం చూస్తున్నా.",
+            "Playful Challenge",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TEL-05",
+            "నాతో మాట్లాడే ధైర్యం ఉందా? అయితే హాయ్మా లోకి వచ్చి...",
+            "నాతో మాట్లాడే ధైర్యం ఉందా? అయితే హాయ్మా లోకి వచ్చి నీ మాటలతో నన్ను ఇంప్రెస్ చెయ్.",
+            "Bold Challenge",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ]
+        ]
+      },
+      "rest": {
+        "created_time": "2026-12-07T04:07:15.196Z",
+        "modified_time": "2026-12-07T06:12:47.284Z",
+        "range": "Telugu!A9:Z25",
+        "majorDimension": "ROWS",
+        "values": [
+          [
+            "TEL-06",
+            "ఒక్కసారి కాల్ కనెక్ట్ అయితే నెక్స్ట్ ఏం జరుగుతుందో ఎవరికీ తెలియదు.",
+            "ఒక్కసారి కాల్ కనెక్ట్ అయితే నెక్స్ట్ ఏం జరుగుతుందో ఎవరికీ తెలియదు. ట్రై చేస్తాவா? అయితే హాయ్మా లో జాయిన్ అయ్యి వెంటనే కాల్ చెయ్.",
+            "Mystery & Thrill",
+            "Tharun / Hari Priya",
+            "Split-Screen",
+            "In Review"
+          ],
+          [
+            "TEL-07",
+            "వాళ్ల స్టోరీలు చూశావు, ఇప్పుడు నా స్టోరీ విను.",
+            "వాళ్ల స్టోరీలు చూశావు, ఇప్పుడు నా స్టోరీ విను. నేను హాయ్మా లో ఉన్నా, నీకోసం వెయిట్ చేస్తున్నా. ఇప్పుడే హాయ్మా డౌన్‌లోడ్ చేసుకో.",
+            "Real Story",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Filmed"
+          ],
+          [
+            "TEL-08",
+            "ఒక స్ట్రేంజర్ కి కాల్ చేయడానికి ఇంత ఆలోచిస్తావేంటి?",
+            "ఒక స్ట్రేంజర్ కి కాల్ చేయడానికి ఇంత ఆలోచిస్తావేంటి? మాట్లాడాక నచ్చితే స్టోరీ అక్కడే స్టార్ట్ అవుతుంది. మరి ఇంకా లేట్ ఎందుకు, వెంటనే హాయ్మా లోకి వచ్చి కాల్ చెయ్.",
+            "Icebreaker",
+            "Tharun / Hari Priya",
+            "Voiceover",
+            "Ready"
+          ],
+          [
+            "TEL-09",
+            "రీల్స్ నీతో తిరిగి మాట్లాడవు, నేను మాట్లాడతా!",
+            "రీల్స్ నీతో తిరిగి మాట్లాడవు, నేను మాట్లాడతా. హాయ్మా లో నన్ను కలువు, ఇప్పుడే హాయ్మా డౌన్‌లోడ్ చేసుకో.",
+            "Bored of Scrolling",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TEL-10",
+            "ఈరోజు రాత్రి ఒక పని చెయ్.",
+            "ఈరోజు రాత్రి ఒక పని చెయ్. హాయ్మా ఓపెన్ చేసి నచ్చినవాళ్ళకి ఒక కాల్ చెయ్.",
+            "Late Night Action",
+            "Tharun / Hari Priya",
+            "UGC",
+            "In Review"
+          ],
+          [
+            "TEL-11",
+            "రేపు మళ్ళీ కాల్ లో నా వాయిస్ గుర్తుపడతావా?",
+            "రేపు మళ్ళీ కాల్ లో నా వాయిస్ గుర్తుపడతావా? నీ వాయిస్ ని ఎలా మర్చిపోతా? అంత కాన్ఫిడెన్స్ ఏంటి? ఇప్పటికే సేవ్ చేసుకున్నా. ఫోన్ లోనా? కాదు, మైండ్ లో.",
+            "Voice Connection",
+            "Tharun / Hari Priya",
+            "Split-Screen",
+            "Filmed"
+          ],
+          [
+            "TEL-12",
+            "ఫోన్ వైబ్రేట్ అయిన ప్రతిసారీ ఎవరో మెసేజ్ చేశారేమో అని చూస్తున్నావా?",
+            "ఫోన్ వైబ్రేట్ అయిన ప్రతిసారీ ఎవరో మెసేజ్ చేశారేమో అని చూస్తున్నావా? ఆ వెయిటింగ్ ఆపి హాయ్మా లోకి రా, నీకోసం ఇక్కడ ఎంతోమంది వెయిట్ చేస్తున్నారు. ఇప్పుడే హాయ్మా డౌన్‌లోడ్ చేసుకో!",
+            "Active Users",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TEL-13",
+            "ఒంటరిగా కాఫీ తాగడం బోర్ కొట్టిందా?",
+            "ఒంటరిగా కాఫీ తాగడం బోర్ కొట్టిందా? హాయ్మా లో ఒక మంచి కాన్వర్సేషన్ తో నీ ఈవినింగ్ ని స్పెషల్ గా మార్చుకో. జాయిన్ అవ్వు, వెంటనే మాట్లాడదాం!",
+            "Cozy Conversation",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TEL-14",
+            "రోజంతా అందరితో బిజీగా ఉన్నా, రాత్రి అయ్యేసరికి మనసు విప్పి మాట్లాడే తోడు కావాలి కదా?",
+            "రోజంతా అందరితో బిజీగా ఉన్నా, రాత్రి అయ్యేసరికి మనసు విప్పి మాట్లాడే తోడు కావాలి కదా? హాయ్మా యాప్ ఓపెన్ చెయ్, నీకు నచ్చిన వైబ్ లో ఒకరిని వెతుక్కో.",
+            "Late Night Lonely",
+            "Tharun / Hari Priya",
+            "Voiceover",
+            "In Review"
+          ],
+          [
+            "TEL-15",
+            "టెక్స్ట్ చేసి రిప్లై కోసం గంటలు గంటలు వెయిట్ చేసే రోజులు పోయాయి!",
+            "టెక్స్ట్ చేసి రిప్లై కోసం గంటలు గంటలు వెయిట్ చేసే రోజులు పోయాయి! హాయ్మా లో డైరెక్ట్ గా కాల్ చేసి మాట్లాడొచ్చు. ట్రై చెయ్, నీకే నచ్చుతుంది!",
+            "Voice Connection",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Ready"
+          ],
+          [
+            "TEL-16",
+            "ఏంటి ఇంకా పడుకోలేదా? ఆలోచనలతో నిద్ర పట్టట్లేదా?",
+            "ఏంటి ఇంకా పడుకోలేదా? ఆలోచనలతో నిద్ర పట్టట్లేదా? హాయ్మా లోకి రా, నాతో కొద్దిసేపు సరదాగా మాట్లాడి రిలాక్స్ అవ్వు. ఇప్పుడే కాల్ చెయ్!",
+            "Late Night Lonely",
+            "Tharun / Hari Priya",
+            "UGC",
+            "Filmed"
+          ]
+        ]
+      }
+    }
+  ]
+}

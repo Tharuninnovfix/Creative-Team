@@ -1,0 +1,24 @@
+{
+  "purpose": "preview",
+  "human_approval": false,
+  "name": "ten-03",
+  "ids": [
+    "TA01",
+    "TA02",
+    "TE01",
+    "TE02",
+    "KN01",
+    "KN02",
+    "ML01",
+    "ML02",
+    "HI01",
+    "HI02"
+  ],
+  "permission": "Up to 336 credits, including two fresh replacements if blocked",
+  "cap": 280,
+  "per_item": 26,
+  "video_resolution": "1080p",
+  "no_retries": true,
+  "blocked_replacement_only": 56,
+  "total_cap": 336
+}

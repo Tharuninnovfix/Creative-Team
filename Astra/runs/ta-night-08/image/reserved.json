@@ -1,0 +1,52 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ta-night-08",
+    "ids": [
+      "TA01"
+    ],
+    "cap": 30,
+    "per_item": 30,
+    "permission": "Up to 30 credits, including one replacement portrait if QC fails, no video retries",
+    "video_resolution": "1080p"
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "a640bf32e457310caedd4a2c6268a865a80b768bf04d30378d9375e203129486",
+      "kind": "image",
+      "cues": [
+        "என்னைப் பார்த்ததும் உனக்கு முதல்ல என்ன தோணுச்சு?",
+        "யோசிச்சு அழகா சொல்ல வேண்டாம். சட்டுன்னு மனசுல வந்த அந்த ஒரு வார்த்தை போதும்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "params": {
+        "model": "nano_banana_pro",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "2k",
+        "prompt": "An original 20-year-old adult Tamil woman standing comfortably in a Chennai apartment at night. A curvy, defined-waist silhouette with a full supported bust and rounded hips on a medium frame. Naturally fair complexion, long oval face, full mid-cheeks, deep-set eyes, straight full brows, delicate nose bridge with a fuller tip, narrow upper lip, long smile line and softly pointed chin. Soft plum liner, hammered silver hoops and long dark hair with loose S-shaped ends behind her shoulders. Cerise fine-strap dress with diagonal bodice draping, secure opaque lining, broad open V with natural cleavage and a small asymmetric waist pleat. Center the entire figure from crown to upper thighs, waist and both hip contours clearly visible, arms resting naturally at her sides. Cool white room light reflected off pale plaster, dark grille window beyond. Warm, curious eye contact and lips forming the opening syllable. Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style. Keep both eyes clear and connected to the lens, brows soft, cheeks textured and jaw relaxed. Favour a calm, attentive gaze or a hint of an uneven smile while the first sound forms. A slight head angle is optional. Keep the mouth free to speak. The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "digest": "db30346b52089b3c87ef6d3e0a5660661f6bc0fdfe36b84e258490e87cb51853",
+      "model": "nano_banana_pro",
+      "credits_exact": 2,
+      "quote_ref": "quote:_TlMCx5hzI8vdjq7UWu7IA",
+      "source": "estimate_image_cost with exact single-model parameters",
+      "provider_quote": {
+        "cost": {
+          "credits": 2,
+          "credits_exact": 2
+        },
+        "quote_ref": "quote:_TlMCx5hzI8vdjq7UWu7IA"
+      }
+    }
+  ],
+  "total": "2"
+}

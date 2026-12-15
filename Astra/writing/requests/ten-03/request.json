@@ -1,0 +1,14 @@
+{
+  "name": "ten-03",
+  "app": "Haima",
+  "audience": "One adult male listener in each language",
+  "objective": "Haima personal invitation. Two distinct direct native conversations per language. Continuous eight second speech, start immediately. One short complete, relaxed invitation, reserve two seconds. No props.",
+  "limit": 8,
+  "split": {
+    "ta": 2,
+    "te": 2,
+    "kn": 2,
+    "ml": 2,
+    "hi": 2
+  }
+}

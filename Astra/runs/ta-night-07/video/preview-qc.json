@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "role": "astra_final_qc",
+    "instructions": "701edfa6a41a9b4ed33a948c1e2d6e283700f8b9ac066550d3cb642b8873e1ef"
+  },
+  "reviews": [
+    {
+      "id": "TA01",
+      "version": "ab9d2e4c49c39cdbc74fdc95bb59896ff53bf16975a35ac9034f9a8b8a49c844",
+      "job_id": "0e8cff52-2cc4-4ba4-8239-29934bbadb74",
+      "decision": "hold",
+      "note": "Duration only. Original speed 6.00 s. Speech starts at 80 ms with no gap over 180 ms. Plausible sync across 144 frames, clean seams, single punch-in at 3.25 s. Both provider lookups match. Sari coverage difference recorded for private review.",
+      "pronunciation_note": "Natural Tamil reductions. Clear ஹைமால and complete final மா. No added words, repeats or audible clipping.",
+      "heard_cues": [
+        "உனக்கு ஒருத்தர பிடிச்சா என்ன பண்ணுவ?",
+        "நா பேச ஏதாவது சாக்கு தேடுவேன். இந்தக் கேள்வியே ஒரு சாக்குதான்.",
+        "ஹைமால பேசலாமா?"
+      ],
+      "edit_folder": "preview",
+      "edit_digest": "7200be0fdece8be494a5a0e0d1b018dbfd0bcf67dfd1c2f02e8ebe0a8bce9e25",
+      "mix_hash": "b82e719a98f71cc755d1bab5773e4f41f4cee9523114b0f39c8d240751e6b757",
+      "duration": 6,
+      "original_speed": true,
+      "duration_ok": false,
+      "route": "writing",
+      "heard": true,
+      "seen": true,
+      "lip_sync": true,
+      "pronunciation_ok": true,
+      "brand_ok": true,
+      "clean_ending": true,
+      "no_extra_speech": true,
+      "two_framings": true,
+      "caption_match": true,
+      "all_captions_visible": true,
+      "continuous_voice": true,
+      "immediate_hook": true,
+      "no_accidental_repeats": true
+    }
+  ],
+  "production_approval": false
+}

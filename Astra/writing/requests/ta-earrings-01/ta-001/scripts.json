@@ -1,0 +1,34 @@
+[
+  {
+    "round": "ta-earrings-01/ta-001",
+    "context": "75ad718cb67352a65ba103935d7823663be72f5b30a593a6bbbc710a66b13c73",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "One of each",
+    "parts": [
+      "தோடா, ஜிமிக்கியா?",
+      "ரெண்டும்னு சொன்னா இப்படியே கிளம்பிடுவேன்!",
+      "ஹைமால வீடியோ கால் பண்ணி நீயே சொல்லேன்."
+    ],
+    "callpart": 2,
+    "roman": "Thodaa, jimikkiyaa? Rendum-nu sonnaa ippadiye kilambiduven! Haima-la video call panni neeye sollen.",
+    "source": [
+      "TAM-09",
+      "TAM-03"
+    ],
+    "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+    "flags": [],
+    "words": 12,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "external-ASR",
+      "id": "COMP-3fb605f5d2dfab2b8110ef65",
+      "similarity": 0.088,
+      "coverage": 0.119,
+      "exact": false
+    },
+    "variant_coverage": 0.115
+  }
+]

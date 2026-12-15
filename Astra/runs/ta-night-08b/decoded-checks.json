@@ -1,0 +1,16 @@
+{
+  "file": "Videos/Tamil.mp4",
+  "sha256": "0e9e4a281d9759d1bf56df15d3e2870e51c3263ab4544859e78c3cdb88f5c874",
+  "frames": 168,
+  "pink_min": 681,
+  "one_caption_interval_per_frame": true,
+  "speech_energy": {
+    "first_ms": 80,
+    "longest_low_ms": 190,
+    "tail_ms": 50
+  },
+  "dialogue_speed": 1.0,
+  "video_job": "7de1ab5a-1741-4d57-9417-7636e84f07e5",
+  "recording": "Mohini (Karaoke Version)",
+  "publication": false
+}

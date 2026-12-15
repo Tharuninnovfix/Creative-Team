@@ -1,0 +1,34 @@
+[
+  {
+    "round": "pink-five-01/ta-001",
+    "context": "42454e6ecfe0cfad35b405980e2d840101a6d2a1f99a9ac225c1885b532a48a5",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "What I meant by nothing",
+    "parts": [
+      "ஏன் சும்மான்னு சொன்னேன் தெரியுமா?",
+      "உன் ஞாபகம் வந்துச்சுன்னு சொல்ல வெக்கமா இருந்துச்சு.",
+      "ஹைமால வீடியோ கால் பண்ணலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Yen summaannu sonnen theriyumaa? Un nyaabagam vandhuchchunnu solla vekkamaa irundhuchchu. Haima-la video call pannalaamaa?",
+    "source": [
+      "TAM-02",
+      "TAM-01"
+    ],
+    "version": "5a44b678c4936fe9a2331501aed99868279ea028a734d2f6578f8b08bf347e0f",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. Finish naturally.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "TA-B0458",
+      "similarity": 0.168,
+      "coverage": 0.314,
+      "exact": false
+    },
+    "variant_coverage": 0.091
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "moments": [
+    "after saying goodbye too early",
+    "when everyone else has gone quiet",
+    "between two shifts",
+    "after a family call",
+    "before admitting a small mistake",
+    "after being interrupted",
+    "when a message sounds colder than intended",
+    "after good news nobody noticed",
+    "when someone remembers a tiny detail",
+    "just before changing the subject",
+    "when the usual joke falls flat",
+    "when the workday voice slips out",
+    "on returning to an empty room",
+    "after sending the wrong reaction",
+    "during a rare free minute",
+    "when an old nickname comes back",
+    "after somebody says they are fine",
+    "when a story needs a witness",
+    "before sharing a harmless secret",
+    "when plans change at the last minute"
+  ],
+  "responses": [
+    "he pretends to misunderstand",
+    "he starts answering and stops",
+    "he asks the same thing back",
+    "he laughs before she finishes",
+    "he thinks she means somebody else",
+    "he notices she is stalling",
+    "he answers too politely",
+    "he offers a practical solution",
+    "he guesses the wrong reason",
+    "he quietly agrees"
+  ],
+  "turns": [
+    "she catches herself doing it too",
+    "she lets him choose how to start",
+    "she explains what she left unsaid",
+    "she gives the ordinary phrase a second meaning",
+    "she admits what she hoped he would ask",
+    "she goes first to make it easier",
+    "she gently corrects her own first impression",
+    "she makes room for him to finish"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "image": [
+    {
+      "index": 0,
+      "job_id": "5d1ce38e-34a4-4101-b4d6-388030b4d75f",
+      "model": "nano_banana_pro",
+      "raw_model": "nano_banana_2",
+      "lookup_job_id": "5d1ce38e-34a4-4101-b4d6-388030b4d75f",
+      "status": "completed",
+      "file_name": "hf_20261215_070804_5d1ce38e-34a4-4101-b4d6-388030b4d75f.png",
+      "sha256": "3b19e684475cf43c5f54603ac416ab5826d3ace90a62a015145153bcd136ecb0"
+    },
+    {
+      "index": 1,
+      "job_id": "90beb605-a0b5-4d14-932d-386b70602b9b",
+      "model": "nano_banana_pro",
+      "raw_model": "nano_banana_2",
+      "lookup_job_id": "90beb605-a0b5-4d14-932d-386b70602b9b",
+      "status": "completed",
+      "file_name": "hf_20261215_071026_90beb605-a0b5-4d14-932d-386b70602b9b.png",
+      "sha256": "4ebb21714dd2950b8dbea3160909e8071ef0e38796d952e108e036b99dded9b1"
+    }
+  ],
+  "video": [
+    {
+      "index": 0,
+      "job_id": "7ac92641-a1d3-4516-9ef2-1897264c89a5",
+      "model": "gemini_omni_flash_1_2",
+      "raw_model": "gemini_omni_flash_1_2",
+      "lookup_job_id": "7ac92641-a1d3-4516-9ef2-1897264c89a5",
+      "status": "completed",
+      "file_name": "hf_20261215_071131_7ac92641-a1d3-4516-9ef2-1897264c89a5.mp4",
+      "sha256": "d481bf5f1929fbf0a1cb73ebf7e7134059b1826caf1e54fbe371b2aaa7adbab7"
+    },
+    {
+      "index": 1,
+      "job_id": "421bd222-96ae-45c8-b7ac-10efdb36079c",
+      "model": "gemini_omni_flash_1_2",
+      "raw_model": "gemini_omni_flash_1_2",
+      "lookup_job_id": "421bd222-96ae-45c8-b7ac-10efdb36079c",
+      "status": "nsfw"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+﻿project,path,heading
+A,research/visual-hooks/v1-owner-picks-20261209/NOTES.md,# Optional visual variety for V1
+A,output/videos/Haima_Singapore_Tamil_UGC_Rework_5_Week_50/review-notes.md,# Haima Singapore Tamil UGC review
+A,output/videos/Haima_Singapore_Tamil_UGC_Rework_5_Week_50/five-scripts-and-visual-hooks.md,# Haima Singapore Tamil UGC review scripts
+A,output/videos/Haima_Week_50_Source_Bank_V1_Review_20261211/Review notes.md,# Haima Week 50 review
+A,output/videos/Haima_Week_50_Source_Bank_Batch_2_20261212/Review notes.md,# Haima source-bank batch 2
+A,output/skills/innovfix-v1-production/SKILL.md,# Innovfix V1 production
+A,output/drive/Haima_9_VideoCalls_20261208/2026-12-08_QUALITY-REVIEW.md,# Final video QA — nine playable review copies
+A,work/hridhayam-workflow-restore-20261211/writer-tamil-telugu.md,# Team history writing study for Tamil and Telugu
+A,work/hridhayam-workflow-restore-20261211/writer-calibration-sources.md,# Private writing calibration companion
+A,work/hridhayam-workflow-restore-20261211/visual-recipe-audit.md,# Hridhayam Week 50 visual workflow audit
+A,work/hridhayam-workflow-restore-20261211/malayalam.md,# Malayalam source study for restoring the Hridhayam workflow
+A,work/hridhayam-workflow-restore-20261211/kannada-hindi.md,# Kannada and Hindi close-reading calibration
+A,work/research/verified-source-files/mohitagw15856__pm-claude-skills/plugins/pm-localization/skills/transcreation/SKILL.md,# Transcreation Skill
+A,work/research/verified-source-files/browserbase__skills/skills/competitor-analysis/SKILL.md,# Competitor Analysis
+A,work/research/verified-source-files/coreyhaines31__marketingskills/skills/customer-research/SKILL.md,# Customer Research
+A,work/research/verified-source-files/SkillMedev__skills/skills/localization-guide/SKILL.md,# Localization Writer
+A,work/research/verified-source-files/LeadMagic__gtm-skills/skills/product-marketing/customer-research/SKILL.md,# Customer Research
+A,work/research/verified-source-files/social-media-skills__skills/skills/audience-research/SKILL.md,# Audience Research
+A,work/research/verified-source-files/ComposioHQ__awesome-claude-skills/competitive-ads-extractor/SKILL.md,# Competitive Ads Extractor
+A,work/research/creative-production-sources/omer-metin__skills-for-antigravity/skills/ai-creative-director/SKILL.md,# Ai Creative Director
+A,work/research/creative-production-sources/zysilm__video-producer-skill/skills/gemini-video-producer/SKILL.md,# AI Video Producer (MCP Edition)
+A,work/research/creative-production-sources/62656456__ai-film-skills/skills/ai-storyboard-director/SKILL.md,# AI Storyboard Director
+A,work/research/creative-production-sources/smixs__creative-director-skill/creative-director/SKILL.md,# Creative Director
+A,work/research/source-excerpts/fralapo__awesome-agent-skills/skills/art-director/SKILL.md,# Art Director
+A,work/research/source-excerpts/alirezarezvani__claude-skills/business-operations/skills/business-operations-skills/SKILL.md,# Business Operations — Domain Orchestrator
+A,work/haima-singapore-v1-two-script-approval/for-owner-approval-direct-singapore.md,# Two direct Singapore Tamil V1 scripts for approval
+A,work/haima-singapore-v1-two-script-approval/owner-feedback-plain-dialogue.md,# Plain spoken Singapore Tamil correction
+A,work/haima-singapore-v1-two-script-approval/for-owner-approval.md,# Two V1 Haima scripts for owner approval
+A,work/haima-singapore-v1-two-script-approval/owner-feedback-r2.md,# Owner correction to the two Singapore Tamil scripts
+A,work/haima-singapore-v1-two-script-approval/for-owner-approval-plain-dialogue.md,# Two plain spoken Singapore Tamil V1 scripts
+A,work/owner-writing-calibration-20261210/writer-source-findings.md,# Writer source study for Haima V1
+A,work/haima-ten-videocall-20261208/reviewer/video-QA-r1.md,# Final video QA — nine playable review copies
+A,work/competitor-deep-study-20261202/backend-learning/README.md,# Private competitor comparison context
+A,work/competitor-deep-study-20261202/reviewer-desk/haima-direct-creative-review/SKILL.md,# Private Haima reviewer
+A,work/competitor-deep-study-20261202/acquisition-research/direct-fit-candidates-r1.md,# Direct calling category: candidate fit checkpoint
+A,work/competitor-deep-study-20261202/resumed-goal-20261202/learning/haima-dialogue-repair/SKILL.md,# Scoped dialogue repair practice
+A,work/competitor-deep-study-20261202/resumed-goal-20261202/learning/haima-dialogue-repair-r2/SKILL.md,# Scoped dialogue repair practice
+A,work/competitor-deep-study-20261202/README.md,# Haima competitor script learning checkpoint
+A,work/weekly-winners-20261207/primary-baseline-r2/1-before-SKILL.md,"# Haima regional writing, combined private guide"
+A,work/weekly-winners-20261207/primary-baseline-r2/3-before-SKILL.md,# Innovfix source-led script writing
+A,work/weekly-winners-20261207/primary-baseline-r2/2-before-weekly-owner-winners-20261207.md,# Weekly owner-winner writing calibration - 7 December 2026
+A,work/weekly-winners-20261207/primary-baseline-r2/0-before-AGENTS.md,# Creative Automation owner preferences
+A,work/weekly-winners-20261207/before-update/1-SKILL.md,"# Haima regional writing, combined private guide"
+A,work/weekly-winners-20261207/before-update/2-SKILL.md,# Innovfix source-led script writing
+A,work/weekly-winners-20261207/before-update/0-AGENTS.md,# Creative Automation owner preferences
+A,work/regional-writing-sprint-20261202/tamil-reviewer/veto-calibration.md,# Veto calibration for the revision loop
+A,work/regional-writing-sprint-20261202/tamil-reviewer/voice-review-rubric.md,# Independent Tamil voice review — provisional sprint rubric
+A,work/regional-writing-sprint-20261202/tamil-reviewer/competitor-mechanism-challenge.md,# Competitor mechanism audit — first independent pass
+A,work/regional-writing-sprint-20261202/tamil-reviewer/recent-copy-diagnostic.md,# Recent text: distinguish ordinary voice from weak development
+A,work/regional-writing-sprint-20261202/tamil-reviewer/reviewer-handoff.md,# Tamil reviewer handoff
+A,work/regional-writing-sprint-20261202/tamil-reviewer/maintained-guidance-review.md,# Maintained guidance: independent review
+A,work/regional-writing-sprint-20261202/multilingual-writer/owned-voicebank-r1.md,# Owned voice bank — contextual candidates
+A,work/regional-writing-sprint-20261202/multilingual-writer/written-pdf-voicebank-r1.md,# Rendered owner-PDF phrase contexts
+A,work/regional-writing-sprint-20261202/multilingual-writer/blind-transfer-targeted-r2.md,# Targeted cold-review repairs r2
+A,work/regional-writing-sprint-20261202/multilingual-writer/competitor-identities-r1.md,# Competitor identity leads — r1
+A,work/regional-writing-sprint-20261202/multilingual-writer/practice-targeted-r4.md,# Targeted practice r4
+A,work/regional-writing-sprint-20261202/multilingual-writer/practice-24-r2.md,# Multilingual practice r2
+A,work/regional-writing-sprint-20261202/multilingual-writer/blind-transfer-first-r1.md,# Four unseen-brief first responses
+A,work/regional-writing-sprint-20261202/multilingual-writer/practice-targeted-r7.md,# R7 — residual fixes and rejected-slot rebuilds
+A,work/regional-writing-sprint-20261202/multilingual-writer/practice-targeted-r6.md,# R6 — twenty revised full passages
+A,work/regional-writing-sprint-20261202/multilingual-writer/practice-24-r3.md,# Multilingual practice r3
+A,work/regional-writing-sprint-20261202/multilingual-writer/language-calibration-r2.md,# Four-language voice calibration — private research draft
+A,work/regional-writing-sprint-20261202/multilingual-writer/review-derived-learning-proposals-r1.md,# Review-derived writer learning proposals
+A,work/regional-writing-sprint-20261202/multilingual-writer/source-transfer-8-first-r1.md,# Eight source-context transfer first responses
+A,work/haima-twenty-five-languages-20261202/qa.md,# Twenty Haima video previews — 2 December 2026
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/ad-creative-files/SKILL.md,# Ad Creative
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/ghost-dissolve-cutaway-repair.md,# Ghost-dissolve cutaway repair
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/reference-video-to-new-three-shot-ad.md,# Reference-driven three-shot ad
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/bangalore-casual-ugc-batch.md,# Scope
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/seedance-prompting-skills-for-cinematic-films.md,
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/bangalore-exploration-ad-scripts.md,# Scope
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/ugc-pronunciation-cut-repair.md,# UGC pronunciation and cut repair
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/bangalore-connect-two-box-camera.md,# Bangalore Connect two-box camera
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/bengaluru-remote-photo-story-ads.md,# Bengaluru remote photo-story ads
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/yappr-telugu-board-game-ad.md,
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/telugu-ad-audio-via-video-model.md,# Telugu ad audio via the video model
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/sequential-approved-storyboard-stills.md,# Sequentially approved storyboard stills
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/seedance-footage-vfx.md,# Seedance 2.0 — Footage Transformation
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/low-credit-telugu-ad-assembly.md,# Existing-clip Telugu ad assembly
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/songwriting-and-ai-music.md,# Songwriting & AI Music Generation
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/face-anchor-continuity.md,# Face-anchor continuity
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/approved-still-to-stitched-reel.md,# Approved still to stitched reel
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/app-presenter-reel.md,# App presenter reel (user's standard process)
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/gpt-image-2-director.md,# GPT Image 2 Pro Director
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/approved-two-character-ugc-ad.md,# Two-character UGC ad from approved images
+A,work/haima-reference-learning-20261130/owner-supercomputer-skills/bangalore-connect-funny-two-box-camera.md,# Funny two-box camera language for Bangalore Connect
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-character.md,# UGC creator/persona prompt — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/creator-dub.md,"# creator-dub: one video → dubbed audio tracks, styled captions and titles"
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-tutorial-boards.md,# UGC Tutorial Board System Prompt — 4-Slot 21:9 Storyboard for One Seedance Clip
+A,work/haima-reference-learning-20261130/higgsfield-workflows/monsters.md,# Monsters
+A,work/haima-reference-learning-20261130/higgsfield-workflows/secret-offer.md,
+A,work/haima-reference-learning-20261130/higgsfield-workflows/content-factory.md,# Content Factory
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-touchdesigner.md,# Higgsfield use TouchDesigner
+A,work/haima-reference-learning-20261130/higgsfield-workflows/captions.md,# Captions
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__art-direction.md,# Art direction sheet
+A,work/haima-reference-learning-20261130/higgsfield-workflows/exploded-view.md,# Higgsfield Exploded View
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__formats__unboxing.md,# UGC unboxing video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/saas-animation.md,# Higgsfield SaaS Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/vectorize.md,# Higgsfield Vectorize
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-photoshop.md,# Higgsfield use Photoshop
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-video.md,# faceless-video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ad-multiplier.md,# Ad Multiplier
+A,work/haima-reference-learning-20261130/higgsfield-workflows/manga.md,# Manga & Comics
+A,work/haima-reference-learning-20261130/higgsfield-workflows/festival-film-cover.md,# Festival Film Cover
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-campaign-manager.md,# Performance marketing operations
+A,work/haima-reference-learning-20261130/higgsfield-workflows/grade-hf.md,# Colour grades
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-premiere.md,# Higgsfield use Premiere
+A,work/haima-reference-learning-20261130/higgsfield-workflows/angles-hf.md,# Multi-camera angles
+A,work/haima-reference-learning-20261130/higgsfield-workflows/scribble-animation.md,# Higgsfield Scribble Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-tutorial-clip-prompt.md,# Video Prompt Writer — Seedance 2.5 (Tutorial)
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__saas-clip-prompt.md,"# SaaS clip prompt — ONE continuous talking-head shot (no board, no cuts, no Angle Lock)"
+A,work/haima-reference-learning-20261130/higgsfield-workflows/layer-reveal-hf.md,# Layer reveal styles
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__boards.md,# Shared physical boards
+A,work/haima-reference-learning-20261130/higgsfield-workflows/glass-graph.md,# Glass Graph
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__product-product-intake.md,# Product intake — the one place the product gets normalized
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__media.md,# Media
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__product-intake.md,# Product intake — the one place an optional product gets normalized
+A,work/haima-reference-learning-20261130/higgsfield-workflows/short-drama__references__clips.md,# Directing and clip prompts
+A,work/haima-reference-learning-20261130/higgsfield-workflows/project-sorter.md,# Higgsfield Project Sorter
+A,work/haima-reference-learning-20261130/higgsfield-workflows/narration.md,# Narrator Skill
+A,work/haima-reference-learning-20261130/higgsfield-workflows/grade-wipe.md,# Grade Wipe
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-pastel-flat-2d.md,# Higgsfield Pastel Flat 2D
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__avatar.md,# Host and location
+A,work/haima-reference-learning-20261130/higgsfield-workflows/video-montage.md,# Video montage
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__saas-monologue.md,"# Site monologue — hook → the site solves it → result, ending on an action"
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video.md,# UGC video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/poster-animation.md,# Higgsfield Poster Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/cartoon-shaders.md,# Higgsfield Cartoon Shaders
+A,work/haima-reference-learning-20261130/higgsfield-workflows/physical-ugc-skill.md,# Higgsfield Physical Product UGC
+A,work/haima-reference-learning-20261130/higgsfield-workflows/kinetic-typography.md,# Higgsfield Kinetic Typography
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-blender.md,# Higgsfield use Blender
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-resize-ads.md,# Static ad formats and exports
+A,work/haima-reference-learning-20261130/higgsfield-workflows/whiteboard-animation.md,# Higgsfield Whiteboard Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-hook-variants.md,# Competitor-researched hook replacements
+A,work/haima-reference-learning-20261130/higgsfield-workflows/destruction-studio.md,# Higgsfield Destruction Studio
+A,work/haima-reference-learning-20261130/higgsfield-workflows/freeze-frame.md,# Freeze Frame
+A,work/haima-reference-learning-20261130/higgsfield-workflows/short-drama__references__pacing.md,# Pacing
+A,work/haima-reference-learning-20261130/higgsfield-workflows/short-drama__references__script.md,# Script and staging
+A,work/haima-reference-learning-20261130/higgsfield-workflows/build-ai-influencer.md,# AI Influencer
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-hand-drawn.md,# Higgsfield Hand Drawn
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__screen-broll-and-composite.md,"# Composite — screenshot insets over the live creator (ffmpeg only, no generation)"
+A,work/haima-reference-learning-20261130/higgsfield-workflows/video-sound-design.md,# Video sound design
+A,work/haima-reference-learning-20261130/higgsfield-workflows/gpu.md,
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-board.md,# UGC storyboard prompt — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/lighting-hf.md,# Lighting looks
+A,work/haima-reference-learning-20261130/higgsfield-workflows/short-drama__references__pictures.md,# Reference pictures
+A,work/haima-reference-learning-20261130/higgsfield-workflows/vox-mixed-media.md,# Higgsfield Editorial Motion Graphics
+A,work/haima-reference-learning-20261130/higgsfield-workflows/publish-blog-post.md,
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__duration.md,# Duration planning
+A,work/haima-reference-learning-20261130/higgsfield-workflows/2d-character.md,# Higgsfield 2D Character
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ad-multiplier__references__prompt-writer.md,# Ad Multiplier precision edit prompt contract
+A,work/haima-reference-learning-20261130/higgsfield-workflows/presentation-animation.md,# Higgsfield Presentation Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-product-clip-prompt.md,# Video Prompt Writer — Seedance 2.5
+A,work/haima-reference-learning-20261130/higgsfield-workflows/thumbnail-generation.md,# Thumbnail Generation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts.md,# Shorts Studio
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing.md,# Higgsfield marketing commands
+A,work/haima-reference-learning-20261130/higgsfield-workflows/stickman-explainer.md,# Higgsfield Stickman Explainer
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-fairy-tale-myth.md,# Higgsfield Fairy Tale & Myth
+A,work/haima-reference-learning-20261130/higgsfield-workflows/color-grade.md,# Color Grade
+A,work/haima-reference-learning-20261130/higgsfield-workflows/narration__references__presenter-mode.md,"# On-screen narrator — video + photo in, narrated video out"
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ad-multiplier__references__recreate.md,# Recreate mode — Ad Multiplier Recreate
+A,work/haima-reference-learning-20261130/higgsfield-workflows/text-behind.md,# Text Behind
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-paper-diorama.md,# Higgsfield Paper Diorama
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-localize-ads.md,# Static campaign creation and localization
+A,work/haima-reference-learning-20261130/higgsfield-workflows/playable-ad.md,# Playable Ad
+A,work/haima-reference-learning-20261130/higgsfield-workflows/content-factory__references__what-if-voiceover.md,# What-if shorts: voiceover on ElevenLabs v4
+A,work/haima-reference-learning-20261130/higgsfield-workflows/reel-effects.md,# Reel effects
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-flow.md,# Higgsfield Product Review UGC
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-mannequin.md,# Higgsfield Mannequin
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-feedback-to-ads.md,# Customer-language research into static ads
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-video__references__prompts.md,# prompts.md — faceless-video prompt templates
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__motion.md,# Motion design
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-clip.md,# UGC clip prompt (Seedance) — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/image-fixer.md,# Higgsfield Image Fixer
+A,work/haima-reference-learning-20261130/higgsfield-workflows/try-on-ugc-skill.md,# Higgsfield Try-on UGC
+A,work/haima-reference-learning-20261130/higgsfield-workflows/3d-jutsu.md,# Higgsfield 3D Jutsu
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__formats__tutorial.md,# UGC tutorial video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-try-clip.md,# UGC clip prompt (Seedance) — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ad-multiplier__references__media-pipeline.md,# Ad Multiplier source probe and finalization
+A,work/haima-reference-learning-20261130/higgsfield-workflows/tier-list.md,# Tier List
+A,work/haima-reference-learning-20261130/higgsfield-workflows/thumbnail-generation__references__thumbnail-frameworks.md,# Thumbnail frameworks — the concept layer
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__takes.md,# Takes
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__soul-v2-ugc-character.md,# Soul 2.0 — UGC creator prompt rules
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-unboxing-board.md,# UGC storyboard prompt — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/playable.md,# Playable
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__formats__website.md,# UGC website video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/illustration-animation.md,# Higgsfield Illustration Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__saas-ugc-character.md,# SaaS UGC creator — input mapping + framing / self-film setting / US voice
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shot-composer.md,# Higgsfield Shot Composer
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-illustrator.md,# Higgsfield use Illustrator
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-adapt-video.md,# Reference video ad adaptation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__website-capture.md,# Website capture — real mobile stills from the URL (sandbox headless Chromium)
+A,work/haima-reference-learning-20261130/higgsfield-workflows/faceless-whiteboard-doodle.md,# Higgsfield Whiteboard Doodle
+A,work/haima-reference-learning-20261130/higgsfield-workflows/creator-dub__references__translation-brief.md,"# Translation brief: ""<video title>"""
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__composition.md,# Composition
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__unboxing-ugc-character.md,# UGC creator/persona prompt — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shot-cleanup.md,# Higgsfield Shot Cleanup
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-headline-variants.md,# Controlled headline variants of an existing ad
+A,work/haima-reference-learning-20261130/higgsfield-workflows/autobadge.md,# Autobadge
+A,work/haima-reference-learning-20261130/higgsfield-workflows/color-grading.md,# Higgsfield Color Grading
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__formats__product.md,# UGC product video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/creator-dub__references__qa.md,# QA: reading the flags and fixing lines
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__formats__try-on.md,# UGC try-on video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__formats__review.md,# UGC review video
+A,work/haima-reference-learning-20261130/higgsfield-workflows/angles.md,# Multi-camera angles
+A,work/haima-reference-learning-20261130/higgsfield-workflows/motion-bundle.md,# Higgsfield Motion Bundle
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__monologue-craft.md,# Monologue craft — what the creator actually says
+A,work/haima-reference-learning-20261130/higgsfield-workflows/logo-animation.md,# Higgsfield Logo Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/lyrics-animation.md,# Higgsfield Lyrics Animation
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-davinci.md,# Higgsfield use DaVinci Resolve
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ads-studio.md,# Ads Studio
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__reference.md,# Style reference
+A,work/haima-reference-learning-20261130/higgsfield-workflows/paper-collage.md,# Higgsfield Paper Collage
+A,work/haima-reference-learning-20261130/higgsfield-workflows/marketing-research-to-ads.md,# Product and competitor research into static ads
+A,work/haima-reference-learning-20261130/higgsfield-workflows/over-the-shoulder.md,# Over the Shoulder
+A,work/haima-reference-learning-20261130/higgsfield-workflows/scene-builder.md,# Higgsfield Scene Builder
+A,work/haima-reference-learning-20261130/higgsfield-workflows/editing-room.md,# Editing Room
+A,work/haima-reference-learning-20261130/higgsfield-workflows/use-after-effects.md,# Higgsfield use After Effects
+A,work/haima-reference-learning-20261130/higgsfield-workflows/shorts__references__script.md,# Reels script
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-try-board.md,# UGC storyboard prompt — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/localization-motion.md,# Higgsfield Localization Motion
+A,work/haima-reference-learning-20261130/higgsfield-workflows/musical-cards.md,# /musical-cards: a person and an occasion → a 9:16 cartoon with a song about them
+A,work/haima-reference-learning-20261130/higgsfield-workflows/genjutsu.md,# Higgsfield Genjutsu
+A,work/haima-reference-learning-20261130/higgsfield-workflows/unboxing-ugc-skill.md,# Higgsfield Unboxing UGC
+A,work/haima-reference-learning-20261130/higgsfield-workflows/short-drama.md,# Short Drama
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__try-on-ugc-character.md,# UGC creator/persona prompt — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-unboxing-clip.md,# UGC clip prompt (Seedance) — full rule set
+A,work/haima-reference-learning-20261130/higgsfield-workflows/property-studio.md,# Property Studio
+A,work/haima-reference-learning-20261130/higgsfield-workflows/ugc-video__references__ugc-product-boards.md,# UGC Product Board System Prompt — 4-Slot 21:9 Storyboard for One Seedance Clip
+A,work/haima-reference-learning-20261130/local-image-prompt-source/hima-image-prompt/SKILL.md,# Hi Maa Image Prompt
+A,work/haima-reference-learning-20261130/owner-ugc-pronunciation-cut-repair.md,# UGC pronunciation and cut repair
+A,work/haima-reels-merge-five-20261201/qa.md,# Reels Studio merge: five Haima outputs
+A,work/reels-studio-merge-20261201/wardrobe-library-source/wardrobe-library/SKILL.md,# Wardrobe Library
+A,work/reels-studio-merge-20261201/additional-source-pdfs/Seedance 2 Skill.md,# Seedance 2.0 — Universal Director
+A,work/reels-studio-merge-20261201/additional-source-pdfs/seedance-prompting-skills-for-cinematic-films.md,
+A,work/reels-studio-merge-20261201/additional-source-pdfs/seedance-footage-vfx.md,# Seedance 2.0 — Footage Transformation
+A,work/script-learning-hour-20261130/learned-skill/SKILL.md,# Innovfix source-led script writing
+A,work/script-learning-hour-20261130/learning-report.md,# Innovfix script learning — 30 November 2026
+A,work/owner-nightwear-casting-20261207/before/skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,work/owner-nightwear-casting-20261207/before/skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,work/owner-nightwear-casting-20261207/before/AGENTS.md,# Creative Automation owner preferences
+A,work/haima-glam-five-20261204/guidance-before/skills__innovfix-backgrounds__SKILL.md,# Innovfix backgrounds and batch variety
+A,work/haima-glam-five-20261204/guidance-before/skills__innovfix-creative-production__references__image-prompting.md,# Owner image prompting
+A,work/haima-glam-five-20261204/guidance-before/AGENTS.md,# Creative Automation owner preferences
+A,work/haima-glam-five-20261204/guidance-before/skills__innovfix-creative-production__SKILL.md,# Innovfix creative production
+A,work/baseline-lock-20261202/global-skills/innovfix-ugc-presets/SKILL.md,# Innovfix UGC Presets
+A,work/baseline-lock-20261202/global-skills/innovfix-wardrobe/SKILL.md,# Innovfix wardrobe
+A,work/baseline-lock-20261202/global-skills/indian-regional-scriptwriter/SKILL.md,# Indian regional scriptwriter
+A,work/baseline-lock-20261202/global-skills/innovfix-casting/SKILL.md,# Innovfix casting
+A,work/baseline-lock-20261202/global-skills/innovfix-hima-vertical-history/SKILL.md,# Innovfix Hima vertical creative history
+A,work/baseline-lock-20261202/global-skills/innovfix-shorts-studio/SKILL.md,# Innovfix Shorts Studio
+A,work/baseline-lock-20261202/global-skills/innovfix-dialogue/SKILL.md,# Innovfix dialogue
+A,work/baseline-lock-20261202/global-skills/innovfix-tamil-script-desk/SKILL.md,
+A,work/baseline-lock-20261202/global-skills/innovfix-creative-director/SKILL.md,# Innovfix Creative Director
+A,work/baseline-lock-20261202/frozen/work/script-learning-hour-20261130/learned-skill/SKILL.md,# Innovfix source-led script writing
+A,work/baseline-lock-20261202/frozen/skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,work/baseline-lock-20261202/frozen/skills/innovfix-reels-merge/SKILL.md,# Source-led Reels Studio production
+A,work/baseline-lock-20261202/frozen/skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,work/baseline-lock-20261202/frozen/AGENTS.md,# Creative Automation owner preferences
+A,work/v1-baseline-20261209/project/work/script-learning-hour-20261130/learned-skill/SKILL.md,# Innovfix source-led script writing
+A,work/v1-baseline-20261209/project/skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,work/v1-baseline-20261209/project/skills/innovfix-ratio-editor/SKILL.md,# Innovfix ratio and music editor
+A,work/v1-baseline-20261209/project/skills/innovfix-workflow-recovery/SKILL.md,# Innovfix workflow recovery
+A,work/v1-baseline-20261209/project/skills/innovfix-reels-merge/SKILL.md,# Source-led Reels Studio production
+A,work/v1-baseline-20261209/project/skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,work/v1-baseline-20261209/project/skills/innovfix-regional-writing-combined/SKILL.md,"# Haima regional writing, combined private guide"
+A,work/v1-baseline-20261209/project/AGENTS.md,# Creative Automation owner preferences
+A,work/v1-baseline-20261209/host-skills/innovfix-ugc-presets/SKILL.md,# Innovfix UGC Presets
+A,work/v1-baseline-20261209/host-skills/innovfix-wardrobe/SKILL.md,# Innovfix wardrobe
+A,work/v1-baseline-20261209/host-skills/innovfix-casting/SKILL.md,# Innovfix casting
+A,work/v1-baseline-20261209/host-skills/innovfix-shorts-studio/SKILL.md,# Innovfix Shorts Studio
+A,work/v1-baseline-20261209/host-skills/innovfix-hima-higgsfield-review/SKILL.md,# Review Hima generations
+A,work/v1-baseline-20261209/host-skills/innovfix-dialogue/SKILL.md,# Innovfix dialogue
+A,work/v1-baseline-20261209/host-skills/innovfix-tamil-script-desk/SKILL.md,
+A,work/v1-baseline-20261209/host-skills/innovfix-creative-director/SKILL.md,# Innovfix Creative Director
+A,work/creative-brain-master-20261207/recovery-kit/project/work/script-learning-hour-20261130/learned-skill/SKILL.md,# Innovfix source-led script writing
+A,work/creative-brain-master-20261207/recovery-kit/project/skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,work/creative-brain-master-20261207/recovery-kit/project/skills/innovfix-workflow-recovery/SKILL.md,# Innovfix workflow recovery
+A,work/creative-brain-master-20261207/recovery-kit/project/skills/innovfix-reels-merge/SKILL.md,# Source-led Reels Studio production
+A,work/creative-brain-master-20261207/recovery-kit/project/skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,work/creative-brain-master-20261207/recovery-kit/project/skills/innovfix-regional-writing-combined/SKILL.md,"# Haima regional writing, combined private guide"
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-ugc-presets/SKILL.md,# Innovfix UGC Presets
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-wardrobe/SKILL.md,# Innovfix wardrobe
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-casting/SKILL.md,# Innovfix casting
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-hima-vertical-history/SKILL.md,# Innovfix Hima vertical creative history
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-shorts-studio/SKILL.md,# Innovfix Shorts Studio
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-dialogue/SKILL.md,# Innovfix dialogue
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-tamil-script-desk/SKILL.md,
+A,work/creative-brain-master-20261207/recovery-kit/host-skills/innovfix-creative-director/SKILL.md,# Innovfix Creative Director
+A,work/haima-singapore-tamil-malaysia-20261209/supervisor/handoff.md,# Singapore Tamil Haima production handoff
+A,work/haima-singapore-tamil-malaysia-20261209/five-scripts-and-visual-hooks.md,# Haima Singapore Tamil — five Malaysia-location ads
+A,work/script-brain-20261130/Haima-script-learning-report.md,# Haima: script learning and twenty-app creative audit
+A,work/script-brain-20261130/Haima-sample-notes.md,# Haima sample — playful challenge
+A,work/haima-singapore-tamil-20261210/supervisor/intake.md,# Singapore Tamil replacement review gates
+A,work/haima-singapore-tamil-20261210/review-notes.md,# Haima Singapore Tamil review set
+A,work/haima-singapore-tamil-20261210/five-scripts-and-visual-hooks.md,# Singapore Tamil Haima scripts
+A,work/haima-singapore-tamil-20261210/owner-dialogue-feedback.md,# Owner dialogue feedback and training handoff
+A,work/haima-five-language-20261211/wardrobe-correction.md,"# Owner correction, 11 December 2026"
+A,work/haima-five-language-20261211/review-notes.md,# Haima Week 50 V1 review
+A,work/haima-ten-glamour-20261207/owner-glamour-direction-before-20261207.md,# Owner wardrobe direction — 4 December 2026
+A,work/haima-singapore-ugc-rework-20261210/supervisor/intake.md,# Singapore Tamil UGC rework handoff
+A,work/haima-singapore-ugc-rework-20261210/review-notes.md,# Haima Singapore Tamil UGC review
+A,work/haima-singapore-ugc-rework-20261210/five-scripts-and-visual-hooks.md,# Haima Singapore Tamil UGC review scripts
+A,work/owner-casting-videocall-20261207/before/work/script-learning-hour-20261130/learned-skill/SKILL.md,# Innovfix source-led script writing
+A,work/owner-casting-videocall-20261207/before/skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,work/owner-casting-videocall-20261207/before/skills/innovfix-workflow-recovery/SKILL.md,# Innovfix workflow recovery
+A,work/owner-casting-videocall-20261207/before/skills/innovfix-reels-merge/SKILL.md,# Source-led Reels Studio production
+A,work/owner-casting-videocall-20261207/before/skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,work/owner-casting-videocall-20261207/before/skills/innovfix-regional-writing-combined/SKILL.md,"# Haima regional writing, combined private guide"
+A,work/owner-casting-videocall-20261207/before/AGENTS.md,# Creative Automation owner preferences
+A,work/create-video-flow-20261130/verification.md,# Innovfix create-video verification — 30 November 2026
+A,work/owner-casting-night-20261207/before/skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,work/owner-casting-night-20261207/before/skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,work/owner-casting-night-20261207/before/AGENTS.md,# Creative Automation owner preferences
+A,work/haima-subtle-ugc-20261201/qa.md,# Two subtle Tamil Haima UGC previews —1December2026
+A,work/haima-subtle-ugc-20261201/writing-learning.md,# PDF-led Tamil writing calibration —1December2026
+A,work/haima-combined-writing-20261203/skill/SKILL.md,"# Haima regional writing, combined private guide"
+A,work/haima-combined-writing-20261203/writer/selected-25-readable-r2.md,# Haima — 25 selected script drafts
+A,work/haima-combined-writing-20261203/writer/25-reviewed-scripts-readable-r3.md,# Haima — 25 selected script drafts
+A,work/haima-ten-regional-night-20261207/reviewer/video-QA-r1.md,# Available nine: bounded video QA
+A,work/five-language-creatives-20261130/qa.md,# Five-language Haima batch — actual output review
+A,work/haima-five-newcast-20261201/qa.md,"# Haima: five new casts, 1 December 2026"
+A,work/innovfix-creative/.sites-checkout/README.md,# Innovfix Creative
+A,work/hridhayam-smooth-music-v4-20261209/reference-analysis/findings.md,# V3 first-two owner-approved music references
+A,skills/innovfix-backgrounds/SKILL.md,# Innovfix backgrounds and batch variety
+A,skills/innovfix-ratio-editor/SKILL.md,# Innovfix ratio and music editor
+A,skills/innovfix-workflow-recovery/SKILL.md,# Innovfix workflow recovery
+A,skills/innovfix-reels-merge/references/merge-decisions.md,# Merge decisions and evidence
+A,skills/innovfix-reels-merge/SKILL.md,# Source-led Reels Studio production
+A,skills/innovfix-video-production-supervisor/SKILL.md,# Video production supervisor
+A,skills/innovfix-creative-production/references/emotion-direction.md,# Emotional variety and repetition review
+A,skills/innovfix-creative-production/references/owner-casting-variety-20261207.md,"# Current Haima casting, wardrobe and night direction"
+A,skills/innovfix-creative-production/references/feedback-maintenance.md,# Preserve what the owner likes
+A,skills/innovfix-creative-production/references/image-prompting.md,# Owner image prompting
+A,skills/innovfix-creative-production/references/hridayam-v1-restored-20261211.md,# Restored V1 production from the 30-video Hridayam checkpoint
+A,skills/innovfix-creative-production/references/owner-glamour-gate-20261211.md,"# Haima V1 glamour gate, 11 December 2026"
+A,skills/innovfix-creative-production/references/hridhayam-city-feedback-20261209.md,# Hridhayam city batch correction — 9 December 2026
+A,skills/innovfix-creative-production/references/owner-glamour-direction.md,# Owner wardrobe direction — 4 December 2026
+A,skills/innovfix-creative-production/SKILL.md,# Innovfix creative production
+A,skills/innovfix-regional-writing-combined/references/tamil-flow-calibration-20261208.md,# Tamil flow calibration -8December2026
+A,skills/innovfix-regional-writing-combined/references/team-script-history-20261211.md,"# Team script history writing calibration, 11 December 2026"
+A,skills/innovfix-regional-writing-combined/references/video-call-context-20261207.md,# Required Haima UGC context: video calls
+A,skills/innovfix-regional-writing-combined/references/owner-source-bank-variation-20261211.md,# Owner script-bank variation mode
+A,skills/innovfix-regional-writing-combined/references/owner-1000-script-bank-20261207.md,"# Optional owner 1,000-script bank - 7 December 2026"
+A,skills/innovfix-regional-writing-combined/references/winner-led-hook-families.md,# Primary Haima writing baseline: winner-led hook families
+A,skills/innovfix-regional-writing-combined/references/regional-city-writing-20261208.md,# Owner-approved regional city writing mode — 8 December 2026
+A,skills/innovfix-regional-writing-combined/references/owner-script-book-20261210.md,# V1 writing calibration from the July script book
+A,skills/innovfix-regional-writing-combined/references/weekly-owner-winners-20261207.md,# Weekly owner-winner writing calibration - 7 December 2026
+A,skills/innovfix-regional-writing-combined/SKILL.md,"# Haima regional writing, combined private guide"
+A,AGENTS.md,# Creative Automation owner preferences
+B,research/wardrobe/hima-video-outfits-review-2026-12-01/APPROVAL.md,# Hima outfit approval set
+B,research/wardrobe/cast-roster/README.md,# Innovfix cast roster
+B,research/wardrobe/LOOKBOOK.md,# Existing Innovfix looks
+B,research/hima-vertical-history/weeks/week-41.md,# WEEK 41
+B,research/hima-vertical-history/weeks/week-34.md,# WEEK 34
+B,research/hima-vertical-history/weeks/week-45.md,# WEEK 45
+B,research/hima-vertical-history/weeks/week-30.md,# WEEK 30
+B,research/hima-vertical-history/weeks/week-44.md,# WEEK 44
+B,research/hima-vertical-history/weeks/week-25.md,# WEEK 25
+B,research/hima-vertical-history/weeks/week-40.md,# WEEK 40
+B,research/hima-vertical-history/weeks/week-35.md,# WEEK 35
+B,research/hima-vertical-history/weeks/week-47.md,# WEEK 47
+B,research/hima-vertical-history/weeks/week-32.md,# WEEK 32
+B,research/hima-vertical-history/weeks/week-26.md,# WEEK 26
+B,research/hima-vertical-history/weeks/week-43.md,# Week 43
+B,research/hima-vertical-history/weeks/week-36.md,# WEEK 36
+B,research/hima-vertical-history/weeks/week-27.md,# WEEK 27
+B,research/hima-vertical-history/weeks/week-42.md,# WEEK 42
+B,research/hima-vertical-history/weeks/week-37.md,# WEEK 37
+B,research/hima-vertical-history/weeks/week-46.md,# WEEK 46
+B,research/hima-vertical-history/weeks/week-23.md,# WEEK 23
+B,research/hima-vertical-history/weeks/week-33.md,# WEEK 33
+B,research/hima-vertical-history/weeks/week-28.md,# WEEK 28
+B,research/hima-vertical-history/weeks/diwali-creatives.md,# Diwali creatives
+B,research/hima-vertical-history/weeks/week-38.md,# WEEK 38
+B,research/hima-vertical-history/weeks/week-39.md,# WEEK 39
+B,research/hima-vertical-history/REPORT.md,# Hima vertical creative history
+B,research/hima-vertical-history/TRANSCRIPTS.md,# Hima vertical transcripts
+B,research/ugc-references/daily/2026-12-08/REPORT.md,"# Women-led UGC refresh · December 8, 2026"
+B,research/ugc-references/daily/2026-12-06/REPORT.md,"# Women-led UGC refresh · December 6, 2026"
+B,research/ugc-references/daily/2026-12-01/REPORT.md,"# Innovfix UGC refresh · December 1, 2026 IST"
+B,research/ugc-references/daily/2026-12-09/REPORT.md,"# Women-led UGC refresh · December 9, 2026"
+B,research/ugc-references/daily/2026-12-12/REPORT.md,"# Innovfix women-led UGC references · December 12, 2026 IST"
+B,research/ugc-references/daily/2026-12-02/REPORT.md,"# Women-led UGC refresh · December 2, 2026"
+B,research/ugc-references/daily/2026-12-05/REPORT.md,"# Women-led UGC refresh · December 5, 2026"
+B,research/ugc-references/daily/2026-12-04/REPORT.md,"# Women-led UGC refresh · December 4, 2026"
+B,research/ugc-references/daily/2026-12-03/REPORT.md,"# Women-led UGC refresh · December 3, 2026"
+B,research/ugc-references/daily/2026-12-10/REPORT.md,"# Women-led UGC refresh · December 10, 2026"
+B,research/ugc-references/AUDIT.md,# Innovfix UGC reference study
+B,research/script-study/competitor-transcripts-2026-11-30/REPORT.md,# India competitor ad transcript archive
+B,research/script-study/hima-working-ads-30d-2026-11-29/REPORT.md,# Hima 30-day video and script study
+B,research/script-study/competitor-hooks/report.md,"# Innovfix hook, body and CTA study"
+B,research/haimaf-drive-review/REPORT.md,# Hima Drive creative study
+B,research/haimaf-drive-review/PATTERNS.md,# Hima Drive reference patterns
+B,research/INNOVFIX-REFERENCE-UPDATE.md,# Innovfix dialogue and wardrobe update
+B,research/source-shorts-workflow.md,# Shorts Studio
+B,research/AUDIT.md,# Innovfix Shorts Studio — saved reference audit
+B,research/source-workflow-reference.md,# Style reference
+B,studio/tamil-script-desk/pilot/REVIEW.md,# Tamil Hima pilot
+B,studio/tamil-script-desk/reference/observations.md,# Tamil Hima reference observations
+B,studio/tamil-script-desk/VOICE-CALIBRATION.md,# Innovfix Tamil script voice
+B,studio/tamil-script-desk/WORKFLOW.md,# Innovfix Tamil script desk
+B,studio/IMAGE-FIRST.md,# Image-first batch production
+B,studio/CREATIVE-AUTOMATION-WRITING.md,# Shared writing workflow for Innovfix regional ads
+B,Trials/Trial 4/INDEX.md,# Trial 4
+B,Trials/Trial 3/INDEX.md,# Trial 3
+B,Trials/Trial 2/INDEX.md,# Trial 2
+B,Trials/Trial 1/INDEX.md,# Trial 1
+B,Trials/INDEX.md,# Haima Trial Videos
+B,skills/innovfix-ugc-presets/SKILL.md,# Innovfix UGC Presets
+B,skills/innovfix-wardrobe/references/archive.md,# Wardrobe archive
+B,skills/innovfix-wardrobe/SKILL.md,# Innovfix wardrobe
+B,skills/innovfix-casting/references/archive-observations.md,# Hima casting observations
+B,skills/innovfix-casting/references/batch-casting.md,# Batch casting examples
+B,skills/innovfix-casting/SKILL.md,# Innovfix casting
+B,skills/innovfix-hima-vertical-history/references/style-playbook.md,# Hima creative references by decision
+B,skills/innovfix-hima-vertical-history/SKILL.md,# Innovfix Hima vertical creative history
+B,skills/innovfix-shorts-studio/references/production.md,# Production protocol
+B,skills/innovfix-shorts-studio/references/patterns.md,# Learned visual mechanisms
+B,skills/innovfix-shorts-studio/references/ten-second-editing.md,# Innovfix short-format pacing
+B,skills/innovfix-shorts-studio/SKILL.md,# Innovfix Shorts Studio
+B,skills/innovfix-dialogue/references/house-style.md,# Innovfix script archive study
+B,skills/innovfix-dialogue/references/hook-body-cta.md,"# Hook, body and CTA for Innovfix acquisition ads"
+B,skills/innovfix-dialogue/SKILL.md,# Innovfix dialogue
+B,skills/innovfix-tamil-script-desk/SKILL.md,
+B,runs/hima-five-regional-2026-12-02/Five Scripts for Review.md,# Hima dialogue for five regional ads
+B,runs/hima-five-regional-2026-12-02/regional-editor-review.md,# Regional dialogue editor review
+B,runs/hima-story-payoffs/QA.md,# Five Hima mini-stories
+B,runs/hima-sometimes-just-talk/QA.md,# Hima Tamil · Sometimes you call just to talk
+B,runs/hima-tamil-bus-late/qa.md,# Hima Tamil bus-stop reel
+B,runs/hima-tamil-bus-late/learning.md,# Editing notes for the next Shorts Studio run
+B,runs/hima-image-first-five/image-prompts.md,# Script 319 presenter image prompts
+B,runs/hima-image-first-five/independent-qa.md,# Script 319 independent editor review
+B,runs/hima-shorts-studio-five/QA.md,# Five Hima Shorts Studio reels
+B,runs/hima-workflow-pilot/10-SECOND-APPROVAL.md,# Hima 10-second script review
+B,runs/hima-workflow-pilot/APPROVAL.md,# Hima workflow pilot
+B,runs/hima-workflow-pilot/EXTENDED-APPROVAL.md,"# Hima script approval, revision 2"
+B,runs/hima-workflow-pilot/WORKING-ADS-APPROVAL.md,# Hima script review
+B,runs/haima-twenty-regional-2026-12-02/QA.md,# Haima twenty-ad editor review
+B,runs/haima-twenty-regional-2026-12-02/Twenty Scripts for Review.md,# Haima scripts for review
+B,runs/haima-twenty-regional-2026-12-02/WATCH.md,# Haima twenty-ad batch
+B,runs/haima-twenty-regional-2026-12-02/REFERENCE-NOTES.md,# Source notes for the twenty Haima scripts
+B,runs/hima-approved-five/QA.md,# Five approved Tamil Hima videos
+B,runs/hima-problem-hooks-2026-12-02/Five Reworked Scripts.md,# Hima scripts · Emotional questions
+B,runs/hima-problem-hooks-2026-12-02/regional-editor-review.md,# Regional problem-hook review
+B,runs/hima-problem-hooks-2026-12-02/independent-qa.md,# Independent editor review
+B,runs/haima-workflow-merge-2026-12-02/qa/telugu-direct-editor.md,# Telugu independent editor addendum
+B,runs/haima-workflow-merge-2026-12-02/COMPARISON.md,"# Haima creative comparison for December 3, 2026"
+B,runs/haima-workflow-merge-2026-12-02/Five Scripts for Review.md,# Haima | Five scripts for review
+B,runs/haima-workflow-merge-2026-12-02/COMPARISON-RESULTS-2026-12-03.md,# Haima creative comparison
+B,runs/haima-workflow-merge-2026-12-02/regional-editor-review.md,# Independent regional copy review
+B,runs/haima-workflow-merge-2026-12-02/independent-qa.md,# Independent editor review
+B,runs/hima-image-first-pilot/BRIEF.md,# Hima image-first pilot
+B,runs/hima-image-first-pilot/independent-qa.md,# TA-IF02 independent editor review
+B,runs/hima-omni-captions/QA.md,# Hima reels with Omni Flash captions
+B,runs/hima-just-talk-five/QA.md,# Five variants of the Tamil Hima script
+B,AGENTS.md,# Innovfix Reels Studio
+B,INNOVFIX-WORKFLOW.md,# Innovfix regional ad workflow

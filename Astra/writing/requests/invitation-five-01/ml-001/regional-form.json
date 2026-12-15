@@ -1,0 +1,47 @@
+{
+  "instructions": "Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.",
+  "reviews": [
+    {
+      "round": "invitation-five-01/ml-001",
+      "id": "ML01",
+      "version": "5b96ce8f9824a64972885d5a0733f317d86b2e9d59ce50835eaaf639c81ac1d3",
+      "lang": "ml",
+      "parts": [
+        "അഞ്ച് മിനിറ്റ് സമയം ഉണ്ടോ?",
+        "എന്റെ ഒരു കുഴപ്പം എന്താന്നറിയോ? സംസാരിച്ചു രസം പിടിച്ചാൽ പിന്നെ സമയം പോണതേ അറിയില്ല.",
+        "ഹൈമയിൽ ഒന്ന് സംസാരിച്ചാലോ?"
+      ],
+      "roman": "Anchu minittu samayam undo? Ente oru kuzhappam enthaannariyo? Samsaarichu rasam pidichaal pinne samayam ponathe ariyilla. Haimayil onnu samsaarichaalo?",
+      "invitation": "ഹൈമയിൽ ഒന്ന് സംസാരിച്ചാലോ?",
+      "limit": 8,
+      "check": "Pick the listener relationship first. Read the connected sounds between words and leave room for the last syllable.",
+      "decision": "pending",
+      "seconds": null,
+      "timing_source": "",
+      "phrase": "",
+      "replacement": "",
+      "event": "",
+      "listener": "",
+      "reason": "",
+      "delivery": "",
+      "pronunciation": "",
+      "meaning": "",
+      "language_editor": "",
+      "note": "",
+      "register": false,
+      "claims": false,
+      "one_action": false,
+      "natural": false,
+      "parity": false,
+      "source_rights": false,
+      "brand_heard": false,
+      "human_read": false,
+      "fresh_premise": false,
+      "hook_pays_off": false,
+      "meaningful_first_word": false,
+      "continuous_delivery": false,
+      "no_unplanned_repeat": false,
+      "unhurried_invitation": false
+    }
+  ]
+}

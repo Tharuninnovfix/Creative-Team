@@ -1,0 +1,16 @@
+{
+  "name": "omni-five-01",
+  "writing_request": "demo-five-01",
+  "purpose": "preview",
+  "ids": [
+    "TA01",
+    "TE01",
+    "KN01",
+    "ML01",
+    "HI01"
+  ],
+  "human_approval": false,
+  "permission": "Owner authorized five regional redos at up to 125 new credits total. Only Nano Banana Pro and OmniFlash.",
+  "cap": 125,
+  "per_item": 25
+}

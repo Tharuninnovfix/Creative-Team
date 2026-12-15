@@ -1,0 +1,106 @@
+{
+  "checked": "2026-12-13",
+  "purpose": "Owner-approved models only. Refresh their live schemas before each run. Stop on any mismatch.",
+  "models": [
+    {
+      "name": "Nano Banana Pro",
+      "id": "nano_banana_pro",
+      "output_type": "image",
+      "aspect_ratios": [
+        "1:1",
+        "3:2",
+        "2:3",
+        "4:3",
+        "3:4",
+        "4:5",
+        "5:4",
+        "9:16",
+        "16:9",
+        "21:9"
+      ],
+      "parameters": [
+        {
+          "name": "resolution",
+          "required": "optional",
+          "type": "string",
+          "description": "Output resolution.",
+          "options": [
+            "1k",
+            "2k",
+            "4k"
+          ],
+          "default": "2k"
+        }
+      ],
+      "medias": [
+        {
+          "name": "medias",
+          "type": "image",
+          "roles": [
+            "image_references"
+          ],
+          "description": "Media roles: image_references — Reference images (style, composition, or subject anchor). At most 14. (array)"
+        }
+      ]
+    },
+    {
+      "name": "Gemini Omni Flash 1.2",
+      "id": "gemini_omni_flash_1_2",
+      "output_type": "video",
+      "aspect_ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "parameters": [
+        {
+          "name": "mode",
+          "required": "required",
+          "type": "string",
+          "description": "Generation mode.",
+          "options": [
+            "text-to-video",
+            "image-to-video",
+            "reference-to-video",
+            "edit",
+            "extend"
+          ]
+        },
+        {
+          "name": "duration",
+          "required": "optional",
+          "type": "number",
+          "description": "Output seconds: 3-15 for text or a single first frame, 3-10 for references or first/last frames. For extend, 3-10 added seconds. Ignored for edit, which uses the source length (3-15 seconds). Whole number.",
+          "min": 3,
+          "max": 15,
+          "default": 8
+        },
+        {
+          "name": "resolution",
+          "required": "optional",
+          "type": "string",
+          "description": "Output resolution: 360p, 720p, 1080p, or 4K.",
+          "options": [
+            "360p",
+            "720p",
+            "1080p",
+            "4k"
+          ],
+          "default": "720p"
+        }
+      ],
+      "medias": [
+        {
+          "name": "medias",
+          "type": "image",
+          "roles": [
+            "start_image",
+            "end_image",
+            "image_references",
+            "video_references"
+          ],
+          "description": "Media roles: start_image — First frame for mode 'image-to-video'. | end_image — Optional final frame for mode 'image-to-video'. | image_references — Up to 7 reference images for reference-to-video or edit. (array, max 7) | video_references — Up to 3 reference videos for reference-to-video, or exactly one source video for edit (3-15 seconds) or extend (1-30 seconds). (array, max 3)"
+        }
+      ]
+    }
+  ]
+}

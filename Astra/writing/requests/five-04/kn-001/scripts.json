@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-04/kn-001",
+    "context": "c360d689f8c6f4b53b412cc22dacb0ba470f7b485c9b420c90b9425b4b13ae20",
+    "id": "KN01",
+    "lang": "kn",
+    "title": "That extra full stop",
+    "parts": [
+      "ಮೆಸೇಜ್ ಕೊನೆಯಲ್ಲಿ ಒಂದು ಚುಕ್ಕೆ ಹಾಕಿದ್ರೆ ಸಾಕು, ಕೋಪ ಬಂದಿದ್ಯಾ ಅಂತ ಕೇಳ್ತಾರೆ.",
+      "ಅದೇ ಮಾತನ್ನ ನಗ್ತಾ ಹೇಳಿದ್ರೆ ಎಷ್ಟು ವ್ಯತ್ಯಾಸ ಅಲ್ವಾ?",
+      "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+    ],
+    "callpart": 2,
+    "roman": "Message koneyalli ondu chukke haakidre saaku, kopa bandiddyaa antha kelthaare. Ade maathanna nagthaa helidre eshtu vyathyaasa alvaa? Haimaadalli maathaadonaa?",
+    "source": [
+      "KAN-02",
+      "KAN-10"
+    ],
+    "version": "eea0a3799c2227ece9f377e9a2fcf369defa425b77b8d606487731a634246e2b",
+    "flags": [],
+    "words": 19,
+    "pacing": "Check that the thought lands · Opening above the regional upper quartile · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "prior-draft",
+      "id": "KN-E0292",
+      "similarity": 0.069,
+      "coverage": 0.087,
+      "exact": false
+    },
+    "variant_coverage": 0.09
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-15",
+  "composition": "At eye level, center her eyes with little headroom. Frame from hair through upper thighs so her waist and both hip contours read naturally. Leave room for a small closer crop. Keep her expression clear, shoulders balanced and neckline visible in both views.",
+  "caption_highlight": "#FF66AD",
+  "scope": "Future Haima solo UGC. Supersedes warm lighting, prop-driven performance and food hooks. Preserve the previous age mix and approved garment registry.",
+  "reference": "eight-five-01 / TE01. Owner selected the natural daylight and believable posture of the woman in the cane chair. Use only for tone. Vary the presenter, room, outfit and posture. Night reference night-ta-46. Preserve the relatable opening, local Tamil styling, direct expression, long braid, natural handheld feel and romantic music balance. Always cast a new fictional adult. Avoid copying a face. Simplify the close.",
+  "dialogue": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery. Start with a complete, relatable need now. Let her answer the opening concern directly. A smile can carry the turn. No fictional earlier chat, unexplained quotes or unrelated CTA. Avoid the dosa premise and the prior Tamil nothing opener. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+  "background": "Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow.",
+  "silhouette": "A glamorous original adult Indian woman with realistic anatomy and the assigned proportions.",
+  "styling": "Choose a polished, fitted cut with a defined waist and a readable hip line. Use a broad sweetheart, open V, low square or wide scoop appropriate to the garment. Keep the drape at the outer shoulder and hair clear of the neckline.",
+  "light": {
+    "day": "Soft cool-neutral daylight reflected from an open window or shaded veranda. True-to-life skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash.",
+    "night": "Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+  },
+  "source_notes": [
+    "CREATIVE AUTOMATION / research/wardrobe/owner-selected-20261208/selected-references.json — 65 selected references. Preserve current additions and exclusions.",
+    "CREATIVE AUTOMATION / work/regional-writing-sprint-20261202/background-references/visual-findings.json — neutral interiors and available light, including at night.",
+    "INNOVFIX REELS STUDIO / research/ugc-references/visual-notes.tsv — ordinary daylight and slight handheld corrections.",
+    "INNOVFIX REELS STUDIO / research/wardrobe/LOOKBOOK.md — separate garment, room and lighting. The 100 pending Hima crops remain outside approved rotation."
+  ],
+  "night_share": 0.65,
+  "night_range": [
+    0.6,
+    0.7
+  ],
+  "hair": "Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+  "performance": "Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels.",
+  "editor": "One small editor-driven punch-in over four frames at the turn. Stable camera and two framings. Music in the spoken language. On approval lock one portrait master, then copy its identical audio into square and landscape.",
+  "pace": {
+    "ta": [
+      16,
+      20
+    ],
+    "te": [
+      17,
+      21
+    ],
+    "kn": [
+      18,
+      22
+    ],
+    "ml": [
+      18,
+      22
+    ],
+    "hi": [
+      26,
+      30
+    ]
+  },
+  "closing": "End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+  "handheld": "Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in.",
+  "music_rotation": {
+    "originals_per_track": 6,
+    "scope": "language",
+    "order": "balanced shuffle",
+    "source": "Find additional mood-matched regional karaoke or instrumental tracks before export when short. Keep audition and advertising clearance separate."
+  },
+  "casting_feedback": {
+    "source": "invitation-five-01",
+    "excluded_codes": [
+      2172
+    ],
+    "excluded_outfits": [
+      "R195"
+    ],
+    "styling": "Cast a fresh fictional adult Indian woman with a naturally fair complexion, expressive eyes and softly defined brows. Use subtle eye definition, a natural lip tint and visible skin texture. Let the eyes carry the warmth. Vary facial proportions and smile shape. No skin whitening, overexposure or smoothing.",
+    "preference": "Apply the fair-complexion casting preference to each new presenter across all languages. Keep the established body proportions and approved fit references. Compare actual portraits in both crops before motion.",
+    "latest_feedback": "2026-12-15 · styling and full-script review",
+    "portrait_checks": [
+      "casting_matches_brief",
+      "reference_proportions",
+      "neckline_visible_both_crops",
+      "natural_cleavage_and_secure_opaque_fit_both_crops",
+      "eyes_and_expression_read_in_both_crops",
+      "skin_texture_and_hair_edges_natural",
+      "expression_fits_opening_words",
+      "polished_face_and_styling",
+      "waist_and_hips_read_in_opening",
+      "assigned_silhouette_matches_both_crops"
+    ],
+    "positive_styling_only": [
+      "TA01",
+      "HI01"
+    ],
+    "reference_review": {
+      "file": "runs/higgsfield-select-01/owner-55.json",
+      "sha256": "45895b9ec550a53a73d69acd5cbe3e80837244b8f5d3409c4eb3200c58e60920",
+      "approved": 55,
+      "unmarked": 445,
+      "skipped": 0,
+      "scope": "Owner approved whole looks. These observations are provisional. Unmarked images supply no negative signals. Preserve distinct adult identities and existing wardrobe exclusions.",
+      "observations": [
+        {
+          "examples": [
+            "H001",
+            "H019",
+            "H101",
+            "H212",
+            "H468"
+          ],
+          "detail": "A direct, easy gaze with a hint of a smile. Relax the cheeks and jaw. Let the expression begin before the first word."
+        },
+        {
+          "examples": [
+            "H002",
+            "H013",
+            "H097",
+            "H169",
+            "H453"
+          ],
+          "detail": "Loose dark waves frame the temples. A soft side or centre part keeps both eyes clear. Skin texture and fine hair remain visible."
+        },
+        {
+          "examples": [
+            "H063",
+            "H149",
+            "H218",
+            "H260"
+          ],
+          "detail": "A livelier open smile can fit a playful line. Preserve the natural lift of the cheeks without a held pose."
+        },
+        {
+          "examples": [
+            "H087",
+            "H166",
+            "H224",
+            "H436"
+          ],
+          "detail": "A steady, quieter gaze also works. Keep the eyes readable against a darker room."
+        },
+        {
+          "examples": [
+            "H018",
+            "H041",
+            "H099",
+            "H158",
+            "H167",
+            "H467"
+          ],
+          "detail": "Colour and a defined neckline can frame the face. Adapt only within the approved garment collection."
+        }
+      ],
+      "added_long_hair": [
+        "long soft waves with an easy centre part",
+        "loose long waves swept gently off the right temple",
+        "long dark hair with a loose S bend at the ends",
+        "long natural curls swept behind one ear",
+        "long tousled waves with a relaxed side part",
+        "long loose curls with fine wisps at the temples",
+        "long softly layered waves tucked back on one side",
+        "long smooth hair with subtle movement below the shoulders",
+        "long dark waves with a slightly off-centre part",
+        "long loose hair with a soft bend over one shoulder",
+        "long loose waves brushed away from both eyes",
+        "long airy curls with a natural part"
+      ]
+    },
+    "facial_direction": "Keep both eyes clear and connected to the lens, brows soft, cheeks textured and jaw relaxed. Favour a calm, attentive gaze or a hint of an uneven smile while the first sound forms. A slight head angle is optional. Keep the mouth free to speak.",
+    "facial_review": {
+      "file": "runs/faces-14/choices-b7bdde9eaf40.json",
+      "sha256": "6044ea5f0fb9b60c434b875c931be6a2be14d7be2f92d336e7d5c28559c8c296",
+      "approved": 20,
+      "unmarked": 118,
+      "video_linked": 11,
+      "other_stills": 9,
+      "scope": "Owner approved facial styling. The untagged selections support editorial inferences only. Do not infer disapproval, reuse a likeness, or change wardrobe, hair length, age mix or release status.",
+      "observations": [
+        {
+          "examples": [
+            "F003",
+            "F009",
+            "F034",
+            "F049",
+            "F097",
+            "F100"
+          ],
+          "detail": "Most of the warmth comes from steady eye contact and a small, relaxed smile. A slight lift on one side makes it feel spontaneous."
+        },
+        {
+          "examples": [
+            "F007",
+            "F012",
+            "F026",
+            "F098",
+            "F115"
+          ],
+          "detail": "A calm expression also works. Keep the brow line soft, the lip colour close to natural and the texture of the cheeks visible."
+        },
+        {
+          "examples": [
+            "F023",
+            "F073",
+            "F091",
+            "F092",
+            "F126"
+          ],
+          "detail": "A broader smile or an open, mid-speech expression works when the conversation calls for it. Let the cheeks move with the words."
+        },
+        {
+          "examples": [
+            "F037",
+            "F048",
+            "F104",
+            "F123"
+          ],
+          "detail": "A slight turn or tilt adds variety. Keep the gaze connected to the lens and both eyes easy to see."
+        }
+      ]
+    },
+    "facial_motion": "Let warmth show in the eyes as speech begins. Let a small smile grow with the words if the line is playful. A quieter line can stay thoughtful. Never hold a grin or pause to pose."
+  },
+  "neckline": {
+    "preference": "The adult presenter wears a secure, opaque fitted bodice with a broad open neckline and visible natural cleavage. Preserve realistic proportions, a relaxed posture and an expressive, attractive face.",
+    "motion": "Keep the neckline open and the fit secure throughout. Preserve the waist, hip contours and natural proportions in motion. The camera stays at eye level.",
+    "priority_refs": [
+      "R002",
+      "R004",
+      "R010",
+      "R015",
+      "R026",
+      "R027",
+      "R032",
+      "R033",
+      "R034",
+      "R035",
+      "R036",
+      "R056",
+      "R067",
+      "R083",
+      "R148",
+      "R160",
+      "R169",
+      "R179",
+      "R193",
+      "R196",
+      "R216",
+      "R253",
+      "R280",
+      "R283",
+      "R290",
+      "R291",
+      "R292",
+      "R293",
+      "R295",
+      "R314",
+      "R316",
+      "R336",
+      "R337",
+      "R388",
+      "R434",
+      "R459"
+    ],
+    "basis": "Rank compatible cuts first. Inspect the actual opening and closer crop every time. A garment approval alone does not clear the fit."
+  },
+  "glamour": {
+    "basis": "Editorial starting mix for original adult casting, inferred from approved styling. The examples describe garment fit and framing, not measurements, identities or owner-labelled categories.",
+    "rotation": [
+      "defined",
+      "streamlined",
+      "defined",
+      "rounded",
+      "defined",
+      "streamlined",
+      "defined",
+      "streamlined",
+      "defined",
+      "rounded"
+    ],
+    "profiles": {
+      "defined": {
+        "direction": "A curvy, defined-waist silhouette with a full supported bust and rounded hips on a medium frame.",
+        "references": [
+          "H002",
+          "H004",
+          "H016",
+          "H018",
+          "H027",
+          "H029",
+          "H034",
+          "H041",
+          "H097",
+          "H099",
+          "H119",
+          "H158",
+          "H167",
+          "H201",
+          "H218"
+        ]
+      },
+      "streamlined": {
+        "direction": "A lean silhouette with a naturally proportionate moderate bust, a fitted waist and a subtle hip curve.",
+        "references": [
+          "H001",
+          "H014",
+          "H090",
+          "H125",
+          "H139",
+          "H143",
+          "H169",
+          "H175",
+          "H220"
+        ]
+      },
+      "rounded": {
+        "direction": "A fuller, softly rounded frame with a natural bust, soft waist and fuller hips. Keep the tailoring shaped and comfortable.",
+        "references": [
+          "H049",
+          "H052",
+          "H063",
+          "H126",
+          "H208",
+          "H260"
+        ]
+      }
+    },
+    "first_choices": {
+      "defined": [
+        "R004",
+        "R027",
+        "R036",
+        "R067",
+        "R216",
+        "R283",
+        "R314",
+        "R336",
+        "R010",
+        "R388"
+      ],
+      "streamlined": [
+        "R002",
+        "R015",
+        "R032",
+        "R035",
+        "R083",
+        "R169",
+        "R206",
+        "R280",
+        "R292",
+        "R316",
+        "R434"
+      ],
+      "rounded": [
+        "R026",
+        "R027",
+        "R067",
+        "R196",
+        "R253",
+        "R270",
+        "R283",
+        "R314",
+        "R327",
+        "R388"
+      ]
+    },
+    "drape_risk": [
+      "R005",
+      "R085",
+      "R220",
+      "R236",
+      "R355",
+      "R440"
+    ],
+    "playback_checks": [
+      "full_script_reviewed",
+      "face_and_styling_consistent",
+      "assigned_silhouette_preserved",
+      "natural_cleavage_visible_both_framings",
+      "secure_opaque_fit_throughout",
+      "waist_and_hips_visible_in_opening",
+      "hair_drape_and_captions_clear",
+      "natural_proportions_through_motion"
+    ]
+  }
+}

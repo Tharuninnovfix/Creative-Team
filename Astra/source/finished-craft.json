@@ -1,0 +1,42 @@
+{
+  "ta": {
+    "example": "10L-7voVAl2R0-thpTQ_8aUDNBNhTWLXV",
+    "opening": "Start inside a question the listener can answer. Replace the reassurance with a specific response.",
+    "camera": "A seated speaker touches her braid while talking. Framing gets closer without needing a new location.",
+    "second_example": "1Z0ETMp6Dvg-P0q1EOnrEGWYCcHpnjGqv",
+    "turn": "A photo strip supplies evidence for a joke about trying to stay serious. Put the reveal under the turn.",
+    "avoid": "Avoid the silent laugh before the explanation."
+  },
+  "te": {
+    "example": "1tR7a7CTo_9QvPIPDjW5fEPhtTcFfALQn",
+    "opening": "Catch the listener doing one precise thing. Let the next phrase answer what they are waiting for.",
+    "camera": "Leaves cast broken light over an outdoor selfie. The hand indicates something beside the speaker as the line starts.",
+    "second_example": "1mMqqvI2d4W7km6RFFv4mFe_3D5wZFXcW",
+    "turn": "A surprise front-camera moment sets up why conversation matters more than a photograph. Use the reaction to change the point.",
+    "avoid": "Avoid stacking benefits and using multiple scene changes to sell one idea."
+  },
+  "hi": {
+    "example": "1gykTPisDCSpMrKKznRiecLaw6omAIin1",
+    "opening": "Locate the listener in a recognisable time or sound. Offer company for that moment.",
+    "camera": "The seated speaker tucks her hair while addressing the lens, then brings the hand down as the invitation lands.",
+    "second_example": "1GSDE3_kjBNbQc8hgeGUigiZ8ZSDtCP4u",
+    "turn": "A quick compliment becomes a question before the product appears. A consistent railing and lights establish the place.",
+    "avoid": "Avoid multiple imperatives and repeated product mentions."
+  },
+  "ml": {
+    "example": "17EII70bWo51ZZls03DBasiHmbf4JCtHJ",
+    "opening": "Make one small action feel easy, then turn it into something the two could do together.",
+    "camera": "The window and the folds of a blanket define the place. A look and a slight lean carry the change.",
+    "second_example": "1m_O_kcbwAIoljzZjaYHSCI9Sjv3jx9fu",
+    "turn": "An evening ritual leads to a personal admission as the speaker moves toward the balcony door. Keep the personal detail.",
+    "avoid": "Avoid a list of features after the personal admission."
+  },
+  "kn": {
+    "example": "1gWBhTXZtPjyVm71ml4taGkkpahYRF8xy",
+    "opening": "Put a small social discomfort into plain local speech. Resolve it with an example the listener can picture.",
+    "camera": "A slight turn to the lens changes the relationship as speech starts. Real shelves give depth behind the face.",
+    "second_example": "1MfTfkBDWzTZkHKScn-Qexpi10LmXlc0m",
+    "turn": "A prediction about the next ball gives two people an immediate shared stake. Imply the answer in the same speaker’s reaction.",
+    "avoid": "Avoid the second speaker, sports insert and wait for the outcome in a short solo take."
+  }
+}

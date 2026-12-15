@@ -1,0 +1,14 @@
+[
+  {
+    "index": 0,
+    "job_id": "c4690233-536a-4072-a459-f3349b224189",
+    "lookup_job_id": "c4690233-536a-4072-a459-f3349b224189",
+    "raw_status_label": "gemini_omni_flash_1_2",
+    "lookup": "find_assets_by_id",
+    "model": "gemini_omni_flash_1_2",
+    "model_id": "gemini_omni_flash_1_2",
+    "file_name": "hf_20261213_151112_c4690233-536a-4072-a459-f3349b224189.mp4",
+    "status": "completed",
+    "type": "video"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "id": "TA01",
+      "lang": "Tamil",
+      "version": "8f146588aed14e6aa78a0976bb479cf3299070fb8a457aefb11d7264a18d208c",
+      "words": "போனை வைக்க மனசில்லாம நீயும் அப்புறம்னு கேப்பியா? நானும் கேப்பேன். பேச விஷயம் இருக்காது. அந்தக் குரலை இன்னும் கொஞ்சம் கேக்கணும். ஹைமால பேசலாமா?",
+      "report": "groups/ready/video/preview-qc.json",
+      "master": "groups/ready/Videos/Tamil.mp4",
+      "hash": "b9a28c52fdf582ef61a08d2ac6cdf438db4beabd78d227c67a7f7e9c4150e229",
+      "stem": "HY_TA_001_WEEK_51",
+      "gate": "Native check",
+      "note": "Listen at 1.45–1.92 s. Confirm the pronunciation of அப்புறம்னு and the conversational wording. Slight head tilt at 3.25 s.",
+      "seconds": 7.0417
+    },
+    {
+      "id": "TE01",
+      "lang": "Telugu",
+      "version": "95264041f40f82da91bffa893445a012eeef6928a1044c8885bc68340073f45e",
+      "words": "నువ్వు నవ్వకుండా జోక్ చెప్పగలవా? నేనైతే సగం చెప్పగానే నవ్వేస్తా. ఎవరు ముందు నవ్వుతారో చూద్దాం. హైమాలో మాట్లాడదామా?",
+      "report": "groups/ready/video/preview-qc.json",
+      "master": "groups/ready/Videos/Telugu.mp4",
+      "hash": "1d43aafbb11e9b922e477c83d355c000d8d454a75b7b207d7f245d923bf4bbf0",
+      "stem": "HY_TE_002_WEEK_51",
+      "gate": "Hold",
+      "note": "6.21 s is below seven seconds. The opening నువ్వు also sounds shortened. Return to writing.",
+      "seconds": 6.2083
+    },
+    {
+      "id": "KN01",
+      "lang": "Kannada",
+      "version": "5bddea6459c9cabe7bd51df6f5eac131b96a486b94f7bc47980fcd3c0adf8ab6",
+      "words": "ದಿನವಿಡೀ ಫೋನಲ್ಲಿ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ. ಆದ್ರೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ನನ್ನ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸುತ್ತೆ. ನಿಂಗೂ ಹಾಗೇನಾ? ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?",
+      "report": "groups/repair/video/preview-qc.json",
+      "master": "groups/repair/review/Kannada.mp4",
+      "hash": "a46a98b1159439d43d1fe3d81cb74fda404742a65691e948074184b428c7bb5a",
+      "stem": "HY_KN_003_WEEK_51",
+      "gate": "Native check",
+      "note": "The ending now releases cleanly. Listen at 6.65–7.04 s and confirm ಹೈಮಾದಲ್ಲಿ and the other spoken contractions.",
+      "seconds": 7.5833
+    },
+    {
+      "id": "ML01",
+      "lang": "Malayalam",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "words": "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി. തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ? ഹൈമയിൽ സംസാരിക്കാമോ?",
+      "report": "groups/repair/video/preview-qc.json",
+      "master": "",
+      "hash": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "stem": "HY_ML_004_WEEK_51",
+      "gate": "Blocked",
+      "note": "The provider blocked the first take. Three replacement portraits missed the approved dress cut. Stopped before another video charge.",
+      "seconds": 0
+    },
+    {
+      "id": "HI01",
+      "lang": "Hindi",
+      "version": "2a6c97c9293953f0121899de99fbab9359e553bd109d0fce40978027a5af5008",
+      "words": "अभी भी जाग रहे हो? तुम मेरी आवाज़ सुनकर मेरा नाम रखो, मैं तुम्हारी सुनकर तुम्हारा। असली नाम बाद में। हायमा पर बात करें?",
+      "report": "groups/ready/video/preview-qc.json",
+      "master": "groups/ready/check/Hindi.mp4",
+      "hash": "7253bd699a7e7fa342a75950928b576f4acd83b927cb396d271a1820e272714c",
+      "stem": "HY_HI_005_WEEK_51",
+      "gate": "Hold",
+      "note": "Short take. At 5.42 s she says पे instead of पर. Return to writing and recording.",
+      "seconds": 6.125
+    }
+  ]
+}

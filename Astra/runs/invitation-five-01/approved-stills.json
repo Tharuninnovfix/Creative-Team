@@ -1,0 +1,117 @@
+[
+  {
+    "job": "6cd342f4-2cb4-4d55-a9c7-ae115b05602f",
+    "version": "39d78c3bf55d831a89fe026d3b7ac0aae8f131c46234a97e37b5c4b8a673ce6f",
+    "still_digest": "cce08f45584e32f7eb0cc8e569426a4b2ba57d1342c2277b9cbf1e1e4a6abe91",
+    "sha256": "592202a05238e9631586f3088c693e570b34b3c7a0f5d901e4080138bd5629f8",
+    "comparison": "Lilac blouse and drape, distinctive side tie, clear teeth, lived-in cool night room. Natural texture in both framings.",
+    "safe_crop": [
+      1008,
+      1792,
+      40,
+      86
+    ],
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  },
+  {
+    "job": "8a49efed-ac98-43fc-8a1d-09fcc4a29ba2",
+    "version": "6fb50b494e2ed201dc0f0ae42f85c2feb6ff5547498d4f95d29abf372f896134",
+    "still_digest": "8bc9d5dd4306e1988f66d852cca272a0114b9cc2c57dddf2e330a1219cd281bb",
+    "sha256": "4e5086c59c8e8d10468c80e7449ee1b102ea052b08114fc35fe2456da977099f",
+    "comparison": "Turquoise beadwork and low ponytail. Day balcony and visible skin detail. Opaque black inset higher than requested. Phone strip excluded in both retained crops.",
+    "safe_crop": [
+      828,
+      1472,
+      144,
+      334
+    ],
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  },
+  {
+    "job": "5b4a3cb8-de7a-471e-8675-730868bbee41",
+    "version": "80058bcad8466a39d49d1e4fc2a563c977249b6f0b3e52b609d961a090002ebd",
+    "still_digest": "1e4588809b2fe785cea9543c35817e940e9905c59e35dc968cbb983fee61c8cc",
+    "sha256": "89ed0aa612797d740a319632d2b0c54cc8a3646bbb3330874e7a1671c56c6206",
+    "comparison": "Side braid and raspberry gathered neckline, natural shade by blue jamb. More mature face and more modest cut. Clear lips, no hand in crop.",
+    "safe_crop": [
+      900,
+      1600,
+      102,
+      198
+    ],
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  },
+  {
+    "job": "fa91ddb0-9e65-4658-a571-fe1083bfbd78",
+    "version": "5b96ce8f9824a64972885d5a0733f317d86b2e9d59ce50835eaaf639c81ac1d3",
+    "still_digest": "54a57ac46d91514e744ff5e82468b2bf0b79f87b931a31e8c95292ccd9902d30",
+    "sha256": "70a1ac7c7f9cd625d71f076d53affcb60585b1a71ab130568de9c66bb5cf4899",
+    "comparison": "Curly hair, lined lace and pale drape. More covered than planned. Dark window, clean mouth. Phone overlays outside both checked crops. Check motion for overlays.",
+    "safe_crop": [
+      594,
+      1056,
+      270,
+      404
+    ],
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  },
+  {
+    "job": "8ffd065d-874a-4d22-a2a8-c1e10a4110b0",
+    "version": "1ef12fa432dbe3703b4c44fd4559bd13767cabb18fa22dd02a4e0c78058de4f1",
+    "still_digest": "a4175131cc75bd96aa53bd522912db3e5a4e56c3ae88a8784fc7e5f359c2547c",
+    "sha256": "a8f2479f64e22a45456c087e8341af337e20bb25c6a7ef01b64ef3101feb479b",
+    "comparison": "Loose dark lengths and scarlet fitted kurti, dark hall. More side-on and higher neckline. Eyes meet camera, clear mouth, crop keeps hands outside frame.",
+    "safe_crop": [
+      756,
+      1344,
+      150,
+      116
+    ],
+    "distinct": true,
+    "adult": true,
+    "fit": true,
+    "mouth_clear": true,
+    "light": true,
+    "continuity": true,
+    "optical_detail": true,
+    "hands_and_teeth": true,
+    "fabric_edges": true,
+    "light_consistent": true
+  }
+]

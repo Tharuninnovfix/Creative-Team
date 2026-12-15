@@ -1,0 +1,103 @@
+{
+  "energy": {
+    "first_ms": 40,
+    "longest_low_ms": 140,
+    "tail_ms": 150
+  },
+  "kept_frames": [
+    [
+      12,
+      36
+    ],
+    [
+      47,
+      114
+    ],
+    [
+      129,
+      188
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 6.25,
+  "cut_seconds": 2.41167,
+  "times": [
+    [
+      0,
+      1.05
+    ],
+    [
+      1.05,
+      2.41
+    ],
+    [
+      2.41,
+      3.84
+    ],
+    [
+      3.84,
+      4.56
+    ],
+    [
+      4.56,
+      6.25
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 372,
+      "dark": 255
+    },
+    {
+      "frame": 12,
+      "bright": 372,
+      "dark": 135
+    },
+    {
+      "frame": 41,
+      "bright": 665,
+      "dark": 672
+    },
+    {
+      "frame": 75,
+      "bright": 475,
+      "dark": 1638
+    },
+    {
+      "frame": 100,
+      "bright": 288,
+      "dark": 423
+    },
+    {
+      "frame": 129,
+      "bright": 872,
+      "dark": 1522
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "cool": 0.78
+  },
+  "source": "629d9dedc88a1dbb1556585d2f116832951094f89a252620b747d44f3db874d3",
+  "job": "d59eb5e6-a73a-463c-bc3b-706d9c929c62",
+  "image_job": "22ee7294-62bd-4f54-b9ae-187631d5f093",
+  "version": "dd9dd94b4f2e17bd7f1a1e5e27ed384b8c5239c942b3ee52c0461d277ba2b011",
+  "audio": "SHA256=3710a343a8d44866d193ff86aa0bd3c577e8587cc47b023b7e11b3276035ede4",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.41167,
+  "phrases": [
+    "ನನ್ನ ಹೆಸ್ರು ಮೌನ.",
+    "ನಾನು ಮಾತಾಡೋಕೆ ಶುರು ಮಾಡಿದ್ರೆ",
+    "ಹೆಸ್ರು ತಪ್ಪಿಟ್ಟಿದ್ದಾರೆ ಅಂತೀರಾ!",
+    "ಇವತ್ತು ಸಂಜೆ",
+    "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+  ],
+  "output": "Kannada.mp4",
+  "sha256": "7888135a315d609d55d776a37efa5a1f8dc92c93eb0155b89e0e290c29226547",
+  "state": "Private QC edit only. Speech holds retained."
+}

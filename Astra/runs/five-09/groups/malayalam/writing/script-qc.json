@@ -1,0 +1,18 @@
+{
+  "writer": {
+    "role": "foreground_writer",
+    "rules": "9220455a4f9f806b59763eb403541889a663030d1aa2f10c9ec3397cca7195b0"
+  },
+  "reviewer": {
+    "role": "astra_script_qc",
+    "instructions": "d49ea4905d1aa3e56032c56cab953339ba35803e58afef595efbae53718d7643"
+  },
+  "reviews": [
+    {
+      "id": "ML01",
+      "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+      "decision": "pass",
+      "note": "The mistaken wave is clear without a visual. Discovering who it was meant for earns the laugh, and നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ gives him a story to share on Haima. The colloquial register and Roman reading match. Carry both questions together without waiting. Text only, timing unverified."
+    }
+  ]
+}

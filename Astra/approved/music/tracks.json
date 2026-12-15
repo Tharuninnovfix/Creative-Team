@@ -1,0 +1,89 @@
+{
+  "ta": {
+    "title": "Munbe Vaa (From \"Sillunu Oru Kadhal\") [feat. Bright Joshua] [Violin Instrumental Cover]",
+    "artist": "Sam's Musiq Official",
+    "album": "Munbe Vaa (From \"Sillunu Oru Kadhal\") [feat. Bright Joshua] [Violin Instrumental Cover] - Single",
+    "source": "https://music.apple.com/in/album/munbe-vaa-from-sillunu-oru-kadhal-feat-bright-joshua/1683403062?i=1683403063&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-sample.m4a",
+    "sha256": "194d61f275f3cf5c86dbf5eeb80d909a597b57c1f5e0f1172be57d8f52f0cf36",
+    "offset": 3,
+    "rights": "Uncleared. Private audition only.",
+    "language": "ta"
+  },
+  "kn": {
+    "title": "Saaluthillave Karaoke",
+    "artist": "D. Imaan & V.Nagendra Prasad",
+    "album": "Kotigobba 2 (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/saaluthillave-karaoke/1811998892?i=1811999251&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn-sample.m4a",
+    "sha256": "f3d00c663284c44605595824d414362eaa177a6d9db9089f86e0d9fa31166412",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "kn"
+  },
+  "hi": {
+    "title": "Tum Hi Ho (Instrumental)",
+    "artist": "Mithoon",
+    "album": "Bollywood Unplugged",
+    "source": "https://music.apple.com/in/album/tum-hi-ho-instrumental/1168269706?i=1168269721&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/hi-sample.m4a",
+    "sha256": "698d3622ec0d108231dacc5337ab6724ece71278b4c687d9fefcf3336e59aca1",
+    "offset": 4,
+    "rights": "Uncleared. Private audition only.",
+    "language": "hi"
+  },
+  "te": {
+    "title": "Inkem Inkem Inkem Kavale (Instrumental - Violin)",
+    "artist": "King AJ - Ajanthan J",
+    "album": "Inkem Inkem Inkem Kavale (Instrumental - Violin) - Single",
+    "source": "https://music.apple.com/in/album/inkem-inkem-inkem-kavale-instrumental-violin/1736675404?i=1736675405&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/te-sample.m4a",
+    "sha256": "d4b808246271999315ec2139df4feaf22cf8a84994bde718192364bce1921939",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "te"
+  },
+  "ta-night": {
+    "title": "Mohini (Karaoke Version)",
+    "artist": "G.V. Prakash Kumar",
+    "album": "Meendum Oru Kadhal Kadhai (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/mohini-karaoke-version/1072680430?i=1072680566&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-night-sample.m4a",
+    "sha256": "38bfa7cceb5eebb75789198921283d2d42759b4cff036663e96e487c01d5df46",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "ta"
+  },
+  "ta-extra": {
+    "title": "Pothavillaye Karaoke",
+    "artist": "N/A, Madhan Karky & D. Imaan",
+    "album": "Mudinja Ivana Pudi (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/pothavillaye-karaoke/1816941403?i=1816942276&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/ta-extra-sample.m4a",
+    "sha256": "606ef3a94a61102e98b095358f74792f54d6e96db75e88196b384397e868a1ff",
+    "offset": 2,
+    "rights": "Uncleared. Private audition only.",
+    "language": "ta"
+  },
+  "kn2": {
+    "title": "Manase Maya (Karaoke)",
+    "artist": "Masala Coffee",
+    "album": "Mundina Nildana (Original Motion Picture Soundtrack)",
+    "source": "https://music.apple.com/in/album/manase-maya-karaoke/1705193287?i=1705193589&uo=4",
+    "file": "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/approved/music/kn2-sample.m4a",
+    "sha256": "c7439a5592ada0d5c304caef0a9ee90bdbffd5f57bf9563cf66ee5d6eaa1c926",
+    "offset": 1,
+    "rights": "Uncleared. Private audition only.",
+    "language": "kn"
+  },
+  "ml": {
+    "title": "Pavizha Mazha  Karaoke (from \"Evergreen Malayalam Movie Songs Karaoke\")",
+    "source": "https://music.apple.com/in/album/pavizha-mazha-karaoke-from-evergreen-malayalam-movie/1846126251?i=1846126550&uo=4",
+    "artist": "P. S. Jayhari",
+    "file": "/Users/apple/Documents/CREATIVE AUTOMATION/work/hridhayam-smooth-music-v4-20261209/instrumentals/music-3.m4a",
+    "sha256": "9899e9d187395dd5ae63530b2d5135af33f0033d52a185e49232f7bbd5e7e3ba",
+    "offset": 4,
+    "rights": "Uncleared. Private audition only.",
+    "language": "ml"
+  }
+}

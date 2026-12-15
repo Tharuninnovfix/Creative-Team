@@ -1,0 +1,34 @@
+[
+  {
+    "round": "invitation-five-01/ta-001",
+    "context": "87c04909c0468670ae63cc17099ba7948648d1a203580197c2a0fb63d1fcc61d",
+    "id": "TA01",
+    "lang": "ta",
+    "title": "Bedtime stories come back",
+    "parts": [
+      "தூங்கப் போறப்பதான் உங்களுக்கும் பேசத் தோணுமா?",
+      "எனக்கு அந்த நேரத்துலதான் ஊர்க்கதையெல்லாம் ஞாபகம் வரும்.",
+      "ஹைமால என்கிட்ட பேசலாமா?"
+    ],
+    "callpart": 2,
+    "roman": "Thoongap porappadhaan ungalukkum pesath thonumaa? Enakku andha nerathuladhaan oorkkadhaiyellaam nyaabagam varum. Haimaala enkitta pesalaamaa?",
+    "source": [
+      "TAM-11",
+      "TAM-16"
+    ],
+    "version": "39d78c3bf55d831a89fe026d3b7ac0aae8f131c46234a97e37b5c4b8a673ce6f",
+    "flags": [],
+    "words": 14,
+    "pacing": "Check pauses · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 16.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1838",
+      "similarity": 0.133,
+      "coverage": 0.122,
+      "exact": false
+    },
+    "variant_coverage": 0.092
+  }
+]

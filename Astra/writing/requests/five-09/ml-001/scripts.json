@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-09/ml-001",
+    "context": "27e2b0e99b5f76e36a9aec48f64788e8e6626db0452d3e874dd4bd9b0cc62250",
+    "id": "ML01",
+    "lang": "ml",
+    "title": "കൈ വീശി",
+    "parts": [
+      "എനിക്കാണെന്ന് കരുതി ഞാനും കൈ വീശി.",
+      "തിരിഞ്ഞു നോക്കിയപ്പോഴാ മനസ്സിലായേ, എന്റെ പുറകിലുള്ള ആൾക്കാ! നിനക്കും ഇങ്ങനെ പറ്റിയിട്ടുണ്ടോ?",
+      "ഹൈമയിൽ സംസാരിക്കാമോ?"
+    ],
+    "callpart": 2,
+    "roman": "Enikkaanennu karuthi njaanum kai veeshi. Thirinju nokkiyappozhaa manassilaaye, ente purakilulla aalkkaa! Ninakkum ingane pattiyittundo? Haimayil samsaarikkaamo?",
+    "source": [
+      "MAL-02",
+      "MAL-03"
+    ],
+    "version": "c6a36493096cb41d904cdbc52adc476fb60de989a808c4cf8b2f3ec541c02232",
+    "flags": [],
+    "words": 16,
+    "pacing": "Read for breath · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 14.0,
+    "status": "pending",
+    "closest": {
+      "pool": "team",
+      "id": "TESSA26-1393",
+      "similarity": 0.116,
+      "coverage": 0.225,
+      "exact": false
+    },
+    "variant_coverage": 0.133
+  }
+]

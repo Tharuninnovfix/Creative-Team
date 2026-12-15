@@ -1,0 +1,34 @@
+{
+  "source": "1a758bf6fce194344ac2eedc033c94ecf26a766712c52bfb9e4425eaa5055f4c",
+  "job": "eb371c1b-4181-4788-8eb1-ec0b34c6ae5d",
+  "image_job": "7ec64304-8ceb-4a1f-a94c-7c22e7d5d0b6",
+  "version": "a9953bbabd683b857d0e4015333d2d7c5417544e5e36fef72400a948096bc3ea",
+  "audio": "SHA256=f3a3095fe078288e55417dda89079a9246a886e8ab341d59bca327490e7a802f",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible.",
+    "One cut at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.42,
+  "times": [
+    [
+      0.37,
+      2.04
+    ],
+    [
+      2.49,
+      4.72
+    ],
+    [
+      5.51,
+      7.59
+    ]
+  ],
+  "phrases": [
+    "ಒಂದೇ ನಿಮಿಷದ ಕಥೆ ಅಂದ್ರಿ!",
+    "ಕೈ ಸನ್ನೆಗೇ ಐದು ನಿಮಿಷ ಬೇಕಲ್ಲಾ!",
+    "ಹೈಮಾದಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡೋಣ್ವಾ?"
+  ],
+  "output": "Kannada.mp4",
+  "sha256": "73177a7d86a026419dcdb29d9ab6f97c8afc77fd85957a29e10813c1cfa7b80b",
+  "state": "Private QC edit only"
+}

@@ -1,0 +1,52 @@
+{
+  "scope": {
+    "purpose": "preview",
+    "human_approval": false,
+    "name": "ta-earrings-01",
+    "ids": [
+      "TA01"
+    ],
+    "permission": "Approve 34.5 credits for 1080p",
+    "cap": 34.5,
+    "per_item": 32.5,
+    "video_resolution": "1080p",
+    "no_retries": true
+  },
+  "requests": [
+    {
+      "index": 0,
+      "id": "TA01",
+      "version": "81befcd24e0d72af12e7e5119c139cfa5553c9b34993fd9160793f1e6308df9e",
+      "kind": "video",
+      "cues": [
+        "தோடா, ஜிமிக்கியா?",
+        "ரெண்டும்னு சொன்னா இப்படியே கிளம்பிடுவேன்!",
+        "ஹைமால வீடியோ கால் பண்ணி நீயே சொல்லேன்."
+      ],
+      "params": {
+        "model": "gemini_omni_flash_1_2",
+        "count": 1,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "prompt": "Let a small action overlap the first syllable. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep a steady eye-level handheld phone feel, realistic skin and tiny natural sway. Record a stable medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Preserve her exact features, clothing and warm side light. Her far ear is initially occluded. Starting ON the very first sound she immediately turns her nose toward screen RIGHT to REVEAL that ear on viewer LEFT wearing only a tiny flat round gold stud flush to the lobe. On the second word she gently turns back to show the existing long gold bell earring on viewer RIGHT. This is intentional asymmetry. One tiny flat stud and one long dangling jhumka stay on their own sides for the whole clip. The long bell sways from inertia. Settle facing straight ahead, showing both earrings together. Keep both hands low throughout. She levels her head to show both as a half-smile slips into the joke, then gives the lens an affectionate, questioning look. A lively, smooth 7-second voice message. One adult woman speaking easy everyday Chennai Tamil to one familiar person. Clean close phone audio, precisely synchronized lips. Emphasize the listener’s choice gently and let the last long vowel finish. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Finish naturally by 9.6 seconds. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text.\nதோடா, ஜிமிக்கியா? ரெண்டும்னு சொன்னா இப்படியே கிளம்பிடுவேன்! ஹைமால வீடியோ கால் பண்ணி நீயே சொல்லேன்.",
+        "mode": "image-to-video",
+        "duration": 10,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "850a4106-e226-40cb-a17d-75ba51667b59"
+          }
+        ]
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "index": 0,
+      "quote_ref": "quote:UvBsp9htPFvRTBl-fkw9KQ",
+      "credits_exact": 32.5,
+      "digest": "13f48c4a5c80bd79925d4784398ef44df44b56deaee9bbbcbaa81caf3baeb009"
+    }
+  ],
+  "total": "32.5"
+}

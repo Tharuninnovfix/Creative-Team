@@ -1,0 +1,167 @@
+{
+  "finished_reference": {
+    "example": "1gWBhTXZtPjyVm71ml4taGkkpahYRF8xy",
+    "opening": "Put a small social discomfort into plain local speech. Resolve it with an example the listener can picture.",
+    "camera": "A slight turn to the lens changes the relationship as speech starts. Real shelves give depth behind the face.",
+    "second_example": "1MfTfkBDWzTZkHKScn-Qexpi10LmXlc0m",
+    "turn": "A prediction about the next ball gives two people an immediate shared stake. Imply the answer in the same speaker’s reaction.",
+    "avoid": "Avoid the second speaker, sports insert and wait for the outcome in a short solo take."
+  },
+  "production_controls": {
+    "duration_seconds": 8,
+    "models": {
+      "image": "nano_banana_pro",
+      "video": "gemini_omni_flash_1_2"
+    },
+    "camera": [
+      "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+      "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+    ],
+    "opening": "Meaningful speech from frame one. Target first sound within 100 ms. Review any pause above 210 ms. Cut unplanned duplicates only with heard timing.",
+    "still": "Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Long hair only, visibly falling past the shoulders or a long braid. No short cut, bob, lob or cropped style.",
+    "voice": "Quick connected opening in a warm, low, lightly husky, playful voice. Flirtatious direct address to one adult man. Ease naturally into the final invitation without speeding up. Keep consonants clear. No whisper, scripted pose or drawn-out vowels. Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+    "spoken_qc": "Listen to the whole actual take and compare every cue aloud. Hold pronunciation, brand, added, missing, unclear or clipped words.",
+    "captions": "Local FFmpeg and libass from verified native words. Verify frame zero, each phrase and every layout in the final encode.",
+    "guide": "Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout. Use a natural handheld front-camera phone take throughout. Tiny wrist drift and a gentle settling motion, never rhythmic shake. Keep eye contact, the face near center and both shoulders balanced. No staged camera moves. The editor handles the small punch-in.",
+    "closing": "End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+    "reference": "eight-five-01 / TE01. Owner selected the natural daylight and believable posture of the woman in the cane chair. Use only for tone. Vary the presenter, room, outfit and posture. Night reference night-ta-46. Preserve the relatable opening, local Tamil styling, direct expression, long braid, natural handheld feel and romantic music balance. Always cast a new fictional adult. Avoid copying a face. Simplify the close.",
+    "music_rotation": {
+      "originals_per_track": 6,
+      "scope": "language",
+      "order": "balanced shuffle",
+      "source": "Find additional mood-matched regional karaoke or instrumental tracks before export when short. Keep audition and advertising clearance separate."
+    },
+    "pace": {
+      "ta": [
+        16,
+        20
+      ],
+      "te": [
+        17,
+        21
+      ],
+      "kn": [
+        18,
+        22
+      ],
+      "ml": [
+        18,
+        22
+      ],
+      "hi": [
+        26,
+        30
+      ]
+    },
+    "night_share": 0.65,
+    "editor": "One small editor-driven punch-in over four frames at the turn. Stable camera and two framings. Music in the spoken language. On approval lock one portrait master, then copy its identical audio into square and landscape.",
+    "dialogue": "Start with a direct personal thought addressed to one listener. The hook and invitation must make sense without showing any objects. No food, household task, product reveal, prop game or staged demonstration. Carry the turn through a look or a change in delivery. Start with a complete, relatable need now. Let her answer the opening concern directly. A smile can carry the turn. No fictional earlier chat, unexplained quotes or unrelated CTA. Avoid the dosa premise and the prior Tamil nothing opener. End with one short invitation to talk to her on Haima. Let it land at an easy conversational pace, giving the last words room. No extra greeting, repeated invitation, app instructions or second request. The video call wording is optional. If time is tight cut setup words before recording. Never squeeze the ending.",
+    "background": "Use an everyday Indian home, veranda or residential landing with plausible local construction and accurate scale. Keep one incidental detail in depth, such as a grille shadow or a worn sill. No staged props, food, ornamental sets, artificial bokeh or studio glow.",
+    "lighting": {
+      "day": "Soft cool-neutral daylight reflected from an open window or shaded veranda. True brown skin tones, clean whites, ordinary phone contrast and coherent shadows. No amber cast, beauty filter or blue wash.",
+      "night": "Night in a real Indian home. Cool-neutral light from an ordinary white room light, dark exterior and natural skin tones. Soft shadows with readable eyes. No amber glow, studio rim light or artificial blue wash."
+    },
+    "caption_highlight": "#FF66AD"
+  },
+  "language": "Kannada",
+  "style": {
+    "count": 16,
+    "formats": {
+      "UGC": 10,
+      "Voiceover": 3,
+      "Split-Screen": 3
+    },
+    "ugc_words_quartiles": [
+      20.2,
+      22.0,
+      22.8
+    ],
+    "hook_words_quartiles": [
+      8.0,
+      8.0,
+      9.0
+    ],
+    "question_hooks": 1,
+    "moves": {
+      "reciprocal": 1,
+      "permission": 1,
+      "outside": 1,
+      "hesitation": 3,
+      "physical": 1,
+      "reframe": 1,
+      "trial": 1,
+      "contrast": 2,
+      "waiting": 1,
+      "small-step": 1,
+      "callback": 1,
+      "late": 1,
+      "tease": 1
+    },
+    "voice": "Keep the spoken plural endings together. Give the line a local rhythm and make any borrowed English word earn its place.",
+    "hooks": {
+      "confession": 1,
+      "direct question": 1,
+      "interruption": 1,
+      "hesitation": 2,
+      "experiment": 1,
+      "social contrast": 1,
+      "introduction": 1,
+      "contradiction": 1,
+      "challenge": 1
+    },
+    "needs": {
+      "attention": 1,
+      "belonging": 2,
+      "play": 2,
+      "ease": 1,
+      "company": 2,
+      "confidence": 1,
+      "recognition": 1
+    },
+    "transitions": {
+      "confession → reciprocal": 1,
+      "direct question → permission": 1,
+      "interruption → physical": 1,
+      "hesitation → hesitation": 2,
+      "experiment → trial": 1,
+      "social contrast → contrast": 1,
+      "introduction → small-step": 1,
+      "contradiction → contrast": 1,
+      "challenge → tease": 1
+    },
+    "source_endings": {
+      "join": 1,
+      "install": 1,
+      "shared suggestion": 1,
+      "discovery": 1,
+      "trial": 1,
+      "promised match": 1,
+      "promised reply": 1,
+      "promised closeness": 1,
+      "start talking": 1,
+      "surprise": 1
+    }
+  },
+  "exercise_rule": "Explore one fresh situation. Change the exercise when it clashes with the brief. Keep the imagined listener silent.",
+  "prior_feedback": [],
+  "regional_notes": [],
+  "preference_weights": {
+    "KAN-01": 0.5,
+    "KAN-02": 0.5,
+    "KAN-03": 0.5,
+    "KAN-04": 0.5,
+    "KAN-05": 0.5,
+    "KAN-06": 0.5,
+    "KAN-07": 0.5,
+    "KAN-08": 0.5,
+    "KAN-09": 0.5,
+    "KAN-10": 0.5,
+    "KAN-11": 0.5,
+    "KAN-12": 0.5,
+    "KAN-13": 0.5,
+    "KAN-14": 0.5,
+    "KAN-15": 0.5,
+    "KAN-16": 0.5
+  },
+  "owner_notes": []
+}

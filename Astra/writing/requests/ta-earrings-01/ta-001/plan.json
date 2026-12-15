@@ -1,0 +1,35 @@
+{
+  "request": "75ad718cb67352a65ba103935d7823663be72f5b30a593a6bbbc710a66b13c73",
+  "cards": [
+    {
+      "flow": {
+        "first": "Begin speaking on frame one. Make the first second meaningful.",
+        "technique": "Start inside a question the listener can answer. Replace the reassurance with a specific response.",
+        "revision": "Avoid the silent laugh before the explanation.",
+        "source_id": "10L-7voVAl2R0-thpTQ_8aUDNBNhTWLXV",
+        "rhythm": "One thought, no wait for a reply. Give the listener a reason to see the reaction now. Stop at the last clear syllable."
+      },
+      "exercise": {
+        "moment": "before admitting a small mistake",
+        "imagined_reply": "he offers a practical solution",
+        "possible_turn": "she lets him choose how to start"
+      },
+      "id": "TA01",
+      "batch": 1,
+      "source": [
+        "TAM-09",
+        "TAM-03"
+      ],
+      "hook": "small request",
+      "need": "curiosity",
+      "opening_lesson": "Test the listener’s willingness with a small conversational lead-in.",
+      "body_lesson": "Replace pressure to perform with permission to relax.",
+      "watch": [
+        "Avoid stacking questions.",
+        "Drop exclusivity."
+      ],
+      "closing_task": "One spoken Haima video call invitation. Give this listener a reason to see the speaker now.",
+      "structure_only": "Voiceover"
+    }
+  ]
+}

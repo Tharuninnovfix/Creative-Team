@@ -1,0 +1,14 @@
+{
+  "name": "invitation-five-01",
+  "app": "Haima",
+  "audience": "One adult male listener in each language",
+  "objective": "Haima personal invitation. Direct recognizable first thought, personal response, one short unhurried close. Eight seconds per original, about two seconds to land the invitation. No props or invented prior conversation.",
+  "limit": 8,
+  "split": {
+    "ta": 1,
+    "te": 1,
+    "kn": 1,
+    "ml": 1,
+    "hi": 1
+  }
+}

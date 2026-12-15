@@ -1,0 +1,146 @@
+{
+  "zoom": {
+    "frame": 60,
+    "frames": 4,
+    "factor": 1.125
+  },
+  "duration_review": "target",
+  "energy": {
+    "first_ms": 80,
+    "longest_low_ms": 170,
+    "tail_ms": 50
+  },
+  "kept_frames": [
+    [
+      6,
+      64
+    ],
+    [
+      70,
+      112
+    ],
+    [
+      114,
+      165
+    ],
+    [
+      166,
+      192
+    ]
+  ],
+  "source_fps_normalized": 24,
+  "seconds": 7.375,
+  "cut_seconds": 2.5,
+  "times": [
+    [
+      0,
+      1.47
+    ],
+    [
+      1.47,
+      2.51
+    ],
+    [
+      2.51,
+      3.25
+    ],
+    [
+      3.25,
+      4.23
+    ],
+    [
+      4.23,
+      5.47
+    ],
+    [
+      5.47,
+      6.38
+    ],
+    [
+      6.38,
+      7.38
+    ]
+  ],
+  "caption_pixels": [
+    {
+      "frame": 0,
+      "bright": 246,
+      "dark": 1726,
+      "pink": 283
+    },
+    {
+      "frame": 17,
+      "bright": 20,
+      "dark": 1708,
+      "pink": 331
+    },
+    {
+      "frame": 47,
+      "bright": 308,
+      "dark": 1295,
+      "pink": 241
+    },
+    {
+      "frame": 69,
+      "bright": 76,
+      "dark": 1166,
+      "pink": 445
+    },
+    {
+      "frame": 89,
+      "bright": 210,
+      "dark": 1378,
+      "pink": 295
+    },
+    {
+      "frame": 116,
+      "bright": 43,
+      "dark": 1822,
+      "pink": 377
+    },
+    {
+      "frame": 142,
+      "bright": 113,
+      "dark": 1126,
+      "pink": 224
+    },
+    {
+      "frame": 165,
+      "bright": 107,
+      "dark": 1165,
+      "pink": 342
+    }
+  ],
+  "quiet_over_210ms": [],
+  "repeat_cuts": [],
+  "picture": {
+    "crop": [
+      846,
+      1504,
+      120,
+      284
+    ]
+  },
+  "source": "16bdf2b9d9886cd1c715a388f9275f4b205f4de8d3ef4e409079225e1970be85",
+  "job": "a202745e-9724-4ba9-9748-7df53f08e540",
+  "image_job": "7a0dfcab-70aa-4529-8bd4-f970d0dce1a8",
+  "version": "15241135e234c3d43fbf987eebbf705a1a62406dca0f3b266ac485eaebf7ae7b",
+  "audio": "SHA256=817b5005c516e58d29e9d89d3468a4a25217f67b6f6fd67e367b402f35ec909f",
+  "camera": [
+    "Eye-level vertical phone medium shot with space above the hair and both shoulders visible. Center the presenter in both framings. Place the midpoint between her eyes on the vertical centerline, eyes near the upper third, shoulders balanced, a little headroom and the mouth clear. Keep her there throughout.",
+    "One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable."
+  ],
+  "cut": 2.5,
+  "phrases": [
+    "உங்களை நீங்கன்னு கூப்பிடவா,",
+    "இல்ல நீன்னு கூப்பிடவா?",
+    "நீங்கன்னு சொன்னா",
+    "கொஞ்சம் தூரமா இருக்கு.",
+    "நீன்னு சொன்னா உங்க முகத்துல",
+    "ஒரு சிரிப்பு வருமே!",
+    "ஹைமால பேசலாமா?"
+  ],
+  "output": "Tamil.mp4",
+  "sha256": "5dc65ef84c7ceccbb8138b908abcd7dfe131453f9d2bd98fcfaced7015bf502b",
+  "state": "Private QC edit only. Speech holds retained."
+}

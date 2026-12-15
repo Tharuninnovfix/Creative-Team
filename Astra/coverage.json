@@ -1,0 +1,42 @@
+{
+  "indexed": {
+    "weekly": 79,
+    "team": 2153,
+    "bank": 1000,
+    "july": 493,
+    "book": 1703,
+    "drive-text": 417,
+    "prior-draft": 4165,
+    "external-ASR": 603
+  },
+  "distinct_text": 9734,
+  "grams": 612919,
+  "garments": 185,
+  "film": 26,
+  "families": 24,
+  "languages": {
+    "hi": 15,
+    "kn": 16,
+    "ml": 16,
+    "ta": 16,
+    "te": 16
+  },
+  "snapshot": "2026-12-07T06:29:32.589Z",
+  "sheet": "https://docs.google.com/spreadsheets/d/1hDk8s1PCS-ZTKKhNZBvhkC8IYT1W4wU_0_HQUjFp6fk/edit?ouid=115053095807604872934",
+  "hashes": {
+    "/Users/apple/Documents/CREATIVE AUTOMATION/work/weekly-winners-20261207/source-snapshot.json": "389f4b9731203db4f2236a21e14abf84ff2675cbaf9e0d755fcf11a742e3e910",
+    "/Users/apple/Documents/CREATIVE AUTOMATION/work/hridhayam-workflow-restore-20261211/team-history-records.jsonl": "dc53eeea8c607801e02e0d909a03a42ea9a4982225254de94d0cb9ffec8348f5",
+    "/Users/apple/Documents/CREATIVE AUTOMATION/work/haima-ten-weekly-winners-20261207/source-bank/indexed-bank-1000.json": "fddd10bd90884bbf51b0cc486095c575a69da5907634e78f74de0d6346bbc5eb",
+    "/Users/apple/Documents/CREATIVE AUTOMATION/work/owner-writing-calibration-20261210/script-records.json": "fc75a0a21b5dd9e855d9f3b8b783d86d0fe824f9fa0a038a8faf5ad7ed49fe59",
+    "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/script-study/index.json": "4e5fd7cfe543203ae54355eca21f726c24d73db19463dc90269540883ece9c17",
+    "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/haimaf-drive-review/written-hima.jsonl": "17ec00dc99008769798497b4b481c0f8cdeb4ce0418d6f3ddde50ebc90de287f",
+    "/Users/apple/Documents/Codex/2026-12-03/okay/outputs/scripts/reviewed-script-bank.jsonl": "63db8d28665f9b731fa3a7e657424d1a81ed1da8cced7a97e55f77eb3e0cc01c",
+    "/Users/apple/Documents/Codex/2026-12-01/hey-chatgpt/outputs/ugc-1000-research/video-source-ledger.csv": "8acb74104694c8a57ef3f602296884b583a5cf55eb8bb27fd933e2b12cfdee28",
+    "/Users/apple/Documents/Codex/2026-12-03/okay/outputs/research/regional-reference-candidates.jsonl": "a8351b292151aefdbe8a698059043c885ce0386dc6d2e0037aa3c5b243cc3105",
+    "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/audit/originals.csv": "0852745441b664316c4d7cc1adc1ad9048c354f645e3783193cd3ac037ff14b1",
+    "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/audit/drive-check.json": "4e56de749bc06b01d0c59869e14800793e9810b18b12b824d8f147c305eff6f4",
+    "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/audit/drive-shorts.json": "a52d58a5eedab437bab85a5e50c429b18a4a776313a93b83b8815df2d23933e2",
+    "/Users/apple/Documents/INNOVFIX REELS STUDIO/research/wardrobe/hima-video-outfits-review-2026-12-01/wardrobe-manifest.csv": "ab5925d82996ff43ee9d83565dc33839db5c24542825c087821d007569f448a5",
+    "/Users/apple/Documents/6.3 ASTRA VIDEO GENRATION TESTING/Astra/source/assets.json": "3b1150088871330e0630499e4cb22c25991b7f4296a2ace94a1f2ede941324ae"
+  }
+}

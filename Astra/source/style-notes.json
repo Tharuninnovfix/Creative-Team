@@ -1,0 +1,25 @@
+{
+  "brand": "Haima",
+  "scope": "New fictional adult casting and wardrobe only. No face, audio, writing or pose transfer.",
+  "owner": {
+    "silhouette": "Softly curvy with fuller bust and hips, natural waist, believable balance in seated and standing poses. No anatomical exaggeration.",
+    "styling": "Choose an attractive fitted cut and a natural low square, V, sweetheart or draped neckline when appropriate. Keep the fit secure with opaque lining. Show the waist and hip line while preserving the speaker's expression.",
+    "age": "60% aged 20–25 and 40% mature adults up to 35.",
+    "lighting": "60–70% night. Keep the setting dim, the face well exposed and the outline clear. Opaque nightwear only at night.",
+    "identity": "Distinct adult Indian fictional presenters. Regional detail through the setting, language, clothes and behavior. Never classify a real face by origin.",
+    "historical_colour_note": "Earlier Haima notes mention fair to light-medium complexions for fictional casting. Keep this as project history. Preserve natural skin texture and never recolour a source person.",
+    "variety": "Contemporary glamour in both age groups. Saris occasional. Avoid an all-covered or plain default."
+  },
+  "design_choices": {
+    "mature_min": 30,
+    "night_share": 0.65,
+    "held_from_automatic_rotation": {
+      "R044": "Only a partial view of the garment",
+      "R300": "Similar black satin design already represented by R293",
+      "R352": "Needs a pool setting",
+      "R218": "Needs a pool setting",
+      "R068": "Rear view gives limited neckline information"
+    },
+    "garment_notes": "Labels interpret visible design. Fabrics, lining, unpictured details and scene suggestions are styling proposals. References establish no measurements."
+  }
+}

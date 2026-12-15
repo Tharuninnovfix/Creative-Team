@@ -1,0 +1,19 @@
+{
+  "source": "46e2326257d6168fc14e654132a87c3d48d4645e119d9444db863fc8b8910e11",
+  "track": {
+    "title": "Tum Hi Ho (Instrumental)",
+    "artist": "Mithoon",
+    "album": "Bollywood Unplugged",
+    "source": "https://music.apple.com/in/album/tum-hi-ho-instrumental/1168269706?i=1168269721&uo=4",
+    "file": "/private/tmp/astra-look-xt6r0dby/Astra/cache09/hi-sample.m4a",
+    "sha256": "698d3622ec0d108231dacc5337ab6724ece71278b4c687d9fefcf3336e59aca1",
+    "offset": 4,
+    "rights": "Uncleared. Private audition only.",
+    "language": "hi"
+  },
+  "level_adjust_db": -16.01,
+  "peak_db": -7.12,
+  "mix_hash": "7253bd699a7e7fa342a75950928b576f4acd83b927cb396d271a1820e272714c",
+  "audio": "SHA256=900aa41c518172ef9e5908f335c15c9d509bb006dc57637a04968d4f51ae4e47",
+  "publication": false
+}

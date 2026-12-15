@@ -1,0 +1,34 @@
+[
+  {
+    "round": "five-09/kn-001",
+    "context": "27e2b0e99b5f76e36a9aec48f64788e8e6626db0452d3e874dd4bd9b0cc62250",
+    "id": "KN01",
+    "lang": "kn",
+    "title": "ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ",
+    "parts": [
+      "ದಿನವಿಡೀ ಫೋನಲ್ಲಿ ಮಾತಾಡಿ ಸಾಕಪ್ಪಾ ಅಂತೀನಿ.",
+      "ಆದ್ರೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ನನ್ನ ದಿನ ಹೇಗಿತ್ತು ಅಂತ ಯಾರಿಗಾದ್ರೂ ಹೇಳ್ಬೇಕು ಅನ್ಸುತ್ತೆ. ನಿಂಗೂ ಹಾಗೇನಾ?",
+      "ಹೈಮಾದಲ್ಲಿ ಮಾತಾಡೋಣಾ?"
+    ],
+    "callpart": 2,
+    "roman": "Dinavidee phonalli maataadi saakappaa antheeni. Aadre kelasa mugida mele nanna dina hegiththu antha yaarigaadru helbeku ansuththe. Ningoo haagenaa? Haimaadalli maataadonaa?",
+    "source": [
+      "KAN-14",
+      "KAN-03"
+    ],
+    "version": "5bddea6459c9cabe7bd51df6f5eac131b96a486b94f7bc47980fcd3c0adf8ab6",
+    "flags": [],
+    "words": 20,
+    "pacing": "Check that the thought lands · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.",
+    "ugc_median": 22.0,
+    "status": "pending",
+    "closest": {
+      "pool": "external-ASR",
+      "id": "COMP-b419df952450b5231e9d84cf",
+      "similarity": 0.124,
+      "coverage": 0.16,
+      "exact": false
+    },
+    "variant_coverage": 0.118
+  }
+]

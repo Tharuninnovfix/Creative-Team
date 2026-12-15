@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Spoken,Malayalam Sangam MN,69,&H00FFFFFF,&H00FFFFFF,&H00150F0D,&H880A0806,-1,0,0,0,100,100,0,0,1,5,2,2,82,82,405,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.06,Spoken,,0,0,0,,{\fs78}എന്നെ {\1c&HAD66FF&}കണ്ടിട്ട്{\1c&HFFFFFF&} നല്ല
+Dialogue: 0,0:00:01.06,0:00:02.33,Spoken,,0,0,0,,{\fs78}പതിഞ്ഞ {\1c&HAD66FF&}ശബ്ദമാണെന്ന്{\1c&HFFFFFF&}\Nതോന്നിയോ?
+Dialogue: 0,0:00:02.33,0:00:03.49,Spoken,,0,0,0,,{\fs78}ആദ്യം {\1c&HAD66FF&}കുറച്ചു{\1c&HFFFFFF&} മടിയാ.
+Dialogue: 0,0:00:03.49,0:00:04.48,Spoken,,0,0,0,,{\fs78}ഒന്ന് {\1c&HAD66FF&}പരിചയമായാൽ{\1c&HFFFFFF&} പിന്നെ
+Dialogue: 0,0:00:04.48,0:00:05.52,Spoken,,0,0,0,,{\fs78}എന്റെ ശബ്ദം\Nഅടുത്ത {\1c&HAD66FF&}വീട്ടിലും{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.52,0:00:06.00,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}കേൾക്കും.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.00,0:00:07.08,Spoken,,0,0,0,,{\fs78}{\1c&HAD66FF&}ഹൈമയിൽ{\1c&HFFFFFF&} സംസാരിച്ചാലോ?
