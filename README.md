@@ -1,26 +1,37 @@
-# Astra · Regional video studio
+# HIMA Reels Regional Studio
 
-A private Codex project for Haima in Tamil, Telugu, Kannada, Malayalam and Hindi. The foreground session writes native dialogue, coordinates independent checks, prepares Higgsfield requests and brings the edited master to an owner dashboard.
+A Codex workflow for HIMA video production in Tamil, Telugu, Kannada, Malayalam and Hindi. The foreground session writes native dialogue, coordinates independent checks, prepares Higgsfield requests and brings the edited master to an owner dashboard.
 
 [Project history](PROJECT_HISTORY.md) · [Operating instructions](AGENTS.md) · [Owner decisions](Astra/Corrections.md) · [Writing guide](Astra/writing/Guide.md) · [HIMA Reel Studio dashboard](Astra/dashboard/README.md) · [Preview](Astra/dashboard/dashboard-preview.png)
 
-## Start on a new Mac
+[Open the HIMA Reel Studio preview](https://hima-reel-studio.krishnan953586.chatgpt.site) to try the review controls without installing the project. Preview decisions reset when you reload.
 
-Use an account with read access to this private repository. Keep the clone on a local disk with room for the working files, Git LFS cache and new renders. Avoid a directory that automatically offloads files. The original environment ran on Apple silicon with Python 3.12. The portable controller needs Python 3.10 or later. The archived speech tools include native Apple silicon libraries and are platform-specific.
+## Download and run
 
-1. Install Git, Git LFS and Python. Clone with Git LFS enabled so the large model, video and database files arrive. A source archive with unresolved LFS pointers cannot run the workflow.
-2. Open the **repository root** in Codex. Keep the hidden `.codex/agents` folder and root `AGENTS.md` together with `Astra`. Connect your own authorized Higgsfield account in that workspace. Never put account tokens into project files.
-3. Run the following once, or ask Codex to perform the setup and report the results. Setup checks the local assets, verifies the model controls and creates five temporary offline writing plans. If no FFmpeg is present, it installs imageio-ffmpeg in an isolated local Python environment. Supply an FFmpeg build with libass, sidechain compression, H.264 and AAC via `ASTRA_FFMPEG` if needed.
-4. Install fonts covering all five scripts. The editor uses Tamil Sangam MN, Kohinoor Telugu, Noto Sans Kannada, Malayalam Sangam MN and Devanagari Sangam MN. Check the actual burned-in glyphs before release.
+Use **Git LFS** for the full project. GitHub’s standard ZIP can contain small pointers in place of the video, audio, database and model files. Allow about 15 GB of free disk space for the working files and LFS cache, plus space for new renders.
+
+On a Mac with [Git](https://git-scm.com/downloads), [Git LFS](https://git-lfs.com/) and [Python 3.10 or later](https://www.python.org/downloads/) installed, run the following in a folder where you keep projects.
 
 ```sh
 git lfs install
-git clone https://github.com/krishnan-crypto/astra-regional-studio.git
-cd astra-regional-studio
+git clone https://github.com/krishnan-crypto/hima-reels-regional-studio.git
+cd hima-reels-regional-studio
 git lfs pull
+python3 astra.py verify
 python3 astra.py setup
-python3 astra.py check
+python3 astra.py dashboard
 ```
+
+Open the local address printed by the last command. Keep that process running while using the dashboard. If you see a missing asset or LFS pointer error, run `git lfs pull` in the project folder and repeat verification. The dashboard runs locally. New generation requires your own authorized Higgsfield connection and credits. Drive delivery requires your own Google Drive access.
+
+## Production setup
+
+Keep the clone on a local disk. Avoid a directory that automatically offloads files. The original environment ran on Apple silicon with Python 3.12. The portable controller needs Python 3.10 or later. The archived speech tools include native Apple silicon libraries and are platform-specific.
+
+1. Complete the download and verification steps above on a clean checkout before creating your first batch.
+2. Open the **repository root** in Codex. Keep the hidden `.codex/agents` folder and root `AGENTS.md` together with `Astra`. Connect your own authorized Higgsfield account in that workspace. Never put account tokens into project files.
+3. The setup command checks the local assets, verifies the model controls and creates five temporary offline writing plans. If no FFmpeg is present, it installs imageio-ffmpeg in an isolated local Python environment. Supply an FFmpeg build with libass, sidechain compression, H.264 and AAC via `ASTRA_FFMPEG` if needed.
+4. Install fonts covering all five scripts. The editor uses Tamil Sangam MN, Kohinoor Telugu, Noto Sans Kannada, Malayalam Sangam MN and Devanagari Sangam MN. Check the actual burned-in glyphs before release.
 
 Use `python3 astra.py verify` against the original checkout when the final snapshot inventory is present. It detects missing files, altered content and unresolved LFS pointers. A missing inventory means the full snapshot has not been certified. A later live order can change run records, so preserve a clean checkout for comparison.
 
@@ -55,7 +66,7 @@ Run `python3 astra.py dashboard` for the approved collection in [HIMA Reel Studi
 - `Astra/looks`, `Astra/references`, `Astra/study`, `Astra/approved` and `Astra/runs` hold the styling library, study evidence, local speech model, historical editions, exports and checks. Keep approved cuts unchanged. Review music rights before commercial use.
 - `studio`, `audit`, the root studio page and historic run scripts are preserved for diagnosis and provenance. Archived research and rebuilding utilities can still refer to their original research folders. New orders use the bundled database and active tools. Never run old jobs or use rejected generated sets as creative guidance.
 - `Astra/study/.asr-compact` includes the local quantized Whisper weights. The original full-size research checkpoint was not in this project. The optional legacy conversion script requires that separate checkpoint. This does not affect the active generation models.
-- The original workflow, approval decisions, billing distinctions and open issues are recorded in [PROJECT_HISTORY.md](PROJECT_HISTORY.md). The instructions in this checkout do not authorize public release, billing changes or sharing the underlying libraries with additional people.
+- The original workflow, approval decisions, billing distinctions and open issues are recorded in [PROJECT_HISTORY.md](PROJECT_HISTORY.md). Use your own provider accounts. Check rights for any reference asset or music track before reuse. Keep new run records, approvals and credentials out of public commits.
 
 ## Checks
 
