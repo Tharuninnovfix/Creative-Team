@@ -1,0 +1,21 @@
+# Machine-specific caches, credentials and runtime locks
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.astra-local/
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+**/credentials.json
+**/token.json
+**/.netrc
+**/.ssh/
+**/.aws/
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
