@@ -1,7 +1,7 @@
 """Local owner console. Opening it never starts generation or export."""
-import json,os,re,secrets,sqlite3,sys,time,threading,traceback,webbrowser
+import json,os,re,secrets,sqlite3,sys,time,threading
 from pathlib import Path
-from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler
 from urllib.parse import urlparse
 import ratio
 HERE=Path(__file__).resolve().parent
@@ -9,7 +9,7 @@ RUNS=HERE.parent/'runs'
 PORT=int(os.getenv('ASTRA_PORT','8764'))
 HOST=f'127.0.0.1:{PORT}'
 TOKEN=secrets.token_urlsafe(32)
-BATCH=RUNS/(sys.argv[1] if __name__=='__main__' and len(sys.argv)>1 else 'five-09')
+BATCH=RUNS/'approved-35'
 LOCK=threading.Lock()
 STARTED=time.time()
 def db():
@@ -99,7 +99,7 @@ def process(todo):
                 approval={k:v for k,v in data.items() if k not in ('destination','reason','started')}
                 output=ratio.export(validate(x),approval,base)
                 route=data.get('destination')
-                pending=dict(destination=route,approval=approval,verified=output['files'],status='pending',batch=BATCH.name)
+                pending=dict(destination=route,approval=approval,verified=output['files'],status='pending',batch=BATCH.name,language=x.get('lang'))
                 ratio.save(base/'drive-queue.json',pending)
                 data.pop('reason',None)
                 status='Drive pending' if route else 'Folder needed'
@@ -116,16 +116,19 @@ class Handler(BaseHTTPRequestHandler):
         for key,val in [('Content-Type',t),('Content-Length',str(len(b))),('Cache-Control','no-store'),('X-Frame-Options','DENY'),('X-Content-Type-Options','nosniff'),('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'")]:self.send_header(key,val)
         self.end_headers();self.wfile.write(b)
     def reply(self,obj,code=200):self.send(code,'application/json',json.dumps(obj,ensure_ascii=False).encode())
+    def media(self,key):
+        item=index().get(key)
+        return safe(item['master']) if item and item['master'] else None
     def do_GET(self):
         if self.headers.get('Host')!=HOST:return self.send_error(403)
         page=urlparse(self.path).path
         if page=='/':return self.send(200,'text/html; charset=utf-8',(HERE/'index.html').read_bytes())
         if page=='/app.js':return self.send(200,'text/javascript; charset=utf-8',(HERE/'app.js').read_bytes())
-        if page=='/batch':return self.reply(listing())
         if page.startswith('/media/'):
-            item=index().get(page.split('/')[-1])
-            if not item or not item['master']:return self.send_error(404)
-            f=safe(item['master']);n=f.stat().st_size
+            try:f=self.media(page.split('/')[-1])
+            except (ValueError,OSError):return self.send_error(409,'Check the reviewed master and Git LFS')
+            if not f:return self.send_error(404)
+            n=f.stat().st_size
             spec=self.headers.get('Range')
             lo,hi=0,n-1
             if spec:
@@ -147,19 +150,9 @@ class Handler(BaseHTTPRequestHandler):
             except (BrokenPipeError,ConnectionResetError):pass
             return
         self.send_error(404)
-    def do_POST(self):
-        if self.path!='/submit' or self.headers.get('Host')!=HOST or self.headers.get('Origin')!='http://'+HOST or self.headers.get('X-Astra')!=TOKEN:return self.send_error(403)
-        try:
-            n=int(self.headers['Content-Length'])
-            if not 0<n<=500000:raise ValueError('Bad request')
-            todo=apply(json.loads(self.rfile.read(n)))
-        except (ValueError,KeyError,TypeError,StopIteration,OSError) as ex:return self.reply({'error':str(ex) or 'Unverified review'},409)
-        self.reply({'queued':len(todo)})
-        if todo:threading.Thread(target=process,args=(todo,),daemon=False).start()
     def log_message(self,*a):pass
+
 if __name__=='__main__':
-    index()
-    with ThreadingHTTPServer(('127.0.0.1',PORT),Handler) as server:
-        print('Astra dashboard at http://'+HOST,flush=True)
-        if '--open' in sys.argv:webbrowser.open('http://'+HOST)
-        server.serve_forever()
+    sys.modules['server']=sys.modules[__name__]
+    from board import main
+    main()

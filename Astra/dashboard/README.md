@@ -1,22 +1,26 @@
-# Astra final approval
+# HIMA Reel Studio
 
-Open **Open Final Approval.command** in the Astra folder. Keep its local server running while reviewing and exporting. The page is only available on this Mac. The launcher's default batch is five-09. Use a separate local port for a second simultaneous batch.
+![HIMA Reel Studio dashboard](dashboard-preview.png)
 
-1. Play the edited portrait with sound. The reviewer note highlights the time to check. **Native check** means a fluent listener must confirm uncertain words before the owner can approve. **Hold** and **Blocked** cannot be approved.
-2. Add a correction under **Request a change**. This logs the note locally for the foreground controller. It never spends credits. A new edit needs a new review.
-3. Select one item or use **Select ready** for the filtered set. Native checks are individual. Enter the intended Google Drive folder link for this selection, or leave it empty to export locally. **Approve and submit** records a decision for each selected file hash and starts the three renders. A single approval creates three files. One hundred approvals produce 300 files.
-4. Keep the server running until the status changes. **Folder needed** means local verification passed and the destination is blank. **Drive pending** means local verification passed and the connector still needs to upload. **Delivered** requires three verified receipts. Resume a partially completed delivery without approving a different version.
+Run `python3 astra.py dashboard` from the repository root and open [Video Review](http://127.0.0.1:8764/) on the same computer. The Mac launcher **Open Final Approval.command** opens the same collection. Follow the [setup instructions](../../README.md) to fetch the media with Git LFS on a fresh checkout.
 
-## Handoff
+The default collection contains the owner's approved private previews. **History** includes the original review decisions and verified delivery counts. The snapshot contains no Drive links or credentials. New decisions stay local to this checkout. Submitting this historical collection saves a private delivery request for the connected workspace. It cannot clear production holds or trigger a duplicate upload.
 
-Run the dashboard against one folder under Astra/runs containing review.json. The foreground controller registers the independently checked portrait versions using register.py. A registration entry names its batch-relative final MP4, independent report, exact source version, issue and serial. The registered master digest must match the independent review. Use the actual campaign week and serial. The controller preserves older evidence. On a recut, register the new file and reload the page. Existing approvals are bound to the old hash. The dashboard role only audits. It has no generation permission or access to change owner decisions.
+## Review new work
 
-The server stores the decision log in review.sqlite within the batch. Approved bundles are under delivery, by item and exact edit hash. The V file is byte-identical to the submitted master. The S and H files use same-video blurred sidebars. The editor checks the copied AAC packet hash, frame count, dimensions and timeline before writing verified.json. Files remain private until the designated Drive delivery action.
+1. Register independently checked vertical masters using [register.py](register.py) and run `python3 astra.py dashboard BATCH_NAME` with the registered folder name under `Astra/runs`. The grid shows every available master in that batch. Blocked items without a playable edit remain in the registration log.
+2. Play each video with sound. Filter by language or decision and choose **Approve** or **Reject**. A fluent listener must confirm **Native check** individually. A vote cannot override a QC hold. A replacement edit needs a new decision.
+3. After every decision, choose **Continue to Drive**. Paste the parent folder link. **Approve and submit** checks each version again and starts exports for eligible edits. Opening the dashboard, playing a video or voting never starts an export.
+4. Keep the server running during export. Reload to see the latest status. **Drive pending** means the local files await transfer. **Delivered** requires verified Drive receipts. To resume an interrupted transfer, submit the same reviewed selection and destination. Matching files are reused and conflicts are preserved.
 
-## Drive connection
+## Delivery and privacy
 
-The local server cannot use a chat connector's credentials. A process with an existing authorized Google Drive connection via ASTRA_DRIVE_ACCESS_TOKEN can send the verified trio after submission. Never put credentials in project files or the web form. Where no such connection exists, drive-queue.json is the explicit handoff to the connected Google Drive tool in a foreground session. The local server does not wake a chat or start a background agent. The designated folder must match the approved route. Verify folder permissions, create or reuse 9x16, 1x1 and 16x9 under that folder, check for identical uploads, verify each returned file's name, folder and checksum, then record receipts. Never overwrite a conflicting file or change link sharing. No unrelated historical folder is a default.
+The vertical copy is identical to the approved master. The square and landscape edits retain the audio and timing, with blurred sidebars. The exporter checks dimensions, audio packets and frame counts. A connected Drive session places files under the submitted folder by language and then `9x16`, `1x1` and `16x9`. It checks names, parents and checksums without changing sharing.
 
-## Verification
+With a locally authorized `ASTRA_DRIVE_ACCESS_TOKEN`, the server can transfer eligible exports at submission. Otherwise, hand the verified `drive-queue.json` to the connected Google Drive tool in the foreground. Never commit credentials. Opening the dashboard does not connect any account.
 
-Run test_dashboard.py with Python 3.10+ and FFmpeg. This exercises approval gating, stale-hash rejection, duplicate protection, native confirmation, a synthetic video, three shapes, a held 100-item list and rework logging. The browser smoke test uses the local server with a test browser profile. It never clicks approval. These checks do not establish music rights, native pronunciation, publication approval or a live upload.
+Private review state and requests are in `.astra-local/board/`. Production approvals are recorded against the exact edit hash in the batch's `review.sqlite`. Verified bundles and receipts go under `delivery/` in that batch.
+
+## Checks
+
+Run `python3 -m unittest discover -s Astra/dashboard` with FFmpeg. To check the default collection without changing it, use `node Astra/dashboard/smoke.cjs` with Playwright and Chrome installed. Pass the loopback URL as the first argument when using a custom `ASTRA_PORT`.

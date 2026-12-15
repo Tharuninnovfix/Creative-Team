@@ -30,14 +30,18 @@ def transfer(base,job):
         rs=request(BASE+'?'+urllib.parse.urlencode(dict(q=f"'{parent}' in parents and name='{name}' and trashed=false",fields='files(id,mimeType,name,md5Checksum,webViewLink)',supportsAllDrives='true',includeItemsFromAllDrives='true')))['files']
         if len(rs)>1:raise ValueError('Duplicate Drive names. Check destination.')
         return rs[0] if rs else None
+    def subfolder(parent,name):
+        sub=find(parent,name)
+        if not sub:
+            sub=request(BASE+'?supportsAllDrives=true&fields=id,mimeType',json.dumps(dict(parents=[parent],name=name,mimeType='application/vnd.google-apps.folder')).encode())
+        if sub['mimeType']!='application/vnd.google-apps.folder':raise ValueError('Folder conflict')
+        return sub['id']
+    if job.get('language'):
+        target=subfolder(target,job['language'])
     results=[]
     for f,md5 in files:
-        name=f.parent.name
-        sub=find(target,name)
-        if not sub:
-            sub=request(BASE+'?supportsAllDrives=true&fields=id,mimeType',json.dumps(dict(parents=[target],name=name,mimeType='application/vnd.google-apps.folder')).encode())
-        if sub['mimeType']!='application/vnd.google-apps.folder':raise ValueError('Folder conflict')
-        parent=sub['id'];found=find(parent,f.name)
+        parent=subfolder(target,f.parent.name)
+        found=find(parent,f.name)
         if not found:
             sep='astra'+uuid.uuid4().hex
             meta=json.dumps(dict(name=f.name,parents=[parent],mimeType='video/mp4'))

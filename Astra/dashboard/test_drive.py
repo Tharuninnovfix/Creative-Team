@@ -9,7 +9,7 @@ class DriveTest(unittest.TestCase):
    for i,k in enumerate(('9x16','1x1','16x9')):
     f=base/k/('TEST_'+str(i)+'.mp4');f.parent.mkdir();f.write_bytes(bytes([i])*128)
     data[k]=f;files.append(dict(file=str(f.relative_to(base)),sha256=ratio.digest(f)))
-   job=dict(approval=dict(action='approve_and_submit',qc_clear=True),destination='https://drive.google.com/drive/folders/testonly',verified=files)
+   job=dict(language='Tamil',approval=dict(action='approve_and_submit',qc_clear=True),destination='https://drive.google.com/drive/folders/testonly',verified=files)
    ratio.save(base/'verified.json',dict(approval=job['approval'],files=files))
    folder={'mimeType':'application/vnd.google-apps.folder','capabilities':dict(canAddChildren=True)}
    def fake(url,body=None,ctype=None):
@@ -17,7 +17,12 @@ class DriveTest(unittest.TestCase):
     if '?q=' in url:
      q=drive.urllib.parse.parse_qs(drive.urllib.parse.urlsplit(url).query)['q'][0]
      name=q.split("name='")[1].split("'")[0]
-     if name in data:return dict(files=[dict(folder,id=name)])
+     if name=='Tamil':
+      self.assertIn("'testonly' in parents",q)
+      return dict(files=[dict(folder,id='Tamil')])
+     if name in data:
+      self.assertIn("'Tamil' in parents",q)
+      return dict(files=[dict(folder,id=name)])
      return dict(files=[dict(id=name)] if name in created else [])
     if '/upload/' in url:
      name=next(f.name for f in data.values() if f.name.encode() in body)

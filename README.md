@@ -2,7 +2,7 @@
 
 A private Codex project for Haima in Tamil, Telugu, Kannada, Malayalam and Hindi. The foreground session writes native dialogue, coordinates independent checks, prepares Higgsfield requests and brings the edited master to an owner dashboard.
 
-[Project history](PROJECT_HISTORY.md) · [Operating instructions](AGENTS.md) · [Owner decisions](Astra/Corrections.md) · [Writing guide](Astra/writing/Guide.md) · [Dashboard](Astra/dashboard/README.md)
+[Project history](PROJECT_HISTORY.md) · [Operating instructions](AGENTS.md) · [Owner decisions](Astra/Corrections.md) · [Writing guide](Astra/writing/Guide.md) · [HIMA Reel Studio dashboard](Astra/dashboard/README.md) · [Preview](Astra/dashboard/dashboard-preview.png)
 
 ## Start on a new Mac
 
@@ -47,7 +47,7 @@ The Codex session supplies the writer and the specialist roles. The saved observ
 | Edit and listen | [Edit](Astra/tools/finish.py), [captions](Astra/tools/captions.py), [music](Astra/tools/music_rotation.py), [playback QC](.codex/agents/astra_final_qc.toml) | One reviewed 9:16 master with native pink captions, two framings, one language-specific mix, clear speech and an unhurried invitation. |
 | Final approval | [Register](Astra/dashboard/register.py), [dashboard auditor](.codex/agents/astra_dashboard.toml), [exports](Astra/dashboard/ratio.py) | Bind independent review to the exact master hash. Only **Approve and submit** starts vertical, square and landscape delivery. |
 
-Run `python3 astra.py dashboard five-09` to review the historical batch once its run files are present. For new work, pass its registered batch name. Open the printed loopback address. A native check needs a fluent listener. A known defect or blocked item stays on hold. A Drive destination and separate authorized connection are needed only for Drive delivery. Missing credentials leave a resumable queue. Never grant a new owner permission through an archived approval.
+Run `python3 astra.py dashboard` for the approved collection in [HIMA Reel Studio](Astra/dashboard/README.md). Open the printed local address. Use `python3 astra.py dashboard BATCH_NAME` for a new registered batch. Review each edit, then submit one parent Drive folder for the approved videos. A native check requires a fluent listener. Holds prevent release. An authorized Drive connection is required for transfer. Without it, verified exports wait in the delivery queue. Archive decisions only apply to the original private collection.
 
 ## Where the material lives
 
@@ -62,7 +62,7 @@ Run `python3 astra.py dashboard five-09` to review the historical batch once its
 ```sh
 python3 astra.py check
 python3 Astra/tools/lock_policy.py
-(cd Astra/dashboard && python3 -m unittest test_dashboard test_drive)
+python3 -m unittest discover -s Astra/dashboard
 ```
 
 These checks cover local planning, reference checksums, model selection and synthetic dashboard operations. Live generation, pronunciation, rights, owner approval and a real Drive transfer require evidence from their own order.
