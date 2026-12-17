@@ -17,6 +17,9 @@ def start(name,audience,objective,split,app=None):
   brief.update(app=brand.name(app),style=brand.STYLE)
   plans=[brand.brief_for(plan,app) for plan in plans]
  path.mkdir(parents=True,exist_ok=False);emit(path/'request.json',brief);emit(path/'policy.json',policy)
+ if app:
+  from controller import handoff
+  emit(path/'handoff.json',handoff(app))
  for lang,plan in zip(split,plans):
   cards=plan.pop('scripts');emit(path/(lang+'.json'),plan)
   for i in range(0,len(cards),25):

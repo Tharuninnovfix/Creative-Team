@@ -1,5 +1,5 @@
 """Commercial caption styles, rendered locally by Astra's existing libass pipeline."""
-from brand import name
+from brand import name,render
 from standard import check
 
 COLORS = dict(te="FF2893", ta="FF278F", kn="63F5CB", ml="206D80", hi="FF478C")
@@ -44,7 +44,13 @@ def subtitles(item, times, end):
     app, lang = name(item['app']), item['lang']
     cues = item['caption_cues']
     check(len(cues)==len(times)==len(item['cues'])==3, 'Check Roman and spoken cue counts')
-    check(app in cues[-1] and app in item['cues'][-1], 'Closing brand mismatch')
+    for phrases in (item['cues'], cues):
+        check(all(isinstance(s,str) and s.strip() and '§' not in s for s in phrases), 'Invalid caption phrase')
+        check(app in phrases[-1], 'Closing brand mismatch')
+        restored = [*phrases[:2], phrases[-1].replace(app,'[APP]',1)]
+        check(render(restored,app)==list(phrases), 'Check the single closing invitation')
+    if 'roman' in item:
+        check(item['roman']==' | '.join(cues),'Roman reading differs from approved script')
     check(all(s.strip() and not any(c in s for c in '{}\\\n\r|[]') for s in [*cues,*item['cues']]), 'Unsafe caption text')
     check(times[0][0]==0 and times[-1][1]==end, 'Cover the whole edit')
     hot, normal = color(COLORS[lang]), color('202020' if lang=='ml' else 'FFFFFF')

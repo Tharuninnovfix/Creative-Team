@@ -19,7 +19,12 @@ def render(path,key,folder):
  timing=read(path/'timing.json')[key] if (path/'timing.json').exists() else {}
  phrases=timing.get('phrases',req['cues'])
  require(rules.tokens(' '.join(phrases))==rules.tokens(x['words']),'Caption wording changed')
- if 'caption_cues' in x:require(phrases==req['cues'],'Use reviewed phrase boundaries for Roman captions')
+ if 'caption_cues' in x:
+  require(phrases==req['cues'],'Use reviewed phrase boundaries for Roman captions')
+  from controller import route
+  _,rows=route(b['scope'].get('writing_request',b['id']))
+  row=next(r for r in rows if r['id']==key)
+  require(row['version']==x['version'] and row['app']==x['app']==b['app'] and row['caption_cues']==x['caption_cues'],'Stale preview captions')
  times=timing.get('times') or captions.estimate(ff(),source,phrases,0,req['params']['duration'])
  import continuous
  folder.mkdir(exist_ok=True);out=folder/key;movie=out/(LANG[x['lang']]+'.mp4')

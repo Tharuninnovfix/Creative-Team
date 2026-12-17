@@ -45,10 +45,21 @@ def voice(text, app):
 def brief_for(plan, app):
     from copy import deepcopy
     plan = deepcopy(plan)
-    for field in ('voice', 'closing'):
-        plan['production_controls'][field] = voice(plan['production_controls'][field], app)
+    app = name(app)
+    controls = plan['production_controls']
+    for field in ('voice', 'closing', 'dialogue'):
+        if field in controls:
+            controls[field] = voice(controls[field], app)
+    if 'language' in plan:
+        from commercial import COLORS
+        from memory import LANG
+        lang = next(key for key, value in LANG.items() if value == plan['language'])
+        controls['caption_highlight'] = '#' + COLORS[lang]
     plan['production_controls']['captions'] = 'Use the reviewed Roman reading aligned to the three spoken beats.'
     for i, card in enumerate(plan['scripts']):
+        # Master cards can be reused. Never carry over the previous app direction.
+        from standard import RULES
+        card['owner_direction'] = voice(RULES['dialogue'], app)
         card['closing_task'] = 'Give the listener one reason to respond. Put [APP] once in the third beat only.'
         card['writing'] = dict(
             guide='SKILL.md', app=app, hook='Start mid-conversation with one specific detail.',

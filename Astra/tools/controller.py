@@ -7,11 +7,24 @@ from direct import require, safe, present
 from delivery import save
 from decimal import Decimal
 ROLES=['astra_regional_writer','astra_script_qc','astra_creative_director','astra_final_qc']
+# Dashboard audit remains a separate, on-request role outside production.
+DASHBOARD_ROLE='astra_dashboard'
 def agent(role):
- require(role in ROLES,'Unregistered specialist')
+ require(role in [*ROLES,DASHBOARD_ROLE],'Unregistered specialist')
  f=HERE.parent/'.codex'/'agents'/(role+'.toml')
  require(('name = "'+role+'"') in f.read_text() and 'sandbox_mode = "read-only"' in f.read_text(),'Check specialist definition')
  return dict(role=role,instructions=sha(f))
+def handoff(app):
+ from commercial import COLORS
+ return dict(app=brand.name(app),writing_skill='SKILL.md',writer=foreground_writer(),
+             specialists={r:agent(r) for r in [*ROLES,DASHBOARD_ROLE]},
+             voice=brand.voice(rules.VOICE,app),captions=COLORS,
+             instructions=[
+              'Use the requested campaign spelling once in the closing invitation. Historical product names are examples only.',
+              'Use the current three-beat master and its matching three Roman phrases from the writing skill.',
+              'Retain the exact native transcript for playback QC. Inspect the Roman captions and language-specific accent in each export.',
+              'Pass the voice field to the director for this campaign. Keep dashboard audit separate from production.',
+              'Role metadata is not an approval or evidence that a specialist ran.'])
 def inspect_rows(name):
  root=p.REQUESTS/safe(name);brief=read(root/'request.json');rows=[]
  for lang in brief['split']:
@@ -56,6 +69,8 @@ def check_screen(cut,ev):
  require(evidence.exists(),'Need independent final QC')
  q=read(evidence)
  require(q['agent']==agent(ROLES[3]) and q['evidence']==fingerprint(ev) and q['decision']=='pass' and q.get('seen') is True and q.get('heard') is True and present(q['note']),'Final specialist hold or stale edit')
+ if 'caption_cues' in ev:
+  require(q.get('caption_cues')==ev['caption_cues'] and q.get('caption_app')==ev['caption_app'],'Review the actual Roman captions and CTA')
  rules.proof(ev)
  rules.final(q,ev['spoken_cues'])
  return fingerprint(q)
