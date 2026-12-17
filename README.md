@@ -4,6 +4,14 @@
 
 [Writing skill](SKILL.md) · [Regional guide](Astra/writing/Guide.md) · [Workflow](Astra/Agent-workflow.md) · [Review dashboard](Astra/dashboard/README.md) · [Setup](#local-workflow)
 
+## Optional Creativity Team reporting on a Mac
+
+A clone alone sends nothing. For a team installation, use Python 3.10+ and run `python3 team_sync.py pair` in Terminal at the checkout root **before creating a new batch**. Paste your own private device invitation at the hidden prompt, verify the destination and type PAIR. Never put a code in ChatGPT, a commit or a shared channel. Ask the owner to approve your device. A local test invitation only works on the owner's Mac.
+
+After approval, use this checkout for Astra jobs. Keep the run's brief, provider receipts (including actual payment credits), images, videos and edits together under a new `Astra/runs/<batch>` directory. Files saved outside that batch are excluded. Each new batch is reported automatically to management while you are signed in. The reporter skips pre-existing batches. It sends the generated files, job IDs, app, language, model, timestamps, status and recorded charges. It does not read chat history. Estimates are not charges.
+
+Use `python3 team_sync.py status` to check reporting, `python3 team_sync.py sync` to retry and `python3 team_sync.py stop` to stop this Mac's LaunchAgent. Unsent files must remain available until the server confirms them. Keep this checkout in place. Re-pair to change the checkout or installed reporter version. Ask the owner to revoke a disconnected device. The reporting key cannot open the management dashboard.
+
 ## Start in ChatGPT
 
 Paste this public repository link and the request below in a ChatGPT session that can read GitHub. Running the full workflow requires a local checkout, the team assets, a connected provider and the normal reviews. For writing alone, attaching [SKILL.md](SKILL.md) also works. Replace the brackets below with the app name.
