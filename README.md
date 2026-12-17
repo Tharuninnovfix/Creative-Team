@@ -1,133 +1,92 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/visuals/hima-dark.svg">
-    <img src="docs/visuals/hima-light.svg" width="452" alt="HIMA Reel Studio">
-  </picture>
-</p>
+# Creative Team
 
-<p align="center"><strong>Write, edit and review short video ads in five Indian languages.</strong><br>
-Tamil · Telugu · Kannada · Malayalam · Hindi</p>
+**One script, multiple apps.** Give ChatGPT the app name and the languages. It writes the conversation once, places the name in the closing invitation, and prepares matching captions in Latin letters.
 
-<p align="center">
-  <a href="#quick-start"><img src="docs/visuals/python.svg" alt="Python 3.10 or later"></a>
-  <a href="#give-codex-a-brief"><img src="docs/visuals/codex.svg" alt="Runs in Codex"></a>
-  <a href="Astra/tools/finish.py"><img src="docs/visuals/ffmpeg.svg" alt="Edited with FFmpeg"></a>
-  <a href="Astra/tools/standard.py"><img src="docs/visuals/higgsfield.svg" alt="Generation through Higgsfield"></a>
-</p>
+[Writing skill](SKILL.md) · [Regional guide](Astra/writing/Guide.md) · [Workflow](Astra/Agent-workflow.md) · [Review dashboard](Astra/dashboard/README.md) · [Setup](#local-workflow)
 
-<p align="center">
-  <a href="https://hima-reel-studio.krishnan953586.chatgpt.site"><img src="docs/visuals/watch.svg" width="104" alt="Watch reels"></a>
-  <a href="#how-it-works"><img src="docs/visuals/steps.svg" width="94" alt="Workflow"></a>
-  <a href="#quick-start"><img src="docs/visuals/start.svg" width="103" alt="Quick start"></a>
-</p>
+## Start in ChatGPT
 
-<p align="center">
-  <a href="https://hima-reel-studio.krishnan953586.chatgpt.site">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="docs/visuals/languages.jpg">
-      <img src="docs/visuals/languages.gif" width="882" alt="Five HIMA previews playing side by side with captions in Tamil, Telugu, Kannada, Malayalam and Hindi">
-    </picture>
-  </a>
-</p>
+Share this private repository with a teammate who has access. Their ChatGPT session needs permission to read the repository. For writing alone, attaching [SKILL.md](SKILL.md) also works. Replace the brackets below with the app name.
 
-**Listen to a reel.** Choose a language in the [interactive preview](https://hima-reel-studio.krishnan953586.chatgpt.site) and press play. Approve or reject a cut, then check **History**. Your demo choices reset when you reload.
+> Use Creative Team and read SKILL.md. My app is [your app name]. Write one fresh script per language for adult listeners. Give me the spoken lines and Roman captions. Use the app name only in the final CTA. Stop at scripts.
 
-## How it works
+To keep a script and change its closing name, keep the master in the same conversation or attach it.
 
-A brief gives the writer an audience, a reason to speak and a language mix. Each script starts with a situation the listener can recognize, follows with a response and ends with one short invitation. A fluent speaker checks the timing before production.
+> Reuse this master for [new app name]. Change only the CTA name in speech and captions. Keep everything else exactly as written.
 
-![Six stages of production. The writer drafts each conversation, a reviewer checks it, the director prepares the shot, the editor and independent reviewer check playback, the owner approves the exact edit, and the exporter verifies each format.](docs/visuals/workflow.svg)
+### What changes between apps
 
-| Who handles the handoff | What they check |
+| Part | Rule |
 | --- | --- |
-| [Production manager and writer](Astra/writing/Guide.md) | The current Codex session plans the batch. Each draft draws on two observations in its language from the [library of 79 winning scripts](Astra/writing/verified.json). |
-| [Regional script reviewer](.codex/agents/astra_script_qc.toml) | Check the hook, spoken phrasing and connection to the invitation. A human reads the chosen version aloud and records the timing. |
-| [Creative director](.codex/agents/astra_creative_director.toml) | Plan the setting, wardrobe, camera movement and performance. Inspect the Nano Banana Pro still before using it for an eight-second Gemini Omni Flash 1.2 take. |
-| [Editor](Astra/tools/finish.py) and [playback reviewer](.codex/agents/astra_final_qc.toml) | Cut gaps and accidental repeats, add the framing change, time the captions and mix regional music. A second reviewer compares the recording with the script and checks pronunciation, lip sync and the ending. |
-| [Owner and dashboard](Astra/dashboard/README.md) | Review the exact edit. **Approve and submit** starts exports for eligible videos. A replacement needs a new review. A QC hold still blocks delivery. |
+| Hook | Open on a recognizable moment. Start on the first frame. |
+| Turn | Give the viewer a reason to respond. Keep the original wording on reuse. |
+| CTA | Substitute the supplied name once, preserving case, particles and punctuation. |
+| Review | Check the new pronunciation and timing. Every version gets its own decision. |
 
-## One edit, three formats
+## Five caption styles
 
-![The same frame of an approved Tamil reel in 9:16, 1:1 and 16:9. The portrait stays intact, with soft sidebars on the wider canvases.](docs/visuals/exports.jpg)
-
-The Tamil example above uses **the same 177 frames and audio track** in every version. The vertical file is an exact copy of the approved master. The [exporter](Astra/dashboard/ratio.py) fills the extra space in the square and landscape versions with a blurred background so the face and captions stay visible.
-
-| Vertical · 9:16 | Square · 1:1 | Landscape · 16:9 |
+| Language | Code | On screen |
 | --- | --- | --- |
-| 1080 × 1920 | 1080 × 1080 | 1920 × 1080 |
-| `Tamil/9x16/` | `Tamil/1x1/` | `Tamil/16x9/` |
+| Telugu | TE | Tenglish with an outlined pink keyword |
+| Tamil | TA | Tanglish with a pink opening bar and moving emphasis |
+| Kannada | KN | Roman Kannada with a mint accent on charcoal |
+| Malayalam | ML | Roman Malayalam with teal emphasis on cream |
+| Hindi | HI | Hinglish with an italic face and pink underline |
 
-For new orders the owner submits one parent Drive folder. [Delivery](Astra/dashboard/drive.py) groups files by language and shape, then verifies each filename, folder and checksum. Without an authorized Drive connection, verified files wait in the local queue.
+The [caption renderer](Astra/tools/commercial.py) uses the three reviewed Roman phrases. Measured speech determines phrase boundaries. Word emphasis within a phrase is approximate. The native script remains available for pronunciation checks. The closing caption carries the invitation once.
 
-## Quick start
+## Local workflow
 
-Install [Git](https://git-scm.com/downloads), [Git LFS](https://git-lfs.com/) and [Python 3.10 or later](https://www.python.org/downloads/). Allow about 15 GB on a local disk for the checkout and LFS cache, plus room for new renders. GitHub’s standard ZIP may contain pointers in place of the videos, audio, databases and model weights.
+Use Python 3.10 or later, Git and curl. For rendering, use FFmpeg 7.1 with libass, x264 and AAC. Set ASTRA_FFMPEG to the executable path if it is outside PATH. Start without downloading the historical media archive.
 
 ```sh
-git lfs install
-git clone https://github.com/krishnan-crypto/hima-reels-regional-studio.git
-cd hima-reels-regional-studio
-git lfs pull
-python3 astra.py verify
-python3 astra.py setup
-python3 astra.py dashboard
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Tharuninnovfix/Creative-Team.git
+cd Creative-Team
+python3 studio_setup.py --writing
+python3 Astra/tools/test_regional.py
 ```
 
-Open the local address printed by the last command. Keep that process running while you use the dashboard. The default view shows the approved collection. Use `python3 astra.py dashboard BATCH_NAME` to review a registered batch of your own.
-
-## Give Codex a brief
-
-Open the repository root in Codex. Keep `AGENTS.md`, `.codex/agents` and `Astra` together. For a first writing test, send this request in the project chat.
-
-> Write one original HIMA invitation in each of Tamil, Telugu, Kannada, Malayalam and Hindi for adults winding down after work. Give each speaker a different reason to start the conversation. Stop after independent script review.
-
-To allocate the same five writing slots offline, use a fresh request name.
+The writing setup verifies the 10,613-entry comparison index. If absent, it fetches only that index from the pinned source revision and verifies its SHA-256. The plan uses 79 reference observations. A fresh order name keeps each brief separate.
 
 ```sh
-python3 astra.py plan evening01 "Adults winding down after work" "Invite a personal conversation" ta=1 te=1 kn=1 ml=1 hi=1
+python3 astra.py plan first01 "Adult listeners" "Invite a conversation" te=1 ta=1 kn=1 ml=1 hi=1 --app "Your App"
 ```
 
-The command creates a plan and blank forms. The foreground Codex session writes the dialogue. The planner supports up to 1,000 slots per language in groups of 25. Planning and setup do not spend generation credits.
-
-## Production guide
-
-For live production, connect your own authorized Higgsfield account in Codex. Specify the languages, number of originals, spending limit and retry scope. The [controller](Astra/tools/controller.py) and [provider checks](Astra/tools/delivery.py) keep the quote, model and exact edit tied to the order. The hosted models and provider credits are external to this repository.
-
-| Task | Start here |
-| --- | --- |
-| Run an order | [Operator instructions](AGENTS.md) · [Production steps](Astra/README.md) · [Owner decisions](Astra/Corrections.md) |
-| Plan and write | [Production manager](Astra/tools/production.py) · [Lessons](Astra/tools/brain.py) · [Writer](Astra/tools/writer.py) |
-| Prepare a shot | [Casting](Astra/tools/casting.py) · [Direction](Astra/tools/direct.py) · [Model controls](Astra/tools/standard.py) |
-| Finish a reel | [Captions](Astra/tools/captions.py) · [Music rotation](Astra/tools/music_rotation.py) · [Register a cut](Astra/dashboard/register.py) |
-| Review the decisions | [Dashboard audit](.codex/agents/astra_dashboard.toml) · [Project history](PROJECT_HISTORY.md) |
-
-<details>
-<summary><strong>Setup checks, fonts and troubleshooting</strong></summary>
-
-The original environment used Apple silicon and Python 3.12. Some archived speech tools include Apple-specific native libraries. Use a local folder that will keep files on disk.
-
-- Run `python3 astra.py verify` on a clean checkout. It checks file sizes, checksums and the wardrobe inventory. For missing assets or LFS pointers, run `git lfs pull` and repeat verification. Later orders can change local records.
-- Setup checks the writing library, model rules and five temporary plans. If FFmpeg is absent, setup installs imageio-ffmpeg in an isolated environment. Set `ASTRA_FFMPEG` to supply a build with libass, sidechain compression, H.264 and AAC.
-- Install fonts for all five scripts. The original editor used Tamil Sangam MN, Kohinoor Telugu, Noto Sans Kannada, Malayalam Sangam MN and Devanagari Sangam MN. Inspect caption glyphs on the encoded output.
-- The only generation model IDs are `nano_banana_pro` for images and `gemini_omni_flash_1_2` for video. Verify availability and price in the connected account before submitting.
+The plan creates blank writing forms. Have the foreground ChatGPT session use [the skill](SKILL.md) and fill each two-line entry in `Astra/writing/requests/first01/<part>/draft.txt`. Review each part. Run the reuse command only after all parts have cleared the writing checks.
 
 ```sh
+for part in te-001 ta-001 kn-001 ml-001 hi-001
+do
+  python3 Astra/tools/production.py review first01 "$part"
+done
+python3 Astra/tools/production.py status first01
+python3 Astra/tools/reuse.py first01 second01 --app "Another App"
+```
+
+Reuse copies the master text into a fresh order. It rejects changes to the master, rechecks the result, and carries over no approvals or media.
+
+## Production and delivery
+
+The original [five agent definitions](.codex/agents) and [operator instructions](AGENTS.md) are preserved. For a new order, explicitly request the current app and Roman captions as in the example above. Older examples and archived batches refer to the original campaign. Keep their historical decisions separate.
+
+1. Complete independent script review and the timed native read. Verify the current app name, product facts and scope.
+2. Follow the [production steps](Astra/README.md) for casting, still review, the eight-second take and provider checks. Use the chosen campaign name in the closing direction. A link or script request never authorizes spending.
+3. Compare the actual speech with the script. Check the first frame, continuity, lip sync and complete ending. Render the Roman captions locally, then review the finished master.
+4. Use the [dashboard](Astra/dashboard/README.md) for the owner's decision. The approved master produces portrait 1080×1920, square 1080×1080 and landscape 1920×1080. Each set counts as one original. Verify delivery at the authorized destination.
+
+### Large files
+
+GitHub imported the source and history. The original Git LFS archive is separate. The team needs its authorized local assets for full production and historical playback. With a complete local copy of the original project, restore matching pointers only. The tool checks every copied file against the manifest and leaves the source alone.
+
+```sh
+python3 studio_setup.py --restore-from "/path/to/complete/team-checkout"
 python3 astra.py check
-python3 Astra/tools/lock_policy.py
-python3 -m unittest discover -s Astra/dashboard
+python3 astra.py verify
+python3 Astra/tools/test_regional.py --render
 ```
 
-These offline checks cover planning, model controls and simulated approvals. Live generation, pronunciation, owner approval and a Drive transfer require separate checks on each order.
+The render test uses temporary synthetic frames and noise. It cannot certify spoken pronunciation, live account access or a real upload. Use a connected provider and a verified destination for live orders.
 
-</details>
+---
 
-<details>
-<summary><strong>Reference material and archived runs</strong></summary>
-
-- `Astra/source`, `Astra/writing`, `Astra/memory.sqlite` and `Astra/portable` contain the source observations, comparison index and verified writing snapshot. Active lookups resolve against the local checkout.
-- `Astra/looks`, `Astra/references`, `Astra/study`, `Astra/approved` and `Astra/runs` contain the visual libraries, historical edits and checks. The examples on this page come from the owner-selected preview collection. Archive decisions apply only to those versions.
-- `Astra/study/.asr-compact` includes the local quantized Whisper weights. The optional legacy converter needs a separate full-size checkpoint.
-- `studio`, `audit` and the original studio page preserve diagnostic history. Keep historical jobs and rejected batches out of new creative work.
-- Check usage rights before reusing music or reference assets. Keep credentials, private approvals and new production records out of public commits.
-
-</details>
+Built on the team's [original workflow at revision 3433613](https://github.com/krishnan-crypto/hima-reels-regional-studio/tree/3433613f1993bd15acb03e0839afd87588f3b5e0). The [agent checksums](agent-checksums.json) cover all five role files and AGENTS.md.

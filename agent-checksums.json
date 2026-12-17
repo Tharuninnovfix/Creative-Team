@@ -1,0 +1,8 @@
+{
+  "AGENTS.md": "ec66c50e1cfaf63df795cde1d8a4e88d77a9ae328fb3d21f3e65e8003b494a3c",
+  ".codex/agents/astra_creative_director.toml": "57c1eae64dc981acd89e7bc25b0bef3f9f4204a91449194601654c1874a56113",
+  ".codex/agents/astra_dashboard.toml": "eb35f45186966a1b7db1c46db3d5731125c4fbe294b2d4a65634910b44c5d66e",
+  ".codex/agents/astra_final_qc.toml": "bed2ba0c00bb91425d3d6f482dc1392b7b62e9b6b00337ea0d1adb603bcd2ae8",
+  ".codex/agents/astra_regional_writer.toml": "52d33799660e12e2a2080b1da5b291ce232a4ff066457bc6fb4254ef2bfd97ab",
+  ".codex/agents/astra_script_qc.toml": "d49ea4905d1aa3e56032c56cab953339ba35803e58afef595efbae53718d7643"
+}

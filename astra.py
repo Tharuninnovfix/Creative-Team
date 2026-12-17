@@ -68,7 +68,8 @@ def ffmpeg(install=False):
 
 def check(install=False):
     require(sys.version_info >= (3, 10), "Use Python 3.10 or later.")
-    verify(APP / "memory.sqlite")
+    from memory import DB
+    verify(DB)
     from memory import asset_path, connect, read, sha
     import casting, direct, lock_policy, production, standard, writer
     policy = lock_policy.check_current()
@@ -156,6 +157,7 @@ def main():
         sub.add_parser(op)
     plan = sub.add_parser("plan", help="Allocate writing slots only")
     plan.add_argument("name")
+    plan.add_argument("--app", required=True, help="Exact campaign name for this order only")
     plan.add_argument("audience")
     plan.add_argument("objective")
     plan.add_argument("languages", nargs="+", help="For example ta=1 te=1")
@@ -168,7 +170,7 @@ def main():
         return check(args.action == "setup")
     if args.action == "plan":
         return subprocess.run([sys.executable, str(TOOLS / "production.py"), "start", args.name,
-                               args.audience, args.objective, *args.languages], check=True)
+                               args.audience, args.objective, *args.languages, "--app", args.app], check=True)
     if args.action == "dashboard":
         require(args.batch and all(ch.isalnum() or ch in "-_" for ch in args.batch), "Invalid batch")
         require(args.batch == "approved-35" or (APP / "runs" / args.batch / "review.json").is_file(), "No registered review for this batch")
