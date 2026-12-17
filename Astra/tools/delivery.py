@@ -2,6 +2,7 @@
 from memory import *
 from direct import safe,require,present
 import standard as rules
+import brand
 import argparse,direct as d,finish,datetime,subprocess
 def save(path,data):
  with path.open('x') as f:json.dump(data,f,ensure_ascii=False,indent=2)
@@ -91,7 +92,7 @@ def source(path,key,s):
 def edit(path,key,s):
  x=source(path,key,s);dest=path/(key+'-'+safe(s['attempt']))
  e=finish.edit(x,s,dest,rules.SECONDS)
- roman=dict(caption_cues=x['caption_cues'],caption_app=x['app']) if 'caption_cues' in x else {}
+ roman=dict(caption_cues=x['caption_cues'],caption_app=brand.caption_name(x['app'])) if 'caption_cues' in x else {}
  save(dest/'final-qc-form.json',dict(**roman,evidence=fingerprint(e),decision='pending',seen=False,heard=False,note='',two_framings=False,caption_match=False,lip_sync=False,styling_note='',**dict.fromkeys([*rules.EDIT_FLAGS,*rules.PLAYBACK_CHECKS],False),**rules.speech_form(x['cues'])))
  return save(dest/'playback.json',dict(evidence=fingerprint(e),editor='',playback_notes='',**dict.fromkeys(finish.checks,False)))
 def playback(path,key,attempt):
@@ -102,7 +103,7 @@ def playback(path,key,attempt):
   from controller import check_screen
   specialist=check_screen(cut,ev)
  x=source(path,key,s)
- if 'caption_cues' in x:require(ev.get('caption_cues')==x['caption_cues'] and ev.get('caption_app')==x['app'],'Caption source changed')
+ if 'caption_cues' in x:require(ev.get('caption_cues')==x['caption_cues'] and ev.get('caption_app')==brand.caption_name(x['app']),'Caption source changed')
  require(s['attempt']==attempt,'Wrong edit attempt')
  finish.verify(read(path/'brief.json'),path,dict(id=key,version=s['version']),cut,r)
  return cut,dict(specialist=specialist,run=path.name,id=key,attempt=attempt,version=s['version'],evidence=fingerprint(ev),playback=fingerprint(r),exports={k:v['sha256'] for k,v in ev['pictures'].items()})

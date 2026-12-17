@@ -11,7 +11,8 @@ def reuse(source, new, app):
     dest = p.REQUESTS/safe(new)
     old = read(root/'request.json')
     require(old.get('style')==brand.STYLE and old['name']==source,'Use a regional master order')
-    require(brand.name(app).casefold()!=old['app'].casefold(),'Choose a different app')
+    app=brand.spoken_name(app)
+    require(app.casefold()!=old['app'].casefold(),'Choose a different app')
     parts = sorted(root.glob('*-*/plan.json'))
     drafts = {}
     for file in parts:

@@ -1,8 +1,8 @@
 """Commercial caption styles, rendered locally by Astra's existing libass pipeline."""
-from brand import name,render
+from brand import spoken_name,caption_name,render
 from standard import check
 
-COLORS = dict(te="FF2893", ta="FF278F", kn="63F5CB", ml="206D80", hi="FF478C")
+COLORS = dict(te="FF2893", ta="FF278F", kn="63F5CB", ml="52DBE7", hi="FF478C")
 HEADER = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -26,7 +26,7 @@ def weight(word):
 
 
 def layout(words, size):
-    # Fit inside the central 84%, including the dark and light caption cards.
+    # Fit inside the central 84%, including text outlines.
     def width(row):
         return weight(' '.join(row))
     if len(words) > 1 and width(words)*size > 840:
@@ -41,19 +41,19 @@ def layout(words, size):
 
 def subtitles(item, times, end):
     from finish import clock
-    app, lang = name(item['app']), item['lang']
+    app, lang = caption_name(item['app']), item['lang']
     cues = item['caption_cues']
     check(len(cues)==len(times)==len(item['cues'])==3, 'Check Roman and spoken cue counts')
-    for phrases in (item['cues'], cues):
+    for phrases, expected in ((item['cues'], spoken_name(item['app'])), (cues, app)):
         check(all(isinstance(s,str) and s.strip() and '§' not in s for s in phrases), 'Invalid caption phrase')
-        check(app in phrases[-1], 'Closing brand mismatch')
-        restored = [*phrases[:2], phrases[-1].replace(app,'[APP]',1)]
-        check(render(restored,app)==list(phrases), 'Check the single closing invitation')
+        check(expected in phrases[-1], 'Closing brand mismatch')
+        restored = [*phrases[:2], phrases[-1].replace(expected,'[APP]',1)]
+        check(render(restored,expected)==list(phrases), 'Check the single closing invitation')
     if 'roman' in item:
         check(item['roman']==' | '.join(cues),'Roman reading differs from approved script')
     check(all(s.strip() and not any(c in s for c in '{}\\\n\r|[]') for s in [*cues,*item['cues']]), 'Unsafe caption text')
     check(times[0][0]==0 and times[-1][1]==end, 'Cover the whole edit')
-    hot, normal = color(COLORS[lang]), color('202020' if lang=='ml' else 'FFFFFF')
+    hot, normal = color(COLORS[lang]), color('FFFFFF')
     lines = [HEADER]
 
     def draw(layer, start, stop, tags, text):
@@ -73,30 +73,8 @@ def subtitles(item, times, end):
         base = dict(te=80, ta=88, kn=76, ml=76, hi=86)[lang]
         rows,size = layout(words, base if k<2 else min(78,base))
 
-        def plate(x,y,w,h,r,rgb):
-            path = (f'm {r} 0 l {w-r} 0 b {w} 0 {w} 0 {w} {r} l {w} {h-r} '
-                    f'b {w} {h} {w} {h} {w-r} {h} l {r} {h} b 0 {h} 0 {h} 0 {h-r} '
-                    f'l 0 {r} b 0 0 0 0 {r} 0')
-            draw(0,a,b,fr'\an7\pos({x},{y})\p1\bord0\shad0\c{color(rgb)}',path)
-
-        y = 1440
-        height = 214 if len(rows)==2 else 146
-        if lang=='kn':
-            plate(70,y-height//2,940,height,32,'151219')
-            plate(70,y-height//2,11,height,5,COLORS[lang])
-        if lang=='ml':
-            plate(70,y-height//2,940,height,24,'FFF8F2')
-            plate(395,y-height//2,290,7,3,COLORS[lang])
-        if lang=='hi':
-            plate(330,y+height//2,420,11,5,COLORS[lang])
-        if lang=='ta' and k<2:
-            plate(425,y-height//2,230,9,4,COLORS[lang])
-        # The closing prompt itself is the CTA. No second brand label or slogan.
-        if k==2 and lang in ('te','ta','hi'):
-            plate(70,y-height//2,940,height,32,'151219')
-        simple = lang in ('kn','ml')
-        tags = (fr'\an5\pos(540,{y})\fs{size}\i{int(lang=="hi")}'
-                fr'\bord{0 if simple else 4}\shad{0 if simple else 2}')
+        # Text only, including the invitation. Outline glyphs for contrast.
+        tags = fr'\an5\pos(540,1440)\fs{size}\i{int(lang=="hi")}\bord4\shad2'
         # Highlight movement is decorative. Cue edges use the measured speech times.
         weights = [max(3,len(w)) for w in words]
         cursor = a

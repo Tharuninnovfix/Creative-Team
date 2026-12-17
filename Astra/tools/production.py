@@ -14,7 +14,8 @@ def start(name,audience,objective,split,app=None):
  brief=dict(name=name,app='Haima',audience=audience,objective=objective,limit=rules.SECONDS,split=split)
  plans=[w.seeds(k,n,name) for k,n in split.items()]
  if app is not None:
-  brief.update(app=brand.name(app),style=brand.STYLE)
+  app=brand.spoken_name(app)
+  brief.update(app=app,style=brand.STYLE)
   plans=[brand.brief_for(plan,app) for plan in plans]
  path.mkdir(parents=True,exist_ok=False);emit(path/'request.json',brief);emit(path/'policy.json',policy)
  if app:

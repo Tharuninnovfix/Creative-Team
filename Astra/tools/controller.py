@@ -16,11 +16,12 @@ def agent(role):
  return dict(role=role,instructions=sha(f))
 def handoff(app):
  from commercial import COLORS
- return dict(app=brand.name(app),writing_skill='SKILL.md',writer=foreground_writer(),
+ app=brand.spoken_name(app)
+ return dict(app=app,caption_app=brand.caption_name(app),writing_skill='SKILL.md',writer=foreground_writer(),
              specialists={r:agent(r) for r in [*ROLES,DASHBOARD_ROLE]},
              voice=brand.voice(rules.VOICE,app),captions=COLORS,
              instructions=[
-              'Use the requested campaign spelling once in the closing invitation. Historical product names are examples only.',
+              'Use app for speech and caption_app for the closing subtitle. Use text highlights without boxes, bars or lines.',
               'Use the current three-beat master and its matching three Roman phrases from the writing skill.',
               'Retain the exact native transcript for playback QC. Inspect the Roman captions and language-specific accent in each export.',
               'Pass the voice field to the director for this campaign. Keep dashboard audit separate from production.',

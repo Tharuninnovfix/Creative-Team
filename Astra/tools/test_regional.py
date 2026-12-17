@@ -61,7 +61,18 @@ def check(root, render=False):
             assert write_again(row,text,reading)
             x=dict(lang=lang,cues=row['parts'],app=row['app'],caption_cues=row['caption_cues'])
             timing=[[0,2],[2,5],[5,8]]
+            for alias in ('Haima', 'HIMA'):
+                spoken, visible = brand.resolve(text.split('|'), reading, alias)
+                assert 'Haima' in spoken[-1] and 'HIMA' in visible[-1]
+                example = dict(x, app=alias, cues=spoken, caption_cues=visible)
+                rendered = finish.subtitles(example,timing,8)
+                assert 'HIMA' in rendered and 'Haima' not in rendered
+                assert r'\p1' not in rendered and 'Dialogue: 0,' not in rendered
+                fails(finish.subtitles,dict(example,caption_cues=[*visible[:2],'Haima']),timing,8)
+                fails(finish.subtitles,dict(example,cues=[*spoken[:2],'HIMA']),timing,8)
             ass=finish.subtitles(x,timing,8)
+            assert r'\p1' not in ass and 'Dialogue: 0,' not in ass
+            assert r'\bord4' in ass and r'\u1' not in ass
             assert 'Test One' in ass and 'Haima' not in ass and '[APP]' not in ass
             fails(finish.subtitles,x,[[0,2],[2.1,5],[5,8]],8)
             fails(finish.subtitles,dict(x,caption_cues=['one','two','{Test One}']),timing,8)

@@ -65,7 +65,8 @@ def simulate(path,row,index):
     proof.update(reviewer='fixture',comparison='fixture',visible_detail='fixture')
     proof.update({k:True for k,v in proof.items() if v is False})
     prompt=jobs.packet(path,key,video,'video')['params']['prompt']
-    assert 'Haima' not in prompt and '[APP]' not in prompt and prompt.endswith(' '.join(row['parts']))
+    assert ('Haima' in prompt)==(row['app']=='Haima')
+    assert '[APP]' not in prompt and prompt.endswith(' '.join(row['parts']))
     spec=media(path,key,'video',video,raw)
     spec.update(heard_by='fixture',clean_text_free=True,times=[[0,2],[2,5],[5,8]],out=8,
                 transcript=' '.join(row['parts']),heard_cues=row['parts'],pronunciation_ok=True,
@@ -73,6 +74,9 @@ def simulate(path,row,index):
     playback=jobs.edit(path,key,spec)
     cut=playback.parent
     e=read(cut/'evidence.json')
+    if row['app']=='Haima':
+        assert e['caption_app']=='HIMA' and 'HIMA' in e['caption_cues'][-1]
+        assert 'Haima' in e['spoken_cues'][-1]
     assert e['caption_cues']==row['caption_cues'] and e['spoken_cues']==row['parts']
     assert all(m['accent']>=6 for m in e['caption_pixels'])
     assert (cut/'speech.srt').read_text().splitlines()[2::4]==row['caption_cues']
@@ -139,7 +143,7 @@ def preview(folder, handoff):
     emit(image/'results.json',results)
     emit(path/'approved-stills.json',proofs)
     videos=c.packets(name,'video')
-    assert len(videos)==5 and all('Haima' not in v['params']['prompt'] for v in videos)
+    assert len(videos)==5 and all(('Haima' in v['params']['prompt'])==(handoff['app']=='Haima') for v in videos)
     video=path/'video'
     video.mkdir()
     emit(video/'reserved.json',dict(requests=videos))
@@ -159,21 +163,28 @@ def preview(folder, handoff):
     print('PASS • preview packets for five languages, 720p edit, stale captions rejected')
 
 
-def run(root):
+def run(root, app='Test One'):
     home=root/'writing'
     runs=root/'runs'
     runs.mkdir()
     with patch.object(p,'REQUESTS',home/'requests'),patch.object(d,'RUN',runs),patch.object(server,'RUNS',runs):
-        folder=p.start('audit','Adults','test',dict.fromkeys(LANG,1),app='Test One')
+        folder=p.start('audit','Adults','test',dict.fromkeys(LANG,1),app=app)
         handoff=read(folder/'handoff.json')
         assert set(handoff['specialists'])=={f.stem for f in (HERE.parent/'.codex/agents').glob('*.toml')}
-        assert 'Haima' not in str(handoff)
+        if app=='HIMA':
+            assert handoff['app']=='Haima' and handoff['caption_app']=='HIMA'
+            assert 'HIGH-maa' in handoff['voice']
+        else:
+            assert 'Haima' not in str(handoff)
         for i,(lang,(speech,roman)) in enumerate(CASES.items()):
             part=lang+'-001'
             base=folder/part
             controls=read(folder/(lang+'.json'))['production_controls']
             assert controls['caption_highlight']=='#'+commercial.COLORS[lang]
-            assert 'Haima' not in str(controls) and 'Haima' not in (base/'plan.json').read_text()
+            if app=='HIMA':
+                assert controls['caption_app']=='HIMA'
+            else:
+                assert 'Haima' not in str(controls) and 'Haima' not in (base/'plan.json').read_text()
             draft=base/'draft.txt'
             prefix=draft.read_text().split('<title>')[0]
             draft.write_text(prefix+'fixture '+lang+'|'+speech+'\n'+roman+'\n')
@@ -191,4 +202,4 @@ def run(root):
 
 if __name__=='__main__':
     with TemporaryDirectory() as tmp:
-        run(Path(tmp))
+        run(Path(tmp),'HIMA' if '--hima' in sys.argv else 'Test One')

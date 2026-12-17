@@ -1,6 +1,6 @@
 """Local cut and caption editor. Explicit source, reviewed timings and package required."""
 from direct import *
-import subprocess, tempfile, captions
+import subprocess, tempfile, captions, brand
 fonts={'ta':'Tamil Sangam MN','te':'Kohinoor Telugu','ml':'Malayalam Sangam MN','kn':'Noto Sans Kannada','hi':'Devanagari Sangam MN'}
 def ff():
  exe=os.getenv('ASTRA_FFMPEG') or shutil.which('ffmpeg')
@@ -47,7 +47,7 @@ def edit(x,spec,output,limit):
  require(frames>0 and abs(seconds-evidence["seconds"])<=.09,'Cut duration mismatch')
  evidence['pictures']['portrait']=dict(sha256=sha(master),frames=frames,seconds=seconds)
  if 'caption_cues' in x:
-  evidence.update(caption_cues=x['caption_cues'],caption_app=x['app'])
+  evidence.update(caption_cues=x['caption_cues'],caption_app=brand.caption_name(x['app']))
  evidence.update(input=spec,status='NEEDS PLAYBACK',handoff=fingerprint(spec))
  emit(output/'evidence.json',evidence);return evidence
 checks=['unhurried_invitation','natural_handheld','immediate_hook','continuous_voice','no_accidental_repeats','natural_skin_and_motion','all_captions_visible','two_framings','brand_ok','no_extra_speech','native_words','pronunciation','mouth_sync','caption_pixels','cue_timing','realism','clean_ending','usage_rights']
