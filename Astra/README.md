@@ -12,7 +12,7 @@
 
 ## How the team uses Astra
 
-Tell the current session the audience, language mix, volume and desired result. For example, “Write 30 Tamil Haima invitations for adults unwinding after work.” Add “develop the selected scripts” when you want direction. Ask specifically before production. A writing request stops with writing. This local system has one operator session. The Master Brain writes the dialogue and coordinates three read-only specialists when an agent workflow is requested. No background workers, schedules, account calls or uploads start on opening the pages.
+Tell the current session the audience, language mix, volume and desired result. For example, “Write 30 Tamil invitations for [app name] for adults unwinding after work.” Add “develop the selected scripts” when you want direction. Ask specifically before production. A writing request stops with writing. This local system has one operator session. The Master Brain writes the dialogue and coordinates three read-only specialists when an agent workflow is requested. No background workers, schedules, account calls or uploads start on opening the pages.
 
 The first operator checks the regional meaning, performs the timed read and records corrections. The second watches the complete edits independently and checks them against the approved script. The owner can be one of those two people. Their final decision is separate from any permission to spend. The operator running Codex can import the exported decisions, maintain the files and execute the commands below. The Final Approval dashboard records the owner’s decision on the checked master. Other planning or review forms cannot start a delivery.
 
@@ -26,30 +26,30 @@ The [text index](coverage.json) measures rare six-character overlaps across 10,6
 
 ## 1. Request and writing
 
-Run the examples from Astra. Use a new request name. This version handles eight-second Haima originals. Language codes are ta, te, kn, ml and hi. Large jobs use up to 1,000 slots per language and 25 per batch.
+Run the examples from Astra. Use a new request name. This version handles eight-second originals for the selected app. Language codes are ta, te, kn, ml and hi. Large jobs use up to 1,000 slots per language and 25 per batch.
 
 ```sh
-python3 tools/production.py start evening "Adult Tamil listeners" "Conversation after work" ta=30
+python3 tools/production.py start evening "Adult Tamil listeners" "Conversation after work" ta=30 --app "Your App"
 python3 tools/production.py status evening
 ```
 
-Read writing/requests/evening/request.json, ta.json and ta-001/plan.json. Start with one idea per language to establish the voice. The creative director describes a private moment, the listener’s likely reaction and why seeing the speaker matters. The writer uses the current session to fill draft.txt in the batch folder. Keep two lines per entry. The first is ID|two reference codes|unique title|first beat|second beat|third beat. The next is a natural Roman reading. Keep the assigned IDs and references. Place the invitation wherever the conversation warrants it. Save earlier work separately before revisions. Check one batch before writing the next.
+Read writing/requests/evening/request.json, handoff.json, ta.json and ta-001/plan.json. Start with one idea per language to establish the voice. The creative director describes a private moment, the listener’s likely reaction and why seeing the speaker matters. The writer uses the current session to fill draft.txt in the batch folder. Keep two lines per entry. The first is ID|two reference codes|unique title|first beat|second beat|third beat. The next is the matching Roman reading in three phrases separated by vertical bars. Keep the assigned IDs and references. Put [APP] exactly once in the third beat of each line. Follow the [writing skill](../SKILL.md). Save earlier work separately before revisions. Check one batch before writing the next.
 
 ```sh
 python3 tools/production.py review evening ta-001
 python3 tools/production.py status evening
 ```
 
-Open the resulting batch Writing.html. Its Production link opens its own regional review. For that job replace `round-01 all` in the commands below with `evening ta-001` and use its identifiers and export names. The existing 15 drafts use `round-01 all`. They are proposals in five languages. A writing keep covers the exact version alone.
+Open the resulting batch Writing.html. Its Production link opens its own regional review. Use the current order, part, identifiers and exported filenames. The earlier round-01 examples are historical. Record independent script QC as described in [the workflow](Agent-workflow.md#production-evidence-files) before direction. A writing keep covers the exact version alone.
 
 ## 2. Human read and creative direction
 
 Export the owner’s marked choices from Writing. Import them and reopen the updated Production page. The creative director supplies the event, listener, reason and intended delivery. The regional reviewer checks the words and Roman reading, listens for the brand and times the entire read with the page stopwatch. Export one read at a time. A reviewer can request revisions even before a keep. The JSON forms are a fallback for offline review. Keep the original blank forms separate from completed copies.
 
 ```sh
-python3 tools/production.py choices round-01 all "$HOME/Downloads/astra-round-01.json"
-python3 tools/production.py native round-01 all "$HOME/Downloads/regional-TA1.json"
-python3 tools/production.py direct round-01 all evening-v1 TA1
+python3 tools/production.py choices evening ta-001 "$HOME/Downloads/current-choices.json"
+python3 tools/production.py native evening ta-001 "$HOME/Downloads/regional-TA01.json"
+python3 tools/production.py direct evening ta-001 evening-v1 TA01
 ```
 
 Only direct assigns a presenter in this workflow. Review writing/evening-v1-direction.json. The exact first 15 versions have individual staging suggestions from [acting notes](source/acting.tsv) and [settings](source/setting.tsv). For new writing choose a verified same-language original film gesture and adapt it to a single voice. Fill space, first_frame and beats for the three spoken cues. The video uses exactly two framings, a medium shot followed by one closer reaction. Keep the camera note in the motion prompt. Set first to the first action and change to the remaining two separated by a space. Match the assigned light, garment and setting. The actor should be listening or deciding something between phrases. Keep lips visible. Avoid extra speech, complicated props and movement unrelated to a line. Preserve the approved voice, words and pronunciation. Recheck the actual contact board for recurring faces. Distinct descriptions alone cannot ensure distinct people.
@@ -58,7 +58,7 @@ Only direct assigns a presenter in this workflow. Review writing/evening-v1-dire
 python3 tools/production.py compile writing/evening-v1-direction.json
 ```
 
-The run folder contains the brief, prompts, exact approved read and order form. Use the compiled item ID, for example TA01. Copy order-form.json to image-order.json, narrow versions to selected items and add actual product evidence, the permission record and confirmation of campaign Haima versus store Hima. Never invent a person, read or receipt.
+The run folder contains the brief, prompts, exact approved read and order form. Use the compiled item ID, for example TA01. Copy order-form.json to image-order.json, narrow versions to selected items and add actual product evidence, the permission record and confirmation of the selected campaign name and its store spelling. Never invent a person, read or receipt.
 
 ## 3. Image and video
 
@@ -87,7 +87,7 @@ python3 tools/delivery.py evening-v1 TA01 receive video video-receipt.json
 
 Transcribe the take from actual playback. Transcribe heard_cues independently before comparing them to the script. Check the brand, vowels, endings, final breath and any added or missing words. Record a specific pronunciation_note and all speech checks. In cut-form.json enter the listener, transcript, clean picture check and trim. Supply measured cue intervals in seconds relative to the trim. Set turn to the conversational change. On new material, direct the very first syllable on frame one. Use the eight-second generation slot as a ceiling. Do not fill time with poses. Silence edits shorten the output. Request a separate timed rewrite if a fixed duration is essential.
 
-The editor cuts picture and audio together at 24 fps. It keeps short breath handles, changes framing once and remaps native captions to cover the edit from frame zero. For accidental repeated words, supply the unaltered transcript, heard_cues, timed_words as [start, end, word, confirmed_surplus] arrays relative to the trim, no_extra_speech false and repeat_only_confirmed true. A listener must mark each surplus word. Only adjacent repeats of up to five words whose removal restores the locked text qualify. Resolve unclear duplicates or other mismatches in a new review. After any repair listen again to the actual cut.
+The editor cuts picture and audio together at 24 fps. It keeps short breath handles, changes framing once and remaps the matching Roman captions to cover the edit from frame zero. For accidental repeated words, supply the unaltered transcript, heard_cues, timed_words as [start, end, word, confirmed_surplus] arrays relative to the trim, no_extra_speech false and repeat_only_confirmed true. A listener must mark each surplus word. Only adjacent repeats of up to five words whose removal restores the locked text qualify. Resolve unclear duplicates or other mismatches in a new review. After any repair listen again to the actual cut.
 
 The editor blocks missing caption samples, late starts and residual low-level intervals above 210 ms at −35 dBFS. Inspect speech when background sound hides a pause or a soft consonant triggers a hold. Use two framings and inspect the cut points for body jumps and missing syllables. Portrait, square and wide share the captioned portrait master. Check the actual glyphs in each layout.
 
@@ -96,7 +96,7 @@ python3 tools/delivery.py evening-v1 TA01 edit cut.json
 python3 tools/delivery.py evening-v1 TA01 playback cut01
 ```
 
-Complete the independent cut review in final-qc.json and the second listener’s playback record. Listen without captions first. Resolve pronunciation by ear, then inspect the native glyphs and the complete invitation. Keep each earlier attempt. A local owner form is historical evidence only.
+Complete the independent cut review in final-qc.json and the second listener’s playback record. Listen without captions first. Resolve pronunciation by ear, then inspect the Roman caption text and the complete invitation. Keep each earlier attempt. A local owner form is historical evidence only.
 
 For each new master, mix once with an eligible language-matched track. Have independent final QC watch and listen to the exact mixed portrait, documenting its version, hash, speech, captions, ending, framing, rights and realism. Register the checked mix and its report through [the dashboard](dashboard/README.md). Keep uncertainty, defects and blocks visible. The dashboard records the owner’s **Approve and submit** action before the V, S and H files are made. Check the receipts before claiming Drive delivery.
 
@@ -106,6 +106,6 @@ Run `python3 tools/writer.py` to rebuild the first review. Run `python3 tools/te
 
 ## Music rotation for new masters
 
-The creative brief records demand in music-needs.json. Count each original once and round up the number of originals divided by six for each language. Select mood-matched recordings, confirm their language and source, and record the eligible keys. Source any missing tracks for that language. Rights for private listening and publication stay separate.
+The creative brief records demand in music-needs.json. Count each original once and round up the number of originals divided by six for each language. Select mood-matched recordings, confirm their language and source, and record the eligible keys. Flag missing tracks until the team supplies approved files. Rights for private listening and publication stay separate.
 
 Use tools/music_rotation.py and the mix function in tools/private_mix.py for the portrait before dashboard review. The standalone historical export command is reserved for previously approved work with an explicit batch JSON path. The JSON supplies batch (a unique name that also seeds the shuffle), week, serials (approved original serials) and eligible_tracks (keys in approved/music/tracks.json). The editor saves rotation.json and reuses each portrait mix across all three sizes. A shortage produces needed.json before rendering. Keep the existing historical mix plan unchanged.
