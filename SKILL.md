@@ -42,7 +42,9 @@ Check the first second, emotional relevance, listener's role, naturalness, origi
 
 ## Return the result
 
-For chat, show the language, final spoken text and matching Roman caption phrases. Render the user's name in the CTA only. Retain the unexpanded master for another app. To reuse a master, substitute just the one slot in each version and preserve every other character.
+For chat, show the language, final spoken text and matching Roman caption phrases. Render the supplied app name only in the closing CTA. Never use the operator’s personal name as the brand. Retain the unexpanded master for another app. To reuse a master, substitute just the one slot in each version and preserve every other character.
+
+Read the current request and handoff.json before using the production tools. For each new app use the assigned language and current app in pronunciation checks. Ignore prior product names in the historical examples.
 
 In a studio draft file keep the assigned ID and its two reference IDs. Each entry uses exactly two lines without blank separators.
 

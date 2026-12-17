@@ -6,7 +6,7 @@
 
 ## Start in ChatGPT
 
-Share this private repository with a teammate who has access. Their ChatGPT session needs permission to read the repository. For writing alone, attaching [SKILL.md](SKILL.md) also works. Replace the brackets below with the app name.
+Paste this public repository link and the request below in a ChatGPT session that can read GitHub. Running the full workflow requires a local checkout, the team assets, a connected provider and the normal reviews. For writing alone, attaching [SKILL.md](SKILL.md) also works. Replace the brackets below with the app name.
 
 > Use Creative Team and read SKILL.md. My app is [your app name]. Write one fresh script per language for adult listeners. Give me the spoken lines and Roman captions. Use the app name only in the final CTA. Stop at scripts.
 
@@ -67,7 +67,7 @@ Reuse copies the master text into a fresh order. It rejects changes to the maste
 
 ## Production and delivery
 
-The original [five agent definitions](.codex/agents) and [operator instructions](AGENTS.md) are preserved. For a new order, explicitly request the current app and Roman captions as in the example above. Older examples and archived batches refer to the original campaign. Keep their historical decisions separate.
+All [five original agent files](.codex/agents) are unchanged. The [operator guide](AGENTS.md) applies the current writing and caption rules. Each order includes a handoff.json file with the app, role definitions, campaign voice and caption palette. It records instructions, never an approval. For a new order, explicitly request the current app and Roman captions as in the example above. Older examples and archived batches refer to the original campaign. Keep their historical decisions separate.
 
 1. Complete independent script review and the timed native read. Verify the current app name, product facts and scope.
 2. Follow the [production steps](Astra/README.md) for casting, still review, the eight-second take and provider checks. Use the chosen campaign name in the closing direction. A link or script request never authorizes spending.
@@ -76,16 +76,22 @@ The original [five agent definitions](.codex/agents) and [operator instructions]
 
 ### Large files
 
-GitHub imported the source and history. The original Git LFS archive is separate. The team needs its authorized local assets for full production and historical playback. With a complete local copy of the original project, restore matching pointers only. The tool checks every copied file against the manifest and leaves the source alone.
+GitHub imported the source and history. Git LFS pointers identify the original large assets. The public checkout does not contain those file bodies. Keep a verified team copy available for restoration. The team needs its authorized local assets for full production and historical playback. With a complete local copy of the original project, restore matching pointers only. The tool checks every copied file against the manifest and leaves the source alone.
 
 ```sh
 python3 studio_setup.py --restore-from "/path/to/complete/team-checkout"
-python3 astra.py check
-python3 astra.py verify
+python3 studio_setup.py --software
+python3 astra.py check --core
 python3 Astra/tools/test_regional.py --render
+python3 Astra/tools/test_handoff.py
+python3 studio_setup.py --audit
 ```
 
-The render test uses temporary synthetic frames and noise. It cannot certify spoken pronunciation, live account access or a real upload. Use a connected provider and a verified destination for live orders.
+The restore command reads matching files, a local Git LFS object cache and a cached writing index. Use a team checkout containing the 26 reference video files. The optional `--software` step checks the Apple Silicon speech dependencies, model weights and wardrobe images. It downloads only missing entries from the pinned code revision and verifies each SHA-256 checksum. It does not retrieve music or videos. The archived speech toolchain targets Apple Silicon and Python 3.12. Only verified pointers are replaced. Run it again with a second authorized source if needed. Keep restored assets local. Use `python3 astra.py setup --core` to install the editor when FFmpeg is unavailable.
+
+The core check verifies five roles, source hashes, the database, reference clips, wardrobe, model weights, casting, planning and FFmpeg. It reports missing music separately. The default `python3 astra.py check` requires the music catalog too. The audit writes `.astra-local/asset-audit.json` and returns a failure status for any missing or changed files. Use `python3 astra.py verify` for the complete historical snapshot. A core pass alone cannot clear a missing soundtrack, speech runtime or historical preview.
+
+The handoff test uses temporary synthetic frames and noise, test decisions and simulated provider receipts. It checks all five languages through dashboard registration and three ratios per language. No historical music or account is required for the test. It cannot certify spoken pronunciation, live account access or a real upload. Use a connected provider and a verified destination for live orders.
 
 ---
 

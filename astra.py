@@ -31,7 +31,7 @@ def verify(path, digest=None, size=None):
     with path.open("rb") as fp:
         head = fp.read(128)
         require(not head.startswith(b"version https://git-lfs.github.com/spec/v1"),
-                f"Git LFS pointer at {path.relative_to(ROOT)}. Run git lfs pull.")
+                f"Git LFS pointer at {path.relative_to(ROOT)}. Restore verified assets with studio_setup.py --restore-from.")
         if digest:
             h.update(head)
             for block in iter(lambda: fp.read(1024 * 1024), b""):
@@ -66,10 +66,11 @@ def ffmpeg(install=False):
     print("FFmpeg has libass, sidechain compression, x264 and AAC.")
 
 
-def check(install=False):
+def check(install=False, *, core=False):
     require(sys.version_info >= (3, 10), "Use Python 3.10 or later.")
     from memory import DB
-    verify(DB)
+    import studio_setup
+    verify(DB, studio_setup.FILES['Astra/memory.sqlite'][1])
     from memory import asset_path, connect, read, sha
     import casting, direct, lock_policy, production, standard, writer
     policy = lock_policy.check_current()
@@ -83,7 +84,8 @@ def check(install=False):
         else:
             raise ValueError("Unexpected automatic model selection")
     for role in ("regional_writer", "script_qc", "creative_director", "final_qc", "dashboard"):
-        verify(ROOT / ".codex" / "agents" / f"astra_{role}.toml")
+        path = f".codex/agents/astra_{role}.toml"
+        verify(ROOT / path, read(ROOT / "agent-checksums.json")[path])
     print("Policy", policy["file"], "· 8 seconds ·", *MODELS.values())
     sources = read(APP / "portable/sources.json")
     require(len(sources) >= 136, "Incomplete source manifest")
@@ -111,10 +113,16 @@ def check(install=False):
         db.close()
     for row in casting.catalog().values():
         verify(Path(row["path"]), row["checksum"])
+    missing_music = []
     for song in read(APP / "approved/music/tracks.json").values():
-        verify(asset_path(song["file"]), song["sha256"])
-    verify(APP / "study/.asr-compact/weights.safetensors", size=463463032)
-    print("Verified 79 winners, 10,613 comparisons, 26 films, 185 wardrobe records and the music catalog.")
+        track = asset_path(song["file"])
+        if not track.is_file() or studio_setup.pointer(track):
+            missing_music.append(track.name)
+        else:
+            verify(track, song["sha256"])
+    weights = "Astra/study/.asr-compact/weights.safetensors"
+    verify(ROOT / weights, studio_setup.FILES[weights][1], 463463032)
+    print("Verified 79 winners, 10,613 comparisons, 26 films and 185 wardrobe records.")
     references = read(APP / "source/casting-library.json")
     require(len(references) == 1000, "Incomplete casting library")
     for item in references:
@@ -124,13 +132,21 @@ def check(install=False):
         previous = production.REQUESTS
         try:
             production.REQUESTS = Path(td)
-            run = production.start("install-check", "Test listeners", "Offline check", dict.fromkeys(LANGS, 1))
+            run = production.start("install-check", "Test listeners", "Offline check", dict.fromkeys(LANGS, 1), app="Check Studio")
             require(len(list(run.glob("*/plan.json"))) == 5, "Five-language planning failed")
+            require(read(run/"handoff.json")["app"]=="Check Studio", "Missing specialist handoff")
+            for f in run.glob("*/plan.json"):
+                require("Haima" not in f.read_text(), "An archived app is still in the plan.")
         finally:
             production.REQUESTS = previous
     print("Planning passed for Tamil, Telugu, Kannada, Malayalam and Hindi.")
     ffmpeg(install)
-    print("Local checks passed. Verify native fonts by eye and live Higgsfield support in the operator session.")
+    if missing_music:
+        message = "Music unavailable for " + str(len(missing_music)) + " catalog entries. Restore the authorized audio before mixing."
+        if not core:
+            raise ValueError(message)
+        print(message)
+    print("Core checks passed. Check actual pronunciation and live provider access separately.")
     print("No provider call, media order, spending, approval or upload occurred.")
 
 
@@ -154,7 +170,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
     for op in ("setup", "check", "verify"):
-        sub.add_parser(op)
+        command = sub.add_parser(op)
+        if op in ("setup","check"):
+            command.add_argument("--core",action="store_true",help="Check planning and editing separately from the music archive")
     plan = sub.add_parser("plan", help="Allocate writing slots only")
     plan.add_argument("name")
     plan.add_argument("--app", required=True, help="Exact campaign name for this order only")
@@ -167,7 +185,7 @@ def main():
     if args.action == "verify":
         return inventory()
     if args.action in ("setup", "check"):
-        return check(args.action == "setup")
+        return check(args.action == "setup", core=args.core)
     if args.action == "plan":
         return subprocess.run([sys.executable, str(TOOLS / "production.py"), "start", args.name,
                                args.audience, args.objective, *args.languages, "--app", args.app], check=True)
