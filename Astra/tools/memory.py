@@ -6,6 +6,8 @@ HERE=Path(__file__).resolve().parents[1]
 ROOT=HERE.parent
 DATA=HERE/'source'
 DB=HERE/'memory.sqlite'
+if DB.stat().st_size < 256 and (ROOT/'.astra-local/memory.sqlite').exists():
+ DB=ROOT/'.astra-local/memory.sqlite'
 PORTABLE=HERE/'portable'
 def asset_path(value):
  # Resolve original manifest paths at use time, keeping the evidence immutable.

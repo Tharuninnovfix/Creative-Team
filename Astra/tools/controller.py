@@ -1,5 +1,6 @@
 """Astra foreground controller. Read-only agents supply evidence. Nothing here calls a provider."""
 from memory import *
+import brand
 import standard as rules
 import direct as d, production as p, casting, argparse
 from direct import require, safe, present
@@ -74,7 +75,11 @@ def cast(name,scope):
  casting.assign(items,name,root=d.RUN)
  require(all(x['casting']['hair'] in casting.LONG_HAIR for x in items),'Long hair required')
  require(sum(x['light']=='night' for x in items)==int(len(items)*rules.VISUAL['night_share']+.5),'Check night allocation')
- b=dict(id=name,app='Haima',stage='preview-only',limit=rules.SECONDS,items=items,scope=scope,rule_version=fingerprint(rules.RULES))
+ request=read(root/'request.json')
+ b=dict(id=name,app=request['app'],stage='preview-only',limit=rules.SECONDS,items=items,scope=scope,rule_version=fingerprint(rules.RULES))
+ if request.get('style')==brand.STYLE:
+  b['style']=brand.STYLE
+  for x,r in zip(items,rows):x.update(app=b['app'],caption_cues=r['caption_cues'])
  casting.check(b,d.RUN)
  for x in items:
   g=casting.catalog()[x['outfit']]
@@ -104,7 +109,11 @@ def packets(name,kind='image'):
  result=[]
  for i,(r,x,v) in enumerate(zip(rows,b['items'],direction['items'])):
   require(r['id']==x['id']==v['id'] and r['version']==x['version']==v['version'] and x['words']==' '.join(r['parts']),'Stale draft')
-  require(v['motion'].endswith(x['words']) and v['motion'].count(x['words'])==1 and rules.STILL in v['still'] and v['camera']==rules.CAMERA and rules.GUIDE in v['motion'] and rules.VOICE in v['motion'],'Check exact speech and two camera framings')
+  voice=rules.VOICE
+  if r.get('app'):
+   require(b['app']==r['app']==x['app'] and x['caption_cues']==r['caption_cues'],'Stale CTA or captions')
+   voice=brand.voice(voice,b['app'])
+  require(v['motion'].endswith(x['words']) and v['motion'].count(x['words'])==1 and rules.STILL in v['still'] and v['camera']==rules.CAMERA and rules.GUIDE in v['motion'] and voice in v['motion'],'Check exact speech and two camera framings')
   require(casting.profile_direction(x) in v['still'],'Include the assigned silhouette in the still prompt')
   if kind=='image':params=rules.request(kind,v['still'])
   else:

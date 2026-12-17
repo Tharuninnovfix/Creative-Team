@@ -19,7 +19,7 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}small{fo
 nav{justify-content:flex-start;margin:24px 0}article{display:grid;grid-template-columns:minmax(220px,32%) 1fr;align-items:center;background:white;border:1px solid #d8e0d6;border-radius:20px;overflow:hidden;margin:20px 0;padding:18px;gap:24px}
 video{background:#16392e;width:100%;aspect-ratio:9/16;border-radius:12px}section{padding:14px}blockquote{margin:18px 0;font-size:21px;line-height:1.8}aside{border-radius:12px;padding:14px;background:#edf2df}p{max-width:72ch}summary{cursor:pointer}
 @media(max-width:690px){article{grid-template-columns:1fr;gap:4px}section{padding:0}video{max-height:68vh}}
-</style><header><b>ASTRA &nbsp; / &nbsp; HAIMA</b><a href="../../Production.html">Production desk</a></header>
+</style><header><b>ASTRA &nbsp; / &nbsp; '''+escape(b['app'])+'''</b><a href="../../Production.html">Production desk</a></header>
 <h1>Five ways to ask for a call</h1><small>Private previews · 480p · 10 seconds each</small><p>Listen for the exact invitation and watch whether the turn in the dialogue lands. These are AI-reviewed scripts. The text is the intended script. Some words in the audio differ. Human approval is pending.</p>'''
  html+='<nav>'+''.join('<a href="#'+x['id']+'">'+LANG[x['lang']]+'</a>' for x in b['items'])+'</nav>'
  for j in sorted(results,key=lambda j:j['index']):

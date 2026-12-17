@@ -1,24 +1,29 @@
 """One foreground desk. No workers, provider calls or automatic retries."""
 from memory import *
 import standard as rules
+import brand
 import argparse,writer as w,gate,direct as d
 from direct import require,safe,present
 HOME=w.HOME
 REQUESTS=HOME/'requests'
-def start(name,audience,objective,split):
+def start(name,audience,objective,split,app=None):
  from lock_policy import check_current
  policy=check_current()
  require(all(present(t) for t in (audience,objective)) and split and name!=w.VERS,'Specify an audience and objective')
  path=REQUESTS/safe(name)
  brief=dict(name=name,app='Haima',audience=audience,objective=objective,limit=rules.SECONDS,split=split)
  plans=[w.seeds(k,n,name) for k,n in split.items()]
+ if app is not None:
+  brief.update(app=brand.name(app),style=brand.STYLE)
+  plans=[brand.brief_for(plan,app) for plan in plans]
  path.mkdir(parents=True,exist_ok=False);emit(path/'request.json',brief);emit(path/'policy.json',policy)
  for lang,plan in zip(split,plans):
   cards=plan.pop('scripts');emit(path/(lang+'.json'),plan)
   for i in range(0,len(cards),25):
    group=cards[i:i+25];base=path/(lang+'-'+str(1+i//25).zfill(3))
    base.mkdir();emit(base/'plan.json',dict(request=fingerprint(brief),cards=group))
-   (base/'draft.txt').write_text(''.join(x['id']+'|'+' '.join(x['source'])+'|<title>|<opening>|<turn>|<ending>\n<Roman>\n' for x in group))
+   reading='<Roman opening>|<Roman turn>|<Roman CTA with [APP]>' if app else '<Roman>'
+   (base/'draft.txt').write_text(''.join(x['id']+'|'+' '.join(x['source'])+'|<title>|<opening>|<turn>|<ending>\n'+reading+'\n' for x in group))
  return path
 def core(x):return grams(' '.join(q for i,q in enumerate(x['parts']) if i!=x['callpart']))
 def compare_batches(rows,others):
@@ -36,11 +41,20 @@ def batch(name,part):
  brief=read(path/'request.json');plan=read(base/'plan.json')
  require(plan['request']==fingerprint(brief) and brief['name']==name,'Request changed')
  source=base/'draft.txt';require('<' not in source.read_text(),'Complete each assigned script')
- profile,rows=w.build(source,name+'/'+part,fingerprint(brief))
+ profile,rows=w.build(source,name+'/'+part,fingerprint(brief),app=brief['app'] if brief.get('style')==brand.STYLE else None)
  require([(x['id'],x['source']) for x in rows]==[(x['id'],x['source']) for x in plan['cards']],'IDs or regional sources changed')
+ if brief.get('style'):
+  if 'drafts' in brief:require(sha(source)==brief['drafts'][part],'Only the CTA name may change in a reused order')
+  for x in rows:x['master']=brief.get('master',name)
  others=read(HOME/'scripts.json')
  for f in sorted(REQUESTS.glob('*/*/scripts.json')):
-  if f.parent!=base:others+=read(f)
+  if f.parent==base:continue
+  for prior in read(f):
+   # Only allow deliberate reuse of the same master for a different product.
+   if (brief.get('style') and prior.get('master')==brief.get('master',name)
+       and prior.get('app')!=brief['app'] and prior['round'].split('/')[-1]==part
+       and sha(f.parent/'draft.txt')==sha(source)):continue
+   others.append(prior)
  compare_batches(rows,others)
  return base,brief,profile,rows
 def review(name,part):
@@ -49,6 +63,9 @@ def review(name,part):
  emit(base/'scripts.json',rows);emit(base/'regional-form.json',gate.form(rows))
  langs={x['lang']:LANG[x['lang']] for x in rows}
  page=(HERE/'tools/writing.html').read_text().replace('/*DATA*/',json.dumps(dict(round=name+'/'+part,rows=rows,profile=profile,langs=langs),ensure_ascii=False).replace('<','\\u003c'))
+ if brief.get('style'):
+  from html import escape
+  page=page.replace('Haima &nbsp;',escape(brief['app'])+' &nbsp;',1)
  page=page.replace('writing/round-01.txt','draft.txt').replace('All 15 scripts','Batch text').replace('First review',name+' / '+part)
  for ref in ('Studio.html','README.md'):page=page.replace('href="'+ref,'href="../../../../'+ref)
  gate.publish(base,profile,rows,HOME)
@@ -68,7 +85,7 @@ def status(name):
  return dict(counts)
 def main():
  ap=argparse.ArgumentParser();sp=ap.add_subparsers(dest='op',required=True)
- p=sp.add_parser('start');p.add_argument('name');p.add_argument('audience');p.add_argument('objective');p.add_argument('split',nargs='+')
+ p=sp.add_parser('start');p.add_argument('name');p.add_argument('--app',required=True);p.add_argument('audience');p.add_argument('objective');p.add_argument('split',nargs='+')
  sp.add_parser('status').add_argument('name')
  sp.add_parser('compile').add_argument('file',type=Path)
  for op in ['review','choices','native','direct']:
@@ -78,7 +95,7 @@ def main():
  a=ap.parse_args()
  if a.op=='start':
   pairs=[s.split('=') for s in a.split];split={k:int(v) for k,v in pairs};require(len(pairs)==len(split),'Repeated language')
-  return start(a.name,a.audience,a.objective,split)
+  return start(a.name,a.audience,a.objective,split,a.app)
  if a.op=='status':return status(a.name)
  if a.op=='compile':
   from controller import approve_direction

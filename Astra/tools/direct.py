@@ -2,7 +2,7 @@
 import argparse,sys,datetime,shutil
 from memory import *
 import standard as rules
-import casting,continuity
+import casting,continuity,brand
 RUN=HERE/'runs'
 BLOCK={'ta':0xb80,'te':0xc00,'kn':0xc80,'ml':0xd00,'hi':0x900}
 SPEECH={'ta':'Respectful or familiar Tamil. Match both Tamil and Roman readings aloud. Check long vowels and the last verb.',
@@ -23,7 +23,7 @@ def choose(db,kind,key):
  result=dict(r)
  if 'path' in result:result['path']=str(asset_path(result['path']))
  return result
-def allocate(name,app,audience,objective,split,seconds=rules.SECONDS):
+def allocate(name,app,audience,objective,split,seconds=rules.SECONDS,regional=False):
  require(all(present(s) for s in (app,audience,objective)) and 0<seconds<=120,'Check brief')
  db=connect();items=[];uses=Counter()
  for lang,n in split.items():
@@ -39,7 +39,7 @@ def allocate(name,app,audience,objective,split,seconds=rules.SECONDS):
    for r in (l,f):uses[lang,r['id']]+=1;uses[r['family']]+=1
    items.append(dict(id=slot,lang=lang,lesson=l['id'],film=f['id'],outfit='',cues=[],roman='',cta='',**dict.fromkeys(FIELDS,'')))
  require(items,'Empty brief')
- if norm(app) in ('haima','hima'):casting.assign(items,name,root=RUN)
+ if regional or norm(app) in ('haima','hima'):casting.assign(items,name,root=RUN)
  return dict(id=safe(name),app=app,audience=audience,objective=objective,limit=seconds,split=split,mode='planning',items=items)
 def lesson_pack(db,x):
  lang=x['lang'];l=choose(db,'lesson',x['lesson']);f=choose(db,'film',x['film'])
@@ -59,7 +59,7 @@ def make(b):
  counts=Counter(x['lang'] for x in items)
  require(counts==b['split'] and all(type(n)==int and n>0 for n in b['split'].values()),'Count mismatch')
  require(0<b['limit']<=120 and all(present(b[k]) for k in ('app','audience','objective')),'Invalid brief')
- refs=casting.catalog();prefs=casting.preferences();haima=norm(b['app']) in ('haima','hima')
+ refs=casting.catalog();prefs=casting.preferences();haima=b.get('style')==brand.STYLE or norm(b['app']) in ('haima','hima')
  detail=[];seen=defaultdict(list);batchkeys={}
  for x in items:
   p=lesson_pack(db,x);s=x['id'];lang=x['lang']
@@ -92,6 +92,8 @@ def make(b):
   if b.get('stage')=='selected-writing':
    if not (x.get('first_frame') and x.get('beats') and [i for i,t in x['beats'] if present(t)]==[1,2,3] and len(x['beats'])==3):issues.append('Supply the opening frame and one action per spoken cue')
    from writer import valid_selection
+   if b.get('style')==brand.STYLE or 'caption_cues' in x:
+    require(b.get('style')==brand.STYLE and x.get('app')==b['app'] and x['cta']==x['cues'][-1],'Mismatched campaign or invitation')
    if not valid_selection(x):issues.append('Script selection changed')
    if x['cta'] not in x['cues'] or line.count(x['cta'])!=1:issues.append('Check invitation')
   elif not present(x['cta']) or not line.endswith(x['cta']) or line.count(x['cta'])!=1:issues.append('Check ending')
@@ -109,7 +111,7 @@ def make(b):
   if b.get('stage')=='selected-writing':
    p['craft_observation']=read(DATA/'finished-craft.json')[lang]['camera']
    require(x.get('camera')==rules.CAMERA,'Exactly two camera framings required')
-   motion=rules.GUIDE+' '+rules.VOICE+' '+motion
+   motion=rules.GUIDE+' '+(brand.voice(rules.VOICE,b['app']) if b.get('style') else rules.VOICE)+' '+motion
    beat_text=' '.join('Cue '+str(i)+'. '+v for i,v in x.get('beats',[]))
    motion=motion.replace(x['first']+' '+x['change']+' ',beat_text+' ',1) if x['first'] and x['change'] else motion
    if not x.get('beats') or x['first']!=x['beats'][0][1] or x['change']!=' '.join(t for _,t in x['beats'][1:]):issues.append('Cue directions changed')
@@ -174,10 +176,10 @@ def record(path,form):
 def package(path,order):
  active(path)
  b=read(path/'brief.json');d=make(b);decisions=latest(path)
- if norm(b['app']) in ('haima','hima') and b['id'] not in read(HERE/'writing/decisions.json')['withdrawn']:require(b.get('stage')=='selected-writing','Use approved writing and regional QC')
+ if (b.get('style') or norm(b['app']) in ('haima','hima')) and b['id'] not in read(HERE/'writing/decisions.json')['withdrawn']:require(b.get('stage')=='selected-writing','Use approved writing and regional QC')
  require(order['run']==path.name==b['id'] and present(order.get('product_evidence')) and present(order.get('owner_receipt')),'Need current facts and exact owner decision')
  if b.get('stage') in ('regional-rehearsal','selected-writing'):
-  require(order.get('campaign_spelling')=='Haima' and order.get('store_display')=='Hima' and present(order.get('brand_confirmation')),'Resolve store and campaign naming before handoff')
+  require(order.get('campaign_spelling')==b['app'] and order.get('store_display')==(b['app'] if b.get('style') else 'Hima') and present(order.get('brand_confirmation')),'Resolve store and campaign naming before handoff')
  selected=order['versions'];require(selected and set(selected)<={p['id'] for p in d},'Check IDs')
  if 'stills' in order:continuity.verify_files(RUN,order)
  result=[]
@@ -188,7 +190,7 @@ def package(path,order):
   item={k:p[k] for k in ('id','version','still','edit','words')}
   if 'stills' in order:
    proof=order['stills'][p['id']]
-   if norm(b['app']) in ('haima','hima'):rules.check_portrait(proof)
+   if b.get('style') or norm(b['app']) in ('haima','hima'):rules.check_portrait(proof)
    require(proof['version']==p['version'] and present(proof['reviewer']) and present(proof['visible_detail']) and all(proof.get(k) is True for k in ('adult','distinct','fit','light','face_readable','scene','continuity','rights','optical_detail','hands_and_teeth','fabric_edges','light_consistent')),'Incomplete visual check')
    require(sha(Path(proof['file']))==proof['sha256'],'Changed still')
    require(present(proof.get('comparison')) and proof.get('compared_to_roster') is True,'Compare the actual stills and record the differences')

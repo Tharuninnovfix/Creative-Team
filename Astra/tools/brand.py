@@ -1,0 +1,59 @@
+"""One order, one literal display name. No shared mutable campaign settings."""
+import re
+import unicodedata
+
+SLOT = '[APP]'
+STYLE = 'regional-commercial-v1'
+
+
+def name(value):
+    if not isinstance(value, str) or not 1 <= len(value) <= 60 or value != value.strip():
+        raise ValueError('Supply the campaign app name, up to 60 characters.')
+    if not any(c.isalpha() for c in value) or any(
+        unicodedata.category(c)[0] not in 'LMN' and c not in " .&+'’-_" for c in value
+    ):
+        raise ValueError('Use a display name without markup or control characters.')
+    return value
+
+
+def render(lines, app):
+    """Replace only the final marker. Do not normalize, translate or trim dialogue."""
+    app = name(app)
+    if len(lines) != 3 or any(not s.strip() or s.strip() != s or
+                              any(c in s for c in '\r\n{}\\|<>') for s in lines):
+        raise ValueError('Use three clean phrases, one per beat.')
+    if [s.count(SLOT) for s in lines] != [0, 0, 1]:
+        raise ValueError('Use [APP] exactly once, in the final invitation only.')
+    if any('[' in s.replace(SLOT,'') or ']' in s.replace(SLOT,'') for s in lines):
+        raise ValueError('Resolve other placeholders first.')
+    if re.search(r'(?<!\w)' + re.escape(app) + r'(?!\w)', ' '.join(lines).replace(SLOT,' '), re.I):
+        raise ValueError('The campaign name belongs only in the closing slot.')
+    return [*lines[:2], lines[-1].replace(SLOT, app)]
+
+
+def resolve(parts, reading, app):
+    roman = reading.split('|')
+    if any(any(c.isalpha() and 'LATIN' not in unicodedata.name(c, '') for c in s) for s in roman):
+        raise ValueError('Transliterate every phrase into Latin letters.')
+    return render(parts, app), render(roman, app)
+
+
+def voice(text, app):
+    return text.replace('on Haima.', 'on ' + name(app) + '.')
+
+
+def brief_for(plan, app):
+    from copy import deepcopy
+    plan = deepcopy(plan)
+    for field in ('voice', 'closing'):
+        plan['production_controls'][field] = voice(plan['production_controls'][field], app)
+    plan['production_controls']['captions'] = 'Use the reviewed Roman reading aligned to the three spoken beats.'
+    for i, card in enumerate(plan['scripts']):
+        card['closing_task'] = 'Give the listener one reason to respond. Put [APP] once in the third beat only.'
+        card['writing'] = dict(
+            guide='SKILL.md', app=app, hook='Start mid-conversation with one specific detail.',
+            move=('a playful challenge', 'an unexpected reply', 'a familiar habit',
+                  'a quiet admission', 'a returned compliment')[i % 5],
+            payoff='Let the listener do something specific. Stop after the invitation.',
+            reading='Write the same three beats in Latin letters separated by |. Preserve [APP].')
+    return plan

@@ -19,6 +19,7 @@ def render(path,key,folder):
  timing=read(path/'timing.json')[key] if (path/'timing.json').exists() else {}
  phrases=timing.get('phrases',req['cues'])
  require(rules.tokens(' '.join(phrases))==rules.tokens(x['words']),'Caption wording changed')
+ if 'caption_cues' in x:require(phrases==req['cues'],'Use reviewed phrase boundaries for Roman captions')
  times=timing.get('times') or captions.estimate(ff(),source,phrases,0,req['params']['duration'])
  import continuous
  folder.mkdir(exist_ok=True);out=folder/key;movie=out/(LANG[x['lang']]+'.mp4')
@@ -29,7 +30,7 @@ def render(path,key,folder):
  probe=subprocess.run([ff(),'-hide_banner','-i',str(source),'-frames:v','1','-f','null','-'],capture_output=True,check=True)
  require(f'{width}x{width*16//9}' in probe.stderr.decode(errors='replace'),'Source resolution differs from the quote')
  picture=(plan or {}).get('picture',{})
- evidence=continuous.make(ff(),source,movie,dict(lang=x['lang'],cues=phrases,emphasis=timing.get('emphasis')),times,timing.get('turn',times[1][0]),0,req['params']['duration'],width,plan and plan['keep'],picture=picture)
+ evidence=continuous.make(ff(),source,movie,dict(x,cues=phrases,emphasis=timing.get('emphasis')),times,timing.get('turn',times[1][0]),0,req['params']['duration'],width,plan and plan['keep'],picture=picture)
  evidence['picture']=picture
  evidence.update(source=sha(source),job=job['job_id'],image_job=image['job_id'],version=x['version'],audio=audio_hash(movie),camera=rules.CAMERA,cut=evidence['cut_seconds'],phrases=phrases,output=movie.name,sha256=sha(movie),state='Private QC edit only. Speech holds retained.')
  emit(out/'evidence.json',evidence)

@@ -1,6 +1,6 @@
 """Script-first study, drafting checks and version-bound feedback. No media calls."""
 from memory import *
-import brain,standard
+import brain,standard,brand as campaign
 import argparse,statistics,datetime
 HOME=HERE/'writing'
 VERS='round-01'
@@ -48,7 +48,7 @@ def feedback(folder=HOME):
  for f in sorted((folder/'feedback').glob('*.json')):
   for v in read(f)['choices']:latest[v['version']]=v
  return latest
-def build(source=HOME/'round-01.txt',round_id=VERS,context=None):
+def build(source=HOME/'round-01.txt',round_id=VERS,context=None,app=None):
  profile,refs=fit();catalog=profile['moves'];db=connect();out=[];log=feedback()
  blocked=set()
  for run in read(HOME/'decisions.json')['withdrawn']:
@@ -59,7 +59,10 @@ def build(source=HOME/'round-01.txt',round_id=VERS,context=None):
   key,src,title,*parts=raw.split('|');lang=key[:2].lower();ids=src.split()
   check(len(parts)==3 and len(ids)==2 and ids[0]!=ids[1] and all(catalog[v]['lang']==lang for v in ids),'Use two distinct regional observations')
   check(all(x.strip() for x in [*parts,roman,title]),'Incomplete draft')
-  whole=' '.join(parts);callpart=next((i for i,q in enumerate(parts) if TERMS[lang][0] in q),2);cta=parts[callpart];core=' '.join(q for i,q in enumerate(parts) if i!=callpart);problems=[]
+  if app:
+   parts,reading=campaign.resolve(parts,roman,app)
+   roman=' | '.join(reading)
+  whole=' '.join(parts);callpart=2 if app else next((i for i,q in enumerate(parts) if TERMS[lang][0] in q),2);cta=parts[callpart];core=' '.join(q for i,q in enumerate(parts) if i!=callpart);problems=[]
   spoken=standard.tokens(whole)
   if parts[0].startswith(('…','...','[','(')) or not standard.tokens(parts[0]):problems.append('Open on meaningful speech without stage directions')
   if any(a==b for a,b in zip(spoken,spoken[1:])):problems.append('Review adjacent repeat. Preserve intentional regional expressions.')
@@ -67,7 +70,8 @@ def build(source=HOME/'round-01.txt',round_id=VERS,context=None):
    if older['lang']==lang and older['decision'] in ('reject','revise') and norm(older['text'])==norm(whole):problems.append('Previously declined wording')
   if norm(whole) in blocked:problems.append('Withdrawn copy')
   brand,call=TERMS[lang]
-  if whole.count(brand)!=1 or whole.count(call)>1:problems.append('Check brand or repeated action')
+  if app:brand=app
+  if (not app and whole.count(brand)!=1) or whole.count(call)>1:problems.append('Check brand or repeated action')
   if any(not any(BLOCKS[lang]<=ord(c)<BLOCKS[lang]+128 for c in s) for s in parts) or any(lo<=ord(c)<lo+128 for k,lo in BLOCKS.items() if k!=lang for c in whole):problems.append('Language mismatch')
   for earlier in out:
    check(key!=earlier['id'] and title!=earlier['title'],'Repeated ID or idea')
@@ -81,7 +85,7 @@ def build(source=HOME/'round-01.txt',round_id=VERS,context=None):
    scores.extend(hit)
    if any(r['exact'] or r['coverage']>=.65 or r['similarity']>=.55 for r in hit):problems.append('Review existing wording')
   overlap=[]
-  for typ,txt in [('native',core),('native',whole),('roman',roman)]:
+  for typ,txt in [('native',core),('native',whole),('roman',roman.replace(' | ',' '))]:
    gs=grams(txt)
    best=max((len(gs&gram)/max(1,len(gs)),k) for k,rep,gram in refs[lang] if rep==typ)
    overlap.append(best)
@@ -93,6 +97,7 @@ def build(source=HOME/'round-01.txt',round_id=VERS,context=None):
   pace+=' · Speak the hook at once. Link the next thought without a waiting beat. End on one relaxed invitation. Cut setup words if the ending feels squeezed.'
   version=fingerprint([round_id,context,key,title,ids,parts,roman])
   out.append(dict(round=round_id,context=context,id=key,lang=lang,title=title,parts=parts,callpart=callpart,roman=roman,source=ids,version=version,flags=sorted(set(problems)),words=len(whole.split()),pacing=pace,ugc_median=targets['ugc_words_quartiles'][1],status=log.get(version,{}).get('decision','pending'),closest=max(scores,key=lambda x:x['similarity'],default={}),variant_coverage=round(max(overlap)[0],3)))
+  if app:out[-1].update(app=app,caption_cues=reading)
  return profile,out
 def record(doc,rows,folder=HOME):
  check(rows and doc.get('round')==rows[0]['round'] and doc.get('reviewer','').strip() and doc.get('choices'),'Reviewer and decisions required')
@@ -129,15 +134,29 @@ def prepare(name,keys,folder=HOME,rows=None,brief=None):
   check(not x['flags'] and decisions.get(key,{}).get('decision')=='keep','Select the exact writing first')
   check(qc.get(key,{}).get('decision')=='pass','Pass regional QC before casting')
   gate.validate(qc[key],x)
-  check(all(norm(qc[key]['event'])!=norm(old['event']) for v,old in qc.items() if v!=key and old['decision']=='pass' and (old['id']!=x['id'] or old.get('round')!=x['round'])),'Repeated approved situation')
+  def reuse_of_master(v):
+   if not x.get('master') or v not in decisions:return False
+   a=decisions[v]
+   if '/' not in a['round'] or a['id']!=x['id']:return False
+   first,part=a['round'].split('/')
+   base=folder/'requests'/first
+   prev=read(base/'request.json')
+   return (prev.get('master',first)==x['master'] and prev['app']!=x['app']
+           and fingerprint(prev)==a['context'] and source_current(a,dict(cues=qc[v]['parts'],roman=qc[v]['roman'],app=prev['app'],caption_cues=qc[v]['roman'].split(' | ')),folder)
+           and (base/part/'draft.txt').read_bytes()==(folder/'requests'/x['round']/'draft.txt').read_bytes())
+  check(all(norm(qc[key]['event'])!=norm(old['event']) for v,old in qc.items() if v!=key and old['decision']=='pass' and not reuse_of_master(v) and (old['id']!=x['id'] or old.get('round')!=x['round'])),'Repeated approved situation')
  brief=brief or dict(audience='Adult listeners',objective='Invite a one-to-one video conversation',limit=standard.SECONDS)
- b=allocate(safe(name),'Haima',brief['audience'],brief['objective'],dict(Counter(x['lang'] for x in scripts)),brief['limit'])
+ custom=brief.get('style')==campaign.STYLE
+ if custom:check(all(row.get('app')==brief['app'] for row in scripts),'Different campaign')
+ b=allocate(safe(name),brief['app'] if custom else 'Haima',brief['audience'],brief['objective'],dict(Counter(x['lang'] for x in scripts)),brief['limit'],regional=custom)
+ if custom:b['style']=campaign.STYLE
  b['stage']='selected-writing';b['mode']='Direction pending'
  grouped=defaultdict(list)
  for row in scripts:grouped[row['lang']].append(row)
  for x in b['items']:
   row=grouped[x['lang']].pop(0);q=qc[row['version']]
   x.update(writing_id=row['id'],writing_version=row['version'],lesson=row['source'][0],family=row['title'],cues=row['parts'],roman=row['roman'],cta=row['parts'][row['callpart']],regional=q,listener=q['listener'],reason=q['reason'],event=q['event'],voice=q['delivery'],critical=q['pronunciation'])
+  if custom:x.update(app=b['app'],caption_cues=row['caption_cues'])
   notes={k:v for k,*v in manual('acting.tsv')}
   frame,*actions=notes[row['id']] if row['round']==VERS and row['version'] in read(DATA/'acting-versions.json') else ['','','','']
   if frame:
@@ -160,6 +179,11 @@ def source_current(choice,x,folder):
  matches=[(s,r) for s,r in zip(lines[::2],lines[1::2]) if s.split('|')[0]==choice['id']]
  if len(matches)!=1:return False
  s,r=matches[0];k,ids,title,*parts=s.split('|')
+ if 'app' in x or 'caption_cues' in x or (round_id!=VERS and read(root/'request.json').get('style')):
+  if round_id==VERS or read(root/'request.json')['app']!=x.get('app'):return False
+  parts,reading=campaign.resolve(parts,r,x['app'])
+  if x.get('caption_cues')!=reading:return False
+  r=' | '.join(reading)
  return ids.split()==choice['source'] and title==choice['title'] and parts==x['cues'] and r==x['roman']
 def valid_selection(x,folder=None):
  import gate

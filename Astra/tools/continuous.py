@@ -75,7 +75,7 @@ def make(exe,raw,output,x,times,turn,start,end,width,manually_kept=None,extra=()
  check(all(remap(keep,b)-remap(keep,a)>.08 for a,b in times),'Missing spoken cue')
  dest=output.parent;dest.mkdir(parents=True,exist_ok=False)
  (dest/'speech.ass').write_text(subtitles(x,intervals,edges[-1]))
- (dest/'speech.srt').write_text(captions.srt(x['cues'],intervals))
+ (dest/'speech.srt').write_text(captions.srt(x.get('caption_cues',x['cues']),intervals))
  n=len(keep);g=[f'[0:v]fps={FPS},setpts=PTS-STARTPTS,split={n}'+''.join(f'[v{i}]' for i in range(n)),f'[0:a]aresample=48000,asetpts=PTS-STARTPTS,asplit={n}'+''.join(f'[a{i}]' for i in range(n))]
  for i,(a,b) in enumerate(keep):
   g.extend([f'[v{i}]trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS[vv{i}]',f'[a{i}]atrim=start_sample={a*2000}:end_sample={b*2000},asetpts=PTS-STARTPTS,afade=in:d=0.003,afade=out:st={(b-a)/FPS-.004}:d=0.004[aa{i}]'])
@@ -84,7 +84,7 @@ def make(exe,raw,output,x,times,turn,start,end,width,manually_kept=None,extra=()
  first=round(cut*FPS)
  z=f"1+0.125*(1-pow(1-clip((in-{first}+1)/4,0,1),3))"
  g.append(f"[pic]fps={FPS},{picture_filters(picture)}scale={width}:{h}:flags=lanczos,setsar=1,zoompan=z='{z}':x='iw/2-iw/zoom/2':y='(ih-ih/zoom)*0.30':d=1:fps={FPS}:s={width}x{h},setsar=1,split=2[clean][base]")
- g.append('[base]subtitles=speech.ass:shaping=complex[final]')
+ g.append('[base]ass=speech.ass:shaping=complex[final]')
  # Compare decoded delivery frames to the same picture without subtitles. Include frame zero.
  frames=[0]+[int((a+b)/2*FPS) for a,b in intervals]
  select="select='"+'+'.join(f'eq(n,{i})' for i in frames)+"',scale=360:640,format=gray"
@@ -92,13 +92,13 @@ def make(exe,raw,output,x,times,turn,start,end,width,manually_kept=None,extra=()
  with tempfile.TemporaryDirectory() as td:
   ref=Path(td)/'blank.gray'
   run(['-ss',start,'-i',raw.resolve(),'-filter_complex_threads','3','-filter_complex',';'.join(g),'-map','[final]','-map','[audio]','-c:v','libx264','-crf','15','-preset','fast','-threads','4','-pix_fmt','yuv420p','-movflags','+faststart','-c:a','aac','-b:a','192k',output.resolve(),'-map','[proof]','-fps_mode','passthrough','-f','rawvideo',ref],dest)
-  proof=pixel_check(exe,output,select,ref.read_bytes(),frames)
+  proof=pixel_check(exe,output,select,ref.read_bytes(),frames,x['lang'] if 'caption_cues' in x else None)
  gaps=silences(exe,output,0,duration,.10)
  check(not gaps,'Late hook or remaining pause above 210 ms. Listen and recut. '+str(gaps))
  analysis=continuity(exe,output)
  check(analysis['first_ms']<=100 and analysis['longest_low_ms']<=210 and analysis['tail_ms']<=210,'Recheck low-level audio and edit boundaries '+str(analysis))
  return dict(zoom=dict(frame=first,frames=4,factor=1.125),duration_review='short' if duration<7 else 'target',energy=analysis,kept_frames=keep,source_fps_normalized=FPS,seconds=round(duration,5),cut_seconds=round(cut,5),times=intervals,caption_pixels=proof,quiet_over_210ms=gaps,repeat_cuts=list(extra))
-def pixel_check(exe,output,select,ref,frames):
+def pixel_check(exe,output,select,ref,frames,style=None):
  real=subprocess.run([exe,'-v','error','-i',str(output),'-vf',select,'-fps_mode','passthrough','-f','rawvideo','-'],capture_output=True,check=True).stdout
  size=360*640;check(len(real)==len(ref)==size*len(frames),'Missing caption check frames')
  rgb=subprocess.run([exe,'-v','error','-i',str(output),'-vf',select.replace('format=gray','format=rgb24'),'-fps_mode','passthrough','-f','rawvideo','-'],capture_output=True,check=True).stdout
@@ -111,7 +111,16 @@ def pixel_check(exe,output,select,ref,frames):
   pink=sum(1 for j in range(lo,hi) if rgb[3*j]>165 and rgb[3*j]-rgb[3*j+1]>54 and rgb[3*j+2]-rgb[3*j+1]>19 and abs(real[j]-ref[j])>12)
   bright=white+sum(1 for j in range(lo,hi) if real[j]<=180 and rgb[3*j]>165 and rgb[3*j]-rgb[3*j+1]>54 and rgb[3*j+2]-rgb[3*j+1]>19 and real[j]-ref[j]>48)
   check(bright+outline>120 and max(bright,outline)>75,'Missing burned caption at frame '+str(frame))
-  check(pink>=6,'Missing pink caption highlight at frame '+str(frame))
-  result.append(dict(frame=frame,bright=bright,dark=outline,pink=pink))
+  if style in ('kn','ml'):
+   # Verify the requested mint / teal accent against the uncaptioned control.
+   from commercial import COLORS
+   target=bytes.fromhex(COLORS[style])
+   accent=sum(1 for j in range(lo,hi) if abs(real[j]-ref[j])>12 and
+              all(abs(rgb[3*j+k]-target[k])<48 for k in range(3)))
+   check(accent>=6,'Missing regional accent at frame '+str(frame))
+  else:
+   accent=pink
+   check(pink>=6,'Missing pink caption highlight at frame '+str(frame))
+  result.append(dict(frame=frame,bright=bright,dark=outline,pink=pink,accent=accent))
  return result
 

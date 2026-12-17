@@ -65,7 +65,7 @@ def check(b,root):
  seen=set()
  for x in b['items']:
   if 'casting' not in x:
-   if norm(b['app']) in ('haima','hima'):raise ValueError('Assign an original presenter after the regional read')
+   if b.get('style') or norm(b['app']) in ('haima','hima'):raise ValueError('Assign an original presenter after the regional read')
    continue
   c=x['casting'];o=c['origin']
   if o==b['id'] and not any(n==o and r['id']==x['id'] for n,r in past):

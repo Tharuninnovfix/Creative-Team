@@ -35,7 +35,7 @@ def submit(doc,rows,folder):
   for q in add.values():f.write(json.dumps(q,ensure_ascii=False)+'\n')
 def compile_run(b):
  import direct as d
- require(b['stage']=='selected-writing' and b['limit']==standard.SECONDS and norm(b['app'])=='haima','Check scope')
+ require(b['stage']=='selected-writing' and b['limit']==standard.SECONDS and (norm(b['app'])=='haima' or (b.get('style') and all(x.get('app')==b['app'] for x in b['items']))),'Check scope')
  cards=d.make(b)
  require(all(not x['issues'] for x in cards),str([(x['id'],x['issues']) for x in cards if x['issues']]))
  path=d.create(b)
@@ -44,12 +44,15 @@ def compile_run(b):
   q=x['regional']
   reviews.append(dict(q,id=x['id'],version=c['version'],writing_version=q['version']))
  d.record(path,dict(run=b['id'],reviews=reviews))
- emit(path/'order-form.json',dict(run=b['id'],versions={x['id']:x['version'] for x in cards},product_evidence='',owner_receipt='',campaign_spelling='Haima',store_display='Hima',brand_confirmation=''))
+ emit(path/'order-form.json',dict(run=b['id'],versions={x['id']:x['version'] for x in cards},product_evidence='',owner_receipt='',campaign_spelling=b['app'],store_display=b['app'] if b.get('style') else 'Hima',brand_confirmation=''))
  return path
 def publish(base,profile,rows,home):
  log=latest(home)
  snapshot=[dict(x,native=log.get(x['version'],{}).get('decision','pending')) for x in rows]
  data=dict(rows=snapshot,form=form(rows),profile=profile,langs=LANG,test=(HERE/'production-test.json').exists())
  page=(HERE/'tools/production.html').read_text().replace('/*DATA*/',json.dumps(data,ensure_ascii=False).replace('<','\\u003c'))
+ if rows and rows[0].get('app'):
+  from html import escape
+  page=page.replace('Haima</b>',escape(rows[0]['app'])+'</b>',1).replace('free local native captions','timed Roman captions')
  if base!=HERE:page=page.replace('href="README.md"','href="../../../../README.md"')
  (base/'Production.html').write_text(page)

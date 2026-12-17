@@ -64,7 +64,7 @@ def receive(path,key,kind,receipt):
  order=p['packet']['order']
  if kind=='image':
   proof=dict(file=str(raw),sha256=a['sha256'],version=a['version'],reviewer='',visible_detail='',comparison='',**dict.fromkeys('compared_to_roster adult distinct fit light face_readable scene continuity rights optical_detail hands_and_teeth fabric_edges light_consistent'.split(),False))
-  if norm(read(path/'brief.json')['app']) in ('haima','hima'):
+  if read(path/'brief.json').get('style') or norm(read(path/'brief.json')['app']) in ('haima','hima'):
    proof.update(dict.fromkeys(rules.PORTRAIT_CHECKS,False))
   doc=dict(order,versions={key:a['version']},stills={key:proof})
   d.continuity.verify_files(path.parent,doc)
@@ -97,7 +97,7 @@ def playback(path,key,attempt):
  cut=path/(key+'-'+safe(attempt));ev=read(cut/'evidence.json');s=ev['input'];r=read(cut/'playback.json')
  specialist=None
  brief=read(path/'brief.json')
- if 'agents' in brief or norm(brief['app']) in ('haima','hima'):
+ if 'agents' in brief or brief.get('style') or norm(brief['app']) in ('haima','hima'):
   from controller import check_screen
   specialist=check_screen(cut,ev)
  source(path,key,s);require(s['attempt']==attempt,'Wrong edit attempt')
