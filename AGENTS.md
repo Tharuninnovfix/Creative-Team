@@ -2,7 +2,7 @@
 
 ## Current campaign writing and caption skills
 
-Use [SKILL.md](SKILL.md) for the two creative tasks of writing dialogue and styling captions. Read the active request, handoff.json and the assigned plan. The operator supplies the campaign name once. Use the same name in the last spoken beat, Roman closing cue, motion direction and pronunciation check. Historical product names are examples. Use the reviewed three-part native transcript to verify speech and the three corresponding Roman phrases to verify visible captions. Treat archived product-specific and native caption instructions as historical for this order. Preserve the original source material and exact decisions for earlier versions. The controller, independent reviewers, director, dashboard auditor, editing process and approval rules remain in effect.
+Use [SKILL.md](SKILL.md) for the two creative tasks of writing dialogue and styling captions. Read the active request, handoff.json and the assigned plan. The operator supplies the campaign name once. For Haima or HIMA, use Haima (HIGH-maa) in speech, direction and pronunciation checks. Show HIMA in Roman captions across all five languages. Other apps retain their spelling. Keep highlights on the text only, without backgrounds, bars or lines. Historical product names are examples. Use the reviewed three-part native transcript to verify speech and the three corresponding Roman phrases to verify visible captions. Treat archived product-specific and native caption instructions as historical for this order. Preserve the original source material and exact decisions for earlier versions. The controller, independent reviewers, director, dashboard auditor, editing process and approval rules remain in effect.
 
 ## Starting a transferred checkout
 

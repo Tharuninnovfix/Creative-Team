@@ -25,13 +25,15 @@ To keep a script and change its closing name, keep the master in the same conver
 
 ## Five caption styles
 
+For Haima or HIMA orders, the speaker says **Haima** (HIGH-maa) and the closing caption shows **HIMA** in every language. The handoff records the spoken name in `app` and the display name in `caption_app`. Use outlined text and word highlights only. No background boxes, bars or underlines appear at any point.
+
 | Language | Code | On screen |
 | --- | --- | --- |
 | Telugu | TE | Tenglish with an outlined pink keyword |
-| Tamil | TA | Tanglish with a pink opening bar and moving emphasis |
-| Kannada | KN | Roman Kannada with a mint accent on charcoal |
-| Malayalam | ML | Roman Malayalam with teal emphasis on cream |
-| Hindi | HI | Hinglish with an italic face and pink underline |
+| Tamil | TA | Tanglish with moving pink emphasis |
+| Kannada | KN | Roman Kannada with mint word highlights |
+| Malayalam | ML | Roman Malayalam with teal word highlights |
+| Hindi | HI | Hinglish with italic text and pink word highlights |
 
 The [caption renderer](Astra/tools/commercial.py) uses the three reviewed Roman phrases. Measured speech determines phrase boundaries. Word emphasis within a phrase is approximate. The native script remains available for pronunciation checks. The closing caption carries the invitation once.
 

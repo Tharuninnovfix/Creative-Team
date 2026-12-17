@@ -24,17 +24,19 @@ Use this guide for new campaign copy and captions. The app comes from the curren
 
 ## Language and captions
 
+Use outlined white text with the regional word highlights throughout, including the invitation. No background boxes, decorative bars or underlines.
+
 Write the speech in the local language, then transliterate the same three phrases into Latin letters. Keep natural English loanwords. The Roman line should sound like the spoken line when read aloud. Do not translate it into English.
 
 | Speech | Read aloud | Caption style |
 | --- | --- | --- |
 | Telugu | Everyday conversational Telugu. Keep nuvvu or meeru consistent. | Tenglish · outlined white with a pink keyword |
-| Tamil | Use conversational endings and preserve long vowels. | Tanglish · moving pink emphasis and opening bar |
-| Kannada | Keep address, verb endings and spoken contractions together. | Roman Kannada · mint emphasis on charcoal |
-| Malayalam | Preserve connected sounds and give the last syllable room. | Roman Malayalam · teal emphasis on cream |
-| Hindi | Keep tum or aap consistent and check the speaker's agreement. | Hinglish · italic white with pink emphasis and underline |
+| Tamil | Use conversational endings and preserve long vowels. | Tanglish · moving pink emphasis |
+| Kannada | Keep address, verb endings and spoken contractions together. | Roman Kannada · mint emphasis |
+| Malayalam | Preserve connected sounds and give the last syllable room. | Roman Malayalam · teal emphasis |
+| Hindi | Keep tum or aap consistent and check the speaker's agreement. | Hinglish · italic white with pink emphasis |
 
-Use the exact app spelling in both lines. For a difficult pronunciation, give a separate pronunciation note for the reviewer. Keep it out of the spoken copy.
+For Haima or HIMA, say **Haima** (HIGH-maa) in all five languages and write **HIMA** in captions. Separate the display name from local particles, as in **HIMA lo**. Use the supplied spelling in both lines for other apps. For a difficult pronunciation, give a separate pronunciation note for the reviewer. Keep it out of the spoken copy.
 
 ## Review each script
 
