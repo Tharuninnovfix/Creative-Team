@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Regional Ad Studio · Video Review</title>
+<title>Creative Team · Video Review</title>
 <style>
 *{box-sizing:border-box}body{background:#f6f7f6;margin:0;color:#172626;font:14px/1.42 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select,input{font:inherit;color:inherit;cursor:pointer;border:1px solid #d7dedc;border-radius:10px;padding:10px 14px;background:#fff}button{font-weight:600}button:hover{border-color:#287563}button:disabled{cursor:default;opacity:.48}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #65b5a4}button[hidden],[hidden]{display:none!important}
 header,.line,.pair,nav,.decision,form{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.line,header{justify-content:space-between}header{background:#fff;border-bottom:1px solid #e0e6e4;padding:15px 4vw;position:sticky;top:0;z-index:3}.brand{font-size:19px;font-weight:700;letter-spacing:-.6px}.brand i{display:grid;place-items:center;width:33px;height:33px;font:italic 700 21px Georgia;background:#153f37;color:#fff;border-radius:11px}
@@ -49,7 +49,7 @@ h1{font-size:clamp(31px,3vw,44px);font-weight:730;letter-spacing:-1.8px;line-hei
 @media(max-width:360px){#grid{grid-template-columns:1fr}}
 </style></head>
 <body><header>
-<div class="brand pair"><svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="hp" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5999"/><stop offset="1" stop-color="#bd0869"/></linearGradient></defs><rect x="2" y="4" width="37" height="35" rx="11" fill="url(#hp)" transform="rotate(-8 20 20)"/><path d="M13 13v16M28 13v16" stroke="white" stroke-width="3.4" stroke-linecap="round"/><path d="M18 15.6v11l8-5.6Z" fill="white"/></svg><b>Regional</b> Ad Studio</div>
+<div class="brand pair"><svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="hp" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5999"/><stop offset="1" stop-color="#bd0869"/></linearGradient></defs><rect x="2" y="4" width="37" height="35" rx="11" fill="url(#hp)" transform="rotate(-8 20 20)"/><path d="M13 13v16M28 13v16" stroke="white" stroke-width="3.4" stroke-linecap="round"/><path d="M18 15.6v11l8-5.6Z" fill="white"/></svg><b>Creative</b> Team</div>
 <div class="mode"><button id="now" class="selected"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8l6 4-6 4z"/></svg>Video Review</button>
 <button id="past"><svg viewBox="0 0 24 24"><path d="M3 11A9 9 0 1 1 5 18M3 5v6h6m3-4v5l4 2"/></svg>History</button></div>
 <div class="pair account"><small id="message" role="status"></small><span class="avatar" title="Private workspace">H</span></div></header>
@@ -58,7 +58,7 @@ h1{font-size:clamp(31px,3vw,44px);font-weight:730;letter-spacing:-1.8px;line-hei
 <div class="line bar"><nav id="languages" aria-label="Language"></nav>
 <select id="filter" aria-label="Decision"><option value="">All decisions</option><option value="pending">Pending</option><option value="approve">Approved</option><option value="reject">Rejected</option></select></div>
 <div id="grid"></div></div>
-<div id="history" hidden><div class="line mast"><div><div class="eyebrow">REGIONAL AD STUDIO</div><h1>Studio history</h1><p>Original videos, review decisions and verified Drive deliveries</p></div></div><div id="reports"></div></div></main>
+<div id="history" hidden><div class="line mast"><div><div class="eyebrow">CREATIVE TEAM</div><h1>Studio history</h1><p>Original videos, review decisions and verified Drive deliveries</p></div></div><div id="reports"></div></div></main>
 <dialog id="dialog"><h2 id="heading">Send approved videos</h2><p id="summary"></p>
 <form id="send"><label for="folder">Google Drive folder link</label><input id="folder" type="url" placeholder="https://drive.google.com/drive/folders/…" required autocomplete="off">
 <p id="route" class="muted"></p><div id="warning" class="bad" role="alert"></div><div class="line"><button type="button" id="cancel">Back</button><button class="primary" id="submit">Submit</button></div></form></dialog>
