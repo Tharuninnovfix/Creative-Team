@@ -6,11 +6,31 @@
 
 ## Optional Creativity Team reporting on a Mac
 
-A clone alone sends nothing. For a team installation, use Python 3.10+ and run `python3 team_sync.py pair` in Terminal at the checkout root **before creating a new batch**. Paste your own private device invitation at the hidden prompt, verify the destination and type PAIR. Never put a code in ChatGPT, a commit or a shared channel. Ask the owner to approve your device. A local test invitation only works on the owner's Mac.
+A clone alone sends nothing. **Already paired?** [Update this Mac](#update-an-already-paired-mac) without using another invitation.
+
+For a new team installation, use Python 3.10+ and run `python3 team_sync.py pair` in Terminal at the checkout root **before creating a new batch**. Paste your own private device invitation at the hidden prompt, verify the destination and type PAIR. For hosted reporting, you can also type `YES` to share the last check time and sync status with the two managers. Never put a code in ChatGPT, a commit or a shared channel. Ask the owner to approve your device. A local test invitation only works on the owner's Mac.
 
 After approval, use this checkout for Astra jobs. Keep the run's brief, provider receipts (including actual payment credits), images, videos and edits together under a new `Astra/runs/<batch>` directory. Files saved outside that batch are excluded. Each new batch is reported automatically to management while you are signed in. The reporter skips pre-existing batches. It sends the generated files, job IDs, app, language, model, timestamps, status and recorded charges. It does not read chat history. Estimates are not charges.
 
-Use `python3 team_sync.py status` to check reporting, `python3 team_sync.py sync` to retry and `python3 team_sync.py stop` to stop this Mac's LaunchAgent. Unsent files must remain available until the server confirms them. Keep this checkout in place. Re-pair to change the checkout or installed reporter version. Ask the owner to revoke a disconnected device. The reporting key cannot open the management dashboard.
+Use `python3 team_sync.py status` to check reporting, `python3 team_sync.py sync` to retry and `python3 team_sync.py stop` to stop this Mac's LaunchAgent. Unsent files must remain available until the server confirms them. Keep this checkout in place. If the checkout was moved, restore its original location before repairing. A Git pull alone leaves the installed reporter unchanged. Ask the owner to revoke a disconnected device. The reporting key cannot open the management dashboard.
+
+### Update an already paired Mac
+
+On an approved Mac using hosted reporting, open Terminal in the **same Creative-Team folder your automation chat uses**. Run these commands one at a time. Stop if either fails.
+
+```sh
+git pull --ff-only
+python3 team_sync.py repair
+```
+
+Check the displayed folder. If it differs, stop and contact the owner. If it matches and you agree to share the last check time and sync status with management, type `REPAIR`. This refreshes the background copy and retries eligible unsent reports. It keeps your pairing, upload history and original exclusions. No new generation is needed. Do not stop or pair again for an update.
+
+After a minute run `python3 team_sync.py status`. Check for **Background service: loaded** and **Worker: up to date**, then read the status. If you need help, share only the Background service and Status lines. Never send a device code, local path, configuration file or screenshot containing private data. A successful check-in is separate from a job upload.
+
+- **no_batches** means the paired folder contains no eligible new run. Check which checkout your automation chat is using.
+- **missing_receipts** means a run has no recognized provider records. Preserve the real Astra `media/<slot>/<image or video>/job.json` and `asset.json` or the controller's `image/` and `video/` receipt files. Keep the actual job IDs. An exported MP4 or Slack ZIP alone does not prove the generation or its charges.
+- **missing_media** means the completed job could be reported but the local PNG, JPEG or MP4 could not. Keep the actual file inside the run and check folder permissions.
+- **permission**, **folder** or **network** means check the original project location, access or connection. Do not disable TLS or share credentials. On a blocked or failed check ask the owner for help.
 
 ## Start in ChatGPT
 
