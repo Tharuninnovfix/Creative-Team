@@ -57,13 +57,13 @@ def test(root):
   order.update(product_evidence='fixture',owner_receipt='fixture',brand_confirmation='fixture')
   fails(lambda:y.preflight(path,key,order,'video'))
   raw=root/'tone.mp4';png=root/'test.png'
-  finish.run(['-f','lavfi','-i','color=c=navy:s=360x640:r=24:d=8','-f','lavfi','-i','sine=frequency=500:duration=8','-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac',raw])
+  finish.run(['-f','lavfi','-i','color=c=navy:s=360x640:r=24:d=10','-f','lavfi','-i','sine=frequency=500:duration=10','-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac',raw])
   finish.run(['-i',raw,'-frames:v','1',png])
   fails(lambda:y.preflight(path,key,order,'image','auto'))
   def media(kind,order,src):
    quote=read(y.preflight(path,key,order,kind));params=quote['packet']['params']
    if kind=='video':
-    assert params['medias']==[dict(role='start_image',value='TESTimage')] and params['duration']==8 and params['model']=='gemini_omni_flash_1_2'
+    assert params['medias']==[dict(role='start_image',value='TESTimage')] and params['duration']==10 and params['model']=='gemini_omni_flash_1_2'
    assert params['model']==y.rules.MODELS[kind]
    fails(lambda:y.reserve(path,key,kind,quote))
    quote.update(live_schema_checked=True,authorization='TEST',estimate_receipt='TEST',credits=1,approved_cap=0)

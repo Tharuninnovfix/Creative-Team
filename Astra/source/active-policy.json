@@ -1,9 +1,9 @@
 {
-  "file": "2026-12-15-dashboard-12.json",
-  "sha256": "6a673ead32be22efd7e206954cf6a67a19e8ccfdd90ae8d41e9d1d555319efea",
+  "file": "2026-12-24-flexible-edit-14.json",
+  "sha256": "01ac5e78d8b69e967787122ad7682bb2eb239c36790e3e98215ea95d2323ddc0",
   "stamp": {
-    "controls": "ea4a5b306bc3cb19611496b35787448cb18e718e1f2ad691f60cc9243dcdac22",
+    "controls": "ce592d1b225e7a849b1a02f874e5325f0a4ac03c1e5ec63203fe9674f0bdff5f",
     "direction": "9220455a4f9f806b59763eb403541889a663030d1aa2f10c9ec3397cca7195b0",
-    "decisions": "d00db207294aefc061d26bf0271f4e966cc0836714a5ffed2a11ba8ce8d073e5"
+    "decisions": "67eb83c8e40fc1998aaae751f39bd45f18725ed718f77d78626b2e5f7716c3dc"
   }
 }

@@ -20,7 +20,7 @@ Use this guide for new campaign copy and captions. The app comes from the curren
 2. **Hook.** Start speaking in the first frame. Put the important detail in the first few words. Try an unexpected reply, a playful challenge, a private admission, a familiar habit or a compliment returned. Vary who wants what across the batch.
 3. **Turn.** Imagine the listener's answer and let it change the next sentence. There is only one speaker. She never waits for an answer. A shift of expression can carry the visual hook. The words must make sense without a prop or a staged reveal.
 4. **CTA.** Give the listener a reason to respond. Use one short invitation that pays off this particular opening. Put [APP] exactly once in the last beat. Keep particles, punctuation and spaces outside the slot. No second slogan, repeated command, explanation after the joke or promise of a particular person on the app.
-5. Read all three beats together. Aim for a connected 7.3–7.9 seconds within the eight-second take. Start around 15–22 words for conversational Telugu. Use each language's own rhythm and plan guidance. Trim original setup before rushing the close. Word counts cannot verify spoken timing.
+5. Read all three beats together. Aim for a connected 7.3–7.9 seconds of speech within the ten-second source, targeting an approximately eight-second edit. Start around 15–22 words for conversational Telugu. Use each language's own rhythm and plan guidance. Trim original setup before rushing the close. Word counts cannot verify spoken timing.
 
 ## Language and captions
 
@@ -83,3 +83,5 @@ Apply these three additions by default across all apps in Telugu, Tamil, Kannada
 - Map the approved three beats to one continuous performance. Start speaking to the lens immediately, let a small change of gaze or expression convey the imagined reply, then direct the invitation to the same listener. For a teasing opening, a raised brow can soften into a smile. For a quiet admission, a brief glance back to the lens can carry the turn.
 - Choose restrained, speech-timed movement. Keep the mouth visible, blinking natural and gestures small. Preserve the exact native words, regional cadence and app pronunciation. Check lip movement against the first syllable, emotional turn and complete closing line in the existing review. Flag mismatches through the current workflow.
 - Reference edits may inform where the speaker changes emotion. Leave timing settings, cuts, captions, music, export decisions and QC standards with the existing workflow.
+
+For new work across all five languages, generate exactly 10 seconds. Aim for about 8 seconds after removing gaps, unused tails and confirmed accidental repeats. Keep a clean performance up to the full 10 seconds when it fits naturally. Preserve every syllable at recorded speed without padding.

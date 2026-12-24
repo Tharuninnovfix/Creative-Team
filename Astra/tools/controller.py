@@ -113,7 +113,7 @@ def packets(name,kind='image'):
  independent(rows,read(root/'script-qc.json'))
  b=read(path/'brief.json');direction=read(path/'direction.json')
  require(b.get('rule_version')==fingerprint(rules.RULES),'Direction changed since casting. Recheck before spending.')
- require(b.get('limit')==rules.SECONDS and read(root/'request.json')['limit']==rules.SECONDS,'Use a fresh eight-second writing plan')
+ require(b.get('limit')==rules.SECONDS and read(root/'request.json')['limit']==rules.SECONDS,'Use a fresh ten-second source plan targeting an eight-second edit')
  require(b['stage']=='preview-only' and direction['agent']==agent(ROLES[2]),'Use preview direction')
  require(len(direction['items'])==len(b['items'])==len(rows),'Incomplete direction')
  if kind=='video':

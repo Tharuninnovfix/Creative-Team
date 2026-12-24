@@ -46,9 +46,9 @@ Use two camera framings in the final cut. Put eye-level natural phone movement i
 
 For the short solo format, consult Astra/study/Findings.md and the regional craft observations. Start speaking on frame one. Run the physical action under the words. Carry the hook, turn and invitation as one message. Do not wait between cues or pad to eight seconds. Trim dead air and confirmed accidental word repeats from audio and video together. Preserve regional emphasis and complete syllables. Hold unclear speech. Keep two camera framings and require visible Roman captions in every delivered MP4, including frame zero. Verify the encoded final files and actual speech. Never deliver a raw job gallery in place of the edited videos. Judge the image at native size in both crops and stop broken or plastic-looking stills before motion. No paid permission carries forward.
 
-## Eight-second Haima default
+## Ten-second source / eight-second edit default
 
-Use exactly eight seconds for each new OmniFlash take. Write enough for 7.3 to 7.9 seconds of continuous native speech with a meaningful hook on frame one. Keep the turn and invitation connected. Use the full take when clean. Remove only dead air and confirmed accidental repeats, preserving consonants and natural emphasis. Do not add filler or pad a shorter edit. Price each new batch separately.
+Use exactly ten seconds for each new OmniFlash source, targeting an approximately eight-second finished edit. Write enough for 7.3 to 7.9 seconds of continuous native speech with a meaningful hook on frame one. Keep the turn and invitation connected. The timed human read can use up to ten seconds. Keep a clean, naturally paced ten-second performance in full. Trim unused tail, dead air and confirmed accidental repeats only, preserving consonants and natural emphasis. Keep the complete clean dialogue up to ten seconds. Never cut speech, rush, stretch, pad or add filler to force the target. Price each new batch separately. Apply this to new briefs only; preserve previous media and approvals.
 
 ## Latest Haima direction, 13 December 2026
 

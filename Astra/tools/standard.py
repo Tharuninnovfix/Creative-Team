@@ -1,7 +1,8 @@
 """Owner controls shared by Master Brain, the editor and both submission routes."""
 import re,unicodedata
 from memory import DATA,read,fingerprint
-SECONDS=8
+SECONDS=10
+EDIT_TARGET_SECONDS=8
 MODELS={'image':'nano_banana_pro','video':'gemini_omni_flash_1_2'}
 CAMERA=['Eye-level vertical phone medium shot with space above the hair and both shoulders visible.',
         'One quick editor punch-in at the conversational turn to a closer eye-level portrait. Hold through the final syllable.']
@@ -9,8 +10,8 @@ VISUAL=read(DATA/'owner-visual-direction.json')
 CAMERA[0]+=' '+VISUAL['composition']
 STILL='Capture an unposed conversational instant, eyes meeting the phone, mouth forming the opening sound. Real phone optics, defined lip edges and fabric weave, ordinary pores and fine flyaways. Cool-neutral light and consistent shadows. No beauty smoothing, plastic highlights or posed catalogue smile. '+VISUAL['background']
 GUIDE='Speak directly to the lens from the first syllable. A slight lean or shift of expression is enough. No prop interaction. Preserve cool-neutral white balance and natural skin tones. Keep natural blinks, stable teeth and fingers, hair edges and light direction. Avoid synchronized eyebrow lifts and a frozen smile. Keep realistic skin and record one eye-level medium master for a two-framing edit. No generated cuts, zoom, angle changes or third view. Keep eyes and mouth in frame throughout.'
-VOICE='Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use the eight seconds for a quick, connected conversational read. Keep the dialogue connected through 7.3 to 7.9 seconds. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text.'
-RULES=dict(duration_seconds=SECONDS,models=MODELS,camera=CAMERA,opening='Meaningful speech from frame one. Target first sound within 100 ms. Review any pause above 210 ms. Cut unplanned duplicates only with heard timing.',still=STILL,voice=VOICE,spoken_qc='Listen to the whole actual take and compare every cue aloud. Hold pronunciation, brand, added, missing, unclear or clipped words.',captions='Local FFmpeg and libass from verified native words. Verify frame zero, each phrase and every layout in the final encode.')
+VOICE='Use the exact native words once. Preserve vowel length, consonants, brand pronunciation and question endings. The very first frame is the first spoken syllable. Speak as one flowing thought, with small natural breaths only. Carry straight through the turn and invitation. No pre-roll, wait for a reply, silent pose, spaced-out phrases, restarts or extra repetitions. Use a ten-second source with a quick, connected conversational read targeting an approximately eight-second edited master. Aim for 7.3 to 7.9 seconds of connected speech. A natural delivery may use all ten seconds without rushing the ending. After the complete final syllable, retain natural continuity without adding speech or a staged pose; trim unused tail in the editor. Leave the final two seconds free for one relaxed invitation. Do not stretch the line to fill time. No paraphrase, translation, added voice, music or on-screen text.'
+RULES=dict(duration_seconds=SECONDS,edit_target_seconds=EDIT_TARGET_SECONDS,models=MODELS,camera=CAMERA,opening='Meaningful speech from frame one. Target first sound within 100 ms. Review any pause above 210 ms. Cut unplanned duplicates only with heard timing.',still=STILL,voice=VOICE,spoken_qc='Listen to the whole actual take and compare every cue aloud. Hold pronunciation, brand, added, missing, unclear or clipped words.',captions='Local FFmpeg and libass from verified native words. Verify frame zero, each phrase and every layout in the final encode.')
 STILL+=' '+VISUAL['composition']
 GUIDE+=' '+VISUAL['composition']+' '+VISUAL['handheld']
 VOICE=VISUAL['performance']+' '+VOICE+' '+VISUAL['closing']
@@ -72,6 +73,7 @@ def proof(e):
  if edit.get('audio_frames'):
   frames=sum(b-a for a,b in edit['audio_frames'])
   check(frames==edit.get('target_frames') and abs(frames/edit['source_fps']-e['seconds'])<.015,'Hold stretched or padded dialogue.')
+ check(0<e['seconds']<=SECONDS,'Edit exceeds the source duration')
  if e.get('duration_review')=='short':raise ValueError('Return short delivery to writing review. Do not pad the take.')
  a=e.get('energy',{})
  check(a.get('first_ms',999)<=100 and a.get('longest_low_ms',999)<=210 and a.get('tail_ms',999)<=210,'Missing immediate start or continuous audio evidence')

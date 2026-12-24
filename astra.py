@@ -74,7 +74,7 @@ def check(install=False, *, core=False):
     from memory import asset_path, connect, read, sha
     import casting, direct, lock_policy, production, standard, writer
     policy = lock_policy.check_current()
-    require(standard.MODELS == MODELS and standard.SECONDS == 8, "Incorrect model or duration.")
+    require(standard.MODELS == MODELS and standard.SECONDS == 10 and standard.EDIT_TARGET_SECONDS == 8, "Incorrect model or duration.")
     for kind, model in MODELS.items():
         require(standard.select(kind) == model, "Model mismatch")
         try:
@@ -86,7 +86,7 @@ def check(install=False, *, core=False):
     for role in ("regional_writer", "script_qc", "creative_director", "final_qc", "dashboard"):
         path = f".codex/agents/astra_{role}.toml"
         verify(ROOT / path, read(ROOT / "agent-checksums.json")[path])
-    print("Policy", policy["file"], "· 8 seconds ·", *MODELS.values())
+    print("Policy", policy["file"], "· 10-second source / 8-second edit target ·", *MODELS.values())
     sources = read(APP / "portable/sources.json")
     require(len(sources) >= 136, "Incomplete source manifest")
     for item in sources:
@@ -142,7 +142,7 @@ def check(install=False, *, core=False):
     print("Planning passed for Tamil, Telugu, Kannada, Malayalam and Hindi.")
     ffmpeg(install)
     if missing_music:
-        message = "Music unavailable for " + str(len(missing_music)) + " catalog entries. Restore the authorized audio before mixing."
+        message = "Music unavailable for " + str(len(missing_music)) + " catalog entries. Run python3 studio_setup.py --restore-music LOCAL_FOLDER with the authorized originals before mixing."
         if not core:
             raise ValueError(message)
         print(message)
