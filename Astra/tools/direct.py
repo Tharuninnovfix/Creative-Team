@@ -133,9 +133,13 @@ def make(b):
   else:p['state']='READ ALOUD'
  return detail
 def create(b):
+ from music_rotation import batch_music
  path=RUN/safe(b['id']);detail=make(b)
+ needs,plan=batch_music(b['items'],b['id'])
  path.mkdir(exist_ok=False)
  emit(path/'brief.json',b);emit(path/'direction.json',detail)
+ if plan:emit(path/'music-plan.json',plan)
+ emit(path/'music-needs.json',needs)
  emit(path/'reading.json',[{k:p[k] for k in ('id','lang','words','version') if k in p} for p in detail])
  emit(path/'review-form.json',form(b,detail))
  return path

@@ -12,8 +12,16 @@ def levels(src,start,length):
  if len(a)<24000*(length-.08):raise ValueError('Short audio')
  return 10*math.log10(sum(x*x for x in a)/len(a)/32768**2)
 def mix(src,dest,lang,key,length):
- t=read(A/'music/tracks.json')[key];song=asset_path(t['file'])
- assert t['language']==lang and sha(song)==t['sha256']
+ if key.startswith('bg'):
+  from music_rotation import shared_bank
+  bank=shared_bank()
+  if not bank or key not in bank or lang not in LANG:raise ValueError('Check shared music selection')
+  t=bank[key]
+ else:
+  t=read(A/'music/tracks.json')[key]
+  if t['language']!=lang:raise ValueError('Check regional track')
+ song=asset_path(t['file'])
+ if sha(song)!=t['sha256']:raise ValueError('Track changed')
  start=t['offset'];gain=levels(src,0,length)-levels(song,start,length)-12
  graph=f"[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[d][sc];[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=duration={length},asetpts=PTS-STARTPTS,highpass=f=72,equalizer=f=2200:t=q:w=1:g=-2,volume={gain}dB,afade=t=in:d=0.035,afade=t=out:st={length-.28}:d=0.28[m];[m][sc]sidechaincompress=threshold=0.08:ratio=1.45:attack=15:release=150[duck];[d][duck]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.79:level=false:latency=true,atrim=duration={length}[mix]"
  dest.parent.mkdir(exist_ok=True,parents=True)
@@ -23,6 +31,15 @@ def mix(src,dest,lang,key,length):
  peak=round(20*math.log10(max(map(abs,pcm))),2)
  assert peak<0 and abs(len(pcm)/384000-length)<.055
  return dict(source=sha(src),track=t,level_adjust_db=round(gain,2),peak_db=peak,mix_hash=sha(dest),audio=audio_hash(dest),publication=False)
+def mix_planned(src,dest,lang,creative_id,length,run):
+ plan=read(Path(run)/'music-plan.json')
+ key=plan['picks'][creative_id]
+ from music_rotation import shared_bank
+ bank=shared_bank()
+ if not bank or bank[key]['sha256']!=plan['recordings'][key]:
+  raise ValueError('Restore the exact planned recording')
+ return mix(src,dest,lang,key,length)
+
 def verify(file,n,w,h,audio):
  p=subprocess.run([ff(),'-hide_banner','-i',str(file),'-map','0:v:0','-progress','pipe:1','-f','null','-'],capture_output=True,check=True)
  assert f'{w}x{h}' in p.stderr.decode() and int(re.findall(r'frame=(\d+)',p.stdout.decode())[-1])==n
@@ -41,7 +58,7 @@ def batch(request=None):
   items=[index[i] for i in p['serials']]
   slots=[dict(id=str(x['serial']),lang=CODES[x['language']]) for x in items]
   out=A/('review-'+name);out.mkdir(exist_ok=True)
-  plan=local_plan(slots,name,p['eligible_tracks'])
+  plan=local_plan(slots,name,p.get('eligible_tracks'))
   plan.update(policy=check_current(),sources=[x['sha256'] for x in items],week=p['week'])
   if not plan['ready']:
    emit(out/'needed.json',plan)

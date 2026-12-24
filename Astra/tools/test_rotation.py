@@ -30,3 +30,24 @@ assert 'handheld' in standard.GUIDE and 'invitation' in standard.VOICE
 assert 'unhurried_invitation' in standard.EDIT_FLAGS
 assert 'short invitation' in writer.seeds('ta',1,'close')['scripts'][0]['closing_task']
 print('PASS regional rotation, distinct songs, fixed replay, shortage, pacing and camera rules')
+
+from music_rotation import shared_schedule,script_mood,MOODS
+from unittest.mock import patch
+import music_rotation as music
+pool={f'bg{i:02d}':dict(sha256=str(i),mood=m) for i,m in enumerate(MOODS,1)}
+slots=[dict(id=k+str(i),lang=k) for k in LANG for i in range(20)]
+with patch.object(music,'shared_bank',return_value=pool):
+ needs,plan=music.batch_music(slots,'shared')
+ assert all(row['distinct_tracks']==4 for row in needs.values())
+ for lang in LANG:
+  seq=[plan['picks'][s['id']] for s in slots if s['lang']==lang]
+  assert set(Counter(seq).values())=={5} and all(a!=b for a,b in zip(seq,seq[1:]))
+ for word,mood in [('ప్రేమ','romantic'),('சவால்','playful'),('ಒಂಟಿ','gentle'),('പുതുവർഷം','festive'),('प्यार','romantic')]:
+  assert script_mood(dict(cues=[word]))==mood
+ assert script_mood(dict(words='party',music_mood='gentle'))=='gentle'
+ assert music.batch_music([dict(s,music_mood='gentle') for s in slots],'m')[1]['picks']==dict.fromkeys(plan['picks'],'bg03')
+for bad,tracks in [(slots,dict(pool,bg01=pool['bg02'])),(slots[:1]*2,pool),([dict(slots[0],ratio='1:1')],pool)]:
+ try:shared_schedule(bad,tracks,'test')
+ except ValueError:pass
+ else:raise AssertionError('Expected a hold')
+print('PASS four shared tracks, 20 originals per language, script cues and explicit mood overrides')

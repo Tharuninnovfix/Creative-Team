@@ -101,9 +101,13 @@ def cast(name,scope):
   g=casting.catalog()[x['outfit']]
   require(casting.eligible(g,casting.preferences()) and sha(Path(g['path']))==g['checksum'],'Check garment')
   x.update(wardrobe=casting.describe(x,g))
+ from music_rotation import batch_music
+ moods=scope.get('music_moods',{})
+ require(set(moods)<=set(scope['ids']),'Unknown music assignment')
+ needs,plan=batch_music([dict(x,music_mood=moods.get(x['id'])) for x in items],name)
  path.mkdir();save(path/'brief.json',b)
- from music_rotation import target
- save(path/'music-needs.json',{lang:dict(originals=n,distinct_tracks=target(n)) for lang,n in Counter(x['lang'] for x in items).items()})
+ if plan:save(path/'music-plan.json',plan)
+ save(path/'music-needs.json',needs)
  return path
 def preview_portrait(proof,job,scope):
  # A styling miss is a hold, even with a previous styling_review record.
