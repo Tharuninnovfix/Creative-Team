@@ -58,3 +58,28 @@ Roman hook|Roman turn|Roman invitation with [APP]
 Use the production review command to resolve the slot and check the draft. Align the three Roman cues with measured native phrases after listening to the actual take. Preserve the native transcript for pronunciation and lip-sync review. The style animation estimates emphasis within each cue. Hold inaccurate speech even if the subtitle text looks right. No extra app logo or second CTA.
 
 A writing request ends with the drafts. Keep the workflow's existing script review, timed human read, casting, model verification, spending controls, independent playback, owner decision and delivery checks.
+
+## Creative direction for new campaigns
+
+Apply these three additions by default across all apps in Telugu, Tamil, Kannada, Malayalam and Hindi. Keep the existing brief, regional guidance, casting assignments, owner rules and review gates. Use the relevant section at each stage. Keep the current handoff formats. Preserve supplied or cleared copy and previously approved work.
+
+### 1. Script writing from winning ads
+
+- From the assigned observations, identify what makes the listener curious, where the feeling changes and why the listener would respond. Use one of those techniques to invent a different situation and payoff. Keep the source credit in the existing plan. A recurring pattern is a creative hypothesis, never proof of what caused an ad to perform.
+- Start with a specific detail the listener recognises immediately. Try a playful challenge, an unexpected confession or a familiar habit. Let one imagined response change the speaker’s thought. Make the single invitation in the third beat answer the opening. If the same ending works on every idea, give it a more specific reason.
+- When an occasion matters, let it cause the decision. For example, the same midnight deadline can inspire a shy request to share a first conversation, a teasing challenge about abandoned resolutions or a quiet wish for company. Choose one. If removing the holiday leaves the premise identical, deepen the connection. Use everyday situations for evergreen briefs.
+- Write directly in the listener’s regional speech, including code-switching only where natural. Read aloud with the actual app pronunciation. Give the invitation room to land. Revise original drafts that rush the close or run out of thought early. Never stretch a pause to fill the take.
+- Compare ideas across the batch. Vary the opening, emotion, implied reply and reason to engage. Changing only the app, language or outfit repeats the same idea.
+
+### 2. Image direction from the script
+
+- Read the cleared hook and choose a first-frame expression, a plausible local setting and a time of day that make its emotion legible even on mute. A playful challenge might open with a lifted brow on a shaded balcony. A private wish might start with a tentative smile in a quiet room. Use fresh combinations for each brief.
+- Keep the assigned adult presenter and approved wardrobe. Pair the garment with a believable location and background contrast. Use the existing eye-level phone framing, neutral light, realistic skin texture and ordinary surroundings. Keep eyes and mouth readable in both planned crops. Avoid staged props, visible text and distracting decorations.
+- Compare the batch side by side before motion. Check identity, silhouette, styling, setting, light and expression for repetition. Resolve conflicts within the existing casting and still-review process. Preserve the exact selected still and its script ID through the handoff.
+
+### 3. Video direction from the selected frame
+
+- Start from that exact still. Match the speaker, hair, clothes, surroundings, light and camera position throughout. Follow the existing camera guide and leave reframing to the editor.
+- Map the approved three beats to one continuous performance. Start speaking to the lens immediately, let a small change of gaze or expression convey the imagined reply, then direct the invitation to the same listener. For a teasing opening, a raised brow can soften into a smile. For a quiet admission, a brief glance back to the lens can carry the turn.
+- Choose restrained, speech-timed movement. Keep the mouth visible, blinking natural and gestures small. Preserve the exact native words, regional cadence and app pronunciation. Check lip movement against the first syllable, emotional turn and complete closing line in the existing review. Flag mismatches through the current workflow.
+- Reference edits may inform where the speaker changes emotion. Leave timing settings, cuts, captions, music, export decisions and QC standards with the existing workflow.

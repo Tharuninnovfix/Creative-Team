@@ -63,3 +63,7 @@ Keep the owner-approved files and hashes in Astra/approved/approved.json separat
 ## Closing and music correction, 14 December 2026
 
 Read Astra/Corrections.md and the pinned shared policy. The night-ta-46 opening, handheld movement and romantic music balance are owner-selected craft references. Preserve privacy and create new presenters. Keep a quick opening and one short, unhurried invitation in the speaker's language. Explicit call feature wording is optional. Check the close by ear. Default to natural handheld capture. Shuffle music within language using Astra/tools/music_rotation.py, counting only originals. Keep the earlier approved files and scope untouched.
+
+## Creative direction for new campaigns
+
+Use the [three creative additions](SKILL.md#creative-direction-for-new-campaigns) by default for every app and supported language alongside the existing skills. Apply section 1 in foreground writing and regional writer assignments. Include sections 2 and 3 of that guide in creative director assignments for stills and motion respectively, with the exact cleared script and selected image when applicable. Keep the existing editing, post-production and independent review instructions.
