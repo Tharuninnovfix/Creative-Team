@@ -68,7 +68,7 @@ def extract(root):
             media=media or prior_file
         kind=p.name
         if kind not in ('video','image'):return
-        words=x.get('words') or ''
+        words=x.get('words') or ' '.join(str(t) for t in (x.get('cues') or r.get('cues') or []))
         data=dict(id=jid,kind=kind,lang=LANG.get(x.get('lang',key[:2].lower()),'Other'),slot=key,
                   batch=root.name,app=brief.get('app','Astra'),model=j.get('model') or params.get('model',''),
                   prompt=params.get('prompt',''),script=words,credits=amount,status=status,ts=int(stamp),
@@ -119,7 +119,9 @@ def extract(root):
         if not media or media.suffix.lower()!='.mp4':continue
         d=records[jid][0]
         digest=e.get('sha256') or ((e.get('pictures') or {}).get('portrait') or {}).get('sha256')
-        yield dict(d,id='edit-'+(digest or jid),kind='edit',parent=jid,credits=0,model='Astra editor',
+        try:flags=review_flags(e,read(f.parent/'final-qc.json',{}))
+        except (ValueError,TypeError,KeyError,AttributeError):flags=['unverified']
+        yield dict(d,reviewFlags=flags,expected=digest,id='edit-'+(digest or jid),kind='edit',parent=jid,credits=0,model='Astra editor',
                    ts=int(media.stat().st_mtime),duration=e.get('seconds'),status='completed'),media
 
 HOME = Path.home() / 'Library/Application Support/Creativity Team Reporter'
@@ -185,6 +187,126 @@ def valid_media(run,f,kind):
         return f if head.startswith((bytes.fromhex('89504e470d0a1a0a'),bytes.fromhex('ffd8ff'))) else None
     return f if head[4:8]==b'ftyp' else None
 
+# Self-contained because the LaunchAgent runs a private copy with isolated Python.
+def digest_file(path):
+    h=hashlib.sha256()
+    with path.open('rb') as stream:
+        for block in iter(lambda:stream.read(1024*1024),b''):h.update(block)
+    return h.hexdigest()
+
+
+def library_state(root):
+    base=root/'.astra-local/shared-music'
+    if not base.exists():base=root/'Astra/approved/shared-music'
+    if not base.exists():return 'missing'
+    bank=read(base/'catalog.json')
+    if base.is_symlink() or not isinstance(bank,dict) or set(bank)!={'bg01','bg02','bg03','bg04'}:return 'invalid'
+    moods=set(); hashes=set()
+    for row in bank.values():
+        if not isinstance(row,dict):return 'invalid'
+        p=base/row['file']
+        if p.parent!=base or p.is_symlink() or not p.is_file() or digest_file(p)!=row['sha256']:return 'invalid'
+        moods.add(row['mood']);hashes.add(row['sha256'])
+    return 'ready' if moods=={'romantic','gentle','playful','festive'} and len(hashes)==4 else 'invalid'
+
+
+def readiness(root):
+    result={'revision':None,'tree':'unknown','music':'unknown'}
+    try:result['music']=library_state(root)
+    except (OSError,TypeError,ValueError,KeyError):pass
+    def git(*args):
+        return subprocess.check_output(['/usr/bin/git','-c','core.fsmonitor=false','-C',str(root),*args],
+            stderr=subprocess.DEVNULL,timeout=15,text=True).strip()
+    try:
+        if not (root/'.git').exists():return result
+        remote=git('remote','get-url','origin').lower().removesuffix('.git')
+        if remote not in ('https://github.com/tharuninnovfix/creative-team','git@github.com:tharuninnovfix/creative-team'):
+            return dict(result,tree='other')
+        revision=git('rev-parse','HEAD')
+        if re.fullmatch('[0-9a-f]{40}',revision):
+            result['revision']=revision
+            result['content']=git('rev-parse','HEAD^{tree}')
+            result['tree']='modified' if git('status','--porcelain','--untracked-files=no') else 'clean'
+    except (OSError,subprocess.SubprocessError):pass
+    return result
+
+
+def script_tag(words):
+    import unicodedata
+    if not isinstance(words,str):return None
+    line=''.join(c for c in unicodedata.normalize('NFC',words).casefold() if unicodedata.category(c)[0] in 'LMN')
+    return hashlib.sha256(line.encode()).hexdigest() if len(line)>=12 else None
+
+
+def review_flags(e,q):
+    # A human verdict is evidence only for this exact cut. Never infer lip sync from audio volume.
+    flags=[]
+    if not isinstance(q,dict) or not q or q.get('decision')=='pending':flags.append('pending')
+    elif q.get('evidence')!=hashlib.sha256(json.dumps(e,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest():
+        flags.append('stale')
+    else:
+        if (q.get('agent') or {}).get('role')!='astra_final_qc' or q.get('decision')!='pass' or not all(q.get(k) is True for k in ('heard','seen','clean_ending','no_extra_speech')):flags.append('review')
+        for field,tag in [('lip_sync','lips'),('pronunciation_ok','speech'),('brand_ok','brand'),('caption_match','captions')]:
+            if q.get(field) is not True:flags.append(tag)
+        if not e.get('spoken_cues') or q.get('heard_cues')!=e.get('spoken_cues'):flags.append('transcript')
+    if not 7<=float(e.get('seconds') or 0)<=10:flags.append('length')
+    energy=e.get('energy') or {}
+    if any(energy.get(k,999)>limit for k,limit in [('first_ms',100),('longest_low_ms',210),('tail_ms',210)]) or e.get('quiet_over_210ms')!=[]:flags.append('pace')
+    pixels=e.get('caption_pixels') or []
+    if not pixels or pixels[0].get('frame')!=0 or len(pixels)!=len(e.get('times',[]))+1:flags.append('captions')
+    if not e.get('music'):flags.append('mix')
+    elif e['music'].get('mix_hash')!=(e.get('sha256') or e.get('pictures',{}).get('portrait',{}).get('sha256')):flags.append('changed')
+    return sorted(set(flags))
+
+
+def media_checks(path,kind,expected,exe):
+    digest=digest_file(path)
+    info={'fileHash':digest}
+    flags=[]
+    if kind=='edit' and expected!=digest:flags.append('changed')
+    try:
+        # Decode local assets only. A tiny luminance gradient captures similar framing without sending frames.
+        cmd=[str(exe),'-nostdin','-v','error','-xerror','-protocol_whitelist','file','-i',str(path)]
+        data=subprocess.check_output(cmd+['-frames:v','1','-vf','scale=9:8,format=gray','-f','rawvideo','-'],stderr=subprocess.DEVNULL,timeout=10)
+        if data and len(data)==72 and max(data)-min(data)>30:
+            bits=''.join(str(int(data[i]>data[i+1])) for i in range(72) if i%9!=8)
+            if 9<=bits.count('1')<=55:info['frameHash']=format(int(bits,2),'016x')
+        if kind=='edit':
+            scan=subprocess.run(cmd[:2]+['-hide_banner','-v','info',*cmd[4:],'-t','11','-map','0:v:0','-map','0:a:0',
+                '-vf','scale=320:-2,blackdetect=d=0.25,freezedetect=d=1.5:n=-55dB',
+                '-af','volumedetect','-f','null','-'],capture_output=True,timeout=30)
+            log=scan.stderr.decode(errors='replace')
+            if scan.returncode:flags.append('decode')
+            if 'black_start:' in log:flags.append('black')
+            if 'freeze_start:' in log:flags.append('freeze')
+            peak=re.search(r'max_volume: ([-.0-9]+) dB',log)
+            if not peak or float(peak[1]) < -45 or float(peak[1])>=0:flags.append('audio')
+    except (OSError,subprocess.SubprocessError):
+        if kind=='edit':flags.append('unverified')
+    if kind=='edit':info['technical']=flags
+    return info
+
+
+def editor_binary(root):
+    return next((p for p in (root/'.astra-local/ffmpeg',Path('/opt/homebrew/bin/ffmpeg'),Path('/usr/local/bin/ffmpeg')) if p.is_file()),'ffmpeg')
+
+
+def audit_cut(folder):
+    """Read-only second look at an edit, independent of pairing and uploads."""
+    root=Path(__file__).resolve().parent
+    folder=folder.resolve(strict=True)
+    if not folder.is_relative_to((root/'Astra/runs').resolve()):
+        raise ValueError('Choose an Astra edit directory')
+    ev=read(folder/'evidence.json')
+    if not isinstance(ev,dict):raise ValueError('Missing edit evidence')
+    movie=valid_media(folder,localfile(folder,Path(ev.get('output') or 'portrait.mp4').name),'edit')
+    if not movie:raise ValueError('Missing edited MP4')
+    digest=ev.get('sha256') or ev.get('pictures',{}).get('portrait',{}).get('sha256')
+    flags=review_flags(ev,read(folder/'final-qc.json',{}))
+    flags.extend(media_checks(movie,'edit',digest,editor_binary(root))['technical'])
+    return sorted(set(flags))
+
+
 def scan(c):
     runs=Path(c['runs'])
     if not runs.is_absolute() or runs.resolve()!=runs or not runs.is_dir():
@@ -220,10 +342,25 @@ def scan(c):
                     issue='oversize'
                     f=size=None
                 if d['status']=='completed' and not f:missing+=1
+                legacy=signature(size)
+                audits=hosted(c) and c.get('insights') and f and d['status']=='completed'
+                if audits:
+                    row['scriptHash']=script_tag(d.get('script'))
+                    if d['kind']=='edit':row['qc']=d['reviewFlags']
+                    marker=[f.stat().st_mtime_ns,d.get('expected'),1]
+                    previous=str(sent.get(d['id'],''))
+                    def signature(size,base=signature):
+                        return legacy+':'+hashlib.sha256(json.dumps([base(size),marker]).encode()).hexdigest() if size else base(None)
                 sig=signature(size)
                 if sent.get(d['id'])==sig:continue
                 try:
-                    upload(c,row,f)
+                    if audits:
+                        root=runs.parent.parent
+                        exe=editor_binary(root)
+                        metrics=media_checks(f,d['kind'],d.get('expected'),exe)
+                        if d['kind']=='edit':row['qc']=sorted(set(row['qc']+metrics.pop('technical')))
+                        row.update(metrics)
+                    upload(c,row,None if audits and previous.split(':')[0]==legacy else f)
                 except Rejected as exc:
                     if exc.status in (401,403):return 'approval','Reporting access denied. Check approval with the owner.'
                     errors+=1
@@ -280,7 +417,9 @@ def run_scan(*,force_check=False):
         if c.get('sync_status') and hosted(c) and c.get('key'):
             if force_check or ack.get('state')!=reason or time.time()-ack.get('at',0)>900:
                 try:
-                    request(c,'/check-in',json.dumps({'state':reason}).encode())
+                    payload={'state':reason}
+                    if c.get('insights'):payload['device']=readiness(Path(c['runs']).parent.parent)
+                    request(c,'/check-in',json.dumps(payload).encode())
                     write_private(HOME/'check.json',json.dumps({'state':reason,'at':time.time()}).encode())
                 except Rejected as exc:
                     note+=' Status report rejected ('+str(exc.status)+').'
@@ -289,6 +428,9 @@ def run_scan(*,force_check=False):
         status=reason+' - '+note
         write_private(HOME/'status.json',json.dumps(dict(at=time.ctime(),status=status)).encode())
         return status
+
+NOTICE=('Managers also receive Git revision and tracked-change status, music readiness, edit QC flags and '
+        'script and media fingerprints for comparing eligible batches. No chat text, script text, music files or local paths.')
 
 def repair():
     # No re-enrollment, directory switching or credential transfer.
@@ -300,7 +442,8 @@ def repair():
     if not runs.is_absolute() or runs.parts[-2:]!=('Astra','runs') or runs.resolve()!=runs:
         sys.exit('Check the original paired folder. No changes made.')
     print('Paired folder (keep this path private):',runs)
-    print('Updates only the local Creativity Team Reporter. Keeps the same device, destination and exclusions.')
+    print('Updates the local reporter. Keeps the same device, destination and exclusions.')
+    print(NOTICE)
     print('Retries new Astra jobs and files. Shares sync status and last check with the two managers, never chats or local paths.')
     if input('Type REPAIR to continue: ')!='REPAIR':return
     try:
@@ -322,7 +465,7 @@ def repair():
         write_private(worker,Path(__file__).read_bytes())
         write_private(PLIST,plistlib.dumps(dict(Label=LABEL,ProgramArguments=[sys.executable,'-I',str(worker),'sync'],
                     RunAtLoad=True,StartInterval=30,StandardErrorPath=str(HOME/'error.log'))))
-        write_private(CONFIG,json.dumps(dict(c,sync_status=True)).encode())
+        write_private(CONFIG,json.dumps(dict(c,sync_status=True,insights=True)).encode())
         print('Repair summary:',run_scan(force_check=True))
         subprocess.run(['launchctl','bootstrap',domain,str(PLIST)],check=True)
         if not loaded():raise RuntimeError('Service failed to start')
@@ -338,6 +481,12 @@ def repair():
 
 def main():
     os.umask(0o077)
+    if len(sys.argv)==3 and sys.argv[1]=='audit':
+        try:flags=audit_cut(Path(sys.argv[2]))
+        except (OSError,TypeError,ValueError,KeyError,AttributeError) as error:
+            sys.exit('Could not check the cut: '+str(error))
+        print('Advisory QC:',', '.join(flags) if flags else 'no additional flags')
+        return
     cmd=sys.argv[1] if len(sys.argv)==2 else ''
     domain='gui/'+str(os.getuid())
     if cmd=='pair':
@@ -347,13 +496,15 @@ def main():
         c=json.loads(base64.urlsafe_b64decode(getpass.getpass('Private device invitation: ').strip()))
         print('Destination:',c['url'],'\nFolder:',runs)
         print('Every 30 seconds while signed in, send new Astra run files (images, videos, edits), job IDs, app, language, model, timestamps, status and credit receipts to team management. No chat history. Run python3 team_sync.py stop to disconnect.')
+        if hosted(c):print(NOTICE)
         if input('Type PAIR to enable automatic reporting: ')!='PAIR':
             return
         HOME.mkdir(parents=True,exist_ok=True)
         PLIST.parent.mkdir(parents=True,exist_ok=True)
         device=dict(url=c['url'],pin=c.get('pin'),runs=str(runs),excluded=[p.name for p in runs.iterdir()])
         if hosted(device):
-            device['sync_status']=input('Share sync health (last check and error category only) with managers? Type YES to enable: ')=='YES'
+            device['insights']=True
+            device['sync_status']=input('Share sync health, Git version and music readiness with managers? Type YES to enable: ')=='YES'
         device['key']=request(c,'/pair',json.dumps({'code':c['code']}).encode())['key']
         write_private(CONFIG,json.dumps(device).encode())
         write_private(HOME/'sent.json',b'{}')

@@ -71,3 +71,7 @@ Use the [three creative additions](SKILL.md#creative-direction-for-new-campaigns
 ## Local music on team updates
 
 After applying a GitHub workflow update in the paired checkout, run `python3 astra.py music` there. This checks the existing private library first. If absent it installs only the four verified original downloads. Report any missing tracks and point to the README. Respect a declined Downloads permission. Do not fetch recordings, upload them, replace a library or claim music is ready without verification. Setup and new plans also retry installation. With a shared plan the editor applies music automatically before QC. Never mix it twice.
+
+## Additional advisory checks
+
+For a new final edit, supplement the existing independent review with `python3 team_sync.py audit <edit-folder>` from the repository root. Inspect flagged moments in playback. Keep the existing approval gates, evidence and creative workflow unchanged. Never infer identity or misconduct from duplicate suggestions. For a paired Mac update, explain the new reporting notice in README.md and let the teammate review and confirm the reporter repair locally. Keep device secrets private. A Git update alone does not refresh the installed reporter.

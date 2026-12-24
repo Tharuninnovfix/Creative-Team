@@ -117,6 +117,38 @@ class ReportingTests(unittest.TestCase):
             self.assertEqual(sync.scan(self.cfg)[0], 'ok')
         self.assertEqual([(r['id'], f) for r, f in self.calls], [('v1', None), ('v1', clip)])
 
+    def test_version_music_and_review(self):
+        root=self.runs.parent.parent
+        bank=root/'.astra-local/shared-music'
+        catalog={}
+        for n,m in enumerate(('romantic','playful','gentle','festive'),1):
+            f=bank/(m+'.mp3')
+            save(f,m)
+            catalog[f'bg{n:02}']=dict(mood=m,file=f.name,sha256=sync.digest_file(f))
+        save(bank/'catalog.json',catalog)
+        self.assertEqual(sync.library_state(root),'ready')
+        f.write_bytes(b'changed')
+        self.assertEqual(sync.library_state(root),'invalid')
+        self.assertEqual(sync.script_tag('Hello, how are you today?'),sync.script_tag('hello how are you today'))
+        flags=sync.review_flags({'seconds':6},{'evidence':'wrong'})
+        self.assertTrue({'stale','length','pace','mix','captions'}<=set(flags))
+        self.assertIn('pending',sync.review_flags({},{}))
+        (root/'.git').mkdir()
+        with patch.object(sync.subprocess,'check_output',side_effect=['https://github.com/Tharuninnovfix/Creative-Team.git','a'*40,'b'*40,'']):
+            self.assertEqual(sync.readiness(root)['tree'],'clean')
+
+    def test_private_signatures(self):
+        self.video()
+        save(self.runs/'new/brief.json',dict(items=[dict(id='new',words='A private phrase for review')]))
+        save(sync.CONFIG,dict(self.cfg,insights=True))
+        sync.run_scan()
+        sync.run_scan()
+        self.assertEqual(len(self.calls),1)
+        row=self.calls[0][0]
+        self.assertEqual(row['scriptHash'],sync.script_tag('A private phrase for review'))
+        self.assertNotIn('private phrase',str(row))
+        self.assertNotIn('runs',str(self.checks))
+
     def test_repair_and_failed_restart(self):
         running = [True]
         fail = [False]
@@ -134,16 +166,18 @@ class ReportingTests(unittest.TestCase):
              patch.object(sync.subprocess, 'run', side_effect=launch), patch('builtins.print'):
             sync.repair()
             self.assertEqual(worker.read_bytes(), Path(sync.__file__).read_bytes())
-            self.assertEqual(self.checks[-2:], [('/check-in', {'state':'checking'}), ('/check-in', {'state':'ok'})])
+            self.assertEqual(self.checks[-2:], [('/check-in', {'state':'checking'}), ('/check-in', {'state':'ok','device':dict(revision=None,tree='unknown',music='missing')})])
             worker.write_bytes(b'prior version')
             fail[0] = True
             with self.assertRaisesRegex(SystemExit, 'restored'):
                 sync.repair()
             self.assertTrue(running[0])
             self.assertEqual(worker.read_bytes(), b'prior version')
-        self.assertEqual(sync.read(sync.CONFIG), self.cfg)
-        self.assertEqual((self.state / 'sent.json').read_bytes(), original)
-        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(sync.read(sync.CONFIG), dict(self.cfg,insights=True))
+        self.assertTrue(sync.read(self.state/'sent.json')['v1'].startswith(json.loads(original)['v1']+':'))
+        self.assertEqual(len(self.calls), 2)
+        self.assertIsNone(self.calls[-1][1])
+        self.assertIn('fileHash', self.calls[-1][0])
 
 
 if __name__ == '__main__':

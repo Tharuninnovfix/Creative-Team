@@ -8,7 +8,7 @@
 
 A clone alone sends nothing. **Already paired?** [Update this Mac](#update-an-already-paired-mac) without using another invitation.
 
-For a new team installation, use Python 3.10+ and run `python3 team_sync.py pair` in Terminal at the checkout root **before creating a new batch**. Paste your own private device invitation at the hidden prompt, verify the destination and type PAIR. For hosted reporting, you can also type `YES` to share the last check time and sync status with the two managers. Never put a code in ChatGPT, a commit or a shared channel. Ask the owner to approve your device. A local test invitation only works on the owner's Mac.
+For a new team installation, use Python 3.10+ and run `python3 team_sync.py pair` in Terminal at the checkout root **before creating a new batch**. Paste your own private device invitation at the hidden prompt, verify the destination and type PAIR. For hosted reporting, you can also type `YES` to share the last check time, sync status, Git revision, tracked-change status and music readiness with the two managers. Never put a code in ChatGPT, a commit or a shared channel. Ask the owner to approve your device. A local test invitation only works on the owner's Mac.
 
 After approval, use this checkout for Astra jobs. Keep the run's brief, provider receipts (including actual payment credits), images, videos and edits together under a new `Astra/runs/<batch>` directory. Files saved outside that batch are excluded. Each new batch is reported automatically to management while you are signed in. The reporter skips pre-existing batches. It sends the generated files, job IDs, app, language, model, timestamps, status and recorded charges. It does not read chat history. Estimates are not charges.
 
@@ -24,7 +24,11 @@ python3 team_sync.py repair
 python3 astra.py music
 ```
 
-Check the displayed folder. If it differs, stop and contact the owner. If it matches and you agree to share the last check time and sync status with management, type `REPAIR`. This refreshes the background copy and retries eligible unsent reports. It keeps your pairing, upload history and original exclusions. No new generation is needed. Do not stop or pair again for an update.
+Check the displayed folder. If it differs, stop and contact the owner. If it matches and you agree to the reporting notice below, type `REPAIR`. This refreshes the background copy and retries eligible unsent reports. It keeps your pairing, upload history and original exclusions. No new generation is needed. Do not stop or pair again for an update.
+
+**Reporting notice.** Updated paired reporters send file and normalized script fingerprints, a visual fingerprint of the opening frame when available and edit check flags for eligible jobs. This includes a one-time metadata refresh of eligible historical reports. The original exclusions stay in place. No raw script, prompt, chat history, music library, credentials or local paths are added to the reports. A repair enables device checks for the Git revision, tracked changes and the four installed music files. A health check normally arrives every 15 minutes. This is separate from the per-update chat confirmation.
+
+The private Overview shows Mac readiness against GitHub main, advisory final QC and potential cross-creator duplicates. Reports older than an hour are stale. An unknown or different version needs investigation. An exact file match, normalized script match or similar opening frame is a reason to compare the assets. It is never an automatic rejection or a face identity check.
 
 After a minute run `python3 team_sync.py status`. Check for **Background service: loaded** and **Worker: up to date**, then read the status. If you need help, share only the Background service and Status lines. Never send a device code, local path, configuration file or screenshot containing private data. A successful check-in is separate from a job upload.
 
@@ -155,3 +159,7 @@ With a verified shared library, each language draws from the same four instrumen
 To install private tracks, use a folder containing four distinct authorized audio files named romantic, playful, gentle and festive (MP3, WAV, M4A, FLAC or OGG) with at least ten seconds of usable audio each. Keep license records separately. Run `python3 Astra/tools/music_rotation.py --install-private "/path/to/folder"` and `python3 astra.py check`. The installer keeps the recordings under the ignored local settings directory. Do not commit licensed third-party recordings.
 
 New preview and production runs save assignments in `music-plan.json` when the library is available. The preview and production editors automatically apply the planned track once before final playback review and record the mix in evidence.json. Do not add a second music layer. Verify the voice, mood and complete ending on the mixed portrait. This shared mode takes precedence over the older language-specific selection rules for new work. Without a shared set, legacy catalog checks remain in effect. Do not mix missing tracks or change an approved master.
+
+### Optional final edit check
+
+Run `python3 team_sync.py audit Astra/runs/BATCH/CUT` in this checkout on the directory containing evidence.json. This reads the local MP4, edit evidence and final reviewer record without uploading or changing files. It checks integrity, decoding, audio levels, black or frozen frames, timing, caption evidence, mix evidence and the existing independent reviewer’s lip-sync, transcript, pronunciation and brand decisions. Pending or stale review evidence stays flagged. The report is advisory. Watch and listen to the actual cut before deciding.
