@@ -52,13 +52,21 @@ def pointer(path):
             path.read_bytes().startswith(b'version https://git-lfs.github.com/spec/v1'))
 
 
-def restore(source):
+def restore(source, *, music_only=False):
     """Only install files that match the manifest and an existing LFS pointer."""
     source=source.resolve(strict=True)
     if not source.is_dir():
         raise ValueError('Choose a local checkout or an approved asset folder')
     count=0
+    catalog = {}
+    if music_only:
+        songs=json.loads((ROOT/'Astra/approved/music/tracks.json').read_text())
+        catalog={song['sha256']:name for name,song in songs.items()}
+        if set(catalog) - {digest for size,digest in FILES.values()}:
+            raise ValueError('Music catalog does not match the asset manifest')
     for key,expected in FILES.items():
+        if music_only and expected[1] not in catalog:
+            continue
         dest=ROOT/key
         size,digest=expected
         if dest.is_symlink() or not dest.resolve().is_relative_to(ROOT) or not pointer(dest):
@@ -67,6 +75,8 @@ def restore(source):
         if original_pointer.splitlines()[1:] != [f'oid sha256:{digest}'.encode(), f'size {size}'.encode()]:
             raise ValueError('Pointer and manifest disagree for '+key)
         candidates=[source/key, source/'.git/lfs/objects'/digest[:2]/digest[2:4]/digest]
+        if music_only:
+            candidates.append(source/dest.name)
         if key=='Astra/memory.sqlite':
             candidates.append(source/'.astra-local/memory.sqlite')
         for original in candidates:
@@ -80,6 +90,13 @@ def restore(source):
                 copy.replace(dest)
             count+=1
             break
+    if music_only:
+        missing=[Path(key).name for key,expected in FILES.items()
+                 if expected[1] in catalog and not matches(ROOT/key,expected)]
+        print('Restored',count,'verified music files.')
+        if missing:
+            raise SystemExit('Missing or mismatched originals: '+', '.join(missing))
+        return
     print('Restored',count,'verified files. Run python3 astra.py check --core and python3 studio_setup.py --audit.')
 
 
@@ -151,8 +168,10 @@ if __name__=='__main__':
     group.add_argument('--software',action='store_true',help='Verify pinned Mac speech dependencies and looks')
     group.add_argument('--audit',action='store_true')
     group.add_argument('--restore-from',type=Path,metavar='LOCAL_FOLDER')
+    group.add_argument('--restore-music',type=Path,metavar='LOCAL_FOLDER',help='Verify original tracks in a team checkout or a single local music folder')
     args=cli.parse_args()
     if args.writing:prepare()
     elif args.software:software()
     elif args.audit:audit()
+    elif args.restore_music:restore(args.restore_music,music_only=True)
     else:restore(args.restore_from)

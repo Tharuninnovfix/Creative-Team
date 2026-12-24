@@ -100,7 +100,7 @@ Reuse copies the master text into a fresh order. It rejects changes to the maste
 All [five original agent files](.codex/agents) are unchanged. The [operator guide](AGENTS.md) applies the current writing and caption rules. Each order includes a handoff.json file with the app, role definitions, campaign voice and caption palette. It records instructions, never an approval. For a new order, explicitly request the current app and Roman captions as in the example above. Older examples and archived batches refer to the original campaign. Keep their historical decisions separate.
 
 1. Complete independent script review and the timed native read. Verify the current app name, product facts and scope.
-2. Follow the [production steps](Astra/README.md) for casting, still review, the eight-second take and provider checks. Use the chosen campaign name in the closing direction. A link or script request never authorizes spending.
+2. Follow the [production steps](Astra/README.md) for casting, still review, the ten-second source, approximately eight-second edit target and provider checks. Use the chosen campaign name in the closing direction. A link or script request never authorizes spending.
 3. Compare the actual speech with the script. Check the first frame, continuity, lip sync and complete ending. Render the Roman captions locally, then review the finished master.
 4. Use the [dashboard](Astra/dashboard/README.md) for the owner's decision. The approved master produces portrait 1080×1920, square 1080×1080 and landscape 1920×1080. Each set counts as one original. Verify delivery at the authorized destination.
 
@@ -126,3 +126,9 @@ The handoff test uses temporary synthetic frames and noise, test decisions and s
 ---
 
 Built on the team's [original workflow at revision 3433613](https://github.com/krishnan-crypto/hima-reels-regional-studio/tree/3433613f1993bd15acb03e0839afd87588f3b5e0). The [agent checksums](agent-checksums.json) cover all five role files and AGENTS.md.
+
+For new work across all five languages, generate exactly 10 seconds. Aim for about 8 seconds after removing gaps, unused tails and confirmed accidental repeats. Keep a clean performance up to the full 10 seconds when it fits naturally. Preserve every syllable at recorded speed without padding.
+
+### Restore the original music privately
+
+Run `python3 studio_setup.py --restore-music "/path/to/authorized-folder"` followed by `python3 astra.py check`. Use a complete team backup or put the original files together in a folder with their original names. The command verifies size and SHA-256 against the catalog, replaces only matching placeholders and lists any missing recordings. Keep licensed audio out of public commits. A core check alone does not clear music for mixing.
