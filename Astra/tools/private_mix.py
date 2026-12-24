@@ -1,7 +1,7 @@
 """Mix once, preserve the picture and copy the same AAC track to approved layouts."""
 from finish import ff,audio_hash
 from memory import *
-import array,subprocess,sys,importlib.util
+import array,subprocess,sys,importlib.util,tempfile
 A=HERE/'approved'
 def call(args):
  p=subprocess.run([ff(),'-hide_banner','-nostdin','-loglevel','error','-n',*map(str,args)],capture_output=True)
@@ -39,6 +39,28 @@ def mix_planned(src,dest,lang,creative_id,length,run):
  if not bank or bank[key]['sha256']!=plan['recordings'][key]:
   raise ValueError('Restore the exact planned recording')
  return mix(src,dest,lang,key,length)
+
+def apply_planned(movie,run,item,evidence):
+ """Mix the newly rendered portrait before any playback hashes or QC are issued."""
+ plan_file=run/'music-plan.json'
+ if not plan_file.exists():
+  return  # Preserve the legacy workflow for batches without shared assignments.
+ if 'music' in evidence:
+  raise ValueError('Music was already applied')
+ key=item['id']
+ plan=read(plan_file)
+ track=plan['picks'][key]
+ selection=plan['selection'][key]
+ with tempfile.TemporaryDirectory(dir=movie.parent) as folder:
+  output=Path(folder)/'mixed.mp4'
+  result=mix_planned(movie,output,item['lang'],key,evidence['seconds'],run)
+  if (result['track']['sha256']!=plan['recordings'][track]
+      or result['track']['mood']!=selection['mood'] or read(plan_file)!=plan):
+   raise ValueError('Music assignment changed during editing')
+  evidence['music']=dict(key=track,selection=selection,recording=plan['recordings'][track],
+                          plan=fingerprint(plan),dry_hash=result['source'],mix_hash=result['mix_hash'],
+                          gain_db=result['level_adjust_db'],peak_db=result['peak_db'])
+  output.replace(movie)
 
 def verify(file,n,w,h,audio):
  p=subprocess.run([ff(),'-hide_banner','-i',str(file),'-map','0:v:0','-progress','pipe:1','-f','null','-'],capture_output=True,check=True)

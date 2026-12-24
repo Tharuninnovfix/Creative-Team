@@ -39,6 +39,8 @@ def edit(x,spec,output,limit):
  drops=continuous.surplus(spec['timed_words'],' '.join(x['cues'])) if spec.get('timed_words') else []
  master=output/'portrait.mp4'
  evidence=continuous.make(ff(),raw,master,x,spec['times'],spec.get('turn',spec['times'][1][0]),start,end,1080,extra=drops)
+ from private_mix import apply_planned
+ apply_planned(master,output.parent,x,evidence)
  # The dashboard alone exports other sizes after approval of the exact mix.
  evidence.update(audio=audio_hash(master),pictures={},spoken_cues=x['cues'],camera=['medium','close'],captions={f:sha(output/f) for f in ['speech.ass','speech.srt']})
  report=run(['-i',master,'-map','0:v:0','-an','-progress','pipe:1','-f','null','-'])

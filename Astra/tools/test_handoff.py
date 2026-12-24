@@ -76,6 +76,9 @@ def simulate(path,row,index):
     cut=playback.parent
     e=read(cut/'evidence.json')
     assert abs(e['seconds']-end)<.05
+    if (path/'music-plan.json').exists():
+        assert e['music']['mix_hash']==sha(cut/'portrait.mp4')
+        assert e['music']['dry_hash']!=e['music']['mix_hash']
     if row['app']=='Haima':
         assert e['caption_app']=='HIMA' and 'HIMA' in e['caption_cues'][-1]
         assert 'Haima' in e['spoken_cues'][-1]
@@ -158,6 +161,8 @@ def preview(folder, handoff):
     key=rows[0]['id']
     emit(path/'timing.json',{key:dict(times=[[0,2],[2,5],[5,10]])})
     out=draft_edit.render(path,key,path/'trial')
+    if (path/'music-plan.json').exists():
+        assert read(out.parent/'evidence.json')['music']['mix_hash']==sha(out)
     assert (out.parent/'speech.srt').read_text().splitlines()[2::4]==rows[0]['caption_cues']
     brief['items'][0]['caption_cues'][0]='stale'
     emit(path/'brief.json',brief)
