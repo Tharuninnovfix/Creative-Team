@@ -26,7 +26,7 @@ The [text index](coverage.json) measures rare six-character overlaps across 10,6
 
 ## 1. Request and writing
 
-Run the examples from Astra. Use a new request name. This version handles eight-second originals for the selected app. Language codes are ta, te, kn, ml and hi. Large jobs use up to 1,000 slots per language and 25 per batch.
+Run the examples from Astra. Use a new request name. This version handles ten-second sources targeting approximately eight-second edited originals for the selected app. Language codes are ta, te, kn, ml and hi. Large jobs use up to 1,000 slots per language and 25 per batch.
 
 ```sh
 python3 tools/production.py start evening "Adult Tamil listeners" "Conversation after work" ta=30 --app "Your App"
@@ -62,7 +62,7 @@ The run folder contains the brief, prompts, exact approved read and order form. 
 
 ## 3. Image and video
 
-The local code prepares and verifies packets. The foreground session uses the connected Higgsfield tools to perform authorized generation. [Model snapshot](source/provider-check.json) is for rehearsal. Recheck current schemas and media roles with models_get. Use **Nano Banana Pro** (nano_banana_pro) for every generated image and **Gemini Omni Flash 1.2** (gemini_omni_flash_1_2) for every video. The policy covers previews and rerenders. Never use automatic routing, Seedance, or alternate models. Refuse any substitution. Verify exact returned job IDs with find_assets_by_id and record the catalog model_id in the model field. Preserve a different raw status label separately and stop if catalog evidence is missing or contradictory. The exact approved image job supplies start_image. Preserve eight seconds, vertical framing and native speech. Hold if capabilities change.
+The local code prepares and verifies packets. The foreground session uses the connected Higgsfield tools to perform authorized generation. [Model snapshot](source/provider-check.json) is for rehearsal. Recheck current schemas and media roles with models_get. Use **Nano Banana Pro** (nano_banana_pro) for every generated image and **Gemini Omni Flash 1.2** (gemini_omni_flash_1_2) for every video. The policy covers previews and rerenders. Never use automatic routing, Seedance, or alternate models. Refuse any substitution. Verify exact returned job IDs with find_assets_by_id and record the catalog model_id in the model field. Preserve a different raw status label separately and stop if catalog evidence is missing or contradictory. The exact approved image job supplies start_image. Preserve the ten-second source duration, vertical framing and native speech; target an approximately eight-second finished edit. Hold if capabilities change.
 
 ```sh
 python3 tools/delivery.py evening-v1 TA01 preflight image image-order.json
@@ -85,7 +85,7 @@ python3 tools/delivery.py evening-v1 TA01 receive video video-receipt.json
 
 ## 4. Edit, final QC and owner decision
 
-Transcribe the take from actual playback. Transcribe heard_cues independently before comparing them to the script. Check the brand, vowels, endings, final breath and any added or missing words. Record a specific pronunciation_note and all speech checks. In cut-form.json enter the listener, transcript, clean picture check and trim. Supply measured cue intervals in seconds relative to the trim. Set turn to the conversational change. On new material, direct the very first syllable on frame one. Use the eight-second generation slot as a ceiling. Do not fill time with poses. Silence edits shorten the output. Request a separate timed rewrite if a fixed duration is essential.
+Transcribe the take from actual playback. Transcribe heard_cues independently before comparing them to the script. Check the brand, vowels, endings, final breath and any added or missing words. Record a specific pronunciation_note and all speech checks. In cut-form.json enter the listener, transcript, clean picture check and trim. Supply measured cue intervals in seconds relative to the trim. Set turn to the conversational change. On new material, direct the very first syllable on frame one. Use the ten-second generation slot as the source ceiling, with an approximately eight-second finished edit target. Trim only unused tail, silence and confirmed accidental repeats without cutting speech. Do not fill time with poses. Preserve original speed and complete pronunciation. Request a separate timed rewrite if a fixed duration is essential.
 
 The editor cuts picture and audio together at 24 fps. It keeps short breath handles, changes framing once and remaps the matching Roman captions to cover the edit from frame zero. For accidental repeated words, supply the unaltered transcript, heard_cues, timed_words as [start, end, word, confirmed_surplus] arrays relative to the trim, no_extra_speech false and repeat_only_confirmed true. A listener must mark each surplus word. Only adjacent repeats of up to five words whose removal restores the locked text qualify. Resolve unclear duplicates or other mismatches in a new review. After any repair listen again to the actual cut.
 
@@ -109,3 +109,5 @@ Run `python3 tools/writer.py` to rebuild the first review. Run `python3 tools/te
 The creative brief records demand in music-needs.json. Count each original once and round up the number of originals divided by six for each language. Select mood-matched recordings, confirm their language and source, and record the eligible keys. Flag missing tracks until the team supplies approved files. Rights for private listening and publication stay separate.
 
 Use tools/music_rotation.py and the mix function in tools/private_mix.py for the portrait before dashboard review. The standalone historical export command is reserved for previously approved work with an explicit batch JSON path. The JSON supplies batch (a unique name that also seeds the shuffle), week, serials (approved original serials) and eligible_tracks (keys in approved/music/tracks.json). The editor saves rotation.json and reuses each portrait mix across all three sizes. A shortage produces needed.json before rendering. Keep the existing historical mix plan unchanged.
+
+For new work across all five languages, generate exactly 10 seconds. Aim for about 8 seconds after removing gaps, unused tails and confirmed accidental repeats. Keep a clean performance up to the full 10 seconds when it fits naturally. Preserve every syllable at recorded speed without padding.
