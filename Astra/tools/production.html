@@ -50,7 +50,7 @@ $('go').onclick=()=>{if(started){clearInterval(interval);q.seconds=Math.ceil((pe
 started=performance.now();$('items').disabled=true;$('go').textContent='Stop read';interval=setInterval(()=>$('timer').textContent=((performance.now()-started)/1000).toFixed(2)+' s',50)};
 $('export').onclick=()=>{let x=data.rows[idx],msg=$('error');
 if(started||q.decision==='pending'||!q.language_editor||!q.note){msg.textContent='Finish the read and enter a name, decision and reason.';return}
-if(q.decision==='pass'&&(x.status!=='keep'||x.flags.length||!q.seconds||q.seconds>q.limit||Object.keys(flags).some(k=>!q[k])||Object.keys(fields).slice(0,8).some(k=>!q[k])||q.replacement)){msg.textContent='A pass needs kept writing, all checks, a complete rationale and a timed read within eight seconds.';return}
+if(q.decision==='pass'&&(x.status!=='keep'||x.flags.length||!q.seconds||q.seconds>q.limit||Object.keys(flags).some(k=>!q[k])||Object.keys(fields).slice(0,8).some(k=>!q[k])||q.replacement)){msg.textContent='A pass needs kept writing, all checks, a complete rationale and a timed read within '+q.limit+' seconds.';return}
 let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({reviews:[q]},null,2)],{type:'application/json'}));a.download='regional-'+q.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);msg.textContent='Exported '+q.id+'. Import the file to apply it.'};
 for(let [k,v] of Object.entries(data.langs))$('region').add(new Option(v,k));
 function study(){let lang=$('region').value,s=data.profile.language[lang];$('fit').textContent=s.count+' originals · '+s.formats.UGC+' UGC · '+s.question_hooks+' UGC question hooks · '+s.ugc_words_quartiles[1]+' words at the UGC median. '+s.voice;$('notes').replaceChildren();

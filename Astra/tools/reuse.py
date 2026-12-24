@@ -22,7 +22,7 @@ def reuse(source, new, app):
         require(rows==read(base/'scripts.json'),'Review the current master text first')
         drafts[part] = sha(base/'draft.txt')
     require(parts and sum(len(read(f)['cards']) for f in parts)==sum(old['split'].values()),'Incomplete plan')
-    brief=dict(old,name=new,app=app,master=old.get('master',source),drafts=drafts)
+    brief=dict(old,name=new,app=app,limit=p.rules.SECONDS,master=old.get('master',source),drafts=drafts)
     p.start(new,old['audience'],old['objective'],old['split'],app)
     emit(dest/'request.json',brief)
     for f in parts:

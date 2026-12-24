@@ -32,6 +32,7 @@ def check(root, render=False):
     for f,digest in read(source/'agent-checksums.json').items():
         assert sha(source/f)==digest,f
     assert connect().execute('select count(*) from sample').fetchone()[0]==10613
+    assert standard.SECONDS==10 and standard.EDIT_TARGET_SECONDS==8
     fails(brand.name,'')
     fails(brand.name,'Bad\nname')
     fails(brand.render, ['[APP] here','second','third'],'Demo')
@@ -109,6 +110,9 @@ def check(root, render=False):
                 selected=read(writer.prepare('test-'+n,[row['id']],root,rows,brief))
                 item=selected['items'][0]
                 assert selected['app']==app==item['app'] and 'casting' in item
+                assert selected['limit']==10 and q['limit']==10
+                for seconds in (8.1,9.5,10):gate.validate(dict(q,seconds=seconds),row)
+                fails(gate.validate,dict(q,seconds=10.01),row)
                 assert writer.valid_selection(item,root)
                 item['caption_cues'][0]='Altered'
                 assert not writer.valid_selection(item,root)

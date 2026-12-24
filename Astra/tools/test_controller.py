@@ -9,8 +9,9 @@ def run():
   fails(lambda:rules.check_portrait({k:v for k,v in portrait.items() if k!=key}))
   fails(lambda:rules.check_portrait(dict(portrait,**{key:False})))
  packet=rules.request('video','test','image')
- assert packet['duration']==rules.RULES['duration_seconds']==8
- fails(lambda:rules.validate('video',dict(packet,duration=10)))
+ assert packet['duration']==rules.RULES['duration_seconds']==10
+ assert rules.EDIT_TARGET_SECONDS==rules.RULES['edit_target_seconds']==8
+ for invalid in (8,9,11):fails(lambda:rules.validate('video',dict(packet,duration=invalid)))
  assert len(set(agent(role)['instructions'] for role in ROLES))==4
  rows=[dict(id='TA01',flags=[],version='v1')]
  doc=dict(writer=agent(ROLES[0]),reviewer=agent(ROLES[1]),reviews=[dict(id='TA01',version='v1',note='fixture',decision='pass')])
@@ -29,6 +30,8 @@ def run():
   save(path/'final-qc.json',dict(agent=agent(ROLES[3]),evidence=fingerprint(ev),decision='pass',seen=True,heard=True,note='fixture',heard_cues=['hello'],brand_ok=True,clean_ending=True,no_extra_speech=True,pronunciation_note='fixture',pronunciation_ok=True,two_framings=True,caption_match=True,lip_sync=True,styling_note='test only',**dict.fromkeys([*rules.EDIT_FLAGS,*rules.PLAYBACK_CHECKS],True)))
   fails(lambda:rules.proof(dict(ev,caption_pixels=ev['caption_pixels'][:1])))
   fails(lambda:rules.proof(dict(ev,quiet_over_210ms=[[0,.65]])))
+  for length in (8,9,10):rules.proof(dict(ev,seconds=length,times=[[0,length]]))
+  fails(lambda:rules.proof(dict(ev,seconds=10.1,times=[[0,10.1]])))
   assert check_screen(path,ev);fails(lambda:check_screen(path,{'fixture':2}))
   req=[dict(index=i,id=lang,params=rules.request('video',lang,'image'+lang),version=lang,cues=['hello']) for i,lang in enumerate(LANG)]
   scope=dict(ids=list(LANG),cap=160,per_item=30)

@@ -5,7 +5,7 @@ import datetime,standard
 FLAGS='register claims one_action natural parity source_rights brand_heard human_read fresh_premise hook_pays_off meaningful_first_word continuous_delivery no_unplanned_repeat unhurried_invitation'.split()
 FIELDS='event listener reason delivery pronunciation meaning language_editor note'.split()
 def form(rows,limit=standard.SECONDS):
- return dict(instructions='Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Return only reviewed items or leave the rest pending.',
+ return dict(instructions='Explain the moment, the listener and why they want to talk. Check the final invitation at normal playback speed. Start with the hook on frame one. Carry a single thought across cue boundaries without waiting. Read the exact three lines aloud, time them, and record the actual result. Aim for about eight seconds and retain natural reads up to ten seconds. Return only reviewed items or leave the rest pending.',
   reviews=[dict(round=x['round'],id=x['id'],version=x['version'],lang=x['lang'],parts=x['parts'],roman=x['roman'],invitation=x['parts'][x['callpart']],limit=limit,check=SPEECH[x['lang']],decision='pending',seconds=None,timing_source='',phrase='',replacement='',**dict.fromkeys(FIELDS,''),**dict.fromkeys(FLAGS,False)) for x in rows])
 def latest(folder):
  f=folder/'native.jsonl'

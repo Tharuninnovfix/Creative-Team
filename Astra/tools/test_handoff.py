@@ -56,8 +56,8 @@ def simulate(path,row,index):
     fails(jobs.packet,path,key,dict(order,campaign_spelling='Wrong'),'image')
     raw=path/'test.mp4'
     image=path/'test.png'
-    finish.run(['-f','lavfi','-i',f'color=c=0x{(0x60+10*index)*0x010101:06x}:s=360x640:r=24:d=8',
-                '-f','lavfi','-i','anoisesrc=amplitude=0.08:duration=8:sample_rate=48000',
+    finish.run(['-f','lavfi','-i',f'color=c=0x{(0x60+10*index)*0x010101:06x}:s=360x640:r=24:d=10',
+                '-f','lavfi','-i','anoisesrc=amplitude=0.08:duration=10:sample_rate=48000',
                 '-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac',raw])
     finish.run(['-i',raw,'-frames:v','1',image])
     video=media(path,key,'image',order,image)
@@ -68,12 +68,14 @@ def simulate(path,row,index):
     assert ('Haima' in prompt)==(row['app']=='Haima')
     assert '[APP]' not in prompt and prompt.endswith(' '.join(row['parts']))
     spec=media(path,key,'video',video,raw)
-    spec.update(heard_by='fixture',clean_text_free=True,times=[[0,2],[2,5],[5,8]],out=8,
+    end=10 if index%2 else 8
+    spec.update(heard_by='fixture',clean_text_free=True,times=[[0,2],[2,5],[5,end]],out=end,
                 transcript=' '.join(row['parts']),heard_cues=row['parts'],pronunciation_ok=True,
                 brand_ok=True,clean_ending=True,no_extra_speech=True,pronunciation_note='fixture')
     playback=jobs.edit(path,key,spec)
     cut=playback.parent
     e=read(cut/'evidence.json')
+    assert abs(e['seconds']-end)<.05
     if row['app']=='Haima':
         assert e['caption_app']=='HIMA' and 'HIMA' in e['caption_cues'][-1]
         assert 'Haima' in e['spoken_cues'][-1]
@@ -107,7 +109,7 @@ def simulate(path,row,index):
     assert server.listing()['items'][0]['status']=='Folder needed'
     files=read(path/'delivery'/key/digest/'verified.json')['files']
     assert {(f['width'],f['height']) for f in files}=={(1080,1920),(1080,1080),(1920,1080)}
-    assert len(files)==3 and all(f['frames']==192 for f in files) and len({f['audio'] for f in files})==1
+    assert len(files)==3 and all(f['frames']==end*24 for f in files) and len({f['audio'] for f in files})==1
     print(key, 'PASS • verified captions, stale CTA hold, independent review and all three exports',flush=True)
 
 
@@ -148,13 +150,13 @@ def preview(folder, handoff):
     video.mkdir()
     emit(video/'reserved.json',dict(requests=videos))
     raw=video/'test.mp4'
-    finish.run(['-f','lavfi','-i','color=c=0x777777:s=720x1280:r=24:d=8',
-                '-f','lavfi','-i','anoisesrc=amplitude=0.08:duration=8:sample_rate=48000',
+    finish.run(['-f','lavfi','-i','color=c=0x777777:s=720x1280:r=24:d=10',
+                '-f','lavfi','-i','anoisesrc=amplitude=0.08:duration=10:sample_rate=48000',
                 '-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac',raw])
     emit(video/'results.json',[dict(index=0,status='completed',job_id='fixture',lookup_job_id='fixture',
                                     file_name=raw.name,model=standard.MODELS['video'])])
     key=rows[0]['id']
-    emit(path/'timing.json',{key:dict(times=[[0,2],[2,5],[5,8]])})
+    emit(path/'timing.json',{key:dict(times=[[0,2],[2,5],[5,10]])})
     out=draft_edit.render(path,key,path/'trial')
     assert (out.parent/'speech.srt').read_text().splitlines()[2::4]==rows[0]['caption_cues']
     brief['items'][0]['caption_cues'][0]='stale'
