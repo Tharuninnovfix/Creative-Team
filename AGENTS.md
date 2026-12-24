@@ -67,3 +67,7 @@ Read Astra/Corrections.md and the pinned shared policy. The night-ta-46 opening,
 ## Creative direction for new campaigns
 
 Use the [three creative additions](SKILL.md#creative-direction-for-new-campaigns) by default for every app and supported language alongside the existing skills. Apply section 1 in foreground writing and regional writer assignments. Include sections 2 and 3 of that guide in creative director assignments for stills and motion respectively, with the exact cleared script and selected image when applicable. Keep the existing editing, post-production and independent review instructions.
+
+## Local music on team updates
+
+After applying a GitHub workflow update in the paired checkout, run `python3 astra.py music` there. This checks the existing private library first. If absent it installs only the four verified original downloads. Report any missing tracks and point to the README. Respect a declined Downloads permission. Do not fetch recordings, upload them, replace a library or claim music is ready without verification. Setup and new plans also retry installation. With a shared plan the editor applies music automatically before QC. Never mix it twice.

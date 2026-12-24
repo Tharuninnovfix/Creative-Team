@@ -144,9 +144,10 @@ def check(install=False, *, core=False):
         finally:
             production.REQUESTS = previous
     print("Planning passed for Tamil, Telugu, Kannada, Malayalam and Hindi.")
-    ffmpeg(install)
+    if not install:
+        ffmpeg()
     if missing_music:
-        message = "Music unavailable for " + str(len(missing_music)) + " catalog entries. Run python3 studio_setup.py --restore-music LOCAL_FOLDER with the authorized originals before mixing."
+        message = "Music unavailable for " + str(len(missing_music)) + " catalog entries. Run python3 astra.py music for the shared set or restore the authorized legacy originals before mixing."
         if not core:
             raise ValueError(message)
         print(message)
@@ -177,6 +178,8 @@ def main():
         command = sub.add_parser(op)
         if op in ("setup","check"):
             command.add_argument("--core",action="store_true",help="Check planning and editing separately from the music archive")
+    music = sub.add_parser("music", help="Verify or install four local music downloads")
+    music.add_argument("--from-folder", type=Path, help="Use a different folder containing the original MP3s")
     plan = sub.add_parser("plan", help="Allocate writing slots only")
     plan.add_argument("name")
     plan.add_argument("--app", required=True, help="Exact campaign name for this order only")
@@ -188,6 +191,16 @@ def main():
     args = parser.parse_args()
     if args.action == "verify":
         return inventory()
+    if args.action == "music":
+        from music_install import install
+        if not install(args.from_folder):
+            raise SystemExit(1)
+        return
+    if args.action in ("setup", "plan"):
+        from music_install import try_install
+        if args.action == "setup":
+            ffmpeg(install=True)
+        try_install()
     if args.action in ("setup", "check"):
         return check(args.action == "setup", core=args.core)
     if args.action == "plan":

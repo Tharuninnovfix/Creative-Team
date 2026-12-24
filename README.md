@@ -16,11 +16,12 @@ Use `python3 team_sync.py status` to check reporting, `python3 team_sync.py sync
 
 ### Update an already paired Mac
 
-On an approved Mac using hosted reporting, open Terminal in the **same Creative-Team folder your automation chat uses**. Run these commands one at a time. Stop if either fails.
+On an approved Mac using hosted reporting, open Terminal in the **same Creative-Team folder your automation chat uses**. Run these commands one at a time. Stop if a command fails.
 
 ```sh
 git pull --ff-only
 python3 team_sync.py repair
+python3 astra.py music
 ```
 
 Check the displayed folder. If it differs, stop and contact the owner. If it matches and you agree to share the last check time and sync status with management, type `REPAIR`. This refreshes the background copy and retries eligible unsent reports. It keeps your pairing, upload history and original exclusions. No new generation is needed. Do not stop or pair again for an update.
@@ -134,6 +135,20 @@ For new work across all five languages, generate exactly 10 seconds. Aim for abo
 Run `python3 studio_setup.py --restore-music "/path/to/authorized-folder"` followed by `python3 astra.py check`. Use a complete team backup or put the original files together in a folder with their original names. The command verifies size and SHA-256 against the catalog, replaces only matching placeholders and lists any missing recordings. Keep licensed audio out of public commits. A core check alone does not clear music for mixing.
 
 ### Shared background music for new batches
+
+Each teammate obtains their own authorized Pixabay MP3s once. Keep the original filenames in Downloads and retain license records. Match the title, artist and numeric ID.
+
+| Mood | Search on Pixabay | Artist | ID |
+| --- | --- | --- | --- |
+| Romantic | [Romantic Piano](https://pixabay.com/music/search/romantic%20piano/) | AtlasAudio | 625734 |
+| Playful | [Ukulele](https://pixabay.com/music/search/ukulele/) | AtlasAudio | 518095 |
+| Gentle | [Gentle Acoustic Guitar](https://pixabay.com/music/search/gentle%20acoustic%20guitar/) | fidelfortune | 319483 |
+| Festive | [Festive Season](https://pixabay.com/music/search/festive%20season/) | The_Mountain | 622008 |
+
+Automation chat updates run `python3 astra.py music`. Setup and `astra.py plan` also check automatically. A plain Git pull only updates the files. For another location use `python3 astra.py music --from-folder "/path/to/downloads"`. Run setup first on a fresh Mac for FFmpeg. No music is downloaded or published by these commands.
+
+The installer verifies the four exact originals by SHA-256, trims the same 18-second selections as the owner library and installs them under the ignored .astra-local directory. It accepts browser duplicate suffixes and mood filenames. It leaves Downloads and existing libraries intact. Missing originals do not block planning. Prepare a fresh batch after installation for automatic mixing. `python3 astra.py check` verifies readiness without installing anything.
+
 
 With a verified shared library, each language draws from the same four instrumentals. Use the emotional turn of the dialogue to choose romantic, playful, gentle or festive. Set music_moods by creative ID in preview scope or music_mood on a production item. Explicit direction takes priority over keyword hints. When no hint matches, rotate evenly within the language. A fitting track can repeat. Check the choice at playback. Three ratios keep one mix.
 
