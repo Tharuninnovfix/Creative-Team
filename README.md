@@ -132,3 +132,11 @@ For new work across all five languages, generate exactly 10 seconds. Aim for abo
 ### Restore the original music privately
 
 Run `python3 studio_setup.py --restore-music "/path/to/authorized-folder"` followed by `python3 astra.py check`. Use a complete team backup or put the original files together in a folder with their original names. The command verifies size and SHA-256 against the catalog, replaces only matching placeholders and lists any missing recordings. Keep licensed audio out of public commits. A core check alone does not clear music for mixing.
+
+### Shared background music for new batches
+
+With a verified shared library, each language draws from the same four instrumentals. Use the emotional turn of the dialogue to choose romantic, playful, gentle or festive. Set music_moods by creative ID in preview scope or music_mood on a production item. Explicit direction takes priority over keyword hints. When no hint matches, rotate evenly within the language. A fitting track can repeat. Check the choice at playback. Three ratios keep one mix.
+
+To install private tracks, use a folder containing four distinct authorized audio files named romantic, playful, gentle and festive (MP3, WAV, M4A, FLAC or OGG) with at least ten seconds of usable audio each. Keep license records separately. Run `python3 Astra/tools/music_rotation.py --install-private "/path/to/folder"` and `python3 astra.py check`. The installer keeps the recordings under the ignored local settings directory. Do not commit licensed third-party recordings.
+
+New preview and production runs save assignments in `music-plan.json` when the library is available. Use `private_mix.mix_planned` with the original ID and run directory before final playback review. This shared mode takes precedence over the older language-specific selection rules for new work. Without a shared set, legacy catalog checks remain in effect. Do not mix missing tracks or change an approved master.

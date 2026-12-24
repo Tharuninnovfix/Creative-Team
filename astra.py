@@ -114,7 +114,11 @@ def check(install=False, *, core=False):
     for row in casting.catalog().values():
         verify(Path(row["path"]), row["checksum"])
     missing_music = []
-    for song in read(APP / "approved/music/tracks.json").values():
+    from music_rotation import shared_bank
+    shared = shared_bank()
+    if shared:
+        print("Verified four shared tracks for independent rotation in all five languages.")
+    for song in (shared or read(APP / "approved/music/tracks.json")).values():
         track = asset_path(song["file"])
         if not track.is_file() or studio_setup.pointer(track):
             missing_music.append(track.name)
