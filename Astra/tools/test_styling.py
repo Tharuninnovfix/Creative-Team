@@ -18,6 +18,22 @@ class LookChecks(unittest.TestCase):
      (folder/key).mkdir()
      casting.emit(folder/key/'brief.json',dict(id=key,items=rows))
    self.assertEqual(found,casting.STYLE['rotation'])
+ def test_fresh_ten_across_languages(self):
+  with TemporaryDirectory() as folder:
+   root=Path(folder)
+   for i in range(3):
+    name='fresh-'+str(i)
+    items=[dict(id='slot'+str(j),lang=lang) for j,lang in enumerate(['ta','te','ml','kn','hi']*2)]
+    casting.assign(items,name,root=root)
+    casting.check(dict(id=name,app='Haima',items=items),root)
+    self.assertEqual(len({x['outfit'] for x in items}),10)
+    if i:self.assertTrue(previous.isdisjoint(x['outfit'] for x in items))
+    previous={x['outfit'] for x in items}
+    (root/name).mkdir()
+    casting.emit(root/name/'brief.json',dict(id=name,items=items))
+ def test_cut_family_ignores_colour(self):
+  self.assertEqual(casting.garment_family(dict(garment='Blue halter dress',category='Dress')),
+                   casting.garment_family(dict(garment='Red halter sundress',category='Dress')))
  def test_scale(self):
   with TemporaryDirectory() as root:
    langs=['ta','te','kn','ml','hi']

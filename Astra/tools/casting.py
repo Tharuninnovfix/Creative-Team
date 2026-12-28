@@ -73,11 +73,24 @@ def check(b,root):
   if o!=b['id'] and (b.get('revision_of')!=o or not any(n==o and r['id']==x['id'] and r['lang']==x['lang'] for n,r in past)):raise ValueError('Supply the original run for a revision')
   if c['code'] in seen or face(c['code']) not in x['cast']:raise ValueError('Repeated or mismatched face design')
   seen.add(c['code']);register(x)
+def garment_family(row):
+ # Compare visible cuts even when the catalog IDs, colours or finishes differ.
+ text=row['garment'].lower()
+ for family,terms in (
+  ('shorts',('shorts',)),('skirt',('skirt',)),('trousers',('jeans','trousers','pants')),
+  ('halter',('halter',)),('wrap',('wrap',)),('strapless',('strapless','off-shoulder','off shoulder')),
+  ('slip',('slip dress','satin slip')),('sheath',('sheath','bodycon')),
+  ('square',('square neck','square-neck')),('sundress',('sundress',))):
+  if any(term in text for term in terms):return family
+ return row['category']
+
 def assign(items,seed,night=VISUAL['night_share'],root=None):
  import random
  rng=random.Random(fingerprint(seed))
  prefs=preferences();past=history(root if root is not None else HERE/'runs')
- pool=[r for r in catalog().values() if eligible(r,prefs) and r['id'] not in NOTES['design_choices']['held_from_automatic_rotation']]
+ wardrobe=catalog()
+ cuts={k:garment_family(r) for k,r in wardrobe.items()}
+ pool=[r for r in wardrobe.values() if eligible(r,prefs) and r['id'] not in NOTES['design_choices']['held_from_automatic_rotation']]
  known={};groom=set();tailored=defaultdict(set);seen=set()
  for _,x in past:
   c=x['casting'];seen.add(c['code']);known[style_key(x)]=x
@@ -88,6 +101,8 @@ def assign(items,seed,night=VISUAL['night_share'],root=None):
  def rank():return rng.sample(range(len(items)),len(items))
  dark=set(rank()[:int(len(items)*night+.5)]);young=set(rank()[:int(len(items)*.6+.5)])
  used=Counter();families=Counter();ages=Counter();recent=[r['outfit'] for r in known.values()][-12:]
+ previous_looks=set(recent)
+ recent_cuts=[cuts[k] for k in recent if k in cuts][-3:]
  start=rotation_start(past,seed)
  fit_shapes={'defined':('Balanced','Hip led','Strong shoulder'),'streamlined':('Long line','Petite','Balanced'),'rounded':('Hip led','Soft waist','Balanced')}
  hairs=list(LONG_HAIR);finishes=list(range(len(FACES['finish'])))
@@ -104,10 +119,14 @@ def assign(items,seed,night=VISUAL['night_share'],root=None):
   if i%len(guides)==0:rng.shuffle(guides)
   def score(r):
    c=r['category'];k=r['id']
-   return (k in STYLE['drape_risk'],k in recent,used[k],k not in priority,k not in PREFERRED_CUTS,len(tailored[k]),int(c=='Sari' and families[c]>=len(items)//20),families[c]/dict(Dress=5,Lounge=2,Separates=2).get(c,1),rng.random())
+   return (used[k]>0,k in previous_looks if not used[k] else k in recent,k in STYLE['drape_risk'],used[k],
+           cuts[k] in recent_cuts[-1:],cuts[k] in recent_cuts,k not in priority,k not in PREFERRED_CUTS,len(tailored[k]),int(c=='Sari' and families[c]>=len(items)//20),families[c]/dict(Dress=5,Lounge=2,Separates=2).get(c,1),rng.random())
   valid=[r for r in pool if r['when'] in (when,'any') and len(tailored[r['id']])<len(tail) and (r['category']!='Sari' or families['Sari']<max(1,len(items)//15))]
   if not valid:raise ValueError('No unused compatible styling remains. Expand eligible designs or revise the scene mix.')
+  # Rotate within eligible garments only. Keep hard exclusions and existing
+  # day/night, fit, feedback and tailoring limits even in a small wardrobe.
   pick=min(valid,key=score);k=pick['id'];recent=(recent+[k])[-12:]
+  recent_cuts=(recent_cuts+[cuts[k]])[-3:]
   used[k]+=1;families[pick['category']]+=1
   construction=rng.choice([a for a in tail if a not in tailored[k]]);tailored[k].add(construction)
   cohort=20 if i in young else 30
