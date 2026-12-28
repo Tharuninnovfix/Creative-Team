@@ -75,3 +75,7 @@ After applying a GitHub workflow update in the paired checkout, run `python3 ast
 ## Additional advisory checks
 
 For a new final edit, supplement the existing independent review with `python3 team_sync.py audit <edit-folder>` from the repository root. Inspect flagged moments in playback. Keep the existing approval gates, evidence and creative workflow unchanged. Never infer identity or misconduct from duplicate suggestions. For a paired Mac update, explain the new reporting notice in README.md and let the teammate review and confirm the reporter repair locally. Keep device secrets private. A Git update alone does not refresh the installed reporter.
+
+## Additive styling and still review
+
+For new adult presenter work in all five languages, include [section 4 of SKILL.md](SKILL.md#4-glamour-outfit-diversity-and-still-qc) in the foreground casting, creative director and still reviewer assignments. Compare planned looks before ordering, then compare actual images before motion. Record observations in existing notes. Keep previous skills, authorized continuity, garment eligibility, regional rules, review schemas, spending limits and approval gates. No extra generation is authorized by this guidance.

@@ -85,3 +85,22 @@ Apply these three additions by default across all apps in Telugu, Tamil, Kannada
 - Reference edits may inform where the speaker changes emotion. Leave timing settings, cuts, captions, music, export decisions and QC standards with the existing workflow.
 
 For new work across all five languages, generate exactly 10 seconds. Aim for about 8 seconds after removing gaps, unused tails and confirmed accidental repeats. Keep a clean performance up to the full 10 seconds when it fits naturally. Preserve every syllable at recorded speed without padding.
+
+### 4. Glamour, outfit diversity and still QC
+
+Use this addition alongside sections 1–3 for new adult presenter campaigns in every supported language. Preserve existing skills, app-specific rules, locked briefs, retained characters, approved versions and owner exclusions. A requested continuity shot or repair keeps its approved identity and garment unless the owner changes that assignment.
+
+**Plan the first frame.** Start with the approved hook. Describe what the viewer should notice even on mute. For a playful challenge, try a confident gaze, lifted brow and a crisp contrasting outfit. For a private invitation, try a softer expression, relaxed posture and a fabric colour that stands out from the room. Draw on the assigned winning reference for the technique. Invent a fresh situation and an original fictional adult presenter. Never copy a face.
+
+**Style the approved look.** For a glamorous brief, favour polished hair within the existing hair rules, natural makeup, expressive eyes, flattering fit and believable fabric. Where the approved catalog and scene permit, consider a short fitted dress, a skirt with a coordinated top, tailored shorts, a sleeveless or open-shoulder look, or polished regional occasion wear. Keep any visible shoulders, arms or legs consistent with the assigned garment. Maintain secure opaque coverage, realistic proportions and natural skin detail. Preserve the required eye-level framing, light and both crops. Never shorten or replace an assigned garment, force a wider shot, or override a regional brief to fit these examples.
+
+**Compare before spending.** Review the proposed looks together across languages and against recent available local briefs. For ten independent creatives aim for ten distinct garments. Compare silhouette, cut, neckline, colour, texture, hair, posture, expression and room. A colour change alone is insufficient. If two ideas look interchangeable, vary the cut and a second feature through existing casting and direction before submission. When the eligible pool is narrow, flag the constraint in the existing notes and use the most distinct permitted combinations. Never silently expand the approved wardrobe. Local history cannot verify another Mac's entire wardrobe.
+
+**Review actual stills before motion.** Compare a contact sheet or side-by-side frames, then inspect each full-resolution still and both planned crops. In existing review notes identify the closest similar look, what distinguishes it and any correction needed. Judge the styling and visual, not a person's attractiveness. Check the following.
+
+- Does the expression convey the first line without audio? Are the eyes, mouth and opening pose clear?
+- Does the approved garment fit naturally, separate from the background and retain its intended shape in both crops?
+- Are the face, hands, anatomy, fabric edges, hair, lighting and skin texture believable at full size?
+- Is the styling distinct from other independent slots and consistent where continuity was required?
+
+Use the existing still decision and review fields. Route unresolved conflicts to the director before motion. Identify the exact issue and smallest correction. Never treat a similarity alert as automatic rejection or as permission to spend. Preserve the selected frame and script ID, model policy, retry limits, editing, independent playback QC and owner approvals.
